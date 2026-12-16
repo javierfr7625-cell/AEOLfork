@@ -1,13 +1,15 @@
 import { useEffect, useState } from 'react';
 
 /** Temas disponibles. «auto» sigue el modo claro u oscuro del sistema. */
-export type ThemeName = 'light' | 'dark' | 'navy';
+export type ThemeName = 'light' | 'dark' | 'orange';
 export type ThemePref = ThemeName | 'auto';
 
 const THEME_KEY = 'aeol_theme';
 
 function parseTheme(value: string | null): ThemePref {
-  return value === 'light' || value === 'dark' || value === 'navy' ? value : 'auto';
+  // 'navy' era el antiguo tema azul oscuro, sustituido por el naranja
+  if (value === 'navy') return 'orange';
+  return value === 'light' || value === 'dark' || value === 'orange' ? value : 'auto';
 }
 
 function readStoredTheme(): ThemePref {

@@ -22,8 +22,10 @@ import {
 } from 'lucide-react';
 import type { FamilySummary, TestItem, TestMode, UserProgress } from '../types';
 import { attemptKey, exportProgressJson, parseImportedProgress } from '../utils/storage';
+import type { ThemePref } from '../utils/theme';
 import { Brand } from './Header';
 import { ModalDialog } from './ModalDialog';
+import { ThemePicker } from './ThemePicker';
 
 interface DashboardProps {
   families: FamilySummary[];
@@ -38,6 +40,8 @@ interface DashboardProps {
   onResumeSession: () => void;
   onResetProgress: () => void;
   onImportProgress: (progress: UserProgress) => void;
+  theme: ThemePref;
+  onThemeChange: (theme: ThemePref) => void;
 }
 
 type FilterTab = 'all' | 'pending' | 'failed' | 'passed';
@@ -55,6 +59,8 @@ export function Dashboard({
   onResumeSession,
   onResetProgress,
   onImportProgress,
+  theme,
+  onThemeChange,
 }: DashboardProps) {
   const [filter, setFilter] = useState<FilterTab>('all');
   const [searchQuery, setSearchQuery] = useState('');
@@ -603,13 +609,19 @@ export function Dashboard({
       >
         <div className="p-5">
           <h1 id="settings-title" className="text-[17px] font-bold tracking-tight">
-            Ajustes y datos
+            Ajustes
           </h1>
+
+          <div className="mt-4">
+            <ThemePicker theme={theme} onChange={onThemeChange} />
+          </div>
+
+          <h2 className="text-[13px] font-semibold mt-6">Tus datos</h2>
           <p className="text-[13px] text-label-2 mt-1">
             Exporta tu progreso en JSON para guardarlo o pásalo a otro navegador o dispositivo.
           </p>
 
-          <dl className="mt-4 rounded-[10px] bg-fill px-3.5 divide-y divide-sep text-[13px]">
+          <dl className="mt-3 rounded-[10px] bg-fill px-3.5 divide-y divide-sep text-[13px]">
             <div className="flex items-center justify-between py-2">
               <dt className="text-label-2">Intentos registrados</dt>
               <dd className="font-medium tabular-nums">{totalAttemptsCount}</dd>

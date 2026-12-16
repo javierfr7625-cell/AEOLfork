@@ -13,6 +13,7 @@ import type {
   UserProgress,
 } from './types';
 import { attemptKey, clearProgress, loadProgress, saveProgress } from './utils/storage';
+import { useTheme } from './utils/theme';
 
 interface ActiveTestSession {
   familyId: number;
@@ -81,6 +82,7 @@ function generateDgtExam(allQuestions: Question[]): Question[] {
 }
 
 export function App() {
+  const [theme, setTheme] = useTheme();
   const [families, setFamilies] = useState<FamilySummary[]>([]);
   const [activeFamilyId, setActiveFamilyId] = useState<number>(134);
   const [datasetsCache, setDatasetsCache] = useState<Record<number, TestsDataset>>({});
@@ -408,6 +410,8 @@ export function App() {
           onResumeSession={handleResumeSession}
           onResetProgress={handleResetProgress}
           onImportProgress={handleImportProgress}
+          theme={theme}
+          onThemeChange={setTheme}
         />
       )}
 

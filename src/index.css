@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* ------------------------------------------------------------------
-   Temas: claro, oscuro y azul oscuro.
+   Temas: claro, oscuro y naranja.
    Para cambiar un color basta con tocar la variable del tema.
    ------------------------------------------------------------------ */
 :root,
@@ -55,29 +55,29 @@
   --shadow-pop: 0 0 0 0.5px rgb(255 255 255 / 0.2), 0 18px 50px rgb(0 0 0 / 0.6);
 }
 
-[data-theme="navy"] {
+[data-theme="orange"] {
   color-scheme: dark;
-  --window: #0b1831;
-  --sidebar: #0f2142;
-  --card: #142a51;
-  --control: #2a477b;
-  --fill: rgb(150 190 255 / 0.1);
-  --fill-hover: rgb(150 190 255 / 0.18);
-  --sep: rgb(150 190 255 / 0.15);
-  --edge: rgb(150 190 255 / 0.24);
-  --label: #edf3ff;
-  --label-2: #a9bcdd;
-  --accent: #2b6fe6;
-  --accent-text: #8abaff;
-  --accent-soft: rgb(74 140 255 / 0.24);
-  --ok-text: #6fe0a0;
-  --ok-soft: #123f42;
-  --bad-text: #ff9c9c;
-  --bad-soft: #43264a;
-  --warn-text: #ffc76b;
-  --warn-soft: #3b3746;
-  --shadow-card: 0 0 0 0.5px rgb(150 190 255 / 0.16), 0 1px 2px rgb(0 8 30 / 0.35);
-  --shadow-pop: 0 0 0 0.5px rgb(150 190 255 / 0.28), 0 18px 50px rgb(0 6 24 / 0.65);
+  --window: #1a1613;
+  --sidebar: #231d18;
+  --card: #2e261f;
+  --control: #54453a;
+  --fill: rgb(255 205 160 / 0.08);
+  --fill-hover: rgb(255 205 160 / 0.15);
+  --sep: rgb(255 205 160 / 0.13);
+  --edge: rgb(255 205 160 / 0.2);
+  --label: #f8f2ec;
+  --label-2: #c4b5a7;
+  --accent: #b65c14;
+  --accent-text: #eea066;
+  --accent-soft: rgb(214 120 45 / 0.22);
+  --ok-text: #7fdc92;
+  --ok-soft: #223a26;
+  --bad-text: #ff988d;
+  --bad-soft: #4b2323;
+  --warn-text: #f7cd6a;
+  --warn-soft: #463814;
+  --shadow-card: 0 0 0 0.5px rgb(255 205 160 / 0.13), 0 1px 2px rgb(0 0 0 / 0.3);
+  --shadow-pop: 0 0 0 0.5px rgb(255 205 160 / 0.24), 0 18px 50px rgb(0 0 0 / 0.6);
 }
 
 @theme inline {
