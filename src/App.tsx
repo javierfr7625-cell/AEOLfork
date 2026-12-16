@@ -33,6 +33,53 @@ function shuffleArray<T>(items: T[]): T[] {
   return arr;
 }
 
+function generateDgtExam(allQuestions: Question[]): Question[] {
+  if (allQuestions.length <= 30) {
+    return shuffleArray(allQuestions);
+  }
+
+  // Real DGT Permiso B stratified distribution by syllabus topic (tema 1..10)
+  const targetByTema: Record<number, number> = {
+    1: 5, // Uso de las vías, velocidad, prioridad
+    2: 4, // Maniobras
+    3: 5, // Señalización
+    4: 1, // Luces
+    5: 2, // Uso del vehículo
+    6: 1, // Documentación
+    7: 9, // Accidentes, factor humano, seguridad
+    8: 1, // Primeros auxilios (PAS)
+    9: 1, // Mecánica básica
+    10: 1, // Técnicas de conducción
+  };
+
+  const byTema = new Map<number, Question[]>();
+  for (const q of allQuestions) {
+    const t = q.tema ?? -1;
+    if (!byTema.has(t)) byTema.set(t, []);
+    byTema.get(t)!.push(q);
+  }
+
+  const picked: Question[] = [];
+  const pickedIds = new Set<number>();
+
+  for (const [temaStr, count] of Object.entries(targetByTema)) {
+    const pool = shuffleArray(byTema.get(Number(temaStr)) || []);
+    for (const q of pool.slice(0, count)) {
+      picked.push(q);
+      pickedIds.add(q.id);
+    }
+  }
+
+  if (picked.length < 30) {
+    const remaining = shuffleArray(allQuestions.filter((q) => !pickedIds.has(q.id)));
+    for (const q of remaining.slice(0, 30 - picked.length)) {
+      picked.push(q);
+    }
+  }
+
+  return shuffleArray(picked);
+}
+
 export function App() {
   const [families, setFamilies] = useState<FamilySummary[]>([]);
   const [activeFamilyId, setActiveFamilyId] = useState<number>(134);
@@ -126,7 +173,7 @@ export function App() {
   );
 
   const handleStartSpecial = useCallback(
-    (mode: Extract<TestMode, 'aleatorio' | 'errores' | 'mas_fallados' | 'reto'>) => {
+    (mode: Extract<TestMode, 'examen' | 'aleatorio' | 'errores' | 'mas_fallados' | 'reto'>) => {
       if (!dataset) return;
       const allQuestions = Array.from(allQuestionsMap.values());
 
@@ -137,6 +184,14 @@ export function App() {
           title: 'Test Aleatorio',
           mode: 'aleatorio',
           questions: shuffleArray(allQuestions).slice(0, 30),
+        });
+      } else if (mode === 'examen') {
+        setActiveSession({
+          familyId: activeFamilyId,
+          testId: null,
+          title: 'Simulacro Examen DGT',
+          mode: 'examen',
+          questions: generateDgtExam(allQuestions),
         });
       } else if (mode === 'reto') {
         setActiveSession({

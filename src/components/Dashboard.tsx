@@ -7,6 +7,7 @@ import {
   ChevronDown,
   ChevronRight,
   CircleDashed,
+  FileCheck2,
   Flame,
   FolderKanban,
   LayoutGrid,
@@ -29,7 +30,7 @@ interface DashboardProps {
   progress: UserProgress;
   onSelectFamily: (familyId: number) => void;
   onSelectTest: (test: TestItem) => void;
-  onStartSpecial: (mode: Extract<TestMode, 'aleatorio' | 'errores' | 'mas_fallados' | 'reto'>) => void;
+  onStartSpecial: (mode: Extract<TestMode, 'examen' | 'aleatorio' | 'errores' | 'mas_fallados' | 'reto'>) => void;
   onStartFlagged: () => void;
   onResumeSession: () => void;
   onResetProgress: () => void;
@@ -147,6 +148,14 @@ export function Dashboard({
   ] as const;
 
   const practice = [
+    {
+      label: 'Generar examen',
+      detail: '30 preg. mezcladas por temas (DGT)',
+      color: 'bg-sys-green',
+      Icon: FileCheck2,
+      disabled: false,
+      onClick: () => onStartSpecial('examen'),
+    },
     {
       label: 'Aleatorio',
       detail: '30 preguntas al azar',
@@ -342,10 +351,18 @@ export function Dashboard({
         </section>
 
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5">
+          <div className="flex flex-wrap items-center gap-2.5">
             <h1 className="text-[26px] font-bold tracking-tight">
               {filters.find((f) => f.key === filter)!.title}
             </h1>
+            <button
+              type="button"
+              onClick={() => onStartSpecial('examen')}
+              className="btn btn-primary"
+            >
+              <FileCheck2 className="w-4 h-4" />
+              Generar examen
+            </button>
             {isThematic && thematicGroups.length > 0 && (
               <button type="button" onClick={toggleAllTemas} className="btn">
                 {allExpanded ? 'Colapsar todo' : 'Mostrar todo'}
