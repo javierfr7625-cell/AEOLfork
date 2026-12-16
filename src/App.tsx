@@ -78,6 +78,11 @@ export function App() {
     return map;
   }, [dataset]);
 
+  const totalQuestions = useMemo(() => {
+    if (!dataset) return 0;
+    return dataset.tests.reduce((acc, t) => acc + t.questions.length, 0);
+  }, [dataset]);
+
   const approvedCount = useMemo(() => {
     if (!dataset) return 0;
     return dataset.tests.filter((t) => {
@@ -269,8 +274,8 @@ export function App() {
     return (
       <div className="min-h-dvh flex items-center justify-center p-6 text-center">
         <div className="max-w-md space-y-2">
-          <h1 className="text-xl font-bold text-rose-600">Error cargando los tests</h1>
-          <p className="text-sm text-slate-500">{loadError}</p>
+          <h1 className="text-xl font-bold text-bad-text">Error cargando los tests</h1>
+          <p className="text-[13px] text-label-2">{loadError}</p>
         </div>
       </div>
     );
@@ -279,8 +284,8 @@ export function App() {
   if (!dataset || families.length === 0) {
     return (
       <div className="min-h-dvh flex flex-col items-center justify-center gap-3">
-        <div className="w-10 h-10 rounded-full border-4 border-sky-500 border-t-transparent animate-spin" />
-        <p className="text-sm font-medium text-slate-500">Cargando tests del Permiso B...</p>
+        <div className="w-7 h-7 rounded-full border-2 border-accent border-t-transparent animate-spin" />
+        <p className="text-[13px] text-label-2">Cargando tests del Permiso B…</p>
       </div>
     );
   }
@@ -295,8 +300,8 @@ export function App() {
   return (
     <div className="min-h-dvh flex flex-col">
       <Header
-        familyId={dataset.familyId}
         familyName={dataset.familyName}
+        totalQuestions={totalQuestions}
         approvedCount={approvedCount}
         totalTests={dataset.tests.length}
         bestStreak={progress.bestRetoStreak}
@@ -333,7 +338,6 @@ export function App() {
         <Dashboard
           families={families}
           activeFamilyId={activeFamilyId}
-          familyName={dataset.familyName}
           isThematic={Boolean(dataset.isThematic)}
           tests={dataset.tests}
           progress={progress}
@@ -347,7 +351,6 @@ export function App() {
       )}
 
       <TestLaunchModal
-        familyId={dataset.familyId}
         familyName={dataset.familyName}
         test={selectedTestForModal}
         attempts={

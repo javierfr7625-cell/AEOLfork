@@ -6,7 +6,6 @@ import {
   BookOpen,
   CheckCircle2,
   Clock,
-  Flag,
   Flame,
   RotateCcw,
   XCircle,
@@ -215,12 +214,8 @@ export function TestRunner({
   if (!currentQuestion) {
     return (
       <div className="max-w-3xl mx-auto p-8 text-center">
-        <p className="text-slate-500">No hay preguntas disponibles para este modo.</p>
-        <button
-          type="button"
-          onClick={onExit}
-          className="mt-4 px-4 py-2 rounded-xl bg-sky-600 text-white font-semibold"
-        >
+        <p className="text-label-2">No hay preguntas disponibles para este modo.</p>
+        <button type="button" onClick={onExit} className="btn btn-primary mt-4">
           Volver al inicio
         </button>
       </div>
@@ -243,97 +238,67 @@ export function TestRunner({
           : questions;
 
     return (
-      <main className="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
-        <section
-          className={`rounded-2xl p-6 sm:p-8 border shadow-sm ${
-            passed
-              ? 'bg-emerald-50/80 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-800/60'
-              : 'bg-rose-50/80 dark:bg-rose-950/30 border-rose-200 dark:border-rose-800/60'
-          }`}
-        >
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="flex items-center gap-4">
-              <div
-                className={`w-14 h-14 rounded-2xl flex items-center justify-center shrink-0 ${
-                  passed ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white'
-                }`}
-              >
-                {passed ? <CheckCircle2 className="w-8 h-8" /> : <XCircle className="w-8 h-8" />}
+      <main className="max-w-4xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+        <section className="card p-5 sm:p-6">
+          <div className="flex items-center gap-4">
+            <span className={`tile w-14 h-14 ${passed ? 'bg-sys-green' : 'bg-sys-red'}`}>
+              {passed ? <CheckCircle2 className="w-8 h-8" /> : <XCircle className="w-8 h-8" />}
+            </span>
+            <div>
+              <div className="text-[13px] text-label-2">
+                {title} · {MODE_LABELS[mode]}
               </div>
-              <div>
-                <div className="text-xs font-bold uppercase tracking-wider opacity-75">
-                  {title} · {MODE_LABELS[mode]}
-                </div>
-                <h1 className="text-2xl sm:text-3xl font-extrabold">
-                  {mode === 'reto'
-                    ? `Racha final: ${streak} aciertos`
-                    : passed
-                      ? '¡APTO! Examen aprobado'
-                      : 'NO APTO · Sigue practicando'}
-                </h1>
-                <p className="text-sm opacity-85 mt-0.5">
-                  {wrongList.length} {wrongList.length === 1 ? 'error' : 'errores'} de{' '}
-                  {answeredTotal} preguntas · Tiempo: {formatTime(elapsedSec)}
-                </p>
-              </div>
+              <h1 className="text-2xl font-bold tracking-tight">
+                {mode === 'reto'
+                  ? `Racha final: ${streak} aciertos`
+                  : passed
+                    ? 'Apto: examen aprobado'
+                    : 'No apto: sigue practicando'}
+              </h1>
+              <p className="text-label-2 mt-0.5">
+                {wrongList.length} {wrongList.length === 1 ? 'error' : 'errores'} de {answeredTotal}{' '}
+                preguntas · Tiempo: {formatTime(elapsedSec)}
+              </p>
             </div>
-
-            <div className="flex flex-wrap items-center gap-2.5">
-              <button
-                type="button"
-                onClick={() => {
-                  setAnswers({});
-                  setCurrentIndex(0);
-                  setElapsedSec(0);
-                  setFinished(false);
-                }}
-                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
-              >
-                <RotateCcw className="w-4 h-4" /> Repetir
+          </div>
+          <div className="flex flex-wrap justify-end gap-2 mt-5 pt-4 border-t border-sep">
+            <button type="button" onClick={onExit} className="btn">
+              Volver a inicio
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setAnswers({});
+                setCurrentIndex(0);
+                setElapsedSec(0);
+                setFinished(false);
+              }}
+              className="btn"
+            >
+              <RotateCcw className="w-3.5 h-3.5" /> Repetir
+            </button>
+            {onNextTest && (
+              <button type="button" onClick={onNextTest} className="btn btn-primary">
+                {nextTestTitle ? `Ir al ${nextTestTitle}` : 'Siguiente test'}
               </button>
-              {onNextTest && (
-                <button
-                  type="button"
-                  onClick={onNextTest}
-                  className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-sm font-semibold shadow-sm transition-colors"
-                >
-                  {nextTestTitle ? `Ir al ${nextTestTitle}` : 'Siguiente test'}
-                  <ArrowRight className="w-4 h-4" />
-                </button>
-              )}
-              <button
-                type="button"
-                onClick={onExit}
-                className="px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-800 text-white text-sm font-semibold hover:opacity-90 transition-opacity"
-              >
-                Volver a inicio
-              </button>
-            </div>
+            )}
           </div>
         </section>
 
-        <div className="flex items-center justify-between">
+        <div className="flex flex-wrap items-center justify-between gap-3">
           <h2 className="text-lg font-bold">Revisión de preguntas</h2>
-          <div className="flex items-center gap-1.5 bg-white dark:bg-slate-900 p-1 rounded-xl border border-slate-200 dark:border-slate-800">
+          <div className="segmented">
             <button
               type="button"
               onClick={() => setReviewFilter('wrong')}
-              className={`px-3 py-1.5 rounded-lg text-xs font-semibold ${
-                reviewFilter === 'wrong'
-                  ? 'bg-rose-600 text-white'
-                  : 'text-slate-600 dark:text-slate-400'
-              }`}
+              aria-pressed={reviewFilter === 'wrong'}
             >
               Solo falladas ({wrongList.length})
             </button>
             <button
               type="button"
               onClick={() => setReviewFilter('all')}
-              className={`px-3 py-1.5 rounded-lg text-xs font-semibold ${
-                reviewFilter === 'all'
-                  ? 'bg-slate-900 dark:bg-sky-600 text-white'
-                  : 'text-slate-600 dark:text-slate-400'
-              }`}
+              aria-pressed={reviewFilter === 'all'}
             >
               Todas ({answeredTotal})
             </button>
@@ -342,67 +307,50 @@ export function TestRunner({
 
         <div className="space-y-4">
           {displayList.length === 0 ? (
-            <div className="p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center text-slate-500">
-              ¡No has fallado ninguna pregunta!
-            </div>
+            <div className="card p-8 text-center text-label-2">¡No has fallado ninguna pregunta!</div>
           ) : (
             displayList.map((q) => {
               const sel = answers[q.id];
               const isOk = sel !== undefined && q.options[sel]?.isCorrect;
               return (
-                <article
-                  key={q.id}
-                  className="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4"
-                >
+                <article key={q.id} className="card p-5 space-y-4">
                   <div className="flex items-start justify-between gap-4">
-                    <div className="flex items-start gap-3">
-                      <span
-                        className={`px-2.5 py-1 rounded-lg text-xs font-bold shrink-0 ${
-                          isOk
-                            ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-300'
-                            : 'bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300'
-                        }`}
-                      >
-                        #{q.index} · {isOk ? 'Correcta' : sel === undefined ? 'Sin responder' : 'Error'}
-                      </span>
+                    <div>
+                      <div className={`text-xs font-semibold mb-1 ${isOk ? 'text-ok-text' : 'text-bad-text'}`}>
+                        Pregunta {q.index} · {isOk ? 'Correcta' : sel === undefined ? 'Sin responder' : 'Error'}
+                      </div>
                       <SafeHtml html={q.questionHtml} className="font-semibold text-base" />
                     </div>
                     {q.image && (
                       <img
                         src={q.image}
                         alt=""
-                        className="w-24 h-16 object-cover rounded-lg border border-slate-200 dark:border-slate-700 shrink-0"
+                        loading="lazy"
+                        className="w-24 h-16 object-cover rounded-lg shadow-card shrink-0"
                       />
                     )}
                   </div>
 
-                  <div className="grid gap-2">
+                  <div className="space-y-1.5">
                     {q.options.map((opt, oIdx) => {
                       const chosen = sel === oIdx;
-                      let cls =
-                        'border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/30';
-                      if (opt.isCorrect) {
-                        cls =
-                          'border-emerald-400 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-100';
-                      } else if (chosen && !opt.isCorrect) {
-                        cls =
-                          'border-rose-400 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-100';
-                      }
+                      let cls = 'bg-fill';
+                      if (opt.isCorrect) cls = 'bg-ok-soft text-ok-text font-medium';
+                      else if (chosen) cls = 'bg-bad-soft text-bad-text font-medium';
                       return (
-                        <div
-                          key={opt.label}
-                          className={`flex items-center gap-3 px-3.5 py-2.5 rounded-xl border text-sm ${cls}`}
-                        >
-                          <span className="font-bold w-5">{opt.label}.</span>
-                          <SafeHtml html={opt.textHtml} as="span" />
+                        <div key={opt.label} className={`flex items-center gap-3 px-3.5 py-2.5 rounded-lg ${cls}`}>
+                          <span className="font-semibold w-4">{opt.label}</span>
+                          <SafeHtml html={opt.textHtml} className="flex-1" />
+                          {opt.isCorrect && <CheckCircle2 className="w-4 h-4 shrink-0" />}
+                          {chosen && !opt.isCorrect && <XCircle className="w-4 h-4 shrink-0" />}
                         </div>
                       );
                     })}
                   </div>
 
                   {q.explanationHtml && (
-                    <div className="p-3.5 rounded-xl bg-sky-50/70 dark:bg-sky-950/30 border border-sky-200/70 dark:border-sky-800/50 text-sm text-slate-700 dark:text-slate-300 aeol-explanation">
-                      <div className="font-bold text-xs uppercase tracking-wider text-sky-700 dark:text-sky-400 mb-1">
+                    <div className="pt-4 border-t border-sep aeol-explanation">
+                      <div className="text-xs font-semibold text-label-2 mb-1.5">
                         Explicación ({q.refLibro || 'Manual'})
                       </div>
                       <SafeHtml html={q.explanationHtml} />
@@ -423,111 +371,89 @@ export function TestRunner({
   const answeredCount = Object.keys(answers).length;
   const displayTime =
     mode === 'examen' ? formatTime(Math.max(0, EXAM_DURATION_SEC - elapsedSec)) : formatTime(elapsedSec);
+  const isTimeLow = mode === 'examen' && EXAM_DURATION_SEC - elapsedSec < 120;
 
   return (
-    <main className="max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-6 space-y-5">
-      {/* Top Runner Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl px-4 py-3 shadow-sm">
-        <div className="flex items-center gap-3">
-          <span className="font-extrabold text-base sm:text-lg">{title}</span>
-          <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-100 text-sky-700 dark:bg-sky-900/50 dark:text-sky-300">
-            {MODE_LABELS[mode]}
-          </span>
+    <main className="max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 space-y-5">
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
+        <div>
+          <h1 className="text-xl font-bold tracking-tight leading-tight">{title}</h1>
+          <p className="text-[13px] text-label-2">
+            {title !== MODE_LABELS[mode] && `${MODE_LABELS[mode]} · `}
+            {answeredCount} de {questions.length} respondidas
+          </p>
         </div>
 
-        <div className="flex items-center gap-3 sm:gap-4">
+        <div className="flex flex-wrap items-center gap-4">
           {mode === 'reto' && (
-            <div className="flex items-center gap-2 text-xs font-bold">
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300">
-                <Flame className="w-3.5 h-3.5" /> Racha: {streak}
+            <div className="flex items-center gap-4 text-[13px] font-medium">
+              <span className="flex items-center gap-1 text-warn-text">
+                <Flame className="w-4 h-4" /> Racha: {streak}
               </span>
-              <span className="px-2.5 py-1 rounded-lg bg-rose-100 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300">
-                Fallos: {errorsCount}/3
-              </span>
+              <span className="text-bad-text">Fallos: {errorsCount}/3</span>
             </div>
           )}
-
           <div
-            className={`flex items-center gap-1.5 text-sm font-mono font-bold px-2.5 py-1 rounded-lg ${
-              mode === 'examen' && EXAM_DURATION_SEC - elapsedSec < 120
-                ? 'bg-rose-100 text-rose-700 dark:bg-rose-950/60 dark:text-rose-300'
-                : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200'
+            className={`flex items-center gap-1.5 text-[15px] font-medium tabular-nums ${
+              isTimeLow ? 'text-bad-text' : ''
             }`}
           >
             <Clock className="w-4 h-4" />
             {displayTime}
           </div>
-
-          <span className="text-xs font-semibold text-slate-500 dark:text-slate-400 hidden sm:inline">
-            {answeredCount}/{questions.length} respondidas
-          </span>
-
-          <button
-            type="button"
-            onClick={finishNow}
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors"
-          >
-            <Flag className="w-3.5 h-3.5" />
+          <button type="button" onClick={finishNow} className="btn">
             {mode === 'examen' ? 'Corregir examen' : 'Finalizar'}
           </button>
         </div>
       </div>
 
-      {/* Main Question Card */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        {/* Left: Image & Metadata */}
-        <div className="lg:col-span-5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 space-y-3.5 shadow-sm">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        {/* Imagen y referencia */}
+        <div className="lg:col-span-5 card overflow-hidden">
           {currentQuestion.image ? (
             <button
               type="button"
               onClick={() => setZoomOpen(true)}
-              className="relative group w-full overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-950 block"
+              aria-label="Ampliar imagen"
+              className="relative group w-full bg-fill block -outline-offset-4"
             >
               <img
                 src={currentQuestion.image}
                 alt={`Imagen pregunta ${currentIndex + 1}`}
-                className="w-full aspect-[4/3] object-contain mx-auto"
+                className="w-full aspect-[4/3] object-contain"
               />
-              <span className="absolute bottom-2 right-2 p-1.5 rounded-lg bg-black/60 text-white opacity-0 group-hover:opacity-100 transition-opacity">
+              <span className="absolute bottom-2.5 right-2.5 p-1.5 rounded-md bg-black/60 text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">
                 <ZoomIn className="w-4 h-4" />
               </span>
             </button>
           ) : (
-            <div className="w-full aspect-[4/3] rounded-xl bg-slate-100 dark:bg-slate-800/50 flex items-center justify-center text-sm text-slate-400">
+            <div className="w-full aspect-[4/3] bg-fill flex items-center justify-center text-label-2">
               Sin imagen
             </div>
           )}
 
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400 pt-1">
-            <div className="space-x-2">
-              {currentQuestion.refLibro && (
-                <span className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 font-mono">
-                  {currentQuestion.refLibro}
-                </span>
-              )}
-              <span className="font-mono">CP:{currentQuestion.id}</span>
+          <div className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 border-t border-sep">
+            <div className="text-xs text-label-2">
+              {currentQuestion.refLibro && <div>{currentQuestion.refLibro}</div>}
+              <div>CP: {currentQuestion.id}</div>
             </div>
-
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => onToggleFlag(currentQuestion.id)}
                 title="Marcar pregunta (F)"
-                className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border text-xs font-semibold transition-colors ${
-                  isFlagged
-                    ? 'bg-amber-50 border-amber-300 text-amber-700 dark:bg-amber-950/50 dark:border-amber-700 dark:text-amber-300'
-                    : 'border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'
-                }`}
+                aria-pressed={isFlagged}
+                className="btn"
               >
-                <Bookmark className={`w-3.5 h-3.5 ${isFlagged ? 'fill-current' : ''}`} />
+                <Bookmark className={`w-3.5 h-3.5 ${isFlagged ? 'fill-sys-orange text-sys-orange' : ''}`} />
                 {isFlagged ? 'Marcada' : 'Marcar'}
               </button>
-
               {currentQuestion.explanationHtml && (isImmediateMode || hasAnswered) && (
                 <button
                   type="button"
                   onClick={() => setShowExplanation((s) => !s)}
-                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-sky-50 dark:bg-sky-950/50 border border-sky-200 dark:border-sky-800 text-sky-700 dark:text-sky-300 font-semibold hover:bg-sky-100 dark:hover:bg-sky-900/60 transition-colors"
+                  title="Mostrar u ocultar el manual (E)"
+                  className="btn"
                 >
                   <BookOpen className="w-3.5 h-3.5" />
                   {showExplanation ? 'Ocultar manual' : 'Ver manual'}
@@ -537,45 +463,37 @@ export function TestRunner({
           </div>
         </div>
 
-        {/* Right: Question, Options & Explanation */}
+        {/* Pregunta, respuestas y explicación */}
         <div className="lg:col-span-7 space-y-4">
-          <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm space-y-5">
-            <div className="flex items-start gap-3">
-              <span className="w-8 h-8 rounded-xl bg-sky-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0 mt-0.5">
-                {currentIndex + 1}
-              </span>
-              <SafeHtml
-                html={currentQuestion.questionHtml}
-                className="text-lg sm:text-xl font-bold leading-snug"
-              />
+          <div className="card p-5 sm:p-6">
+            <div className="text-[13px] text-label-2 mb-1.5">
+              Pregunta {currentIndex + 1} de {questions.length}
             </div>
+            <SafeHtml
+              html={currentQuestion.questionHtml}
+              className="text-lg sm:text-xl font-semibold leading-snug tracking-tight"
+            />
 
-            <div className="space-y-3">
+            <div className="space-y-2 mt-5">
               {currentQuestion.options.map((opt, idx) => {
                 const isSelected = selectedOpt === idx;
                 const revealResult = isImmediateMode && hasAnswered;
 
-                let btnStyle =
-                  'border-slate-200 dark:border-slate-800 hover:border-sky-400 dark:hover:border-sky-500 hover:bg-sky-50/40 dark:hover:bg-sky-950/20';
-                let badgeStyle =
-                  'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-300 dark:border-slate-700';
-
+                let rowStyle = 'bg-fill hover:bg-fill-hover';
+                let badgeStyle = 'bg-control text-label shadow-card';
                 if (revealResult) {
                   if (opt.isCorrect) {
-                    btnStyle =
-                      'border-emerald-500 bg-emerald-50/90 dark:bg-emerald-950/40 text-emerald-950 dark:text-emerald-100';
-                    badgeStyle = 'bg-emerald-500 text-white border-emerald-500';
-                  } else if (isSelected && !opt.isCorrect) {
-                    btnStyle =
-                      'border-rose-500 bg-rose-50/90 dark:bg-rose-950/40 text-rose-950 dark:text-rose-100';
-                    badgeStyle = 'bg-rose-500 text-white border-rose-500';
+                    rowStyle = 'bg-ok-soft ring-[1.5px] ring-ok';
+                    badgeStyle = 'bg-ok text-white';
+                  } else if (isSelected) {
+                    rowStyle = 'bg-bad-soft ring-[1.5px] ring-bad';
+                    badgeStyle = 'bg-bad text-white';
                   } else {
-                    btnStyle = 'border-slate-200 dark:border-slate-800 opacity-65';
+                    rowStyle = 'bg-fill text-label-2';
                   }
                 } else if (isSelected) {
-                  btnStyle =
-                    'border-sky-500 bg-sky-50/80 dark:bg-sky-950/40 ring-2 ring-sky-500/20';
-                  badgeStyle = 'bg-sky-600 text-white border-sky-600';
+                  rowStyle = 'bg-accent-soft ring-2 ring-accent';
+                  badgeStyle = 'bg-accent text-white';
                 }
 
                 return (
@@ -583,73 +501,63 @@ export function TestRunner({
                     key={opt.label}
                     type="button"
                     onClick={() => handleSelectOption(idx)}
-                    className={`w-full flex items-center gap-3.5 p-4 rounded-xl border text-left transition-all ${btnStyle}`}
+                    className={`w-full flex items-center gap-3 px-3.5 py-3 rounded-[10px] text-left transition-colors ${rowStyle}`}
                   >
                     <span
-                      className={`w-8 h-8 rounded-lg border font-bold text-sm flex items-center justify-center shrink-0 transition-colors ${badgeStyle}`}
+                      className={`w-7 h-7 rounded-full font-semibold text-[13px] flex items-center justify-center shrink-0 ${badgeStyle}`}
                     >
                       {opt.label}
                     </span>
-                    <SafeHtml html={opt.textHtml} className="text-sm sm:text-base font-medium flex-1" />
+                    <SafeHtml html={opt.textHtml} className="text-[15px] flex-1" />
                     {revealResult && opt.isCorrect && (
-                      <CheckCircle2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0" />
+                      <CheckCircle2 aria-label="Correcta" className="w-5 h-5 text-ok-text shrink-0" />
                     )}
                     {revealResult && isSelected && !opt.isCorrect && (
-                      <XCircle className="w-5 h-5 text-rose-600 dark:text-rose-400 shrink-0" />
+                      <XCircle aria-label="Incorrecta" className="w-5 h-5 text-bad-text shrink-0" />
                     )}
                   </button>
                 );
               })}
             </div>
 
-            {/* Prev / Next Navigation */}
-            <div className="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800">
+            <div className="flex items-center justify-between mt-5 pt-4 border-t border-sep">
               <button
                 type="button"
                 disabled={currentIndex === 0}
                 onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-semibold disabled:opacity-40 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                className="btn"
               >
                 <ArrowLeft className="w-4 h-4" /> Anterior
               </button>
 
-              <span className="text-xs text-slate-400 hidden sm:inline">
-                Usa teclas A/B/C y ←/→
+              <span className="text-xs text-label-2 hidden sm:inline pointer-coarse:hidden">
+                Usa las teclas A/B/C y ←/→
               </span>
 
               {currentIndex < questions.length - 1 ? (
                 <button
                   type="button"
                   onClick={() => setCurrentIndex((i) => Math.min(questions.length - 1, i + 1))}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 dark:bg-sky-600 text-white text-sm font-semibold hover:opacity-90 transition-opacity"
+                  className="btn btn-primary"
                 >
                   Siguiente <ArrowRight className="w-4 h-4" />
                 </button>
               ) : (
-                <button
-                  type="button"
-                  onClick={finishNow}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold transition-colors"
-                >
-                  Finalizar test <CheckCircle2 className="w-4 h-4" />
+                <button type="button" onClick={finishNow} className="btn btn-primary">
+                  Finalizar test
                 </button>
               )}
             </div>
           </div>
 
-          {/* Explanation Drawer */}
           {showExplanation && currentQuestion.explanationHtml && (
-            <div className="rounded-2xl bg-sky-50/90 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-800/60 p-5 text-sm text-slate-800 dark:text-slate-200 aeol-explanation shadow-sm">
+            <div className="card p-5 aeol-explanation">
               <div className="flex items-center justify-between mb-2">
-                <span className="font-bold text-xs uppercase tracking-wider text-sky-700 dark:text-sky-400 flex items-center gap-1.5">
-                  <BookOpen className="w-4 h-4" />
+                <span className="text-[13px] font-semibold flex items-center gap-1.5">
+                  <BookOpen className="w-4 h-4 text-accent-text" />
                   Manual · {currentQuestion.refLibro || 'Referencia DGT'}
                 </span>
-                <button
-                  type="button"
-                  onClick={() => setShowExplanation(false)}
-                  className="text-xs text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
-                >
+                <button type="button" onClick={() => setShowExplanation(false)} className="tool">
                   Ocultar
                 </button>
               </div>
@@ -659,71 +567,60 @@ export function TestRunner({
         </div>
       </div>
 
-      {/* Bottom Question Navigator */}
+      {/* Navegador de preguntas */}
       {mode !== 'reto' && (
-        <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm">
-          <div className="flex flex-wrap gap-1.5 justify-center">
-            {questions.map((q, idx) => {
-              const sel = answers[q.id];
-              const isCurrent = idx === currentIndex;
-              const flagged = flaggedQuestions.includes(q.id);
+        <nav aria-label="Preguntas" className="card p-3.5 flex flex-wrap gap-2 justify-center">
+          {questions.map((q, idx) => {
+            const sel = answers[q.id];
+            const isCurrent = idx === currentIndex;
+            const flagged = flaggedQuestions.includes(q.id);
 
-              let pillCls =
-                'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-transparent hover:border-slate-300 dark:hover:border-slate-600';
-              if (sel !== undefined) {
-                if (isImmediateMode) {
-                  pillCls = q.options[sel]?.isCorrect
-                    ? 'bg-emerald-500 text-white border-emerald-500'
-                    : 'bg-rose-500 text-white border-rose-500';
-                } else {
-                  pillCls = 'bg-sky-600 text-white border-sky-600';
-                }
-              }
+            let pillCls = 'bg-fill hover:bg-fill-hover';
+            if (sel !== undefined) {
+              if (!isImmediateMode) pillCls = 'bg-accent text-white';
+              else pillCls = q.options[sel]?.isCorrect ? 'bg-ok text-white' : 'bg-bad text-white';
+            }
 
-              return (
-                <button
-                  key={q.id}
-                  type="button"
-                  onClick={() => setCurrentIndex(idx)}
-                  className={`relative w-9 h-9 rounded-lg border text-xs font-bold transition-all ${pillCls} ${
-                    isCurrent ? 'ring-2 ring-sky-500 ring-offset-2 dark:ring-offset-slate-900 scale-105' : ''
-                  }`}
-                >
-                  {idx + 1}
-                  {flagged && (
-                    <span className="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-amber-400 border border-white dark:border-slate-900" />
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        </section>
+            return (
+              <button
+                key={q.id}
+                type="button"
+                onClick={() => setCurrentIndex(idx)}
+                aria-current={isCurrent ? 'true' : undefined}
+                aria-label={`Pregunta ${idx + 1}${flagged ? ', marcada' : ''}`}
+                className={`relative w-8 h-8 pointer-coarse:w-10 pointer-coarse:h-10 rounded-lg text-xs font-medium tabular-nums ${pillCls} ${
+                  isCurrent ? 'ring-2 ring-accent-text ring-offset-2 ring-offset-card' : ''
+                }`}
+              >
+                {idx + 1}
+                {flagged && (
+                  <span className="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-sys-orange border-[1.5px] border-card" />
+                )}
+              </button>
+            );
+          })}
+        </nav>
       )}
 
-      {/* Image Zoom Dialog */}
       <ModalDialog
         open={zoomOpen}
         onClose={() => setZoomOpen(false)}
         labelledBy="zoom-title"
         maxWidthClass="max-w-3xl"
       >
-        <div className="p-3 bg-slate-950 relative">
-          <h1 id="zoom-title" className="sr-only">
-            Imagen ampliada de la pregunta {currentIndex + 1}
-          </h1>
-          {currentQuestion.image && (
-            <img
-              src={currentQuestion.image}
-              alt={`Imagen ampliada ${currentIndex + 1}`}
-              className="w-full max-h-[80dvh] object-contain rounded-lg"
-            />
-          )}
-          <button
-            type="button"
-            onClick={() => setZoomOpen(false)}
-            className="mt-3 w-full py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold"
-          >
-            Cerrar imagen
+        <h1 id="zoom-title" className="sr-only">
+          Imagen ampliada de la pregunta {currentIndex + 1}
+        </h1>
+        {currentQuestion.image && (
+          <img
+            src={currentQuestion.image}
+            alt={`Imagen ampliada ${currentIndex + 1}`}
+            className="w-full max-h-[80dvh] object-contain bg-black"
+          />
+        )}
+        <div className="flex justify-end p-3">
+          <button type="button" onClick={() => setZoomOpen(false)} className="btn">
+            Cerrar
           </button>
         </div>
       </ModalDialog>
