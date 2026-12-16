@@ -1,0 +1,34 @@
+# Crea el APK en GitHub, sin instalar nada en el ordenador.
+# Se lanza con cada subida a la rama app-android. El APK queda en Actions, dentro de la
+# última ejecución de «Crear APK», en el apartado «Artifacts».
+name: Crear APK
+on:
+  push:
+    branches: [app-android]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - run: npm ci
+      - run: npm run comprobar
+      - run: npm run apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AEOLfork-apk
+          path: '*.apk'
+          if-no-files-found: error

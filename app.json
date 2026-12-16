@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "AEOLfork",
+    "slug": "aeolfork",
+    "version": "1.0.0",
+    "platforms": [
+      "android",
+      "web"
+    ],
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.aeolfork.permisob",
+      "versionCode": 1,
+      "permissions": [],
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.VIBRATE"
+      ],
+      "adaptiveIcon": {
+        "backgroundImage": "./assets/icon-fondo.png",
+        "foregroundImage": "./assets/icon-coche.png",
+        "monochromeImage": "./assets/icon-coche.png"
+      }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icon-coche.png",
+          "backgroundColor": "#b65c14",
+          "imageWidth": 200
+        }
+      ]
+    ]
+  }
+}
