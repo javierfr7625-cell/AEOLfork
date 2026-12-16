@@ -44,7 +44,7 @@ function createWindow() {
     minWidth: 420,
     minHeight: 560,
     title: 'AEOLfork',
-    backgroundColor: '#1c1c1e',
+    backgroundColor: '#f5f5f7',
     show: false,
     // Sin corrector, la app no descarga diccionarios y funciona sin internet
     webPreferences: { spellcheck: false },

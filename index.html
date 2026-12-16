@@ -6,10 +6,9 @@
     <script>
       try {
         const stored = localStorage.getItem('aeol_theme');
-        const system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         // 'navy' era el antiguo tema azul oscuro, sustituido por el naranja
         const theme = stored === 'navy' ? 'orange' : stored;
-        document.documentElement.dataset.theme = ['light', 'dark', 'orange'].includes(theme) ? theme : system;
+        document.documentElement.dataset.theme = ['dark', 'orange'].includes(theme) ? theme : 'light';
       } catch {}
     </script>
     <title>AEOLfork</title>

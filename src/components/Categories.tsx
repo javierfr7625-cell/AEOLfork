@@ -27,13 +27,6 @@ function Lane({ statuses }: { statuses: TestStatus[] }) {
   );
 }
 
-const LEGEND: [TestStatus, string][] = [
-  ['pending', 'Sin hacer'],
-  ['perfect', '0 fallos'],
-  ['passed', 'De 1 a 3 fallos'],
-  ['failed', 'Suspenso'],
-];
-
 export function Categories({ families, progress, onSelect }: CategoriesProps) {
   return (
     <main className="max-w-4xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10">
@@ -73,17 +66,6 @@ export function Categories({ families, progress, onSelect }: CategoriesProps) {
             </li>
           );
         })}
-      </ul>
-
-      <ul className="flex flex-wrap gap-x-6 gap-y-2 mt-5 text-[13px] text-label-2" aria-label="Colores">
-        {LEGEND.map(([status, label]) => (
-          <li key={status} className="flex items-center gap-2">
-            <span className="flex items-center justify-center w-7 h-4 rounded-[3px] bg-asphalt">
-              <span className={`w-4 h-[6px] rounded-[1.5px] ${MARK_STYLE[status]}`} />
-            </span>
-            {label}
-          </li>
-        ))}
       </ul>
     </main>
   );

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { AlertTriangle, Download, Upload } from 'lucide-react';
 import type { UserProgress } from '../types';
 import { exportProgressJson, parseImportedProgress } from '../utils/storage';
-import type { ThemePref } from '../utils/theme';
+import type { ThemeName } from '../utils/theme';
 import { ModalDialog } from './ModalDialog';
 import { ThemePicker } from './ThemePicker';
 
@@ -12,8 +12,8 @@ interface SettingsDialogProps {
   progress: UserProgress;
   onImportProgress: (progress: UserProgress) => void;
   onResetProgress: () => void;
-  theme: ThemePref;
-  onThemeChange: (theme: ThemePref) => void;
+  theme: ThemeName;
+  onThemeChange: (theme: ThemeName) => void;
 }
 
 export function SettingsDialog({
