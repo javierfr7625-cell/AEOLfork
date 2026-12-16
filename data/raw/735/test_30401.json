@@ -1,0 +1,1442 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "30402"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 320342,
+      "pregunta": "Las indicaciones de este <span title='señal luminosa.'>semáforo</span> están dirigidas a...",
+      "foto": 190189,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-1 (3-4.1)",
+      "refLibroRed": "3-4.1",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "peatones y ciclistas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "peatones exclusivamente.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "todos los usuarios de la vía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p><strong>Luz verde fija</strong> en forma de peat&oacute;n en marcha,&nbsp;<strong>indica</strong> que <strong>pueden comenzar a cruzar</strong> la calzada.</p>\r\n\r\n\r\n\r\n\r\n\r\n<p><strong>Luz verde intermitente</strong> en forma de peat&oacute;n en marcha,&nbsp;<strong>indica que el tiempo</strong> que tienen <strong>para terminar de cruzar</strong> la calzada <strong>est&aacute; a punto de finalizar</strong> y que se va a encender la luz roja.</p>\r\n\r\n\r\n\r\n\r\n\r\n<p><strong>Luz roja fija</strong> en forma de peat&oacute;n inm&oacute;vil,&nbsp;<strong>indica que no deben comenzar a cruzar</strong> la calzada.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Las indicaciones de este semáforo están dirigidas a... Respuesta A: peatones y ciclistas. Respuesta B: peatones exclusivamente. Respuesta C: todos los usuarios de la vía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 321476,
+      "pregunta": "La <span title='iluminación.'>luz</span> verde de un <span title='señal luminosa.'>semáforo</span> <span title='redondo.'>circular</span> para vehículos, indica que...",
+      "foto": 16460,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.1 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "puede pasar, cediendo el <span title='cruce.'>paso</span> a los peatones",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "está <span title='que se pueda hacer, autorizado.'>permitido</span> el <span title='cruce.'>paso</span> y con <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de <span title='cruce.'>paso</span>.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "debe ceder el <span title='cruce.'>paso</span> a los <span title='otros.'>demás</span> vehículos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz verde no intermitente significa que est&aacute; permitido el paso con prioridad, salvo</strong> que la situaci&oacute;n de la circulaci&oacute;n sea tal, <strong>que previsiblemente</strong> el veh&iacute;culo <strong>pueda quedar detenido en una intersecci&oacute;n, paso para peatones o para ciclistas</strong>, de forma que impida u <strong>obstruya la circulaci&oacute;n</strong> transversal de sus usuarios.</p>",
+      "style": "",
+      "readable": "Pregunta: La luz verde de un semáforo circular para vehículos, indica que... Respuesta A: puede pasar, cediendo el paso a los peatones Respuesta B: está permitido el paso y con preferencia de paso. Respuesta C: debe ceder el paso a los demás vehículos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 100007651,
+      "pregunta": "¿Debe <span title='ingresar, acceder, penetrar.'>entrar</span> en una <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> en una <span title='lugar o sitio donde está una cosa, posición.'>situación</span> en la que el <span title='circulación.'>tráfico</span> esté tan <span title='atascado.'>saturado</span> que, al detenerse, posiblemente obstaculice la <span title='movimiento.'>circulación</span> transversal?",
+      "foto": 1194691,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.1 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que tenga <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, aunque tenga <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si conduce un <span title='automóvil, turismo, camión...'>vehículo</span> de servicio público, como un taxi.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz verde no intermitente significa que est&aacute; permitido el paso con prioridad, salvo</strong> que la situaci&oacute;n de la circulaci&oacute;n sea tal, <strong>que previsiblemente</strong> el veh&iacute;culo <strong>pueda quedar detenido en una intersecci&oacute;n, paso para peatones o para ciclistas</strong>, de forma que impida u <strong>obstruya la circulaci&oacute;n</strong> transversal de sus usuarios.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Debe entrar en una intersección en una situación en la que el tráfico esté tan saturado que, al detenerse, posiblemente obstaculice la circulación transversal? Respuesta A: Sí, siempre que tenga prioridad de paso. Respuesta B: No, aunque tenga prioridad de paso. Respuesta C: Sólo si conduce un vehículo de servicio público, como un taxi.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 321085,
+      "pregunta": "En el <span title='señal luminosa.'>semáforo</span> se enciende la <span title='iluminación.'>luz</span> amarilla fija. ¿Qué debe hacer?",
+      "foto": 191013,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.1 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Ceder el <span title='cruce.'>paso</span> y <span title='detrás, más tarde.'>después</span> pasar.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Pasar <span title='delante.'>antes</span> de que se encienda la <span title='iluminación.'>luz</span> roja.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerme <span title='delante.'>antes</span> del semáforo, cuando pueda hacerlo sin peligro.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz amarilla no intermitente significa que</strong> los veh&iacute;culos <strong>deben detenerse en las mismas condiciones que si se tratara de una luz roja fija, a no ser que</strong>, cuando se encienda, <strong>el veh&iacute;culo est&eacute; tan cerca del lugar de detenci&oacute;n que no pueda detenerse</strong> antes del sem&aacute;foro <strong>en condiciones de seguridad</strong> suficientes.</p>",
+      "style": "",
+      "readable": "Pregunta: En el semáforo se enciende la luz amarilla fija. ¿Qué debe hacer? Respuesta A: Ceder el paso y después pasar. Respuesta B: Pasar antes de que se encienda la luz roja. Respuesta C: Detenerme antes del semáforo, cuando pueda hacerlo sin peligro.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 852114380,
+      "pregunta": "En un <span title='señal luminosa.'>semáforo</span> se apaga la <span title='iluminación.'>luz</span> verde y se enciende la <span title='iluminación.'>luz</span> amarilla fija; ¿puede pasar?",
+      "foto": 16006,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.1 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque todavía no ha cambiado la <span title='iluminación.'>luz</span> a rojo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, en todo caso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, excepto si no puede detenerse en condiciones de <span title='control, protección.'>seguridad</span> suficiente.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz amarilla no intermitente significa que</strong> los veh&iacute;culos <strong>deben detenerse en las mismas condiciones que si se tratara de una luz roja fija, a no ser que</strong>, cuando se encienda, <strong>el veh&iacute;culo est&eacute; tan cerca del lugar de detenci&oacute;n que no pueda detenerse</strong> antes del sem&aacute;foro <strong>en condiciones de seguridad</strong> suficientes.</p>",
+      "style": "",
+      "readable": "Pregunta: En un semáforo se apaga la luz verde y se enciende la luz amarilla fija; ¿puede pasar? Respuesta A: Sí, porque todavía no ha cambiado la luz a rojo. Respuesta B: Sí, en todo caso. Respuesta C: No, excepto si no puede detenerse en condiciones de seguridad suficiente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 90003043,
+      "pregunta": "¿Qué <span title='iluminación.'>luz</span> obliga a detenerse?",
+      "foto": 1193011,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.1 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La amarilla intermitente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La amarilla fija.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La verde.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz amarilla no intermitente significa que</strong> los veh&iacute;culos <strong>deben detenerse en las mismas condiciones que si se tratara de una luz roja fija, a no ser que</strong>, cuando se encienda, <strong>el veh&iacute;culo est&eacute; tan cerca del lugar de detenci&oacute;n que no pueda detenerse</strong> antes del sem&aacute;foro <strong>en condiciones de seguridad</strong> suficientes.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué luz obliga a detenerse? Respuesta A: La amarilla intermitente. Respuesta B: La amarilla fija. Respuesta C: La verde.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 320293,
+      "pregunta": "En esta situación, ¿le está <span title='que se pueda hacer, autorizado.'>permitido</span> al <span title='coche.'>turismo</span> continuar de frente?",
+      "foto": 1194149,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.1 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, se debe <span title='aguardar.'>esperar</span> a que se apague la <span title='dibujo que indica dirección y sentido.'>flecha</span> verde del semáforo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque las flechas pintadas en la <span title='zona por donde circulan los vehículos.'>calzada</span> lo permiten.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, porque el <span title='señal luminosa.'>semáforo</span> <span title='más importante.'>principal</span> está en rojo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz roja no intermitente proh&iacute;be el paso</strong>. Mientras est&aacute; encendida, <strong>obliga a detenerse sin rebasar el sem&aacute;foro ni</strong>, si existe, <strong>la l&iacute;nea de detenci&oacute;n anterior m&aacute;s pr&oacute;xima a aqu&eacute;l</strong>.</p>\r\n\r\n<p><strong>Si el sem&aacute;foro est&aacute;</strong> dentro o <strong>al lado opuesto de una intersecci&oacute;n</strong>, los veh&iacute;culos <strong>no deben entrar en ella ni</strong>, si existe, <strong>rebasar la l&iacute;nea de detenci&oacute;n situada antes de la misma</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta situación, ¿le está permitido al turismo continuar de frente? Respuesta A: No, se debe esperar a que se apague la flecha verde del semáforo. Respuesta B: Sí, porque las flechas pintadas en la calzada lo permiten. Respuesta C: No, porque el semáforo principal está en rojo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 320851,
+      "pregunta": "Si en esta <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> pretende <span title='virar, torcer.'>girar</span> a la derecha, debe...",
+      "foto": 1193389,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.1 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "continuar la marcha, <span title='ahora.'>ya</span> que el <span title='señal luminosa.'>semáforo</span> está <span title='detrás, más tarde.'>después</span> de la intersección.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "efectuar el giro siguiendo la <span title='ley.'>norma</span> <span title='común, regular.'>general</span> de <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "detenerse <span title='delante.'>antes</span> de <span title='ingresar, acceder, penetrar.'>entrar</span> en la intersección.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz roja no intermitente proh&iacute;be el paso</strong>. Mientras est&aacute; encendida, <strong>obliga a detenerse sin rebasar el sem&aacute;foro ni</strong>, si existe, <strong>la l&iacute;nea de detenci&oacute;n anterior m&aacute;s pr&oacute;xima a aqu&eacute;l</strong>.</p>\r\n\r\n<p><strong>Si el sem&aacute;foro est&aacute;</strong> dentro o <strong>al lado opuesto de una intersecci&oacute;n</strong>, los veh&iacute;culos <strong>no deben entrar en ella ni</strong>, si existe, <strong>rebasar la l&iacute;nea de detenci&oacute;n situada antes de la misma</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si en esta intersección pretende girar a la derecha, debe... Respuesta A: continuar la marcha, ya que el semáforo está después de la intersección. Respuesta B: efectuar el giro siguiendo la norma general de prioridad de paso. Respuesta C: detenerse antes de entrar en la intersección.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 320657,
+      "pregunta": "En el <span title='señal luminosa.'>semáforo</span> está encendida la <span title='iluminación.'>luz</span> roja y la <span title='dibujo que indica dirección y sentido.'>flecha</span> verde. ¿Puede continuar de frente?",
+      "foto": 1193054,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.1 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, pero debo <span title='entrar.'>pasar</span> por el <span title='parte de la calzada.'>carril</span> izquierdo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz roja no intermitente proh&iacute;be el paso</strong>. Mientras est&aacute; encendida, <strong>obliga a detenerse sin rebasar el sem&aacute;foro ni</strong>, si existe, <strong>la l&iacute;nea de detenci&oacute;n anterior m&aacute;s pr&oacute;xima a aqu&eacute;l</strong>.</p>\r\n\r\n<p><strong>Si el sem&aacute;foro est&aacute;</strong> dentro o <strong>al lado opuesto de una intersecci&oacute;n</strong>, los veh&iacute;culos <strong>no deben entrar en ella ni</strong>, si existe, <strong>rebasar la l&iacute;nea de detenci&oacute;n situada antes de la misma</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En el semáforo está encendida la luz roja y la flecha verde. ¿Puede continuar de frente? Respuesta A: Sí, pero debo pasar por el carril izquierdo. Respuesta B: Sí. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 320305,
+      "pregunta": "Ante un <span title='señal luminosa.'>semáforo</span> en rojo situado <span title='delante.'>antes</span> de una intersección, ¿dónde <span title='existe.'>hay</span> que detenerse?",
+      "foto": 18894,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.1 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Ante la <span title='raya, trazo.'>línea</span> de <span title='inmovilización.'>detención</span> <span title='que está antes, que está delante, delantera.'>anterior</span> más próxima al <span title='señal luminosa.'>semáforo</span> y, si no existe, a la <span title='longitud a lo alto, tamaño.'>altura</span> del <span title='señal luminosa.'>semáforo</span>, sin rebasarlo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Inmediatamente <span title='detrás, más tarde.'>después</span> del semáforo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En el <span title='intersección.'>cruce</span> de las dos vías, sin <span title='entrar en un lugar, irrumpir, inundar, meterse, saturar.'>invadir</span> la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> transversal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz roja no intermitente proh&iacute;be el paso</strong>. Mientras est&aacute; encendida, <strong>obliga a detenerse sin rebasar el sem&aacute;foro ni</strong>, si existe, <strong>la l&iacute;nea de detenci&oacute;n anterior m&aacute;s pr&oacute;xima a aqu&eacute;l</strong>.</p>\r\n\r\n<p><strong>Si el sem&aacute;foro est&aacute;</strong> dentro o <strong>al lado opuesto de una intersecci&oacute;n</strong>, los veh&iacute;culos <strong>no deben entrar en ella ni</strong>, si existe, <strong>rebasar la l&iacute;nea de detenci&oacute;n situada antes de la misma</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Ante un semáforo en rojo situado antes de una intersección, ¿dónde hay que detenerse? Respuesta A: Ante la línea de detención anterior más próxima al semáforo y, si no existe, a la altura del semáforo, sin rebasarlo. Respuesta B: Inmediatamente después del semáforo. Respuesta C: En el cruce de las dos vías, sin invadir la vía transversal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 6814,
+      "pregunta": "El <span title='señal luminosa.'>semáforo</span> está al <span title='distinto.'>otro</span> <span title='costado.'>lado</span> del cruce; ¿dónde deben detenerse los vehículos?",
+      "foto": 1195948,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.1 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Ante la <span title='raya, trazo.'>línea</span> de <span title='inmovilización.'>detención</span> que <span title='existe.'>hay</span> <span title='delante.'>antes</span> del cruce.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sobre el <span title='cruce.'>paso</span> de peatones, para no <span title='retener, parar, no dejar pasar, atrapar.'>bloquear</span> el cruce.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Dentro del cruce, <span title='delante de.'>ante</span> la <span title='raya, trazo.'>línea</span> de <span title='inmovilización.'>detención</span> del <span title='cruce.'>paso</span> para peatones.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz roja no intermitente proh&iacute;be el paso</strong>. Mientras est&aacute; encendida, <strong>obliga a detenerse sin rebasar el sem&aacute;foro ni</strong>, si existe, <strong>la l&iacute;nea de detenci&oacute;n anterior m&aacute;s pr&oacute;xima a aqu&eacute;l</strong>.</p>\r\n\r\n<p><strong>Si el sem&aacute;foro est&aacute;</strong> dentro o <strong>al lado opuesto de una intersecci&oacute;n</strong>, los veh&iacute;culos <strong>no deben entrar en ella ni</strong>, si existe, <strong>rebasar la l&iacute;nea de detenci&oacute;n situada antes de la misma</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: El semáforo está al otro lado del cruce; ¿dónde deben detenerse los vehículos? Respuesta A: Ante la línea de detención que hay antes del cruce. Respuesta B: Sobre el paso de peatones, para no bloquear el cruce. Respuesta C: Dentro del cruce, ante la línea de detención del paso para peatones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 320339,
+      "pregunta": "Una <span title='iluminación.'>luz</span> amarilla <span title='alternativo.'>intermitente</span> en un semáforo, ¿qué indica?",
+      "foto": 16006,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.2 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Lo mismo que una <span title='iluminación.'>luz</span> roja.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Lo mismo que una <span title='iluminación.'>luz</span> amarilla fija.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Extremar la <span title='cuidado.'>precaución</span> y ceder el paso, en <span title='ocasión, situación, circunstancia.'>caso</span> necesario.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz amarilla intermitente</strong>, o dos luces alternativamente intermitentes, <strong>obligan a extremar</strong> la <strong> precauci&oacute;n</strong>.</p>\r\n\r\n<p><strong>Adem&aacute;s</strong>, no eximen de la obligaci&oacute;n de ceder el paso, en los casos que corresponda y, de <strong>cumplir con otras se&ntilde;ales que obliguen a detenerse</strong>.</p>\r\n\r\n<p>Como norma general, en los pasos para peatones con sem&aacute;foro reservado para peatones, la luz amarilla intermitente para veh&iacute;culos no podr&aacute; coincidir con la luz verde no intermitente para peatones y deber&aacute; ir precedida de la luz roja no intermitente.</p>",
+      "style": "",
+      "readable": "Pregunta: Una luz amarilla intermitente en un semáforo, ¿qué indica? Respuesta A: Lo mismo que una luz roja. Respuesta B: Lo mismo que una luz amarilla fija. Respuesta C: Extremar la precaución y ceder el paso, en caso necesario.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 883883,
+      "pregunta": "En esta <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> con un <span title='señal luminosa.'>semáforo</span> en <span title='color.'>amarillo</span> intermitente, ¿qué debe hacer?",
+      "foto": 191633,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.2 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Detener el vehículo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Extremar la <span title='cuidado.'>precaución</span> y, en su caso, ceder el <span title='cruce.'>paso</span> a <span title='los dos.'>ambos</span> lados.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Continuar con precaución, el <span title='señal luminosa.'>semáforo</span> en <span title='color.'>amarillo</span> <span title='alternativo.'>intermitente</span> exime de cumplir la <span title='signo.'>señal</span> vertical.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz amarilla intermitente</strong>, o dos luces alternativamente intermitentes, <strong>obligan a extremar</strong> la <strong> precauci&oacute;n</strong>.</p>\r\n\r\n<p><strong>Adem&aacute;s</strong>, no eximen de la obligaci&oacute;n de ceder el paso, en los casos que corresponda y, de <strong>cumplir con otras se&ntilde;ales que obliguen a detenerse</strong>.</p>\r\n\r\n<p>Como norma general, en los pasos para peatones con sem&aacute;foro reservado para peatones, la luz amarilla intermitente para veh&iacute;culos no podr&aacute; coincidir con la luz verde no intermitente para peatones y deber&aacute; ir precedida de la luz roja no intermitente.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta intersección con un semáforo en amarillo intermitente, ¿qué debe hacer? Respuesta A: Detener el vehículo. Respuesta B: Extremar la precaución y, en su caso, ceder el paso a ambos lados. Respuesta C: Continuar con precaución, el semáforo en amarillo intermitente exime de cumplir la señal vertical.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 320124,
+      "pregunta": "Un <span title='señal luminosa.'>semáforo</span> con una o dos luces rojas intermitentes prohíbe <span title='por un tiempo.'>temporalmente</span> el <span title='cruce.'>paso</span> de los vehículos por...",
+      "foto": 1193645,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.2 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "obras.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "salida de vehículos de extinción de incendios.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "accidente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz roja intermitente</strong>, o dos luces rojas alternativamente intermitentes, <strong> proh&iacute;ben temporalmente el paso</strong> a los veh&iacute;culos.</p>\r\n\r\n<p>Estos sem&aacute;foros <strong>se encuentran</strong> antes de un <strong>paso a nivel, una entrada a un puente m&oacute;vil o a un pont&oacute;n transbordador</strong>, <strong>en</strong> las proximidades de <strong>una salida de veh&iacute;culos de extinci&oacute;n de incendios</strong> o con motivo de la aproximaci&oacute;n de una aeronave a escasa altura.</p>",
+      "style": "",
+      "readable": "Pregunta: Un semáforo con una o dos luces rojas intermitentes prohíbe temporalmente el paso de los vehículos por... Respuesta A: obras. Respuesta B: salida de vehículos de extinción de incendios. Respuesta C: accidente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 893282,
+      "pregunta": "Antes de un <span title='cruce.'>paso</span> a nivel, dos luces rojas intermitentes de <span title='figura, imagen.'>forma</span> alternativa indican...",
+      "foto": 17497,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.2 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "que está prohibido el <span title='cruce.'>paso</span> temporalmente.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "que los conductores pueden <span title='entrar.'>pasar</span> extremando la precaución.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "que el <span title='cruce.'>paso</span> se va a cerrar y los vehículos deben cruzar rápidamente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz roja intermitente</strong>, o dos luces rojas alternativamente intermitentes, <strong> proh&iacute;ben temporalmente el paso</strong> a los veh&iacute;culos.</p>\r\n\r\n<p>Estos sem&aacute;foros <strong>se encuentran</strong> antes de un <strong>paso a nivel, una entrada a un puente m&oacute;vil o a un pont&oacute;n transbordador</strong>, <strong>en</strong> las proximidades de <strong>una salida de veh&iacute;culos de extinci&oacute;n de incendios</strong> o con motivo de la aproximaci&oacute;n de una aeronave a escasa altura.</p>",
+      "style": "",
+      "readable": "Pregunta: Antes de un paso a nivel, dos luces rojas intermitentes de forma alternativa indican... Respuesta A: que está prohibido el paso temporalmente. Respuesta B: que los conductores pueden pasar extremando la precaución. Respuesta C: que el paso se va a cerrar y los vehículos deben cruzar rápidamente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 320355,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> de este <span title='coche.'>turismo</span> pretende <span title='continuar.'>seguir</span> <span title='derecho.'>recto</span> pero los vehículos situados <span title='posterior, trasera.'>detrás</span> de él quieren <span title='virar, torcer.'>girar</span> a la derecha, ¿qué debe hacer?",
+      "foto": 1194149,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.3 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Seguir de <span title='delante.'>frente</span> sin <span title='aguardar.'>esperar</span> a que cambie el semáforo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Esperar a que el <span title='señal luminosa.'>semáforo</span> cambie para <span title='continuar.'>seguir</span> recto.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Girar a la derecha.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>flecha verde sobre fondo circular negro significa que</strong> los veh&iacute;culos <strong>pueden tomar la direcci&oacute;n y sentido indicados por la flecha</strong>, cualquiera que sea la luz que est&eacute; simult&aacute;neamente encendida en el mismo sem&aacute;foro o en otro contiguo.</p>\r\n\r\n<p><strong>Los</strong> veh&iacute;culos <strong>que avancen siguiendo la indicaci&oacute;n de una flecha verde, deben hacerlo con precauci&oacute;n, cediendo el paso a los veh&iacute;culos que circulen por el carril al que se incorporen y sin poner en peligro a ning&uacute;n usuario de la v&iacute;a que est&eacute; cruzando</strong> la calzada.</p>\r\n\r\n<p><strong>Cualquier veh&iacute;culo que</strong> al encenderse la flecha verde, <strong>se encuentre en el carril que tengan que utilizar otros veh&iacute;culos para avanzar en la direcci&oacute;n y sentido indicado por la flecha, deber&aacute; avanzar en dicha direcci&oacute;n y sentido</strong> (si en la suya no es posible) aunque no fuera la direcci&oacute;n que deseaba tomar.</p>",
+      "style": "",
+      "readable": "Pregunta: El conductor de este turismo pretende seguir recto pero los vehículos situados detrás de él quieren girar a la derecha, ¿qué debe hacer? Respuesta A: Seguir de frente sin esperar a que cambie el semáforo. Respuesta B: Esperar a que el semáforo cambie para seguir recto. Respuesta C: Girar a la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 85213423,
+      "pregunta": "La <span title='iluminación.'>luz</span> verde en <span title='figura, imagen.'>forma</span> de <span title='dibujo que indica dirección y sentido.'>flecha</span> del <span title='señal luminosa.'>semáforo</span> significa que los vehículos pueden <span title='entrar.'>pasar</span> en...",
+      "foto": 1192583,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.3 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la <span title='orientación, destino.'>dirección</span> de la flecha, dejando <span title='entrar.'>pasar</span> a los vehículos que circulen por la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> transversal.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='orientación, destino.'>dirección</span> de la flecha, y tienen <span title='preferencia.'>prioridad</span> en la intersección.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "cualquier dirección.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>flecha verde sobre fondo circular negro significa que</strong> los veh&iacute;culos <strong>pueden tomar la direcci&oacute;n y sentido indicados por la flecha</strong>, cualquiera que sea la luz que est&eacute; simult&aacute;neamente encendida en el mismo sem&aacute;foro o en otro contiguo.</p>\r\n\r\n<p><strong>Los</strong> veh&iacute;culos <strong>que avancen siguiendo la indicaci&oacute;n de una flecha verde, deben hacerlo con precauci&oacute;n, cediendo el paso a los veh&iacute;culos que circulen por el carril al que se incorporen y sin poner en peligro a ning&uacute;n usuario de la v&iacute;a que est&eacute; cruzando</strong> la calzada.</p>\r\n\r\n<p><strong>Cualquier veh&iacute;culo que</strong> al encenderse la flecha verde, <strong>se encuentre en el carril que tengan que utilizar otros veh&iacute;culos para avanzar en la direcci&oacute;n y sentido indicado por la flecha, deber&aacute; avanzar en dicha direcci&oacute;n y sentido</strong> (si en la suya no es posible) aunque no fuera la direcci&oacute;n que deseaba tomar.</p>",
+      "style": "",
+      "readable": "Pregunta: La luz verde en forma de flecha del semáforo significa que los vehículos pueden pasar en... Respuesta A: la dirección de la flecha, dejando pasar a los vehículos que circulen por la vía transversal. Respuesta B: la dirección de la flecha, y tienen prioridad en la intersección. Respuesta C: cualquier dirección.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 85209383,
+      "pregunta": "Si <span title='encima.'>sobre</span> el <span title='parte de la calzada.'>carril</span> por el que circula <span title='existe.'>hay</span> un <span title='señal luminosa.'>semáforo</span> cuadrado con una <span title='dibujo que indica dirección y sentido.'>flecha</span> verde, ¿debe <span title='acatar, cumplir la norma o indicación.'>obedecer</span> una <span title='signo.'>señal</span> de <span title='parada obligatoria.'>stop</span> o de ceda el paso?",
+      "foto": 15491,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-3 (3-4.3)",
+      "refLibroRed": "3-4.3",
+      "video_Preg": "tntp1013",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557026",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque la <span title='dibujo que indica dirección y sentido.'>flecha</span> verde da <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, porque el <span title='señal luminosa.'>semáforo</span> tiene <span title='preferencia.'>prioridad</span> <span title='encima.'>sobre</span> las señales verticales.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557026/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a6b8769bc284b9a14b0661fb3b743996cf477c7a25913a3931d4d3ef65316a79",
+      "daily_Preg": "khOFqSjRkKBBqJDZ9Os",
+      "bunny_Preg": "25b8262e-7dcb-4fc2-981d-bb4e30426d4d",
+      "texts": "<p><strong>Una luz verde en forma de flecha apuntando hacia abajo</strong>: Indica que est&aacute; permitido circular por el carril. No obstante, no exime de la obligaci&oacute;n de detenerse ante una luz roja circular o de obedecer cualquier se&ntilde;al o marca vial que obligue a detenerse o a ceder el paso, o, en su ausencia, del cumplimiento de las normas generales sobre prioridad de paso.<br><br><strong>Una luz blanca o amarilla en forma de flecha fija o intermitente</strong> <strong> apuntando hacia abajo en oblicuo</strong>, indica la necesidad de irse incorporando en condiciones de seguridad al carril hacia el que apunta la flecha, ya que por el carril que circula va a quedar cerrado en corto espacio.<br><br><strong>Una luz roja en forma de aspa</strong> determina la prohibici&oacute;n de ocupar el carril indicado. Los conductores de los veh&iacute;culos que circulen por este carril deber&aacute;n abandonarlo en el tiempo m&aacute;s breve posible.</p>",
+      "style": "",
+      "readable": "Pregunta: Si sobre el carril por el que circula hay un semáforo cuadrado con una flecha verde, ¿debe obedecer una señal de stop o de ceda el paso? Respuesta A: Sí. Respuesta B: No, porque la flecha verde da prioridad de paso. Respuesta C: No, porque el semáforo tiene prioridad sobre las señales verticales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 90005496,
+      "pregunta": "Circula por el <span title='parte de la calzada.'>carril</span> izquierdo y se enciende el <span title='cruz en forma de x.'>aspa</span> roja. ¿Qué debe hacer?",
+      "foto": 1192589,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-3 (3-4.3)",
+      "refLibroRed": "3-4.3",
+      "video_Preg": "tntp1013",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557026",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cambiar de <span title='parte de la calzada.'>carril</span> rápidamente.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Detenerme <span title='abajo.'>debajo</span> del <span title='cruz en forma de x.'>aspa</span> roja.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerme en el próximo cruce.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557026/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a6b8769bc284b9a14b0661fb3b743996cf477c7a25913a3931d4d3ef65316a79",
+      "daily_Preg": "khOFqSjRkKBBqJDZ9Os",
+      "bunny_Preg": "25b8262e-7dcb-4fc2-981d-bb4e30426d4d",
+      "texts": "<p><strong>Una luz verde en forma de flecha apuntando hacia abajo</strong>: Indica que est&aacute; permitido circular por el carril. No obstante, no exime de la obligaci&oacute;n de detenerse ante una luz roja circular o de obedecer cualquier se&ntilde;al o marca vial que obligue a detenerse o a ceder el paso, o, en su ausencia, del cumplimiento de las normas generales sobre prioridad de paso.<br><br><strong>Una luz blanca o amarilla en forma de flecha fija o intermitente</strong> <strong> apuntando hacia abajo en oblicuo</strong>, indica la necesidad de irse incorporando en condiciones de seguridad al carril hacia el que apunta la flecha, ya que por el carril que circula va a quedar cerrado en corto espacio.<br><br><strong>Una luz roja en forma de aspa</strong> determina la prohibici&oacute;n de ocupar el carril indicado. Los conductores de los veh&iacute;culos que circulen por este carril deber&aacute;n abandonarlo en el tiempo m&aacute;s breve posible.</p>",
+      "style": "",
+      "readable": "Pregunta: Circula por el carril izquierdo y se enciende el aspa roja. ¿Qué debe hacer? Respuesta A: Cambiar de carril rápidamente. Respuesta B: Detenerme debajo del aspa roja. Respuesta C: Detenerme en el próximo cruce.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 90007328,
+      "pregunta": "Para pagar en un puesto de peaje, debe pasar...",
+      "foto": 1193769,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-3 (3-4.3)",
+      "refLibroRed": "3-4.3",
+      "video_Preg": "tntp1013",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557026",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "por el <span title='parte de la calzada.'>carril</span> que indica la <span title='dibujo que indica dirección y sentido.'>flecha</span> verde.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "por cualquier carril, indistintamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "por el <span title='parte de la calzada.'>carril</span> que indica el <span title='cruz en forma de x.'>aspa</span> roja.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557026/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a6b8769bc284b9a14b0661fb3b743996cf477c7a25913a3931d4d3ef65316a79",
+      "daily_Preg": "khOFqSjRkKBBqJDZ9Os",
+      "bunny_Preg": "25b8262e-7dcb-4fc2-981d-bb4e30426d4d",
+      "texts": "<p><strong>Una luz verde en forma de flecha apuntando hacia abajo</strong>: Indica que est&aacute; permitido circular por el carril. No obstante, no exime de la obligaci&oacute;n de detenerse ante una luz roja circular o de obedecer cualquier se&ntilde;al o marca vial que obligue a detenerse o a ceder el paso, o, en su ausencia, del cumplimiento de las normas generales sobre prioridad de paso.<br><br><strong>Una luz blanca o amarilla en forma de flecha fija o intermitente</strong> <strong> apuntando hacia abajo en oblicuo</strong>, indica la necesidad de irse incorporando en condiciones de seguridad al carril hacia el que apunta la flecha, ya que por el carril que circula va a quedar cerrado en corto espacio.<br><br><strong>Una luz roja en forma de aspa</strong> determina la prohibici&oacute;n de ocupar el carril indicado. Los conductores de los veh&iacute;culos que circulen por este carril deber&aacute;n abandonarlo en el tiempo m&aacute;s breve posible.</p>",
+      "style": "",
+      "readable": "Pregunta: Para pagar en un puesto de peaje, debe pasar... Respuesta A: por el carril que indica la flecha verde. Respuesta B: por cualquier carril, indistintamente. Respuesta C: por el carril que indica el aspa roja.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 321201,
+      "pregunta": "Un <span title='señal luminosa.'>semáforo</span> cuadrado o de <span title='parte de la calzada.'>carril</span> afecta...",
+      "foto": 15978,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-3 (3-4.3)",
+      "refLibroRed": "3-4.3",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "a los vehículos que circulan por la <span title='zona por donde circulan los vehículos.'>calzada</span> <span title='encima.'>sobre</span> la que está situado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "a los vehículos que circulan por el <span title='parte de la calzada.'>carril</span> <span title='encima.'>sobre</span> el que está situado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "sólo a los turismos que circulan por el <span title='parte de la calzada.'>carril</span> <span title='encima.'>sobre</span> el que está situado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Una luz verde en forma de flecha apuntando hacia abajo</strong>: Indica que est&aacute; permitido circular por el carril. No obstante, no exime de la obligaci&oacute;n de detenerse ante una luz roja circular o de obedecer cualquier se&ntilde;al o marca vial que obligue a detenerse o a ceder el paso, o, en su ausencia, del cumplimiento de las normas generales sobre prioridad de paso.<br><br><strong>Una luz blanca o amarilla en forma de flecha fija o intermitente</strong> <strong> apuntando hacia abajo en oblicuo</strong>, indica la necesidad de irse incorporando en condiciones de seguridad al carril hacia el que apunta la flecha, ya que por el carril que circula va a quedar cerrado en corto espacio.<br><br><strong>Una luz roja en forma de aspa</strong> determina la prohibici&oacute;n de ocupar el carril indicado. Los conductores de los veh&iacute;culos que circulen por este carril deber&aacute;n abandonarlo en el tiempo m&aacute;s breve posible.</p>",
+      "style": "",
+      "readable": "Pregunta: Un semáforo cuadrado o de carril afecta... Respuesta A: a los vehículos que circulan por la calzada sobre la que está situado. Respuesta B: a los vehículos que circulan por el carril sobre el que está situado. Respuesta C: sólo a los turismos que circulan por el carril sobre el que está situado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 85209407,
+      "pregunta": "El <span title='señal luminosa.'>semáforo</span> cuadrado de cada <span title='parte de la calzada.'>carril</span> obliga...",
+      "foto": 1193362,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-3 (3-4.3)",
+      "refLibroRed": "3-4.3",
+      "video_Preg": "tntp1013",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557026",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "a todos los vehículos que circulan por la calzada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "a los vehículos de tres y cuatro ruedas solamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "a los vehículos que circulan por el <span title='parte de la calzada.'>carril</span> donde está el semáforo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557026/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a6b8769bc284b9a14b0661fb3b743996cf477c7a25913a3931d4d3ef65316a79",
+      "daily_Preg": "khOFqSjRkKBBqJDZ9Os",
+      "bunny_Preg": "25b8262e-7dcb-4fc2-981d-bb4e30426d4d",
+      "texts": "<p><strong>Una luz verde en forma de flecha apuntando hacia abajo</strong>: Indica que est&aacute; permitido circular por el carril. No obstante, no exime de la obligaci&oacute;n de detenerse ante una luz roja circular o de obedecer cualquier se&ntilde;al o marca vial que obligue a detenerse o a ceder el paso, o, en su ausencia, del cumplimiento de las normas generales sobre prioridad de paso.<br><br><strong>Una luz blanca o amarilla en forma de flecha fija o intermitente</strong> <strong> apuntando hacia abajo en oblicuo</strong>, indica la necesidad de irse incorporando en condiciones de seguridad al carril hacia el que apunta la flecha, ya que por el carril que circula va a quedar cerrado en corto espacio.<br><br><strong>Una luz roja en forma de aspa</strong> determina la prohibici&oacute;n de ocupar el carril indicado. Los conductores de los veh&iacute;culos que circulen por este carril deber&aacute;n abandonarlo en el tiempo m&aacute;s breve posible.</p>",
+      "style": "",
+      "readable": "Pregunta: El semáforo cuadrado de cada carril obliga... Respuesta A: a todos los vehículos que circulan por la calzada. Respuesta B: a los vehículos de tres y cuatro ruedas solamente. Respuesta C: a los vehículos que circulan por el carril donde está el semáforo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 90007899,
+      "pregunta": "A la <span title='visión.'>vista</span> de la <span title='conjunto de señales.'>señalización</span> de la fotografía, ¿qué carriles podrá <span title='aplicar, usar.'>utilizar</span> si sigue de frente?",
+      "foto": 15978,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-3 (3-4.3)",
+      "refLibroRed": "3-4.3",
+      "video_Preg": "tntp1013",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557026",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Los indicados con un <span title='cruz en forma de x.'>aspa</span> roja.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cualquiera de ellos, <span title='en todos los casos o situaciones.'>siempre</span> que no se invadan los contiguos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los indicados con una <span title='dibujo que indica dirección y sentido.'>flecha</span> verde.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557026/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a6b8769bc284b9a14b0661fb3b743996cf477c7a25913a3931d4d3ef65316a79",
+      "daily_Preg": "khOFqSjRkKBBqJDZ9Os",
+      "bunny_Preg": "25b8262e-7dcb-4fc2-981d-bb4e30426d4d",
+      "texts": "<p><strong>Una luz verde en forma de flecha apuntando hacia abajo</strong>: Indica que est&aacute; permitido circular por el carril. No obstante, no exime de la obligaci&oacute;n de detenerse ante una luz roja circular o de obedecer cualquier se&ntilde;al o marca vial que obligue a detenerse o a ceder el paso, o, en su ausencia, del cumplimiento de las normas generales sobre prioridad de paso.<br><br><strong>Una luz blanca o amarilla en forma de flecha fija o intermitente</strong> <strong> apuntando hacia abajo en oblicuo</strong>, indica la necesidad de irse incorporando en condiciones de seguridad al carril hacia el que apunta la flecha, ya que por el carril que circula va a quedar cerrado en corto espacio.<br><br><strong>Una luz roja en forma de aspa</strong> determina la prohibici&oacute;n de ocupar el carril indicado. Los conductores de los veh&iacute;culos que circulen por este carril deber&aacute;n abandonarlo en el tiempo m&aacute;s breve posible.</p>",
+      "style": "",
+      "readable": "Pregunta: A la vista de la señalización de la fotografía, ¿qué carriles podrá utilizar si sigue de frente? Respuesta A: Los indicados con un aspa roja. Respuesta B: Cualquiera de ellos, siempre que no se invadan los contiguos. Respuesta C: Los indicados con una flecha verde.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 90007832,
+      "pregunta": "Un <span title='señal luminosa.'>semáforo</span> de <span title='parte de la calzada.'>carril</span> con una <span title='iluminación.'>luz</span> roja en <span title='figura, imagen.'>forma</span> de aspa, ¿qué indica?",
+      "foto": 15978,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-3 (3-4.3)",
+      "refLibroRed": "3-4.3",
+      "video_Preg": "tntp1013",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557026",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que la <span title='zona por donde circulan los vehículos.'>calzada</span> está <span title='clausurada.'>cerrada</span> al tráfico.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que está prohibido ocupar el <span title='parte de la calzada.'>carril</span> <span title='encima.'>sobre</span> el que se encuentra situado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que, temporalmente, no se puede <span title='redondo.'>circular</span> por la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='de esta manera.'>así</span> señalizada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557026/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a6b8769bc284b9a14b0661fb3b743996cf477c7a25913a3931d4d3ef65316a79",
+      "daily_Preg": "khOFqSjRkKBBqJDZ9Os",
+      "bunny_Preg": "25b8262e-7dcb-4fc2-981d-bb4e30426d4d",
+      "texts": "<p><strong>Una luz verde en forma de flecha apuntando hacia abajo</strong>: Indica que est&aacute; permitido circular por el carril. No obstante, no exime de la obligaci&oacute;n de detenerse ante una luz roja circular o de obedecer cualquier se&ntilde;al o marca vial que obligue a detenerse o a ceder el paso, o, en su ausencia, del cumplimiento de las normas generales sobre prioridad de paso.<br><br><strong>Una luz blanca o amarilla en forma de flecha fija o intermitente</strong> <strong> apuntando hacia abajo en oblicuo</strong>, indica la necesidad de irse incorporando en condiciones de seguridad al carril hacia el que apunta la flecha, ya que por el carril que circula va a quedar cerrado en corto espacio.<br><br><strong>Una luz roja en forma de aspa</strong> determina la prohibici&oacute;n de ocupar el carril indicado. Los conductores de los veh&iacute;culos que circulen por este carril deber&aacute;n abandonarlo en el tiempo m&aacute;s breve posible.</p>",
+      "style": "",
+      "readable": "Pregunta: Un semáforo de carril con una luz roja en forma de aspa, ¿qué indica? Respuesta A: Que la calzada está cerrada al tráfico. Respuesta B: Que está prohibido ocupar el carril sobre el que se encuentra situado. Respuesta C: Que, temporalmente, no se puede circular por la vía así señalizada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 892979,
+      "pregunta": "Una <span title='iluminación.'>luz</span> verde en <span title='figura, imagen.'>forma</span> de <span title='dibujo que indica dirección y sentido.'>flecha</span> apuntando hacia <span title='en la parte inferior.'>abajo</span> en un <span title='señal luminosa.'>semáforo</span> de carril...",
+      "foto": 15356,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-3 (3-4.3)",
+      "refLibroRed": "3-4.3",
+      "video_Preg": "tntp1013",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557026",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "obliga a no <span title='dejar, cesar.'>abandonar</span> el <span title='parte de la calzada.'>carril</span> <span title='encima.'>sobre</span> el que está colocada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "exime de la <span title='deber.'>obligación</span> de detenerse <span title='delante de.'>ante</span> una <span title='iluminación.'>luz</span> roja circular.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "no exime de <span title='poseer.'>tener</span> que cumplir las normas generales <span title='encima.'>sobre</span> <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557026/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a6b8769bc284b9a14b0661fb3b743996cf477c7a25913a3931d4d3ef65316a79",
+      "daily_Preg": "khOFqSjRkKBBqJDZ9Os",
+      "bunny_Preg": "25b8262e-7dcb-4fc2-981d-bb4e30426d4d",
+      "texts": "<p><strong>Una luz verde en forma de flecha apuntando hacia abajo</strong>: Indica que est&aacute; permitido circular por el carril. No obstante, no exime de la obligaci&oacute;n de detenerse ante una luz roja circular o de obedecer cualquier se&ntilde;al o marca vial que obligue a detenerse o a ceder el paso, o, en su ausencia, del cumplimiento de las normas generales sobre prioridad de paso.<br><br><strong>Una luz blanca o amarilla en forma de flecha fija o intermitente</strong> <strong> apuntando hacia abajo en oblicuo</strong>, indica la necesidad de irse incorporando en condiciones de seguridad al carril hacia el que apunta la flecha, ya que por el carril que circula va a quedar cerrado en corto espacio.<br><br><strong>Una luz roja en forma de aspa</strong> determina la prohibici&oacute;n de ocupar el carril indicado. Los conductores de los veh&iacute;culos que circulen por este carril deber&aacute;n abandonarlo en el tiempo m&aacute;s breve posible.</p>",
+      "style": "",
+      "readable": "Pregunta: Una luz verde en forma de flecha apuntando hacia abajo en un semáforo de carril... Respuesta A: obliga a no abandonar el carril sobre el que está colocada. Respuesta B: exime de la obligación de detenerse ante una luz roja circular. Respuesta C: no exime de tener que cumplir las normas generales sobre prioridad de paso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 8510044,
+      "pregunta": "Circula por un <span title='parte de la calzada.'>carril</span> y <span title='encima.'>sobre</span> él encuentra un <span title='señal luminosa.'>semáforo</span> con una <span title='iluminación.'>luz</span> roja en <span title='figura, imagen.'>forma</span> de aspa; ¿qué debe hacer?",
+      "foto": 15978,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-3 (3-4.3)",
+      "refLibroRed": "3-4.3",
+      "video_Preg": "tntp1013",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557026",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Frenar a la <span title='longitud a lo alto, tamaño.'>altura</span> del <span title='señal luminosa.'>semáforo</span> como si tuviera una <span title='iluminación.'>luz</span> roja circular.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Abandonarlo lo <span title='delante.'>antes</span> posible, porque está prohibido <span title='redondo.'>circular</span> por ese carril.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Moderar la <span title='rapidez, celeridad.'>velocidad</span> por circunstancias especiales de circulación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557026/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a6b8769bc284b9a14b0661fb3b743996cf477c7a25913a3931d4d3ef65316a79",
+      "daily_Preg": "khOFqSjRkKBBqJDZ9Os",
+      "bunny_Preg": "25b8262e-7dcb-4fc2-981d-bb4e30426d4d",
+      "texts": "<p><strong>Una luz verde en forma de flecha apuntando hacia abajo</strong>: Indica que est&aacute; permitido circular por el carril. No obstante, no exime de la obligaci&oacute;n de detenerse ante una luz roja circular o de obedecer cualquier se&ntilde;al o marca vial que obligue a detenerse o a ceder el paso, o, en su ausencia, del cumplimiento de las normas generales sobre prioridad de paso.<br><br><strong>Una luz blanca o amarilla en forma de flecha fija o intermitente</strong> <strong> apuntando hacia abajo en oblicuo</strong>, indica la necesidad de irse incorporando en condiciones de seguridad al carril hacia el que apunta la flecha, ya que por el carril que circula va a quedar cerrado en corto espacio.<br><br><strong>Una luz roja en forma de aspa</strong> determina la prohibici&oacute;n de ocupar el carril indicado. Los conductores de los veh&iacute;culos que circulen por este carril deber&aacute;n abandonarlo en el tiempo m&aacute;s breve posible.</p>",
+      "style": "",
+      "readable": "Pregunta: Circula por un carril y sobre él encuentra un semáforo con una luz roja en forma de aspa; ¿qué debe hacer? Respuesta A: Frenar a la altura del semáforo como si tuviera una luz roja circular. Respuesta B: Abandonarlo lo antes posible, porque está prohibido circular por ese carril. Respuesta C: Moderar la velocidad por circunstancias especiales de circulación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 321603,
+      "pregunta": "Si circula por el <span title='parte de la calzada.'>carril</span> de la izquierda, ¿qué debe <span title='efectuar, realizar.'>hacer</span> en función de la señalización?",
+      "foto": 1193362,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-3 (3-4.3)",
+      "refLibroRed": "3-4.3",
+      "video_Preg": "tntp1013",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557026",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Continuar por el <span title='parte de la calzada.'>carril</span> que circula, pero disminuyendo la velocidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Detenerse lo <span title='delante.'>antes</span> posible.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cambiar de <span title='parte de la calzada.'>carril</span> lo <span title='delante.'>antes</span> <span title='realizable, alcanzable.'>posible</span> hacia el que indica la flecha.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557026/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a6b8769bc284b9a14b0661fb3b743996cf477c7a25913a3931d4d3ef65316a79",
+      "daily_Preg": "khOFqSjRkKBBqJDZ9Os",
+      "bunny_Preg": "25b8262e-7dcb-4fc2-981d-bb4e30426d4d",
+      "texts": "<p><strong>Una luz verde en forma de flecha apuntando hacia abajo</strong>: Indica que est&aacute; permitido circular por el carril. No obstante, no exime de la obligaci&oacute;n de detenerse ante una luz roja circular o de obedecer cualquier se&ntilde;al o marca vial que obligue a detenerse o a ceder el paso, o, en su ausencia, del cumplimiento de las normas generales sobre prioridad de paso.<br><br><strong>Una luz blanca o amarilla en forma de flecha fija o intermitente</strong> <strong> apuntando hacia abajo en oblicuo</strong>, indica la necesidad de irse incorporando en condiciones de seguridad al carril hacia el que apunta la flecha, ya que por el carril que circula va a quedar cerrado en corto espacio.<br><br><strong>Una luz roja en forma de aspa</strong> determina la prohibici&oacute;n de ocupar el carril indicado. Los conductores de los veh&iacute;culos que circulen por este carril deber&aacute;n abandonarlo en el tiempo m&aacute;s breve posible.</p>",
+      "style": "",
+      "readable": "Pregunta: Si circula por el carril de la izquierda, ¿qué debe hacer en función de la señalización? Respuesta A: Continuar por el carril que circula, pero disminuyendo la velocidad. Respuesta B: Detenerse lo antes posible. Respuesta C: Cambiar de carril lo antes posible hacia el que indica la flecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 90007944,
+      "pregunta": "Esta <span title='raya, trazo.'>línea</span> blanca <span title='en pié, derecho, erguido.'>vertical</span> <span title='alternativo.'>intermitente</span> indica que...",
+      "foto": 1193450,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "15",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-4 (3-4.4)",
+      "refLibroRed": "3-4.4",
+      "video_Preg": "tntp1015",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "pueden <span title='redondo.'>circular</span> autobuses y taxis.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "deben detenerse autobuses y taxis.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "deben detenerse todos los vehículos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Las indicaciones de los <strong>sem&aacute;foros</strong> con <strong>una franja blanca iluminada sobre fondo circular negro, afectan exclusivamente a los tranv&iacute;as y a los autobuses de l&iacute;neas regulares, a no ser que exista un carril reservado</strong> para autobuses o para autobuses, taxis y otros veh&iacute;culos; en tal caso, afectan a todos los que circulen por &eacute;l.</p>\r\n\r\n<p>Su <strong>significado</strong> es el siguiente:</p>\r\n\r\n<ul>\r\n<li><strong>Una franja blanca oblicua</strong> <strong> iluminada</strong>, hacia la izquierda o hacia la derecha, iluminada, indica que <strong>est&aacute; permitido el paso</strong> para girar a la derecha o a la izquierda, respectivamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Una franja blanca vertical iluminada permite el paso</strong> de frente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Una franja blanca, vertical u oblicua, iluminada intermitentemente</strong>, indica que los citados veh&iacute;culos <strong>deben detenerse</strong> en las mismas condiciones que si se tratara de una luz amarilla fija.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Una franja blanca horizontal iluminada proh&iacute;be el paso</strong> en las mismas condiciones que la luz roja no intermitente.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Esta línea blanca vertical intermitente indica que... Respuesta A: pueden circular autobuses y taxis. Respuesta B: deben detenerse autobuses y taxis. Respuesta C: deben detenerse todos los vehículos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 321260,
+      "pregunta": "Este <span title='señal luminosa.'>semáforo</span> indica a los conductores de tranvías y autobuses de líneas regulares que...",
+      "foto": 1192985,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "15",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-4 (3-4.4)",
+      "refLibroRed": "3-4.4",
+      "video_Preg": "tntp1015",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "está <span title='que se pueda hacer, autorizado.'>permitido</span> el <span title='cruce.'>paso</span> de frente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "está prohibido el paso.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "deben cambiar de <span title='orientación, destino.'>dirección</span> a <span title='diestra.'>derecha</span> o izquierda.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Las indicaciones de los <strong>sem&aacute;foros</strong> con <strong>una franja blanca iluminada sobre fondo circular negro, afectan exclusivamente a los tranv&iacute;as y a los autobuses de l&iacute;neas regulares, a no ser que exista un carril reservado</strong> para autobuses o para autobuses, taxis y otros veh&iacute;culos; en tal caso, afectan a todos los que circulen por &eacute;l.</p>\r\n\r\n<p>Su <strong>significado</strong> es el siguiente:</p>\r\n\r\n<ul>\r\n<li><strong>Una franja blanca oblicua</strong> <strong> iluminada</strong>, hacia la izquierda o hacia la derecha, iluminada, indica que <strong>est&aacute; permitido el paso</strong> para girar a la derecha o a la izquierda, respectivamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Una franja blanca vertical iluminada permite el paso</strong> de frente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Una franja blanca, vertical u oblicua, iluminada intermitentemente</strong>, indica que los citados veh&iacute;culos <strong>deben detenerse</strong> en las mismas condiciones que si se tratara de una luz amarilla fija.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Una franja blanca horizontal iluminada proh&iacute;be el paso</strong> en las mismas condiciones que la luz roja no intermitente.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Este semáforo indica a los conductores de tranvías y autobuses de líneas regulares que... Respuesta A: está permitido el paso de frente. Respuesta B: está prohibido el paso. Respuesta C: deben cambiar de dirección a derecha o izquierda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 7049,
+      "pregunta": "¿Qué usuarios deben <span title='acatar, cumplir la norma o indicación.'>obedecer</span> el <span title='señal luminosa.'>semáforo</span> de la imagen?",
+      "foto": 1195289,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-4 (3-4.4)",
+      "refLibroRed": "3-4.4",
+      "video_Preg": "tntp1015",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Los conductores de todos los vehículos de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Los conductores de bicicletas y de ciclomotores.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los conductores de bicicletas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando las luces de los sem&aacute;foros presentan la silueta iluminada de un&nbsp;ciclo, sus indicaciones se refieren exclusivamente a ellos.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué usuarios deben obedecer el semáforo de la imagen? Respuesta A: Los conductores de todos los vehículos de dos ruedas. Respuesta B: Los conductores de bicicletas y de ciclomotores. Respuesta C: Los conductores de bicicletas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    }
+  ],
+  "next_tests": [
+    30402,
+    30501,
+    30502
+  ],
+  "numTest": "30401"
+}

@@ -1,0 +1,1414 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "20301"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 90001070,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> de un <span title='automóvil, turismo, camión...'>vehículo</span> que pretende <span title='empezar a circular.'>incorporarse</span> a la <span title='movimiento.'>circulación</span> está obligado a...",
+      "foto": 1192386,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "poner el intermitente, únicamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "seguir <span title='en todos los casos o situaciones.'>siempre</span> las indicaciones de otra persona.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "cerciorarse previamente de que puede hacerlo sin peligro.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>1&deg;&nbsp;<strong>Observar&nbsp;</strong>incluso siguiendo las indicaciones de otra persona, si la <strong>posici&oacute;n</strong>, <strong>distancia</strong>,&nbsp;<strong>trayectoria </strong>y <strong>velocidad </strong>de los <strong>usuarios </strong>que circulan por la v&iacute;a a la que pretende incorporarse, permiten <strong>realizar la maniobra sin entorpecerles ni ponerles en peligro</strong>. En caso contrario, no se podr&aacute; iniciar la incorporaci&oacute;n, ya que <strong>tienen prioridad</strong> y se les <strong>debe ceder el paso</strong>.</p>\r\n\r\n<p><br>2&deg;&nbsp;<strong>Se&ntilde;alizar&nbsp;</strong>despu&eacute;s de comprobar que se puede realizar la maniobra.&nbsp;<strong>Aunque </strong>la incorporaci&oacute;n se realice <strong>sin desplazamiento lateral</strong> (en l&iacute;nea recta), se utilizar&aacute; moment&aacute;neamente el <strong>intermitente </strong>o el <strong>brazo </strong>en la posici&oacute;n correspondiente.</p>\r\n\r\n<p><em>Si la densidad del tr&aacute;fico no le permite incorporarse, podr&aacute; se&ntilde;alizar para que los dem&aacute;s le faciliten la maniobra.</em></p>\r\n\r\n<p><br>3&deg;&nbsp;<strong>Realizar&nbsp;</strong>la maniobra sin entorpecer la marcha de otros usuarios, poniendo especial atenci&oacute;n en <strong>no modificar</strong> bruscamente <strong>ni su posici&oacute;n ni su velocidad</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: El conductor de un vehículo que pretende incorporarse a la circulación está obligado a... Respuesta A: poner el intermitente, únicamente. Respuesta B: seguir siempre las indicaciones de otra persona. Respuesta C: cerciorarse previamente de que puede hacerlo sin peligro.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 100055989,
+      "pregunta": "El <span title='automóvil, turismo, camión...'>vehículo</span> estacionado se quiere <span title='entrar, participar.'>incorporar</span> a la circulación, ¿qué debe <span title='efectuar, realizar.'>hacer</span> su conductor?",
+      "foto": 1193456,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Advertir de su <span title='querer hacer, desear hacer, propósito.'>intención</span> mediante los indicadores de dirección.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Advertir de su <span title='querer hacer, desear hacer, propósito.'>intención</span> mediante señales acústicas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Incorporarse sin <span title='avisar, indicar, decir.'>advertir</span> de su intención, <span title='ahora.'>ya</span> que no es obligatorio.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>1&deg;&nbsp;<strong>Observar&nbsp;</strong>incluso siguiendo las indicaciones de otra persona, si la <strong>posici&oacute;n</strong>, <strong>distancia</strong>,&nbsp;<strong>trayectoria </strong>y <strong>velocidad </strong>de los <strong>usuarios </strong>que circulan por la v&iacute;a a la que pretende incorporarse, permiten <strong>realizar la maniobra sin entorpecerles ni ponerles en peligro</strong>. En caso contrario, no se podr&aacute; iniciar la incorporaci&oacute;n, ya que <strong>tienen prioridad</strong> y se les <strong>debe ceder el paso</strong>.</p>\r\n\r\n<p><br>2&deg;&nbsp;<strong>Se&ntilde;alizar&nbsp;</strong>despu&eacute;s de comprobar que se puede realizar la maniobra.&nbsp;<strong>Aunque </strong>la incorporaci&oacute;n se realice <strong>sin desplazamiento lateral</strong> (en l&iacute;nea recta), se utilizar&aacute; moment&aacute;neamente el <strong>intermitente </strong>o el <strong>brazo </strong>en la posici&oacute;n correspondiente.</p>\r\n\r\n<p><em>Si la densidad del tr&aacute;fico no le permite incorporarse, podr&aacute; se&ntilde;alizar para que los dem&aacute;s le faciliten la maniobra.</em></p>\r\n\r\n<p><br>3&deg;&nbsp;<strong>Realizar&nbsp;</strong>la maniobra sin entorpecer la marcha de otros usuarios, poniendo especial atenci&oacute;n en <strong>no modificar</strong> bruscamente <strong>ni su posici&oacute;n ni su velocidad</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: El vehículo estacionado se quiere incorporar a la circulación, ¿qué debe hacer su conductor? Respuesta A: Advertir de su intención mediante los indicadores de dirección. Respuesta B: Advertir de su intención mediante señales acústicas. Respuesta C: Incorporarse sin advertir de su intención, ya que no es obligatorio.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 90007670,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> va a <span title='empezar a circular.'>incorporarse</span> a la circulación. ¿Cuándo debe ceder el paso?",
+      "foto": 5247,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando entre en el <span title='parte de la calzada.'>carril</span> de <span title='movimiento.'>circulación</span> desde el <span title='costado.'>lado</span> izquierdo, solamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Siempre.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando entre en el <span title='parte de la calzada.'>carril</span> de <span title='movimiento.'>circulación</span> desde el <span title='costado.'>lado</span> derecho, solamente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>1&deg;&nbsp;<strong>Observar&nbsp;</strong>incluso siguiendo las indicaciones de otra persona, si la <strong>posici&oacute;n</strong>, <strong>distancia</strong>,&nbsp;<strong>trayectoria </strong>y <strong>velocidad </strong>de los <strong>usuarios </strong>que circulan por la v&iacute;a a la que pretende incorporarse, permiten <strong>realizar la maniobra sin entorpecerles ni ponerles en peligro</strong>. En caso contrario, no se podr&aacute; iniciar la incorporaci&oacute;n, ya que <strong>tienen prioridad</strong> y se les <strong>debe ceder el paso</strong>.</p>\r\n\r\n<p><br>2&deg;&nbsp;<strong>Se&ntilde;alizar&nbsp;</strong>despu&eacute;s de comprobar que se puede realizar la maniobra.&nbsp;<strong>Aunque </strong>la incorporaci&oacute;n se realice <strong>sin desplazamiento lateral</strong> (en l&iacute;nea recta), se utilizar&aacute; moment&aacute;neamente el <strong>intermitente </strong>o el <strong>brazo </strong>en la posici&oacute;n correspondiente.</p>\r\n\r\n<p><em>Si la densidad del tr&aacute;fico no le permite incorporarse, podr&aacute; se&ntilde;alizar para que los dem&aacute;s le faciliten la maniobra.</em></p>\r\n\r\n<p><br>3&deg;&nbsp;<strong>Realizar&nbsp;</strong>la maniobra sin entorpecer la marcha de otros usuarios, poniendo especial atenci&oacute;n en <strong>no modificar</strong> bruscamente <strong>ni su posici&oacute;n ni su velocidad</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Un vehículo va a incorporarse a la circulación. ¿Cuándo debe ceder el paso? Respuesta A: Cuando entre en el carril de circulación desde el lado izquierdo, solamente. Respuesta B: Siempre. Respuesta C: Cuando entre en el carril de circulación desde el lado derecho, solamente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 85208162,
+      "pregunta": "¿Es obligatorio <span title='hacer señales.'>señalizar</span> la <span title='entrada en la vía, empezar a circular, entrar.'>incorporación</span> a la <span title='movimiento.'>circulación</span> cuando no exista <span title='movimiento, traslado.'>desplazamiento</span> lateral?",
+      "foto": 17085,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero únicamente en poblado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>1&deg;&nbsp;<strong>Observar&nbsp;</strong>incluso siguiendo las indicaciones de otra persona, si la <strong>posici&oacute;n</strong>, <strong>distancia</strong>,&nbsp;<strong>trayectoria </strong>y <strong>velocidad </strong>de los <strong>usuarios </strong>que circulan por la v&iacute;a a la que pretende incorporarse, permiten <strong>realizar la maniobra sin entorpecerles ni ponerles en peligro</strong>. En caso contrario, no se podr&aacute; iniciar la incorporaci&oacute;n, ya que <strong>tienen prioridad</strong> y se les <strong>debe ceder el paso</strong>.</p>\r\n\r\n<p><br>2&deg;&nbsp;<strong>Se&ntilde;alizar&nbsp;</strong>despu&eacute;s de comprobar que se puede realizar la maniobra.&nbsp;<strong>Aunque </strong>la incorporaci&oacute;n se realice <strong>sin desplazamiento lateral</strong> (en l&iacute;nea recta), se utilizar&aacute; moment&aacute;neamente el <strong>intermitente </strong>o el <strong>brazo </strong>en la posici&oacute;n correspondiente.</p>\r\n\r\n<p><em>Si la densidad del tr&aacute;fico no le permite incorporarse, podr&aacute; se&ntilde;alizar para que los dem&aacute;s le faciliten la maniobra.</em></p>\r\n\r\n<p><br>3&deg;&nbsp;<strong>Realizar&nbsp;</strong>la maniobra sin entorpecer la marcha de otros usuarios, poniendo especial atenci&oacute;n en <strong>no modificar</strong> bruscamente <strong>ni su posici&oacute;n ni su velocidad</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Es obligatorio señalizar la incorporación a la circulación cuando no exista desplazamiento lateral? Respuesta A: Sí. Respuesta B: No. Respuesta C: Sí, pero únicamente en poblado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 886961,
+      "pregunta": "Cuando se incorpore a la circulación, debe...",
+      "foto": 1190970,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "evitar hacerlo sin el <span title='iluminación, luz.'>alumbrado</span> de <span title='situación, ubicación.'>posición</span> encendido.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "hacerlo lo más <span title='veloz.'>rápido</span> posible.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "ceder el <span title='cruce.'>paso</span> a otros vehículos.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>1&deg;&nbsp;<strong>Observar&nbsp;</strong>incluso siguiendo las indicaciones de otra persona, si la <strong>posici&oacute;n</strong>, <strong>distancia</strong>,&nbsp;<strong>trayectoria </strong>y <strong>velocidad </strong>de los <strong>usuarios </strong>que circulan por la v&iacute;a a la que pretende incorporarse, permiten <strong>realizar la maniobra sin entorpecerles ni ponerles en peligro</strong>. En caso contrario, no se podr&aacute; iniciar la incorporaci&oacute;n, ya que <strong>tienen prioridad</strong> y se les <strong>debe ceder el paso</strong>.</p>\r\n\r\n<p><br>2&deg;&nbsp;<strong>Se&ntilde;alizar&nbsp;</strong>despu&eacute;s de comprobar que se puede realizar la maniobra.&nbsp;<strong>Aunque </strong>la incorporaci&oacute;n se realice <strong>sin desplazamiento lateral</strong> (en l&iacute;nea recta), se utilizar&aacute; moment&aacute;neamente el <strong>intermitente </strong>o el <strong>brazo </strong>en la posici&oacute;n correspondiente.</p>\r\n\r\n<p><em>Si la densidad del tr&aacute;fico no le permite incorporarse, podr&aacute; se&ntilde;alizar para que los dem&aacute;s le faciliten la maniobra.</em></p>\r\n\r\n<p><br>3&deg;&nbsp;<strong>Realizar&nbsp;</strong>la maniobra sin entorpecer la marcha de otros usuarios, poniendo especial atenci&oacute;n en <strong>no modificar</strong> bruscamente <strong>ni su posici&oacute;n ni su velocidad</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando se incorpore a la circulación, debe... Respuesta A: evitar hacerlo sin el alumbrado de posición encendido. Respuesta B: hacerlo lo más rápido posible. Respuesta C: ceder el paso a otros vehículos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 893267,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> de un <span title='automóvil, turismo, camión...'>vehículo</span> pretende <span title='empezar a circular.'>incorporarse</span> a la circulación, ¿debe <span title='asegurarse de algo, convencerse, comprobar.'>cerciorarse</span> previamente de que puede hacerlo sin peligro?",
+      "foto": 1190970,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, incluso siguiendo las indicaciones de otra <span title='conductor, peatón, viajero.'>persona</span> en <span title='ocasión, situación, circunstancia.'>caso</span> necesario.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque tiene <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, porque los <span title='otros.'>demás</span> conductores deben facilitarle la incorporación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>1&deg;&nbsp;<strong>Observar&nbsp;</strong>incluso siguiendo las indicaciones de otra persona, si la <strong>posici&oacute;n</strong>, <strong>distancia</strong>,&nbsp;<strong>trayectoria </strong>y <strong>velocidad </strong>de los <strong>usuarios </strong>que circulan por la v&iacute;a a la que pretende incorporarse, permiten <strong>realizar la maniobra sin entorpecerles ni ponerles en peligro</strong>. En caso contrario, no se podr&aacute; iniciar la incorporaci&oacute;n, ya que <strong>tienen prioridad</strong> y se les <strong>debe ceder el paso</strong>.</p>\r\n\r\n<p><br>2&deg;&nbsp;<strong>Se&ntilde;alizar&nbsp;</strong>despu&eacute;s de comprobar que se puede realizar la maniobra.&nbsp;<strong>Aunque </strong>la incorporaci&oacute;n se realice <strong>sin desplazamiento lateral</strong> (en l&iacute;nea recta), se utilizar&aacute; moment&aacute;neamente el <strong>intermitente </strong>o el <strong>brazo </strong>en la posici&oacute;n correspondiente.</p>\r\n\r\n<p><em>Si la densidad del tr&aacute;fico no le permite incorporarse, podr&aacute; se&ntilde;alizar para que los dem&aacute;s le faciliten la maniobra.</em></p>\r\n\r\n<p><br>3&deg;&nbsp;<strong>Realizar&nbsp;</strong>la maniobra sin entorpecer la marcha de otros usuarios, poniendo especial atenci&oacute;n en <strong>no modificar</strong> bruscamente <strong>ni su posici&oacute;n ni su velocidad</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: El conductor de un vehículo pretende incorporarse a la circulación, ¿debe cerciorarse previamente de que puede hacerlo sin peligro? Respuesta A: Sí, incluso siguiendo las indicaciones de otra persona en caso necesario. Respuesta B: No, porque tiene prioridad de paso. Respuesta C: No, porque los demás conductores deben facilitarle la incorporación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 100057941,
+      "pregunta": "Desde un <span title='vía sin pavimentar.'>camino</span> <span title='particular, personal, propio.'>privado</span> se incorpora a la calzada, ¿a qué <span title='rapidez, celeridad.'>velocidad</span> debe hacerlo?",
+      "foto": 16577,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A la que me permita ceder el <span title='cruce.'>paso</span> a los vehículos que circulan por la calzada.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A más de 50 <span title='mil metros.'>kilómetros</span> por hora.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A la misma <span title='rapidez, celeridad.'>velocidad</span> que los vehículos que circulan por la calzada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>1&deg;&nbsp;<strong>Observar&nbsp;</strong>incluso siguiendo las indicaciones de otra persona, si la <strong>posici&oacute;n</strong>, <strong>distancia</strong>,&nbsp;<strong>trayectoria </strong>y <strong>velocidad </strong>de los <strong>usuarios </strong>que circulan por la v&iacute;a a la que pretende incorporarse, permiten <strong>realizar la maniobra sin entorpecerles ni ponerles en peligro</strong>. En caso contrario, no se podr&aacute; iniciar la incorporaci&oacute;n, ya que <strong>tienen prioridad</strong> y se les <strong>debe ceder el paso</strong>.</p>\r\n\r\n<p><br>2&deg;&nbsp;<strong>Se&ntilde;alizar&nbsp;</strong>despu&eacute;s de comprobar que se puede realizar la maniobra.&nbsp;<strong>Aunque </strong>la incorporaci&oacute;n se realice <strong>sin desplazamiento lateral</strong> (en l&iacute;nea recta), se utilizar&aacute; moment&aacute;neamente el <strong>intermitente </strong>o el <strong>brazo </strong>en la posici&oacute;n correspondiente.</p>\r\n\r\n<p><em>Si la densidad del tr&aacute;fico no le permite incorporarse, podr&aacute; se&ntilde;alizar para que los dem&aacute;s le faciliten la maniobra.</em></p>\r\n\r\n<p><br>3&deg;&nbsp;<strong>Realizar&nbsp;</strong>la maniobra sin entorpecer la marcha de otros usuarios, poniendo especial atenci&oacute;n en <strong>no modificar</strong> bruscamente <strong>ni su posici&oacute;n ni su velocidad</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Desde un camino privado se incorpora a la calzada, ¿a qué velocidad debe hacerlo? Respuesta A: A la que me permita ceder el paso a los vehículos que circulan por la calzada. Respuesta B: A más de 50 kilómetros por hora. Respuesta C: A la misma velocidad que los vehículos que circulan por la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 321468,
+      "pregunta": "Al <span title='abandonar.'>salir</span> de una <span title='espacio, lugar.'>zona</span> privada para <span title='empezar a circular.'>incorporarse</span> a la circulación, ¿se debe ceder el paso?",
+      "foto": 1193060,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, a todos los vehículos que circulen por la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> a la que se accede.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque tiene <span title='preferencia.'>prioridad</span> <span title='encima.'>sobre</span> todos los vehículos que circulen por la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> a la que se accede.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero solo a los vehículos que vengan por la derecha.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Cuando se salga a una v&iacute;a p&uacute;blica <strong> desde el interior de un inmueble o</strong><strong> </strong> desde un <strong> camino</strong><strong> </strong> exclusivamente <strong> privado&nbsp;</strong><strong>o desde una v&iacute;a sin pavimentar</strong>, los conductores deber&aacute;n circular a una <strong> velocidad</strong><strong> </strong> que les <strong> permita detenerse en el acto</strong><strong> </strong> para <strong> ceder el paso</strong><strong> </strong> a los <strong> veh&iacute;culos y a los peatones</strong><strong> </strong> que se aproximen tanto por la derecha como por la izquierda.</p>",
+      "style": "",
+      "readable": "Pregunta: Al salir de una zona privada para incorporarse a la circulación, ¿se debe ceder el paso? Respuesta A: Sí, a todos los vehículos que circulen por la vía a la que se accede. Respuesta B: No, porque tiene prioridad sobre todos los vehículos que circulen por la vía a la que se accede. Respuesta C: Sí, pero solo a los vehículos que vengan por la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 320351,
+      "pregunta": "Al <span title='abandonar.'>salir</span> de un garaje, ¿debe ceder el paso?",
+      "foto": 1194570,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, a los peatones y a los vehículos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero sólo a los peatones que van por la acera.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No es obligatorio.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Cuando se salga a una v&iacute;a p&uacute;blica <strong> desde el interior de un inmueble o</strong><strong> </strong> desde un <strong> camino</strong><strong> </strong> exclusivamente <strong> privado&nbsp;</strong><strong>o desde una v&iacute;a sin pavimentar</strong>, los conductores deber&aacute;n circular a una <strong> velocidad</strong><strong> </strong> que les <strong> permita detenerse en el acto</strong><strong> </strong> para <strong> ceder el paso</strong><strong> </strong> a los <strong> veh&iacute;culos y a los peatones</strong><strong> </strong> que se aproximen tanto por la derecha como por la izquierda.</p>",
+      "style": "",
+      "readable": "Pregunta: Al salir de un garaje, ¿debe ceder el paso? Respuesta A: Sí, a los peatones y a los vehículos. Respuesta B: Sí, pero sólo a los peatones que van por la acera. Respuesta C: No es obligatorio.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 100057007,
+      "pregunta": "¿Cómo debe hacerse la <span title='entrada en la vía, empezar a circular, entrar.'>incorporación</span> a una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de uso <span title='de todos.'>público</span> desde un <span title='vía sin pavimentar.'>camino</span> <span title='especialmente.'>exclusivamente</span> privado?",
+      "foto": 1194545,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A una <span title='rapidez, celeridad.'>velocidad</span> que permita detenerse en el acto.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A la <span title='rapidez, celeridad.'>velocidad</span> máxima permitida en la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> a la que se va a incorporar.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Lentamente, cediendo el <span title='cruce.'>paso</span> solo a los vehículos que se acerquen por la derecha. ",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Cuando se salga a una v&iacute;a p&uacute;blica <strong> desde el interior de un inmueble o</strong><strong> </strong> desde un <strong> camino</strong><strong> </strong> exclusivamente <strong> privado&nbsp;</strong><strong>o desde una v&iacute;a sin pavimentar</strong>, los conductores deber&aacute;n circular a una <strong> velocidad</strong><strong> </strong> que les <strong> permita detenerse en el acto</strong><strong> </strong> para <strong> ceder el paso</strong><strong> </strong> a los <strong> veh&iacute;culos y a los peatones</strong><strong> </strong> que se aproximen tanto por la derecha como por la izquierda.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cómo debe hacerse la incorporación a una vía de uso público desde un camino exclusivamente privado? Respuesta A: A una velocidad que permita detenerse en el acto. Respuesta B: A la velocidad máxima permitida en la vía a la que se va a incorporar. Respuesta C: Lentamente, cediendo el paso solo a los vehículos que se acerquen por la derecha. ",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 893256,
+      "pregunta": "¿Cómo debe <span title='empezar a circular.'>incorporarse</span> a la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> el <span title='automóvil, turismo, camión...'>vehículo</span> que sale de un <span title='vía sin pavimentar.'>camino</span> sin pavimentar?",
+      "foto": 1194545,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tnt0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cediendo el <span title='cruce.'>paso</span> solo a los vehículos que se aproximan por la derecha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cediendo el <span title='cruce.'>paso</span> y a una <span title='rapidez, celeridad.'>velocidad</span> que permita detenerse en el acto.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Acelerando para alcanzar la <span title='rapidez, celeridad.'>velocidad</span> máxima de la vía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando se salga a una v&iacute;a p&uacute;blica <strong> desde el interior de un inmueble o</strong><strong> </strong> desde un <strong> camino</strong><strong> </strong> exclusivamente <strong> privado&nbsp;</strong><strong>o desde una v&iacute;a sin pavimentar</strong>, los conductores deber&aacute;n circular a una <strong> velocidad</strong><strong> </strong> que les <strong> permita detenerse en el acto</strong><strong> </strong> para <strong> ceder el paso</strong><strong> </strong> a los <strong> veh&iacute;culos y a los peatones</strong><strong> </strong> que se aproximen tanto por la derecha como por la izquierda.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cómo debe incorporarse a la vía el vehículo que sale de un camino sin pavimentar? Respuesta A: Cediendo el paso solo a los vehículos que se aproximan por la derecha. Respuesta B: Cediendo el paso y a una velocidad que permita detenerse en el acto. Respuesta C: Acelerando para alcanzar la velocidad máxima de la vía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 836419,
+      "pregunta": "Para <span title='impedir, eludir.'>evitar</span> el <span title='peligro.'>riesgo</span> de atropello a peatones, ¿qué debe <span title='efectuar, realizar.'>hacer</span> al <span title='abandonar.'>salir</span> de un garaje si para <span title='empezar a circular.'>incorporarse</span> a la <span title='movimiento.'>circulación</span> tiene que <span title='cruzar.'>atravesar</span> la acera?",
+      "foto": 1192674,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Moderar la <span title='rapidez, celeridad.'>velocidad</span> por si hubiese peatones cruzando.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Aumentar la <span title='rapidez, celeridad.'>velocidad</span> para quitarse de en <span title='el espacio que nos rodea.'>medio</span> lo <span title='delante.'>antes</span> posible.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detener <span title='en todos los casos o situaciones.'>siempre</span> el <span title='automóvil, turismo, camión...'>vehículo</span> y <span title='indicar, advertir.'>avisar</span> de su <span title='existencia, estancia.'>presencia</span> tocando el claxon.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Cuando se salga a una v&iacute;a p&uacute;blica <strong> desde el interior de un inmueble o</strong><strong> </strong> desde un <strong> camino</strong><strong> </strong> exclusivamente <strong> privado&nbsp;</strong><strong>o desde una v&iacute;a sin pavimentar</strong>, los conductores deber&aacute;n circular a una <strong> velocidad</strong><strong> </strong> que les <strong> permita detenerse en el acto</strong><strong> </strong> para <strong> ceder el paso</strong><strong> </strong> a los <strong> veh&iacute;culos y a los peatones</strong><strong> </strong> que se aproximen tanto por la derecha como por la izquierda.</p>",
+      "style": "",
+      "readable": "Pregunta: Para evitar el riesgo de atropello a peatones, ¿qué debe hacer al salir de un garaje si para incorporarse a la circulación tiene que atravesar la acera? Respuesta A: Moderar la velocidad por si hubiese peatones cruzando. Respuesta B: Aumentar la velocidad para quitarse de en medio lo antes posible. Respuesta C: Detener siempre el vehículo y avisar de su presencia tocando el claxon.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 85209537,
+      "pregunta": "Un <span title='el que conduce el vehículo.'>conductor</span> que se incorpora a una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> utilizando un <span title='parte de la calzada.'>carril</span> de aceleración, ¿debe <span title='asegurarse de algo, convencerse, comprobar.'>cerciorarse</span> previamente de que puede hacerlo sin peligro?",
+      "foto": 1193206,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tnt0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, porque tiene <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, y no <span title='empezar.'>iniciar</span> la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> <span title='indica límite o tope.'>hasta</span> <span title='hallarse.'>estar</span> seguro.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, porque los <span title='otros.'>demás</span> conductores deben facilitarle la incorporación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando la <strong> incorporaci&oacute;n</strong> se realice utilizando un <strong> carril de aceleraci&oacute;n</strong>, el conductor deber&aacute;:<br>&nbsp;</p>\r\n<ol>\r\n<li><strong>Asegurarse</strong> al principio del carril de que puede hacerlo sin peligro.</li>\r\n<li><strong>Ceder el paso</strong> a los que circulen por la v&iacute;a a la que pretende incorporarse, llegando a <strong>detenerse</strong>, si fuera necesario, <strong>al principio del carril</strong>.</li>\r\n<li><strong>Acelerar</strong> hasta alcanzar la velocidad adecuada al final del carril para incorporarse a la v&iacute;a sin peligro.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Es importante tomar la decisi&oacute;n al principio del carril, ya que cuanto m&aacute;s avance, menos espacio quedar&aacute; para acelerar y adecuar la velocidad a la del resto de veh&iacute;culos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Un conductor que se incorpora a una vía utilizando un carril de aceleración, ¿debe cerciorarse previamente de que puede hacerlo sin peligro? Respuesta A: No, porque tiene prioridad de paso. Respuesta B: Sí, y no iniciar la maniobra hasta estar seguro. Respuesta C: No, porque los demás conductores deben facilitarle la incorporación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 321387,
+      "pregunta": "Si circula por un <span title='parte de la calzada.'>carril</span> de aceleración, ¿debe ceder el <span title='cruce.'>paso</span> a los vehículos que circulan por la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> a la que pretende incorporarse?",
+      "foto": 1193121,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tnt0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, si me incorporo por la derecha.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, porque tengo prioridad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando la <strong> incorporaci&oacute;n</strong> se realice utilizando un <strong> carril de aceleraci&oacute;n</strong>, el conductor deber&aacute;:<br>&nbsp;</p>\r\n<ol>\r\n<li><strong>Asegurarse</strong> al principio del carril de que puede hacerlo sin peligro.</li>\r\n<li><strong>Ceder el paso</strong> a los que circulen por la v&iacute;a a la que pretende incorporarse, llegando a <strong>detenerse</strong>, si fuera necesario, <strong>al principio del carril</strong>.</li>\r\n<li><strong>Acelerar</strong> hasta alcanzar la velocidad adecuada al final del carril para incorporarse a la v&iacute;a sin peligro.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Es importante tomar la decisi&oacute;n al principio del carril, ya que cuanto m&aacute;s avance, menos espacio quedar&aacute; para acelerar y adecuar la velocidad a la del resto de veh&iacute;culos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Si circula por un carril de aceleración, ¿debe ceder el paso a los vehículos que circulan por la vía a la que pretende incorporarse? Respuesta A: Sí. Respuesta B: No, si me incorporo por la derecha. Respuesta C: No, porque tengo prioridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 852117406,
+      "pregunta": "Para <span title='empezar a circular.'>incorporarse</span> a una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> por un <span title='parte de la calzada.'>carril</span> de aceleración, ¿en qué <span title='sitio, lugar.'>punto</span> debe <span title='asegurarse de algo, convencerse, comprobar.'>cerciorarse</span> de que puede <span title='ejecutar, hacer.'>realizar</span> la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> sin peligro?",
+      "foto": 1193532,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tnt0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Al <span title='inicio, comienzo.'>principio</span> o al <span title='último.'>final</span> del <span title='parte de la calzada.'>carril</span> de aceleración, es indiferente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Al <span title='último.'>final</span> del <span title='parte de la calzada.'>carril</span> de aceleración.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Al <span title='inicio, comienzo.'>principio</span> del <span title='parte de la calzada.'>carril</span> de aceleración.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando la <strong> incorporaci&oacute;n</strong> se realice utilizando un <strong> carril de aceleraci&oacute;n</strong>, el conductor deber&aacute;:<br>&nbsp;</p>\r\n<ol>\r\n<li><strong>Asegurarse</strong> al principio del carril de que puede hacerlo sin peligro.</li>\r\n<li><strong>Ceder el paso</strong> a los que circulen por la v&iacute;a a la que pretende incorporarse, llegando a <strong>detenerse</strong>, si fuera necesario, <strong>al principio del carril</strong>.</li>\r\n<li><strong>Acelerar</strong> hasta alcanzar la velocidad adecuada al final del carril para incorporarse a la v&iacute;a sin peligro.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Es importante tomar la decisi&oacute;n al principio del carril, ya que cuanto m&aacute;s avance, menos espacio quedar&aacute; para acelerar y adecuar la velocidad a la del resto de veh&iacute;culos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Para incorporarse a una vía por un carril de aceleración, ¿en qué punto debe cerciorarse de que puede realizar la maniobra sin peligro? Respuesta A: Al principio o al final del carril de aceleración, es indiferente. Respuesta B: Al final del carril de aceleración. Respuesta C: Al principio del carril de aceleración.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 100057495,
+      "pregunta": "Si se va a <span title='entrar, participar.'>incorporar</span> a una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> utilizando el <span title='parte de la calzada.'>carril</span> de aceleración, ¿qué deberá <span title='ver, mirar con atención.'>comprobar</span> <span title='delante.'>antes</span> de <span title='comenzar, principiar.'>empezar</span> a <span title='aumentar la velocidad, ir más rápido.'>acelerar</span> para alcanzar una <span title='rapidez, celeridad.'>velocidad</span> adecuada a la <span title='calzada, camino, carretera, calle, ruta.'>vía</span>?",
+      "foto": 5224,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tnt0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que puede <span title='empezar a circular.'>incorporarse</span> sin <span title='colocar.'>poner</span> en <span title='riesgo.'>peligro</span> a los usuarios que circulan por la vía.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que los usuarios que circulan por la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> lo hacen a <span title='rapidez, celeridad.'>velocidad</span> adecuada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que los usuarios que circulan por la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> se han dado cuenta de su presencia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando la <strong> incorporaci&oacute;n</strong> se realice utilizando un <strong> carril de aceleraci&oacute;n</strong>, el conductor deber&aacute;:<br>&nbsp;</p>\r\n<ol>\r\n<li><strong>Asegurarse</strong> al principio del carril de que puede hacerlo sin peligro.</li>\r\n<li><strong>Ceder el paso</strong> a los que circulen por la v&iacute;a a la que pretende incorporarse, llegando a <strong>detenerse</strong>, si fuera necesario, <strong>al principio del carril</strong>.</li>\r\n<li><strong>Acelerar</strong> hasta alcanzar la velocidad adecuada al final del carril para incorporarse a la v&iacute;a sin peligro.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Es importante tomar la decisi&oacute;n al principio del carril, ya que cuanto m&aacute;s avance, menos espacio quedar&aacute; para acelerar y adecuar la velocidad a la del resto de veh&iacute;culos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Si se va a incorporar a una vía utilizando el carril de aceleración, ¿qué deberá comprobar antes de empezar a acelerar para alcanzar una velocidad adecuada a la vía? Respuesta A: Que puede incorporarse sin poner en peligro a los usuarios que circulan por la vía. Respuesta B: Que los usuarios que circulan por la vía lo hacen a velocidad adecuada. Respuesta C: Que los usuarios que circulan por la vía se han dado cuenta de su presencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 745632,
+      "pregunta": "Al <span title='empezar a circular.'>incorporarse</span> a una <span title='tipo de carretera con dos calzadas.'>autopista</span> por un <span title='parte de la calzada.'>carril</span> de aceleración, ¿qué debe hacer?",
+      "foto": 16542,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tnt0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Acelerar; los vehículos que circulan por la <span title='tipo de carretera con dos calzadas.'>autopista</span> deben ceder el paso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Acelerar <span title='indica límite o tope.'>hasta</span> alcanzar la <span title='rapidez, celeridad.'>velocidad</span> máxima permitida de la vía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Ceder el <span title='cruce.'>paso</span> e <span title='empezar a circular.'>incorporarse</span> a una <span title='rapidez, celeridad.'>velocidad</span> adecuada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando la <strong> incorporaci&oacute;n</strong> se realice utilizando un <strong> carril de aceleraci&oacute;n</strong>, el conductor deber&aacute;:<br>&nbsp;</p>\r\n<ol>\r\n<li><strong>Asegurarse</strong> al principio del carril de que puede hacerlo sin peligro.</li>\r\n<li><strong>Ceder el paso</strong> a los que circulen por la v&iacute;a a la que pretende incorporarse, llegando a <strong>detenerse</strong>, si fuera necesario, <strong>al principio del carril</strong>.</li>\r\n<li><strong>Acelerar</strong> hasta alcanzar la velocidad adecuada al final del carril para incorporarse a la v&iacute;a sin peligro.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Es importante tomar la decisi&oacute;n al principio del carril, ya que cuanto m&aacute;s avance, menos espacio quedar&aacute; para acelerar y adecuar la velocidad a la del resto de veh&iacute;culos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Al incorporarse a una autopista por un carril de aceleración, ¿qué debe hacer? Respuesta A: Acelerar; los vehículos que circulan por la autopista deben ceder el paso. Respuesta B: Acelerar hasta alcanzar la velocidad máxima permitida de la vía. Respuesta C: Ceder el paso e incorporarse a una velocidad adecuada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 85209610,
+      "pregunta": "Al <span title='empezar a circular.'>incorporarse</span> con su <span title='vehículo de motor.'>automóvil</span> a una autopista, ¿qué debe <span title='poseer.'>tener</span> en cuenta?",
+      "foto": 1193513,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tnt0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La posición, <span title='recorrido, itinerario, ruta, desplazamiento.'>trayectoria</span> y <span title='rapidez, celeridad.'>velocidad</span> de los vehículos que se acercan.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que <span title='en todos los casos o situaciones.'>siempre</span> debe detenerse al <span title='último.'>final</span> del <span title='parte de la calzada.'>carril</span> de incorporación.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que no es obligatorio ceder el <span title='cruce.'>paso</span> a los vehículos que circulan por la autopista.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando la <strong> incorporaci&oacute;n</strong> se realice utilizando un <strong> carril de aceleraci&oacute;n</strong>, el conductor deber&aacute;:<br>&nbsp;</p>\r\n<ol>\r\n<li><strong>Asegurarse</strong> al principio del carril de que puede hacerlo sin peligro.</li>\r\n<li><strong>Ceder el paso</strong> a los que circulen por la v&iacute;a a la que pretende incorporarse, llegando a <strong>detenerse</strong>, si fuera necesario, <strong>al principio del carril</strong>.</li>\r\n<li><strong>Acelerar</strong> hasta alcanzar la velocidad adecuada al final del carril para incorporarse a la v&iacute;a sin peligro.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Es importante tomar la decisi&oacute;n al principio del carril, ya que cuanto m&aacute;s avance, menos espacio quedar&aacute; para acelerar y adecuar la velocidad a la del resto de veh&iacute;culos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Al incorporarse con su automóvil a una autopista, ¿qué debe tener en cuenta? Respuesta A: La posición, trayectoria y velocidad de los vehículos que se acercan. Respuesta B: Que siempre debe detenerse al final del carril de incorporación. Respuesta C: Que no es obligatorio ceder el paso a los vehículos que circulan por la autopista.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 321459,
+      "pregunta": "Para <span title='ingresar, acceder, penetrar.'>entrar</span> en una autopista, ¿a qué <span title='rapidez, celeridad.'>velocidad</span> debe circular?",
+      "foto": 1193513,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tnt0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A la máxima <span title='rapidez, celeridad.'>velocidad</span> permitida en la autopista.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A la <span title='rapidez, celeridad.'>velocidad</span> adecuada que permita <span title='empezar a circular.'>incorporarse</span> con seguridad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Siempre muy despacio para <span title='ingresar, acceder, penetrar.'>entrar</span> con seguridad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando la <strong> incorporaci&oacute;n</strong> se realice utilizando un <strong> carril de aceleraci&oacute;n</strong>, el conductor deber&aacute;:<br>&nbsp;</p>\r\n<ol>\r\n<li><strong>Asegurarse</strong> al principio del carril de que puede hacerlo sin peligro.</li>\r\n<li><strong>Ceder el paso</strong> a los que circulen por la v&iacute;a a la que pretende incorporarse, llegando a <strong>detenerse</strong>, si fuera necesario, <strong>al principio del carril</strong>.</li>\r\n<li><strong>Acelerar</strong> hasta alcanzar la velocidad adecuada al final del carril para incorporarse a la v&iacute;a sin peligro.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Es importante tomar la decisi&oacute;n al principio del carril, ya que cuanto m&aacute;s avance, menos espacio quedar&aacute; para acelerar y adecuar la velocidad a la del resto de veh&iacute;culos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Para entrar en una autopista, ¿a qué velocidad debe circular? Respuesta A: A la máxima velocidad permitida en la autopista. Respuesta B: A la velocidad adecuada que permita incorporarse con seguridad. Respuesta C: Siempre muy despacio para entrar con seguridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 320164,
+      "pregunta": "En este <span title='parte de la calzada.'>carril</span> de aceleración, ¿dónde debe detenerse en <span title='ocasión, situación, circunstancia.'>caso</span> de <span title='poseer.'>tener</span> que ceder el paso?",
+      "foto": 1193206,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Donde tenga que ceder el paso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Al <span title='inicio, comienzo.'>principio</span> del carril.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Justo <span title='delante.'>antes</span> de <span title='ingresar, acceder, penetrar.'>entrar</span> en la vía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Cuando la <strong> incorporaci&oacute;n</strong> se realice utilizando un <strong> carril de aceleraci&oacute;n</strong>, el conductor deber&aacute;:<br>&nbsp;</p>\r\n<ol>\r\n<li><strong>Asegurarse</strong> al principio del carril de que puede hacerlo sin peligro.</li>\r\n<li><strong>Ceder el paso</strong> a los que circulen por la v&iacute;a a la que pretende incorporarse, llegando a <strong>detenerse</strong>, si fuera necesario, <strong>al principio del carril</strong>.</li>\r\n<li><strong>Acelerar</strong> hasta alcanzar la velocidad adecuada al final del carril para incorporarse a la v&iacute;a sin peligro.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Es importante tomar la decisi&oacute;n al principio del carril, ya que cuanto m&aacute;s avance, menos espacio quedar&aacute; para acelerar y adecuar la velocidad a la del resto de veh&iacute;culos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: En este carril de aceleración, ¿dónde debe detenerse en caso de tener que ceder el paso? Respuesta A: Donde tenga que ceder el paso. Respuesta B: Al principio del carril. Respuesta C: Justo antes de entrar en la vía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 321126,
+      "pregunta": "¿Debe <span title='ayudar, simplificar.'>facilitar</span> la <span title='entrada en la vía, empezar a circular, entrar.'>incorporación</span> a la <span title='movimiento.'>circulación</span> de otros vehículos?",
+      "foto": 191174,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-3 (2-2.2)",
+      "refLibroRed": "2-2.2",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero sólo <span title='adentro, en el interior.'>dentro</span> de poblado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='encima.'>sobre</span> todo a los vehículos de <span title='traslado.'>transporte</span> colectivo de viajeros cuando salgan de una <span title='inmovilización.'>parada</span> señalizada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Los conductores que vean a otro intentando incorporarse a la circulaci&oacute;n, <strong>deber&aacute;n facilitarle la maniobra en la medida de lo posible</strong>, principalmente si se trata de un veh&iacute;culo de <strong>transporte </strong>colectivo de <strong>viajeros </strong>que pretende incorporarse <strong>desde </strong>una&nbsp;<strong>parada se&ntilde;alizada</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Debe facilitar la incorporación a la circulación de otros vehículos? Respuesta A: No. Respuesta B: Sí, pero sólo dentro de poblado. Respuesta C: Sí, sobre todo a los vehículos de transporte colectivo de viajeros cuando salgan de una parada señalizada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 85210405,
+      "pregunta": "¿Qué debe <span title='efectuar, realizar.'>hacer</span> el <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> amarillo?",
+      "foto": 1192679,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-3 (2-2.2)",
+      "refLibroRed": "2-2.2",
+      "video_Preg": "tnt0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Detenerse, para que se incorpore el <span title='coche.'>turismo</span> azul.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Facilitar, en la <span title='dimensión.'>medida</span> de lo posible, la <span title='entrada en la vía, empezar a circular, entrar.'>incorporación</span> del <span title='coche.'>turismo</span> azul.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Ceder el <span title='cruce.'>paso</span> al <span title='coche.'>turismo</span> azul, pero sin detenerse.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores que vean a otro intentando incorporarse a la circulaci&oacute;n, <strong>deber&aacute;n facilitarle la maniobra en la medida de lo posible</strong>, principalmente si se trata de un veh&iacute;culo de <strong>transporte </strong>colectivo de <strong>viajeros </strong>que pretende incorporarse <strong>desde </strong>una&nbsp;<strong>parada se&ntilde;alizada</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué debe hacer el conductor del vehículo amarillo? Respuesta A: Detenerse, para que se incorpore el turismo azul. Respuesta B: Facilitar, en la medida de lo posible, la incorporación del turismo azul. Respuesta C: Ceder el paso al turismo azul, pero sin detenerse.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 100010827,
+      "pregunta": "Si observa que un <span title='automóvil, turismo, camión...'>vehículo</span> quiere <span title='empezar a circular.'>incorporarse</span> por el <span title='parte de la calzada.'>carril</span> de aceleración, ¿qué debe hacer?",
+      "foto": 1191045,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-3 (2-2.2)",
+      "refLibroRed": "2-2.2",
+      "video_Preg": "tnt0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Nada, porque tengo preferencia.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cederle el paso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Facilitarle la <span title='entrada en la vía, empezar a circular, entrar.'>incorporación</span> en la <span title='dimensión.'>medida</span> de lo posible.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores que vean a otro intentando incorporarse a la circulaci&oacute;n, <strong>deber&aacute;n facilitarle la maniobra en la medida de lo posible</strong>, principalmente si se trata de un veh&iacute;culo de <strong>transporte </strong>colectivo de <strong>viajeros </strong>que pretende incorporarse <strong>desde </strong>una&nbsp;<strong>parada se&ntilde;alizada</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si observa que un vehículo quiere incorporarse por el carril de aceleración, ¿qué debe hacer? Respuesta A: Nada, porque tengo preferencia. Respuesta B: Cederle el paso. Respuesta C: Facilitarle la incorporación en la medida de lo posible.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 883791,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> rojo, ¿tiene alguna obligación?",
+      "foto": 1194832,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-3 (2-2.2)",
+      "refLibroRed": "2-2.2",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí; deberá facilitar, en la <span title='dimensión.'>medida</span> de lo posible, la <span title='entrada en la vía, empezar a circular, entrar.'>incorporación</span> del <span title='automóvil, turismo, camión...'>vehículo</span> verde.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, deberá detenerse para que el <span title='automóvil, turismo, camión...'>vehículo</span> verde pueda incorporarse.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No tiene ninguna obligación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Los conductores que vean a otro intentando incorporarse a la circulaci&oacute;n, <strong>deber&aacute;n facilitarle la maniobra en la medida de lo posible</strong>, principalmente si se trata de un veh&iacute;culo de <strong>transporte </strong>colectivo de <strong>viajeros </strong>que pretende incorporarse <strong>desde </strong>una&nbsp;<strong>parada se&ntilde;alizada</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: El conductor del vehículo rojo, ¿tiene alguna obligación? Respuesta A: Sí; deberá facilitar, en la medida de lo posible, la incorporación del vehículo verde. Respuesta B: Sí, deberá detenerse para que el vehículo verde pueda incorporarse. Respuesta C: No tiene ninguna obligación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 878127,
+      "pregunta": "¿Tiene usted que ceder el <span title='cruce.'>paso</span> al <span title='automóvil, turismo, camión...'>vehículo</span> que se incorpora a la circulación?",
+      "foto": 18812,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-3 (2-2.2)",
+      "refLibroRed": "2-2.2",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque <span title='ahora.'>ya</span> está señalizando la maniobra.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, porque se incorpora por la derecha.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Los conductores que vean a otro intentando incorporarse a la circulaci&oacute;n, <strong>deber&aacute;n facilitarle la maniobra en la medida de lo posible</strong>, principalmente si se trata de un veh&iacute;culo de <strong>transporte </strong>colectivo de <strong>viajeros </strong>que pretende incorporarse <strong>desde </strong>una&nbsp;<strong>parada se&ntilde;alizada</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Tiene usted que ceder el paso al vehículo que se incorpora a la circulación? Respuesta A: No. Respuesta B: Sí, porque ya está señalizando la maniobra. Respuesta C: Sí, porque se incorpora por la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 321212,
+      "pregunta": "Todo <span title='el que conduce el vehículo.'>conductor</span> está obligado a...",
+      "foto": 16544,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-3 (2-2.2)",
+      "refLibroRed": "2-2.2",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "cambiar de <span title='parte de la calzada.'>carril</span> para <span title='autorizar dejar hacer.'>permitir</span> la <span title='entrada en la vía, empezar a circular, entrar.'>incorporación</span> de otros vehículos a la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> por la que circula.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "facilitar, en la <span title='dimensión.'>medida</span> de lo posible, la <span title='entrada en la vía, empezar a circular, entrar.'>incorporación</span> de otros vehículos a la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> por la que circula.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "ceder el <span title='cruce.'>paso</span> a los vehículos que se incorporan a la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> por la que circula.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Los conductores que vean a otro intentando incorporarse a la circulaci&oacute;n, <strong>deber&aacute;n facilitarle la maniobra en la medida de lo posible</strong>, principalmente si se trata de un veh&iacute;culo de <strong>transporte </strong>colectivo de <strong>viajeros </strong>que pretende incorporarse <strong>desde </strong>una&nbsp;<strong>parada se&ntilde;alizada</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Todo conductor está obligado a... Respuesta A: cambiar de carril para permitir la incorporación de otros vehículos a la vía por la que circula. Respuesta B: facilitar, en la medida de lo posible, la incorporación de otros vehículos a la vía por la que circula. Respuesta C: ceder el paso a los vehículos que se incorporan a la vía por la que circula.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 321632,
+      "pregunta": "Cuando un <span title='autocar, vehículo para transporte colectivo.'>autobús</span> pretende <span title='empezar a circular.'>incorporarse</span> desde una <span title='inmovilización.'>parada</span> señalizada, ¿qué deben <span title='efectuar, realizar.'>hacer</span> los <span title='otros.'>demás</span> conductores?",
+      "foto": 1192342,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-3 (2-2.2)",
+      "refLibroRed": "2-2.2",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Facilitarle la incorporación.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Continuar la marcha, <span title='ahora.'>ya</span> que el <span title='el que conduce el vehículo.'>conductor</span> del <span title='autocar, vehículo para transporte colectivo.'>autobús</span> debe cederles el paso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerse y cederle el paso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Los conductores que vean a otro intentando incorporarse a la circulaci&oacute;n, <strong>deber&aacute;n facilitarle la maniobra en la medida de lo posible</strong>, principalmente si se trata de un veh&iacute;culo de <strong>transporte </strong>colectivo de <strong>viajeros </strong>que pretende incorporarse <strong>desde </strong>una&nbsp;<strong>parada se&ntilde;alizada</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando un autobús pretende incorporarse desde una parada señalizada, ¿qué deben hacer los demás conductores? Respuesta A: Facilitarle la incorporación. Respuesta B: Continuar la marcha, ya que el conductor del autobús debe cederles el paso. Respuesta C: Detenerse y cederle el paso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 100041218,
+      "pregunta": "En <span title='espacio, lugar.'>zona</span> urbana, ¿es obligatorio <span title='ayudar, simplificar.'>facilitar</span> a un <span title='autocar, vehículo para transporte colectivo.'>autobús</span> la <span title='entrada en la vía, empezar a circular, entrar.'>incorporación</span> desde una <span title='inmovilización.'>parada</span> señalizada?",
+      "foto": 18909,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-3 (2-2.2)",
+      "refLibroRed": "2-2.2",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, no es obligatorio, pero sí recomendable.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, y <span title='en todos los casos o situaciones.'>siempre</span> es obligatorio detenerse.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que sea posible.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Dentro de <strong>poblado</strong>, con el fin de <strong>facilitar </strong>la circulaci&oacute;n de los veh&iacute;culos de <strong>transporte colectivo de viajeros</strong> a la salida de las paradas se&ntilde;alizadas, los conductores de <strong>los dem&aacute;s&nbsp;</strong>veh&iacute;culos <strong>deber&aacute;n</strong>:<br>&nbsp;</p>\r\n<ul>\r\n<li><strong>Desplazarse </strong>lateralmente cuando sea posible,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Reducir</strong> su velocidad, siempre que puedan hacerlo sin riesgo, sin brusquedad y se&ntilde;aliz&aacute;ndolo correctamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Detenerse</strong>, si fuera preciso, para que puedan incorporarse a la circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>No obstante, los conductores de dichos veh&iacute;culos deber&aacute;n adoptar las precauciones necesarias para evitar todo riesgo de accidente, despu&eacute;s de haber anunciado por medio de sus indicadores de direcci&oacute;n su intenci&oacute;n de incorporarse.</p>",
+      "style": "",
+      "readable": "Pregunta: En zona urbana, ¿es obligatorio facilitar a un autobús la incorporación desde una parada señalizada? Respuesta A: No, no es obligatorio, pero sí recomendable. Respuesta B: Sí, y siempre es obligatorio detenerse. Respuesta C: Sí, siempre que sea posible.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 320801,
+      "pregunta": "¿Qué debe <span title='efectuar, realizar.'>hacer</span> al <span title='mirar, descubrir, observar, percibir.'>ver</span> que el <span title='autocar, vehículo para transporte colectivo.'>autobús</span> pretende incorporase a la circulación?",
+      "foto": 18077,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-3 (2-2.2)",
+      "refLibroRed": "2-2.2",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Continuar normalmente, porque no tienen prioridad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Adoptar precauciones, porque tienen absoluta <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Facilitar la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> del autobús, llegando a detenerse, si fuera preciso.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Dentro de <strong>poblado</strong>, con el fin de <strong>facilitar </strong>la circulaci&oacute;n de los veh&iacute;culos de <strong>transporte colectivo de viajeros</strong> a la salida de las paradas se&ntilde;alizadas, los conductores de <strong>los dem&aacute;s&nbsp;</strong>veh&iacute;culos <strong>deber&aacute;n</strong>:<br>&nbsp;</p>\r\n<ul>\r\n<li><strong>Desplazarse </strong>lateralmente cuando sea posible,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Reducir</strong> su velocidad, siempre que puedan hacerlo sin riesgo, sin brusquedad y se&ntilde;aliz&aacute;ndolo correctamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Detenerse</strong>, si fuera preciso, para que puedan incorporarse a la circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>No obstante, los conductores de dichos veh&iacute;culos deber&aacute;n adoptar las precauciones necesarias para evitar todo riesgo de accidente, despu&eacute;s de haber anunciado por medio de sus indicadores de direcci&oacute;n su intenci&oacute;n de incorporarse.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué debe hacer al ver que el autobús pretende incorporase a la circulación? Respuesta A: Continuar normalmente, porque no tienen prioridad. Respuesta B: Adoptar precauciones, porque tienen absoluta prioridad de paso. Respuesta C: Facilitar la maniobra del autobús, llegando a detenerse, si fuera preciso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 886954,
+      "pregunta": "¿Tiene que ceder el <span title='cruce.'>paso</span> a este <span title='autocar, vehículo para transporte colectivo.'>autobús</span> que quiere <span title='empezar a circular.'>incorporarse</span> a la circulación?",
+      "foto": 18909,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-3 (2-2.2)",
+      "refLibroRed": "2-2.2",
+      "video_Preg": "tnt0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, porque los turismos tienen preferencia.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque se trata de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> urbana.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, en la <span title='dimensión.'>medida</span> de lo posible, llegando incluso a detener el vehículo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Dentro de <strong>poblado</strong>, con el fin de <strong>facilitar </strong>la circulaci&oacute;n de los veh&iacute;culos de <strong>transporte colectivo de viajeros</strong> a la salida de las paradas se&ntilde;alizadas, los conductores de <strong>los dem&aacute;s&nbsp;</strong>veh&iacute;culos <strong>deber&aacute;n</strong>:<br>&nbsp;</p>\r\n<ul>\r\n<li><strong>Desplazarse </strong>lateralmente cuando sea posible,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Reducir</strong> su velocidad, siempre que puedan hacerlo sin riesgo, sin brusquedad y se&ntilde;aliz&aacute;ndolo correctamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Detenerse</strong>, si fuera preciso, para que puedan incorporarse a la circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>No obstante, los conductores de dichos veh&iacute;culos deber&aacute;n adoptar las precauciones necesarias para evitar todo riesgo de accidente, despu&eacute;s de haber anunciado por medio de sus indicadores de direcci&oacute;n su intenci&oacute;n de incorporarse.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Tiene que ceder el paso a este autobús que quiere incorporarse a la circulación? Respuesta A: No, porque los turismos tienen preferencia. Respuesta B: No, porque se trata de una vía urbana. Respuesta C: Sí, en la medida de lo posible, llegando incluso a detener el vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    }
+  ],
+  "next_tests": [
+    20301,
+    20401,
+    20402
+  ],
+  "numTest": "20201"
+}

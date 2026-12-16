@@ -1,0 +1,1366 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "20802"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 8510149,
+      "pregunta": "¿Qué es una detención?",
+      "foto": 190619,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "01",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Una <span title='inmovilización.'>parada</span> por cualquier causa.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Un <span title='aparcamiento.'>estacionamiento</span> sin bajarse del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La inmovilización del <span title='automóvil, turismo, camión...'>vehículo</span> por necesidades de la circulación.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Se pueden hacer tres tipos de inmovilizaciones:</strong></p>\r\n\r\n\r\n\r\n<p><strong>Detenci&oacute;n</strong> (no se considera maniobra). Inmovilizaci&oacute;n accidental o moment&aacute;nea:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Por <strong>emergencia</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Por <strong>necesidades de la circulaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Para <strong>cumplir con las normas o se&ntilde;ales</strong> (olvido del cintur&oacute;n, regulaci&oacute;n de espejos, stop, sem&aacute;foros, Agentes, etc).</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p><strong>Parada</strong>. Inmovilizaci&oacute;n voluntaria:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Por un <strong>tiempo inferior a dos minutos</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Sin que el conductor abandone el veh&iacute;culo</strong> (no es necesario que est&eacute; dentro de &eacute;l).</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p><strong>Estacionamiento</strong>.</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Inmovilizaci&oacute;n voluntaria</strong> de un veh&iacute;culo que <strong>no se encuentra en</strong> situaci&oacute;n de <strong>parada</strong>.</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Qué es una detención? Respuesta A: Una parada por cualquier causa. Respuesta B: Un estacionamiento sin bajarse del vehículo. Respuesta C: La inmovilización del vehículo por necesidades de la circulación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100058336,
+      "pregunta": "Debido a una avería, un <span title='automóvil, turismo, camión...'>vehículo</span> obstaculiza la <span title='movimiento.'>circulación</span> en una autovía; ¿qué debe <span title='efectuar, realizar.'>hacer</span> su conductor?",
+      "foto": 16077,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sacarlo de la calzada, cumpliendo las normas de <span title='aparcamiento.'>estacionamiento</span> <span title='en todos los casos o situaciones.'>siempre</span> que sea posible.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Dejarlo en la mediana, porque <span title='en todos los casos o situaciones.'>siempre</span> es el sitio más seguro.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Remolcarlo con cualquier <span title='distinto.'>otro</span> vehículo <span title='indica límite o tope.'>hasta</span> un <span title='sitio, espacio, paraje.'>lugar</span> seguro.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si por causa de&nbsp;<strong>accidente o</strong>&nbsp;<strong>aver&iacute;a, el veh&iacute;culo o su&nbsp;carga&nbsp;</strong><strong>obstaculizan la calzada</strong>, <strong>el conductor</strong>, <strong>tras se&ntilde;alizar convenientemente el veh&iacute;culo o el obst&aacute;culo creado,</strong>&nbsp;adoptar&aacute; las medidas necesarias para que sea retirado en el menor tiempo posible. Deber&aacute;&nbsp;<strong>colocarlo&nbsp;fuera de la calzada</strong> y situarlo&nbsp;<strong>cumpliendo</strong> las <strong>normas de estacionamiento</strong>&nbsp;siempre que sea posible.</p>\r\n\r\n<p>Aquellos veh&iacute;culos que <strong>puedan continuar su marcha</strong>, lo har&aacute;n <strong>de forma inmediata</strong>, asegur&aacute;ndose de circular con seguridad. Si precisaran de un servicio de auxilio, deber&aacute;n abandonar lo antes posible los carriles de circulaci&oacute;n y dirigirse hacia la primera salida disponible utilizando para ello el arc&eacute;n derecho de la v&iacute;a. Si ello no fuera posible, deber&aacute;n detenerse en dicho arc&eacute;n o en el lugar donde cause menor obst&aacute;culo a la circulaci&oacute;n como un apartadero, si existe.</p>\r\n\r\n<p><strong>En el caso de accidente o aver&iacute;a</strong>, como norma general, si el veh&iacute;culo est&aacute; inmovilizado sin posibilidad de reemprender la marcha,&nbsp;<strong>los ocupantes deber&aacute;n abandonar el veh&iacute;culo</strong>&nbsp;con seguridad, siempre que exista un lugar seguro fuera de la plataforma de circulaci&oacute;n y, en todo caso, deber&aacute;n salir de &eacute;l por el lado contrario al flujo de tr&aacute;fico&nbsp;<strong>sin transitar o permanecer</strong>&nbsp;en los carriles y arcenes que conforman dicha plataforma.&nbsp;<strong>Si las condiciones de circulaci&oacute;n no lo permitieran, permanecer&aacute;n en el habit&aacute;culo con el cintur&oacute;n abrochado.</strong></p>\r\n\r\n<p>Los conductores de motocicletas, turismos, autobuses, autom&oacute;viles destinados al transporte de mercanc&iacute;as, veh&iacute;culos mixtos, conjuntos de veh&iacute;culos no agr&iacute;colas, as&iacute; como los conductores y personal auxiliar de los veh&iacute;culos piloto de protecci&oacute;n y acompa&ntilde;amiento deber&aacute;n utilizar un <strong>chaleco reflectante de alta visibilidad</strong>, de acuerdo con los requisitos de los equipos de protecci&oacute;n individual, que figura entre la dotaci&oacute;n obligatoria del veh&iacute;culo, cuando salgan de &eacute;ste y <strong>ocupen la calzada o el arc&eacute;n de las v&iacute;as interurbanas</strong>. No obstante, es recomendable disponer de tantos chalecos como plazas tenga el veh&iacute;culo, con el objetivo de que, en caso de necesitarlo, todos los ocupantes puedan hacer uso de &eacute;l.</p>\r\n\r\n<p>Se proh&iacute;be cumplimentar el parte de accidente en la v&iacute;a; debe hacerse en&nbsp;un lugar seguro fuera de ella.</p>",
+      "style": "",
+      "readable": "Pregunta: Debido a una avería, un vehículo obstaculiza la circulación en una autovía; ¿qué debe hacer su conductor? Respuesta A: Sacarlo de la calzada, cumpliendo las normas de estacionamiento siempre que sea posible. Respuesta B: Dejarlo en la mediana, porque siempre es el sitio más seguro. Respuesta C: Remolcarlo con cualquier otro vehículo hasta un lugar seguro.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100058167,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de <span title='desprendimiento.'>caída</span> de la <span title='mercancías, cosas que se transportan.'>carga</span> en la calzada, el conductor, en la <span title='dimensión.'>medida</span> de lo posible, deberá...",
+      "foto": 1193155,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "proseguir la <span title='velocidad, la, 2a, 3a'>marcha</span> para <span title='indicar, advertir.'>avisar</span> del incidente a la <span title='agente.'>policía</span> de tráfico.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "retirarla de la <span title='zona por donde circulan los vehículos.'>calzada</span> en el menor <span title='estado del clima.'>tiempo</span> posible.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "dejar el <span title='automóvil, turismo, camión...'>vehículo</span> atravesado en mitad de la <span title='zona por donde circulan los vehículos.'>calzada</span> para <span title='dividir, partir.'>cortar</span> el tránsito.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si por causa de&nbsp;<strong>accidente o</strong>&nbsp;<strong>aver&iacute;a, el veh&iacute;culo o su&nbsp;carga&nbsp;</strong><strong>obstaculizan la calzada</strong>, <strong>el conductor</strong>, <strong>tras se&ntilde;alizar convenientemente el veh&iacute;culo o el obst&aacute;culo creado,</strong>&nbsp;adoptar&aacute; las medidas necesarias para que sea retirado en el menor tiempo posible. Deber&aacute;&nbsp;<strong>colocarlo&nbsp;fuera de la calzada</strong> y situarlo&nbsp;<strong>cumpliendo</strong> las <strong>normas de estacionamiento</strong>&nbsp;siempre que sea posible.</p>\r\n\r\n<p>Aquellos veh&iacute;culos que <strong>puedan continuar su marcha</strong>, lo har&aacute;n <strong>de forma inmediata</strong>, asegur&aacute;ndose de circular con seguridad. Si precisaran de un servicio de auxilio, deber&aacute;n abandonar lo antes posible los carriles de circulaci&oacute;n y dirigirse hacia la primera salida disponible utilizando para ello el arc&eacute;n derecho de la v&iacute;a. Si ello no fuera posible, deber&aacute;n detenerse en dicho arc&eacute;n o en el lugar donde cause menor obst&aacute;culo a la circulaci&oacute;n como un apartadero, si existe.</p>\r\n\r\n<p><strong>En el caso de accidente o aver&iacute;a</strong>, como norma general, si el veh&iacute;culo est&aacute; inmovilizado sin posibilidad de reemprender la marcha,&nbsp;<strong>los ocupantes deber&aacute;n abandonar el veh&iacute;culo</strong>&nbsp;con seguridad, siempre que exista un lugar seguro fuera de la plataforma de circulaci&oacute;n y, en todo caso, deber&aacute;n salir de &eacute;l por el lado contrario al flujo de tr&aacute;fico&nbsp;<strong>sin transitar o permanecer</strong>&nbsp;en los carriles y arcenes que conforman dicha plataforma.&nbsp;<strong>Si las condiciones de circulaci&oacute;n no lo permitieran, permanecer&aacute;n en el habit&aacute;culo con el cintur&oacute;n abrochado.</strong></p>\r\n\r\n<p>Los conductores de motocicletas, turismos, autobuses, autom&oacute;viles destinados al transporte de mercanc&iacute;as, veh&iacute;culos mixtos, conjuntos de veh&iacute;culos no agr&iacute;colas, as&iacute; como los conductores y personal auxiliar de los veh&iacute;culos piloto de protecci&oacute;n y acompa&ntilde;amiento deber&aacute;n utilizar un <strong>chaleco reflectante de alta visibilidad</strong>, de acuerdo con los requisitos de los equipos de protecci&oacute;n individual, que figura entre la dotaci&oacute;n obligatoria del veh&iacute;culo, cuando salgan de &eacute;ste y <strong>ocupen la calzada o el arc&eacute;n de las v&iacute;as interurbanas</strong>. No obstante, es recomendable disponer de tantos chalecos como plazas tenga el veh&iacute;culo, con el objetivo de que, en caso de necesitarlo, todos los ocupantes puedan hacer uso de &eacute;l.</p>\r\n\r\n<p>Se proh&iacute;be cumplimentar el parte de accidente en la v&iacute;a; debe hacerse en&nbsp;un lugar seguro fuera de ella.</p>",
+      "style": "",
+      "readable": "Pregunta: En caso de caída de la carga en la calzada, el conductor, en la medida de lo posible, deberá... Respuesta A: proseguir la marcha para avisar del incidente a la policía de tráfico. Respuesta B: retirarla de la calzada en el menor tiempo posible. Respuesta C: dejar el vehículo atravesado en mitad de la calzada para cortar el tránsito.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100010831,
+      "pregunta": "Si mientras circula se le pincha una rueda, ¿qué debe hacer?",
+      "foto": 1192476,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Continuar circulando <span title='indica límite o tope.'>hasta</span> <span title='acercarse, entrar.'>llegar</span> al <span title='lugar de reparación.'>taller</span> más próximo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Inmovilizar rápidamente el <span title='automóvil, turismo, camión...'>vehículo</span> fuera de la <span title='zona por donde circulan los vehículos.'>calzada</span> o en <span title='sitio, espacio, paraje.'>lugar</span> seguro.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detener el <span title='automóvil, turismo, camión...'>vehículo</span> rápidamente en cualquier <span title='sitio, espacio, paraje.'>lugar</span> y abandonarlo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si por causa de&nbsp;<strong>accidente o</strong>&nbsp;<strong>aver&iacute;a, el veh&iacute;culo o su&nbsp;carga&nbsp;</strong><strong>obstaculizan la calzada</strong>, <strong>el conductor</strong>, <strong>tras se&ntilde;alizar convenientemente el veh&iacute;culo o el obst&aacute;culo creado,</strong>&nbsp;adoptar&aacute; las medidas necesarias para que sea retirado en el menor tiempo posible. Deber&aacute;&nbsp;<strong>colocarlo&nbsp;fuera de la calzada</strong> y situarlo&nbsp;<strong>cumpliendo</strong> las <strong>normas de estacionamiento</strong>&nbsp;siempre que sea posible.</p>\r\n\r\n<p>Aquellos veh&iacute;culos que <strong>puedan continuar su marcha</strong>, lo har&aacute;n <strong>de forma inmediata</strong>, asegur&aacute;ndose de circular con seguridad. Si precisaran de un servicio de auxilio, deber&aacute;n abandonar lo antes posible los carriles de circulaci&oacute;n y dirigirse hacia la primera salida disponible utilizando para ello el arc&eacute;n derecho de la v&iacute;a. Si ello no fuera posible, deber&aacute;n detenerse en dicho arc&eacute;n o en el lugar donde cause menor obst&aacute;culo a la circulaci&oacute;n como un apartadero, si existe.</p>\r\n\r\n<p><strong>En el caso de accidente o aver&iacute;a</strong>, como norma general, si el veh&iacute;culo est&aacute; inmovilizado sin posibilidad de reemprender la marcha,&nbsp;<strong>los ocupantes deber&aacute;n abandonar el veh&iacute;culo</strong>&nbsp;con seguridad, siempre que exista un lugar seguro fuera de la plataforma de circulaci&oacute;n y, en todo caso, deber&aacute;n salir de &eacute;l por el lado contrario al flujo de tr&aacute;fico&nbsp;<strong>sin transitar o permanecer</strong>&nbsp;en los carriles y arcenes que conforman dicha plataforma.&nbsp;<strong>Si las condiciones de circulaci&oacute;n no lo permitieran, permanecer&aacute;n en el habit&aacute;culo con el cintur&oacute;n abrochado.</strong></p>\r\n\r\n<p>Los conductores de motocicletas, turismos, autobuses, autom&oacute;viles destinados al transporte de mercanc&iacute;as, veh&iacute;culos mixtos, conjuntos de veh&iacute;culos no agr&iacute;colas, as&iacute; como los conductores y personal auxiliar de los veh&iacute;culos piloto de protecci&oacute;n y acompa&ntilde;amiento deber&aacute;n utilizar un <strong>chaleco reflectante de alta visibilidad</strong>, de acuerdo con los requisitos de los equipos de protecci&oacute;n individual, que figura entre la dotaci&oacute;n obligatoria del veh&iacute;culo, cuando salgan de &eacute;ste y <strong>ocupen la calzada o el arc&eacute;n de las v&iacute;as interurbanas</strong>. No obstante, es recomendable disponer de tantos chalecos como plazas tenga el veh&iacute;culo, con el objetivo de que, en caso de necesitarlo, todos los ocupantes puedan hacer uso de &eacute;l.</p>\r\n\r\n<p>Se proh&iacute;be cumplimentar el parte de accidente en la v&iacute;a; debe hacerse en&nbsp;un lugar seguro fuera de ella.</p>",
+      "style": "",
+      "readable": "Pregunta: Si mientras circula se le pincha una rueda, ¿qué debe hacer? Respuesta A: Continuar circulando hasta llegar al taller más próximo. Respuesta B: Inmovilizar rápidamente el vehículo fuera de la calzada o en lugar seguro. Respuesta C: Detener el vehículo rápidamente en cualquier lugar y abandonarlo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 90007894,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de <span title='desprendimiento.'>caída</span> de la <span title='mercancías, cosas que se transportan.'>carga</span> en la calzada, el <span title='el que conduce el vehículo.'>conductor</span> deberá...",
+      "foto": 1193155,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "proseguir la <span title='velocidad, la, 2a, 3a'>marcha</span> y <span title='indicar, advertir.'>avisar</span> del <span title='siniestro, golpe.'>accidente</span> a las autoridades pertinentes. ",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "retirarla lo <span title='delante.'>antes</span> <span title='realizable, alcanzable.'>posible</span> y <span title='tomar.'>adoptar</span> entre tanto las medidas necesarias para <span title='indicar, advertir.'>avisar</span> al <span title='lo que queda.'>resto</span> de usuarios y para que no se dificulte la circulación.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "cortar la <span title='movimiento.'>circulación</span> en todo caso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si por causa de&nbsp;<strong>accidente o</strong>&nbsp;<strong>aver&iacute;a, el veh&iacute;culo o su&nbsp;carga&nbsp;</strong><strong>obstaculizan la calzada</strong>, <strong>el conductor</strong>, <strong>tras se&ntilde;alizar convenientemente el veh&iacute;culo o el obst&aacute;culo creado,</strong>&nbsp;adoptar&aacute; las medidas necesarias para que sea retirado en el menor tiempo posible. Deber&aacute;&nbsp;<strong>colocarlo&nbsp;fuera de la calzada</strong> y situarlo&nbsp;<strong>cumpliendo</strong> las <strong>normas de estacionamiento</strong>&nbsp;siempre que sea posible.</p>\r\n\r\n<p>Aquellos veh&iacute;culos que <strong>puedan continuar su marcha</strong>, lo har&aacute;n <strong>de forma inmediata</strong>, asegur&aacute;ndose de circular con seguridad. Si precisaran de un servicio de auxilio, deber&aacute;n abandonar lo antes posible los carriles de circulaci&oacute;n y dirigirse hacia la primera salida disponible utilizando para ello el arc&eacute;n derecho de la v&iacute;a. Si ello no fuera posible, deber&aacute;n detenerse en dicho arc&eacute;n o en el lugar donde cause menor obst&aacute;culo a la circulaci&oacute;n como un apartadero, si existe.</p>\r\n\r\n<p><strong>En el caso de accidente o aver&iacute;a</strong>, como norma general, si el veh&iacute;culo est&aacute; inmovilizado sin posibilidad de reemprender la marcha,&nbsp;<strong>los ocupantes deber&aacute;n abandonar el veh&iacute;culo</strong>&nbsp;con seguridad, siempre que exista un lugar seguro fuera de la plataforma de circulaci&oacute;n y, en todo caso, deber&aacute;n salir de &eacute;l por el lado contrario al flujo de tr&aacute;fico&nbsp;<strong>sin transitar o permanecer</strong>&nbsp;en los carriles y arcenes que conforman dicha plataforma.&nbsp;<strong>Si las condiciones de circulaci&oacute;n no lo permitieran, permanecer&aacute;n en el habit&aacute;culo con el cintur&oacute;n abrochado.</strong></p>\r\n\r\n<p>Los conductores de motocicletas, turismos, autobuses, autom&oacute;viles destinados al transporte de mercanc&iacute;as, veh&iacute;culos mixtos, conjuntos de veh&iacute;culos no agr&iacute;colas, as&iacute; como los conductores y personal auxiliar de los veh&iacute;culos piloto de protecci&oacute;n y acompa&ntilde;amiento deber&aacute;n utilizar un <strong>chaleco reflectante de alta visibilidad</strong>, de acuerdo con los requisitos de los equipos de protecci&oacute;n individual, que figura entre la dotaci&oacute;n obligatoria del veh&iacute;culo, cuando salgan de &eacute;ste y <strong>ocupen la calzada o el arc&eacute;n de las v&iacute;as interurbanas</strong>. No obstante, es recomendable disponer de tantos chalecos como plazas tenga el veh&iacute;culo, con el objetivo de que, en caso de necesitarlo, todos los ocupantes puedan hacer uso de &eacute;l.</p>\r\n\r\n<p>Se proh&iacute;be cumplimentar el parte de accidente en la v&iacute;a; debe hacerse en&nbsp;un lugar seguro fuera de ella.</p>",
+      "style": "",
+      "readable": "Pregunta: En caso de caída de la carga en la calzada, el conductor deberá... Respuesta A: proseguir la marcha y avisar del accidente a las autoridades pertinentes.  Respuesta B: retirarla lo antes posible y adoptar entre tanto las medidas necesarias para avisar al resto de usuarios y para que no se dificulte la circulación. Respuesta C: cortar la circulación en todo caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 852117237,
+      "pregunta": "Si debido a una emergencia, un <span title='el que conduce el vehículo.'>conductor</span> se ve obligado a <span title='parar, detener, estacionar.'>inmovilizar</span> su <span title='automóvil, turismo, camión...'>vehículo</span> en una autopista, ¿puede hacerlo en la mediana?",
+      "foto": 16591,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, en ningún <span title='ocasión, situación, circunstancia.'>caso</span> se debe <span title='abandonar, desistir.'>dejar</span> <span title='paralizado.'>inmovilizado</span> el <span title='automóvil, turismo, camión...'>vehículo</span> en la mediana.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo si fuera preciso y de <span title='figura, imagen.'>forma</span> <span title='extraordinario.'>excepcional</span> para no <span title='dificultar, obstruir.'>obstaculizar</span> la circulación.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, <span title='en todos los casos o situaciones.'>siempre</span> se debe <span title='abandonar, desistir.'>dejar</span> <span title='paralizado.'>inmovilizado</span> el <span title='automóvil, turismo, camión...'>vehículo</span> en el arcén derecho.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si por causa de&nbsp;<strong>accidente o</strong>&nbsp;<strong>aver&iacute;a, el veh&iacute;culo o su&nbsp;carga&nbsp;</strong><strong>obstaculizan la calzada</strong>, <strong>el conductor</strong>, <strong>tras se&ntilde;alizar convenientemente el veh&iacute;culo o el obst&aacute;culo creado,</strong>&nbsp;adoptar&aacute; las medidas necesarias para que sea retirado en el menor tiempo posible. Deber&aacute;&nbsp;<strong>colocarlo&nbsp;fuera de la calzada</strong> y situarlo&nbsp;<strong>cumpliendo</strong> las <strong>normas de estacionamiento</strong>&nbsp;siempre que sea posible.</p>\r\n\r\n<p>Aquellos veh&iacute;culos que <strong>puedan continuar su marcha</strong>, lo har&aacute;n <strong>de forma inmediata</strong>, asegur&aacute;ndose de circular con seguridad. Si precisaran de un servicio de auxilio, deber&aacute;n abandonar lo antes posible los carriles de circulaci&oacute;n y dirigirse hacia la primera salida disponible utilizando para ello el arc&eacute;n derecho de la v&iacute;a. Si ello no fuera posible, deber&aacute;n detenerse en dicho arc&eacute;n o en el lugar donde cause menor obst&aacute;culo a la circulaci&oacute;n como un apartadero, si existe.</p>\r\n\r\n<p><strong>En el caso de accidente o aver&iacute;a</strong>, como norma general, si el veh&iacute;culo est&aacute; inmovilizado sin posibilidad de reemprender la marcha,&nbsp;<strong>los ocupantes deber&aacute;n abandonar el veh&iacute;culo</strong>&nbsp;con seguridad, siempre que exista un lugar seguro fuera de la plataforma de circulaci&oacute;n y, en todo caso, deber&aacute;n salir de &eacute;l por el lado contrario al flujo de tr&aacute;fico&nbsp;<strong>sin transitar o permanecer</strong>&nbsp;en los carriles y arcenes que conforman dicha plataforma.&nbsp;<strong>Si las condiciones de circulaci&oacute;n no lo permitieran, permanecer&aacute;n en el habit&aacute;culo con el cintur&oacute;n abrochado.</strong></p>\r\n\r\n<p>Los conductores de motocicletas, turismos, autobuses, autom&oacute;viles destinados al transporte de mercanc&iacute;as, veh&iacute;culos mixtos, conjuntos de veh&iacute;culos no agr&iacute;colas, as&iacute; como los conductores y personal auxiliar de los veh&iacute;culos piloto de protecci&oacute;n y acompa&ntilde;amiento deber&aacute;n utilizar un <strong>chaleco reflectante de alta visibilidad</strong>, de acuerdo con los requisitos de los equipos de protecci&oacute;n individual, que figura entre la dotaci&oacute;n obligatoria del veh&iacute;culo, cuando salgan de &eacute;ste y <strong>ocupen la calzada o el arc&eacute;n de las v&iacute;as interurbanas</strong>. No obstante, es recomendable disponer de tantos chalecos como plazas tenga el veh&iacute;culo, con el objetivo de que, en caso de necesitarlo, todos los ocupantes puedan hacer uso de &eacute;l.</p>\r\n\r\n<p>Se proh&iacute;be cumplimentar el parte de accidente en la v&iacute;a; debe hacerse en&nbsp;un lugar seguro fuera de ella.</p>",
+      "style": "",
+      "readable": "Pregunta: Si debido a una emergencia, un conductor se ve obligado a inmovilizar su vehículo en una autopista, ¿puede hacerlo en la mediana? Respuesta A: No, en ningún caso se debe dejar inmovilizado el vehículo en la mediana. Respuesta B: Solo si fuera preciso y de forma excepcional para no obstaculizar la circulación. Respuesta C: No, siempre se debe dejar inmovilizado el vehículo en el arcén derecho.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 90007734,
+      "pregunta": "En esta <span title='calzada, camino, carretera, calle, ruta.'>vía</span> interurbana, podrá <span title='parar, detener, estacionar.'>inmovilizar</span> su <span title='automóvil, turismo, camión...'>vehículo</span> en la parte <span title='lugar por el que se puede transitar, accesible, practicable.'>transitable</span> del arcén...",
+      "foto": 1195161,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "para <span title='bajar la carga, vaciar.'>descargar</span> objetos, <span title='en todos los casos o situaciones.'>siempre</span> que la <span title='inmovilización.'>parada</span> dure menos de 2 minutos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "para <span title='ascender.'>subir</span> o <span title='apearse, descender.'>bajar</span> personas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "por razones de emergencia.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si por causa de&nbsp;<strong>accidente o</strong>&nbsp;<strong>aver&iacute;a, el veh&iacute;culo o su&nbsp;carga&nbsp;</strong><strong>obstaculizan la calzada</strong>, <strong>el conductor</strong>, <strong>tras se&ntilde;alizar convenientemente el veh&iacute;culo o el obst&aacute;culo creado,</strong>&nbsp;adoptar&aacute; las medidas necesarias para que sea retirado en el menor tiempo posible. Deber&aacute;&nbsp;<strong>colocarlo&nbsp;fuera de la calzada</strong> y situarlo&nbsp;<strong>cumpliendo</strong> las <strong>normas de estacionamiento</strong>&nbsp;siempre que sea posible.</p>\r\n\r\n<p>Aquellos veh&iacute;culos que <strong>puedan continuar su marcha</strong>, lo har&aacute;n <strong>de forma inmediata</strong>, asegur&aacute;ndose de circular con seguridad. Si precisaran de un servicio de auxilio, deber&aacute;n abandonar lo antes posible los carriles de circulaci&oacute;n y dirigirse hacia la primera salida disponible utilizando para ello el arc&eacute;n derecho de la v&iacute;a. Si ello no fuera posible, deber&aacute;n detenerse en dicho arc&eacute;n o en el lugar donde cause menor obst&aacute;culo a la circulaci&oacute;n como un apartadero, si existe.</p>\r\n\r\n<p><strong>En el caso de accidente o aver&iacute;a</strong>, como norma general, si el veh&iacute;culo est&aacute; inmovilizado sin posibilidad de reemprender la marcha,&nbsp;<strong>los ocupantes deber&aacute;n abandonar el veh&iacute;culo</strong>&nbsp;con seguridad, siempre que exista un lugar seguro fuera de la plataforma de circulaci&oacute;n y, en todo caso, deber&aacute;n salir de &eacute;l por el lado contrario al flujo de tr&aacute;fico&nbsp;<strong>sin transitar o permanecer</strong>&nbsp;en los carriles y arcenes que conforman dicha plataforma.&nbsp;<strong>Si las condiciones de circulaci&oacute;n no lo permitieran, permanecer&aacute;n en el habit&aacute;culo con el cintur&oacute;n abrochado.</strong></p>\r\n\r\n<p>Los conductores de motocicletas, turismos, autobuses, autom&oacute;viles destinados al transporte de mercanc&iacute;as, veh&iacute;culos mixtos, conjuntos de veh&iacute;culos no agr&iacute;colas, as&iacute; como los conductores y personal auxiliar de los veh&iacute;culos piloto de protecci&oacute;n y acompa&ntilde;amiento deber&aacute;n utilizar un <strong>chaleco reflectante de alta visibilidad</strong>, de acuerdo con los requisitos de los equipos de protecci&oacute;n individual, que figura entre la dotaci&oacute;n obligatoria del veh&iacute;culo, cuando salgan de &eacute;ste y <strong>ocupen la calzada o el arc&eacute;n de las v&iacute;as interurbanas</strong>. No obstante, es recomendable disponer de tantos chalecos como plazas tenga el veh&iacute;culo, con el objetivo de que, en caso de necesitarlo, todos los ocupantes puedan hacer uso de &eacute;l.</p>\r\n\r\n<p>Se proh&iacute;be cumplimentar el parte de accidente en la v&iacute;a; debe hacerse en&nbsp;un lugar seguro fuera de ella.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta vía interurbana, podrá inmovilizar su vehículo en la parte transitable del arcén... Respuesta A: para descargar objetos, siempre que la parada dure menos de 2 minutos. Respuesta B: para subir o bajar personas. Respuesta C: por razones de emergencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 6736,
+      "pregunta": "Si se detiene para <span title='apartar, quitar, recoger.'>retirar</span> de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> una <span title='mercancías, cosas que se transportan.'>carga</span> que ha caído de su vehículo, ¿qué luces debe encender?",
+      "foto": 1195947,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La <span title='iluminación.'>luz</span> de <span title='intersección.'>cruce</span> para <span title='impedir, eludir.'>evitar</span> deslumbramientos a otros usuarios.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Las de emergencia, si las lleva, y cuando proceda, las de posición.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Ninguna, cuando la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> esté suficientemente iluminada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si por causa de&nbsp;<strong>accidente o</strong>&nbsp;<strong>aver&iacute;a, el veh&iacute;culo o su&nbsp;carga&nbsp;</strong><strong>obstaculizan la calzada</strong>, <strong>el conductor</strong>, <strong>tras se&ntilde;alizar convenientemente el veh&iacute;culo o el obst&aacute;culo creado,</strong>&nbsp;adoptar&aacute; las medidas necesarias para que sea retirado en el menor tiempo posible. Deber&aacute;&nbsp;<strong>colocarlo&nbsp;fuera de la calzada</strong> y situarlo&nbsp;<strong>cumpliendo</strong> las <strong>normas de estacionamiento</strong>&nbsp;siempre que sea posible.</p>\r\n\r\n<p>Aquellos veh&iacute;culos que <strong>puedan continuar su marcha</strong>, lo har&aacute;n <strong>de forma inmediata</strong>, asegur&aacute;ndose de circular con seguridad. Si precisaran de un servicio de auxilio, deber&aacute;n abandonar lo antes posible los carriles de circulaci&oacute;n y dirigirse hacia la primera salida disponible utilizando para ello el arc&eacute;n derecho de la v&iacute;a. Si ello no fuera posible, deber&aacute;n detenerse en dicho arc&eacute;n o en el lugar donde cause menor obst&aacute;culo a la circulaci&oacute;n como un apartadero, si existe.</p>\r\n\r\n<p><strong>En el caso de accidente o aver&iacute;a</strong>, como norma general, si el veh&iacute;culo est&aacute; inmovilizado sin posibilidad de reemprender la marcha,&nbsp;<strong>los ocupantes deber&aacute;n abandonar el veh&iacute;culo</strong>&nbsp;con seguridad, siempre que exista un lugar seguro fuera de la plataforma de circulaci&oacute;n y, en todo caso, deber&aacute;n salir de &eacute;l por el lado contrario al flujo de tr&aacute;fico&nbsp;<strong>sin transitar o permanecer</strong>&nbsp;en los carriles y arcenes que conforman dicha plataforma.&nbsp;<strong>Si las condiciones de circulaci&oacute;n no lo permitieran, permanecer&aacute;n en el habit&aacute;culo con el cintur&oacute;n abrochado.</strong></p>\r\n\r\n<p>Los conductores de motocicletas, turismos, autobuses, autom&oacute;viles destinados al transporte de mercanc&iacute;as, veh&iacute;culos mixtos, conjuntos de veh&iacute;culos no agr&iacute;colas, as&iacute; como los conductores y personal auxiliar de los veh&iacute;culos piloto de protecci&oacute;n y acompa&ntilde;amiento deber&aacute;n utilizar un <strong>chaleco reflectante de alta visibilidad</strong>, de acuerdo con los requisitos de los equipos de protecci&oacute;n individual, que figura entre la dotaci&oacute;n obligatoria del veh&iacute;culo, cuando salgan de &eacute;ste y <strong>ocupen la calzada o el arc&eacute;n de las v&iacute;as interurbanas</strong>. No obstante, es recomendable disponer de tantos chalecos como plazas tenga el veh&iacute;culo, con el objetivo de que, en caso de necesitarlo, todos los ocupantes puedan hacer uso de &eacute;l.</p>\r\n\r\n<p>Se proh&iacute;be cumplimentar el parte de accidente en la v&iacute;a; debe hacerse en&nbsp;un lugar seguro fuera de ella.</p>",
+      "style": "",
+      "readable": "Pregunta: Si se detiene para retirar de la vía una carga que ha caído de su vehículo, ¿qué luces debe encender? Respuesta A: La luz de cruce para evitar deslumbramientos a otros usuarios. Respuesta B: Las de emergencia, si las lleva, y cuando proceda, las de posición. Respuesta C: Ninguna, cuando la vía esté suficientemente iluminada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 85208179,
+      "pregunta": "¿Es obligatorio <span title='utilizar usar.'>emplear</span> el <span title='mecanismo, elemento.'>dispositivo</span> de preseñalización de <span title='riesgo.'>peligro</span> para <span title='avisar, indicar, decir.'>advertir</span> la <span title='existencia, estancia.'>presencia</span> de un <span title='coche.'>turismo</span> <span title='estropeado, roto.'>averiado</span> en la calzada?",
+      "foto": 1195958,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si la <span title='claridad.'>visibilidad</span> es insuficiente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Hasta que la v&iacute;a quede libre</strong>, se <strong>debe se&ntilde;alizar el obst&aacute;culo</strong> creado:</p>\r\n\r\n<ul>\r\n<li>Conectando la <strong>luz o se&ntilde;al de emergencia</strong>, tanto de d&iacute;a como de noche, si dispone de ella.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>De noche o con poca visibilidad</strong>, con la <strong>luz de posici&oacute;n</strong> y en su caso las de g&aacute;libo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Colocando y activando el<strong>&nbsp;dispositivo luminoso&nbsp;de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li>Dicho&nbsp;<strong>dispositivo luminoso</strong>&nbsp;ser&aacute; de color amarillo auto y se&nbsp;<strong>colocar&aacute; en la parte m&aacute;s alta posible del veh&iacute;culo</strong>&nbsp;inmovilizado garantizando su m&aacute;xima visibilidad. Tendr&aacute; un&nbsp;<strong>campo de visibilidad horizontal de 360&deg;</strong>&nbsp;y estar&aacute; dise&ntilde;ado para quedar estable sobre una superficie plana, no desplaz&aacute;ndose frente a una corriente de aire. La alimentaci&oacute;n del dispositivo ser&aacute; aut&oacute;noma (pila o bater&iacute;a recargable en el propio veh&iacute;culo) que deber&aacute; garantizar su uso al cabo de 18 meses. Este dispositivo <strong>comunicar&aacute;, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al Punto de Acceso Nacional en materia de Tr&aacute;fico y Movilidad</strong>&nbsp;<em>(nap.dgt.es).</em>&nbsp;El coste de las comunicaciones estar&aacute; incluido en el precio de venta al p&uacute;blico y estas se garantizar&aacute;n durante al menos 12 a&ntilde;os. Adem&aacute;s incluir&aacute; en el interior de su carcasa todos los elementos necesarios para su operaci&oacute;n, incluidos los de comunicaciones, sin depender en&nbsp;<strong>ning&uacute;n caso de elementos externos como aplicaciones</strong>&nbsp;de tel&eacute;fonos m&oacute;viles u otros similares.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Es obligatorio emplear el dispositivo de preseñalización de peligro para advertir la presencia de un turismo averiado en la calzada? Respuesta A: No. Respuesta B: Sí. Respuesta C: Sólo si la visibilidad es insuficiente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 85209506,
+      "pregunta": "Si la <span title='mercancías, cosas que se transportan.'>carga</span> que transporta cae a la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> y supone un <span title='impedimento, dificultad, obstrucción.'>obstáculo</span> o <span title='riesgo.'>peligro</span> para la circulación, ¿qué debe hacer?",
+      "foto": 1193155,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Únicamente señalizarla y <span title='aguardar.'>esperar</span> a que llegue un <span title='automóvil, turismo, camión...'>vehículo</span> policial para retirarla.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Señalizarla y retirarla de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> lo <span title='delante.'>antes</span> posible.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No detenerse <span title='indica límite o tope.'>hasta</span> <span title='hallar, descubrir.'>encontrar</span> un <span title='sitio, espacio, paraje.'>lugar</span> <span title='correcto, apropiado, conveniente.'>adecuado</span> para estacionar.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Hasta que la v&iacute;a quede libre</strong>, se <strong>debe se&ntilde;alizar el obst&aacute;culo</strong> creado:</p>\r\n\r\n<ul>\r\n<li>Conectando la <strong>luz o se&ntilde;al de emergencia</strong>, tanto de d&iacute;a como de noche, si dispone de ella.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>De noche o con poca visibilidad</strong>, con la <strong>luz de posici&oacute;n</strong> y en su caso las de g&aacute;libo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Colocando y activando el<strong>&nbsp;dispositivo luminoso&nbsp;de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li>Dicho&nbsp;<strong>dispositivo luminoso</strong>&nbsp;ser&aacute; de color amarillo auto y se&nbsp;<strong>colocar&aacute; en la parte m&aacute;s alta posible del veh&iacute;culo</strong>&nbsp;inmovilizado garantizando su m&aacute;xima visibilidad. Tendr&aacute; un&nbsp;<strong>campo de visibilidad horizontal de 360&deg;</strong>&nbsp;y estar&aacute; dise&ntilde;ado para quedar estable sobre una superficie plana, no desplaz&aacute;ndose frente a una corriente de aire. La alimentaci&oacute;n del dispositivo ser&aacute; aut&oacute;noma (pila o bater&iacute;a recargable en el propio veh&iacute;culo) que deber&aacute; garantizar su uso al cabo de 18 meses. Este dispositivo <strong>comunicar&aacute;, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al Punto de Acceso Nacional en materia de Tr&aacute;fico y Movilidad</strong>&nbsp;<em>(nap.dgt.es).</em>&nbsp;El coste de las comunicaciones estar&aacute; incluido en el precio de venta al p&uacute;blico y estas se garantizar&aacute;n durante al menos 12 a&ntilde;os. Adem&aacute;s incluir&aacute; en el interior de su carcasa todos los elementos necesarios para su operaci&oacute;n, incluidos los de comunicaciones, sin depender en&nbsp;<strong>ning&uacute;n caso de elementos externos como aplicaciones</strong>&nbsp;de tel&eacute;fonos m&oacute;viles u otros similares.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: Si la carga que transporta cae a la vía y supone un obstáculo o peligro para la circulación, ¿qué debe hacer? Respuesta A: Únicamente señalizarla y esperar a que llegue un vehículo policial para retirarla. Respuesta B: Señalizarla y retirarla de la vía lo antes posible. Respuesta C: No detenerse hasta encontrar un lugar adecuado para estacionar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 90006642,
+      "pregunta": "Es de <span title='cuando se ha ocultado el sol.'>noche</span> y debido a una <span title='rotura.'>avería</span> necesita <span title='parar, detener, estacionar.'>inmovilizar</span> su <span title='automóvil, turismo, camión...'>vehículo</span> en el arcén de una carretera. ¿Qué luces debe encender?",
+      "foto": 1191822,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Las luces de <span title='situación, ubicación.'>posición</span> solamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Las luces de <span title='urgencia, peligro.'>emergencia</span> y las de corto alcance.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Las luces de <span title='situación, ubicación.'>posición</span> y las de emergencia.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Hasta que la v&iacute;a quede libre</strong>, se <strong>debe se&ntilde;alizar el obst&aacute;culo</strong> creado:</p>\r\n\r\n<ul>\r\n<li>Conectando la <strong>luz o se&ntilde;al de emergencia</strong>, tanto de d&iacute;a como de noche, si dispone de ella.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>De noche o con poca visibilidad</strong>, con la <strong>luz de posici&oacute;n</strong> y en su caso las de g&aacute;libo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Colocando y activando el<strong>&nbsp;dispositivo luminoso&nbsp;de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li>Dicho&nbsp;<strong>dispositivo luminoso</strong>&nbsp;ser&aacute; de color amarillo auto y se&nbsp;<strong>colocar&aacute; en la parte m&aacute;s alta posible del veh&iacute;culo</strong>&nbsp;inmovilizado garantizando su m&aacute;xima visibilidad. Tendr&aacute; un&nbsp;<strong>campo de visibilidad horizontal de 360&deg;</strong>&nbsp;y estar&aacute; dise&ntilde;ado para quedar estable sobre una superficie plana, no desplaz&aacute;ndose frente a una corriente de aire. La alimentaci&oacute;n del dispositivo ser&aacute; aut&oacute;noma (pila o bater&iacute;a recargable en el propio veh&iacute;culo) que deber&aacute; garantizar su uso al cabo de 18 meses. Este dispositivo <strong>comunicar&aacute;, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al Punto de Acceso Nacional en materia de Tr&aacute;fico y Movilidad</strong>&nbsp;<em>(nap.dgt.es).</em>&nbsp;El coste de las comunicaciones estar&aacute; incluido en el precio de venta al p&uacute;blico y estas se garantizar&aacute;n durante al menos 12 a&ntilde;os. Adem&aacute;s incluir&aacute; en el interior de su carcasa todos los elementos necesarios para su operaci&oacute;n, incluidos los de comunicaciones, sin depender en&nbsp;<strong>ning&uacute;n caso de elementos externos como aplicaciones</strong>&nbsp;de tel&eacute;fonos m&oacute;viles u otros similares.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: Es de noche y debido a una avería necesita inmovilizar su vehículo en el arcén de una carretera. ¿Qué luces debe encender? Respuesta A: Las luces de posición solamente. Respuesta B: Las luces de emergencia y las de corto alcance. Respuesta C: Las luces de posición y las de emergencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100087199,
+      "pregunta": "Si por <span title='siniestro, golpe.'>accidente</span> u otra <span title='urgencia, peligro.'>emergencia</span> un <span title='automóvil, turismo, camión...'>vehículo</span> quedara <span title='paralizado.'>inmovilizado</span> en una <span title='tipo de carretera con dos calzadas.'>autovía</span> y fuese <span title='hace falta.'>necesario</span> <span title='pedir.'>solicitar</span> ayuda, los ocupantes...",
+      "foto": 1191597,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "podrán <span title='pasear de un lado a otro, circular, pasar, recorrer, caminar.'>transitar</span> por la calzada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "no podrán <span title='pasear de un lado a otro, circular, pasar, recorrer, caminar.'>transitar</span> por la calzada.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "deberán permanecer en todo momento en el <span title='interno.'>interior</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En <strong>autopista y autov&iacute;a</strong>, <strong>podr&aacute; pedir auxilio</strong> utilizando <strong>el poste de socorro</strong> m&aacute;s pr&oacute;ximo; y si la v&iacute;a no estuviese dotada de este servicio, podr&aacute; requerirse el auxilio&nbsp;a otros usuarios, sin que&nbsp;<strong>ninguno de los ocupantes del veh&iacute;culo pueda transitar por la calzada</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si por accidente u otra emergencia un vehículo quedara inmovilizado en una autovía y fuese necesario solicitar ayuda, los ocupantes... Respuesta A: podrán transitar por la calzada. Respuesta B: no podrán transitar por la calzada. Respuesta C: deberán permanecer en todo momento en el interior del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 838652,
+      "pregunta": "Los ocupantes de un vehículo, ¿pueden caminar por una autopista?",
+      "foto": 1193883,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sólo de <span title='figura, imagen.'>forma</span> excepcional, como en <span title='ocasión, situación, circunstancia.'>caso</span> de avería, aunque no podrán <span title='pasear de un lado a otro, circular, pasar, recorrer, caminar.'>transitar</span> por la calzada.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, como <span title='ley.'>norma</span> general.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En <strong>autopista y autov&iacute;a</strong>, <strong>podr&aacute; pedir auxilio</strong> utilizando <strong>el poste de socorro</strong> m&aacute;s pr&oacute;ximo; y si la v&iacute;a no estuviese dotada de este servicio, podr&aacute; requerirse el auxilio&nbsp;a otros usuarios, sin que&nbsp;<strong>ninguno de los ocupantes del veh&iacute;culo pueda transitar por la calzada</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Los ocupantes de un vehículo, ¿pueden caminar por una autopista? Respuesta A: Sólo de forma excepcional, como en caso de avería, aunque no podrán transitar por la calzada. Respuesta B: No, en ningún caso. Respuesta C: Sí, como norma general.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100057295,
+      "pregunta": "Circulando por una autovía, un <span title='automóvil, turismo, camión...'>vehículo</span> destinado al <span title='traslado.'>transporte</span> de <span title='cosas.'>mercancías</span> peligrosas sufre una avería; a un turismo, ¿le está <span title='que se pueda hacer, autorizado.'>permitido</span> remolcarlo?",
+      "foto": 1191775,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, está prohibido.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, mientras no lo <span title='vehículo sin motor arrastrado por otro.'>remolque</span> más de 10 kilómetros.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo <span title='indica límite o tope.'>hasta</span> el <span title='sitio, espacio, paraje.'>lugar</span> más próximo donde no entorpezca la circulación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cualquier&nbsp;<strong>operaci&oacute;n de auxilio en v&iacute;as p&uacute;blicas</strong>&nbsp;ser&aacute; desarrollada por un veh&iacute;culo de auxilio en v&iacute;as p&uacute;blicas y su operario con objeto de proceder al auxilio y rescate de un veh&iacute;culo inmovilizado en la v&iacute;a.</p>",
+      "style": "",
+      "readable": "Pregunta: Circulando por una autovía, un vehículo destinado al transporte de mercancías peligrosas sufre una avería; a un turismo, ¿le está permitido remolcarlo? Respuesta A: No, está prohibido. Respuesta B: Sí, mientras no lo remolque más de 10 kilómetros. Respuesta C: Solo hasta el lugar más próximo donde no entorpezca la circulación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 852114026,
+      "pregunta": "Si un <span title='coche.'>turismo</span> queda <span title='paralizado.'>inmovilizado</span> en una <span title='tipo de carretera con dos calzadas.'>autopista</span> debido a una avería, ¿puede <span title='formar parte de.'>ser</span> remolcado por <span title='distinto.'>otro</span> turismo?",
+      "foto": 1194968,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Solo <span title='indica límite o tope.'>hasta</span> un <span title='sitio, espacio, paraje.'>lugar</span> donde pueda <span title='permanecer.'>quedar</span> convenientemente inmovilizado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, excepcionalmente y <span title='en todos los casos o situaciones.'>siempre</span> en condiciones de seguridad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cualquier&nbsp;<strong>operaci&oacute;n de auxilio en v&iacute;as p&uacute;blicas</strong>&nbsp;ser&aacute; desarrollada por un veh&iacute;culo de auxilio en v&iacute;as p&uacute;blicas y su operario con objeto de proceder al auxilio y rescate de un veh&iacute;culo inmovilizado en la v&iacute;a.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un turismo queda inmovilizado en una autopista debido a una avería, ¿puede ser remolcado por otro turismo? Respuesta A: Solo hasta un lugar donde pueda quedar convenientemente inmovilizado. Respuesta B: Sí, excepcionalmente y siempre en condiciones de seguridad. Respuesta C: No, en ningún caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 6968,
+      "pregunta": "Un <span title='coche.'>turismo</span> sufre una <span title='rotura.'>avería</span> que le impide continuar la marcha. ¿Puede <span title='formar parte de.'>ser</span> remolcado por un <span title='automóvil, turismo, camión...'>vehículo</span> que no esté destinado al servicio de auxilio en <span title='calzada, camino, carretera, calle, ruta.'>vía</span> pública?",
+      "foto": 18975,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, el traslado debe hacerlo un <span title='automóvil, turismo, camión...'>vehículo</span> destinado al servicio de auxilio en <span title='calzada, camino, carretera, calle, ruta.'>vía</span> pública.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='indica límite o tope.'>hasta</span> el <span title='sitio, espacio, paraje.'>lugar</span> más próximo donde pueda <span title='permanecer.'>quedar</span> <span title='paralizado.'>inmovilizado</span> sin <span title='dificultar, molestar.'>entorpecer</span> la circulación.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, de <span title='figura, imagen.'>forma</span> excepcional, excepto en <span title='tipo de carretera con dos calzadas.'>autopista</span> y autovía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cualquier&nbsp;<strong>operaci&oacute;n de auxilio en v&iacute;as p&uacute;blicas</strong>&nbsp;ser&aacute; desarrollada por un veh&iacute;culo de auxilio en v&iacute;as p&uacute;blicas y su operario con objeto de proceder al auxilio y rescate de un veh&iacute;culo inmovilizado en la v&iacute;a.</p>",
+      "style": "",
+      "readable": "Pregunta: Un turismo sufre una avería que le impide continuar la marcha. ¿Puede ser remolcado por un vehículo que no esté destinado al servicio de auxilio en vía pública? Respuesta A: No, el traslado debe hacerlo un vehículo destinado al servicio de auxilio en vía pública. Respuesta B: Sí, hasta el lugar más próximo donde pueda quedar inmovilizado sin entorpecer la circulación. Respuesta C: Sí, de forma excepcional, excepto en autopista y autovía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100057300,
+      "pregunta": "Si debido a una avería, un <span title='automóvil, turismo, camión...'>vehículo</span> queda <span title='paralizado.'>inmovilizado</span> en el <span title='interno.'>interior</span> de un túnel, su conductor, <span title='en todos los casos o situaciones.'>siempre</span> que sea <span title='realizable, alcanzable.'>posible</span> deberá...",
+      "foto": 1193492,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.2 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0903",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "solicitar <span title='colaboración.'>ayuda</span> a <span title='distinto.'>otro</span> <span title='el que conduce el vehículo.'>conductor</span> para <span title='arrastrar un vehículo.'>remolcar</span> el <span title='automóvil, turismo, camión...'>vehículo</span> fuera del túnel.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "dirigir el <span title='automóvil, turismo, camión...'>vehículo</span> a la <span title='espacio, lugar.'>zona</span> de <span title='urgencia, peligro.'>emergencia</span> más próxima al <span title='orientación dentro de una dirección.'>sentido</span> de su marcha.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "inmovilizar el <span title='automóvil, turismo, camión...'>vehículo</span> lo más cerca <span title='realizable, alcanzable.'>posible</span> del <span title='límite, filo.'>borde</span> de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Si la aver&iacute;a le permite continuar</strong>, <strong>debe salir del t&uacute;nel</strong> o paso inferior, <strong>si no es posible, dirija el veh&iacute;culo hacia la zona de emergencia</strong> m&aacute;s cercana (apartadero); <strong>en caso contrario, inmovilice el veh&iacute;culo lo m&aacute;s cerca posible del borde derecho</strong> de la calzada. Adem&aacute;s se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong>, dejar <strong>encendida la luz de posici&oacute;n</strong> y <strong>conectar la luz de emergencia</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Colocar</strong> correctamente <strong>el&nbsp;dispositivo luminoso&nbsp;de prese&ntilde;alizaci&oacute;n de peligro</strong>. <em>(Hasta el 01 de enero de 2026 se podr&aacute; sustituir por los tri&aacute;ngulos de prese&ntilde;alizaci&oacute;n de peligro.)</em></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Solicitar auxilio</strong> a trav&eacute;s del poste de socorro (SOS) m&aacute;s pr&oacute;ximo, si existe, y seguir las instrucciones que a trav&eacute;s de &eacute;l se le hagan llegar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si debido a una avería, un vehículo queda inmovilizado en el interior de un túnel, su conductor, siempre que sea posible deberá... Respuesta A: solicitar ayuda a otro conductor para remolcar el vehículo fuera del túnel. Respuesta B: dirigir el vehículo a la zona de emergencia más próxima al sentido de su marcha. Respuesta C: inmovilizar el vehículo lo más cerca posible del borde de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 320970,
+      "pregunta": "Si por una <span title='urgencia, peligro.'>emergencia</span> queda <span title='paralizado.'>inmovilizado</span> en un túnel, deberá...",
+      "foto": 1190948,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.2 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0903",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "apagar todas las luces si el <span title='paso subterráneo.'>túnel</span> está iluminado y <span title='pedir.'>solicitar</span> auxilio a <span title='atravesar.'>través</span> del teléfono móvil.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "dejar el <span title='automóvil, turismo, camión...'>vehículo</span> cerrado y <span title='abandonar.'>salir</span> del <span title='paso subterráneo.'>túnel</span> cuanto antes.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "apagar el motor, <span title='poner en funcionamiento, encender.'>conectar</span> la <span title='signo.'>señal</span> de <span title='urgencia, peligro.'>emergencia</span> y <span title='conservar, sostener.'>mantener</span> encendidas las luces de posición.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Si la aver&iacute;a le permite continuar</strong>, <strong>debe salir del t&uacute;nel</strong> o paso inferior, <strong>si no es posible, dirija el veh&iacute;culo hacia la zona de emergencia</strong> m&aacute;s cercana (apartadero); <strong>en caso contrario, inmovilice el veh&iacute;culo lo m&aacute;s cerca posible del borde derecho</strong> de la calzada. Adem&aacute;s se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong>, dejar <strong>encendida la luz de posici&oacute;n</strong> y <strong>conectar la luz de emergencia</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Colocar</strong> correctamente <strong>el&nbsp;dispositivo luminoso&nbsp;de prese&ntilde;alizaci&oacute;n de peligro</strong>. <em>(Hasta el 01 de enero de 2026 se podr&aacute; sustituir por los tri&aacute;ngulos de prese&ntilde;alizaci&oacute;n de peligro.)</em></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Solicitar auxilio</strong> a trav&eacute;s del poste de socorro (SOS) m&aacute;s pr&oacute;ximo, si existe, y seguir las instrucciones que a trav&eacute;s de &eacute;l se le hagan llegar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si por una emergencia queda inmovilizado en un túnel, deberá... Respuesta A: apagar todas las luces si el túnel está iluminado y solicitar auxilio a través del teléfono móvil. Respuesta B: dejar el vehículo cerrado y salir del túnel cuanto antes. Respuesta C: apagar el motor, conectar la señal de emergencia y mantener encendidas las luces de posición.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100057267,
+      "pregunta": "¿Qué debe <span title='efectuar, realizar.'>hacer</span> el <span title='el que conduce el vehículo.'>conductor</span> de un <span title='automóvil, turismo, camión...'>vehículo</span> que, por motivos de emergencia, quede <span title='paralizado.'>inmovilizado</span> <span title='adentro, en el interior.'>dentro</span> de un <span title='cruce.'>paso</span> inferior?",
+      "foto": 191195,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.2 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0903",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Permanecer en el <span title='interno.'>interior</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Inmovilizar el <span title='automóvil, turismo, camión...'>vehículo</span> lo más cerca <span title='realizable, alcanzable.'>posible</span> del <span title='límite, filo.'>borde</span> izquierdo de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solicitar auxilio a <span title='atravesar.'>través</span> del <span title='mástil.'>poste</span> de socorro más próximo, si existiese.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Si la aver&iacute;a le permite continuar</strong>, <strong>debe salir del t&uacute;nel</strong> o paso inferior, <strong>si no es posible, dirija el veh&iacute;culo hacia la zona de emergencia</strong> m&aacute;s cercana (apartadero); <strong>en caso contrario, inmovilice el veh&iacute;culo lo m&aacute;s cerca posible del borde derecho</strong> de la calzada. Adem&aacute;s se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong>, dejar <strong>encendida la luz de posici&oacute;n</strong> y <strong>conectar la luz de emergencia</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Colocar</strong> correctamente <strong>el&nbsp;dispositivo luminoso&nbsp;de prese&ntilde;alizaci&oacute;n de peligro</strong>. <em>(Hasta el 01 de enero de 2026 se podr&aacute; sustituir por los tri&aacute;ngulos de prese&ntilde;alizaci&oacute;n de peligro.)</em></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Solicitar auxilio</strong> a trav&eacute;s del poste de socorro (SOS) m&aacute;s pr&oacute;ximo, si existe, y seguir las instrucciones que a trav&eacute;s de &eacute;l se le hagan llegar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué debe hacer el conductor de un vehículo que, por motivos de emergencia, quede inmovilizado dentro de un paso inferior? Respuesta A: Permanecer en el interior del vehículo. Respuesta B: Inmovilizar el vehículo lo más cerca posible del borde izquierdo de la calzada. Respuesta C: Solicitar auxilio a través del poste de socorro más próximo, si existiese.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 893253,
+      "pregunta": "¿Qué debe <span title='efectuar, realizar.'>hacer</span> sí, circulando por un <span title='cruce.'>paso</span> inferior, su <span title='automóvil, turismo, camión...'>vehículo</span> sufre una <span title='rotura.'>avería</span> que no le impide continuar la marcha?",
+      "foto": 18828,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.2 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0903",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Continuar <span title='indica límite o tope.'>hasta</span> la salida del <span title='cruce.'>paso</span> inferior, <span title='en todos los casos o situaciones.'>siempre</span> que sea posible.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Inmovilizar el <span title='automóvil, turismo, camión...'>vehículo</span> <span title='adentro, en el interior.'>dentro</span> del <span title='cruce.'>paso</span> <span title='menor, bajo.'>inferior</span> y <span title='desconectar, parar.'>apagar</span> el motor.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Inmovilizar el <span title='automóvil, turismo, camión...'>vehículo</span> <span title='adentro, en el interior.'>dentro</span> del <span title='cruce.'>paso</span> <span title='menor, bajo.'>inferior</span> y <span title='arrancar.'>encender</span> la <span title='signo.'>señal</span> de emergencia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Si la aver&iacute;a le permite continuar</strong>, <strong>debe salir del t&uacute;nel</strong> o paso inferior, <strong>si no es posible, dirija el veh&iacute;culo hacia la zona de emergencia</strong> m&aacute;s cercana (apartadero); <strong>en caso contrario, inmovilice el veh&iacute;culo lo m&aacute;s cerca posible del borde derecho</strong> de la calzada. Adem&aacute;s se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong>, dejar <strong>encendida la luz de posici&oacute;n</strong> y <strong>conectar la luz de emergencia</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Colocar</strong> correctamente <strong>el&nbsp;dispositivo luminoso&nbsp;de prese&ntilde;alizaci&oacute;n de peligro</strong>. <em>(Hasta el 01 de enero de 2026 se podr&aacute; sustituir por los tri&aacute;ngulos de prese&ntilde;alizaci&oacute;n de peligro.)</em></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Solicitar auxilio</strong> a trav&eacute;s del poste de socorro (SOS) m&aacute;s pr&oacute;ximo, si existe, y seguir las instrucciones que a trav&eacute;s de &eacute;l se le hagan llegar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué debe hacer sí, circulando por un paso inferior, su vehículo sufre una avería que no le impide continuar la marcha? Respuesta A: Continuar hasta la salida del paso inferior, siempre que sea posible. Respuesta B: Inmovilizar el vehículo dentro del paso inferior y apagar el motor. Respuesta C: Inmovilizar el vehículo dentro del paso inferior y encender la señal de emergencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100057980,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de producirse un <span title='fuego.'>incendio</span> en el <span title='interno.'>interior</span> de un túnel, ¿qué <span title='dimensión.'>medida</span> de seguridad, entre otras, adoptará el conductor?",
+      "foto": 18921,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.2 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0903",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Dejará arrancado el <span title='el que genera la fuerza del vehículo.'>motor</span> de su <span title='automóvil, turismo, camión...'>vehículo</span> y abandonará el túnel.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Apagará el <span title='el que genera la fuerza del vehículo.'>motor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> y permanecerá en su interior.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Apartará su <span title='automóvil, turismo, camión...'>vehículo</span> a la <span title='diestra.'>derecha</span> para <span title='abandonar, desistir.'>dejar</span> <span title='cruce.'>paso</span> a los servicios de emergencia.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Se aproximar&aacute; el veh&iacute;culo</strong> todo lo posible hacia <strong>la derecha</strong>, para no obstruir el paso a los veh&iacute;culos de emergencia.</p>\r\n\r\n<p><strong>Se parar&aacute; el motor</strong>, dejando <strong>la llave puesta</strong> y las <strong>puertas abiertas</strong>.</p>\r\n\r\n<p><strong>Los ocupantes</strong> abandonar&aacute;n el veh&iacute;culo dirigi&eacute;ndose r&aacute;pidamente <strong>al refugio o salida m&aacute;s pr&oacute;ximo</strong>, <strong>en sentido contrario al fuego</strong>, sin que <strong>en ning&uacute;n caso transiten por la calzada</strong> si existen zonas excluidas a la circulaci&oacute;n de veh&iacute;culos.</p>",
+      "style": "",
+      "readable": "Pregunta: En caso de producirse un incendio en el interior de un túnel, ¿qué medida de seguridad, entre otras, adoptará el conductor? Respuesta A: Dejará arrancado el motor de su vehículo y abandonará el túnel. Respuesta B: Apagará el motor del vehículo y permanecerá en su interior. Respuesta C: Apartará su vehículo a la derecha para dejar paso a los servicios de emergencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 90012968,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de producirse un <span title='fuego.'>incendio</span> en el <span title='interno.'>interior</span> de un túnel, ¿qué medidas de seguridad, entre otras, adoptará el conductor?",
+      "foto": 190948,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.2 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0903",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Permanecerá <span title='adentro, en el interior.'>dentro</span> del <span title='automóvil, turismo, camión...'>vehículo</span> <span title='indica límite o tope.'>hasta</span> la llegada de los bomberos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Dejará la llave puesta y abandonará el vehículo.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cerrará las puertas del <span title='automóvil, turismo, camión...'>vehículo</span> con llave y saldrá del túnel.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Se aproximar&aacute; el veh&iacute;culo</strong> todo lo posible hacia <strong>la derecha</strong>, para no obstruir el paso a los veh&iacute;culos de emergencia.</p>\r\n\r\n<p><strong>Se parar&aacute; el motor</strong>, dejando <strong>la llave puesta</strong> y las <strong>puertas abiertas</strong>.</p>\r\n\r\n<p><strong>Los ocupantes</strong> abandonar&aacute;n el veh&iacute;culo dirigi&eacute;ndose r&aacute;pidamente <strong>al refugio o salida m&aacute;s pr&oacute;ximo</strong>, <strong>en sentido contrario al fuego</strong>, sin que <strong>en ning&uacute;n caso transiten por la calzada</strong> si existen zonas excluidas a la circulaci&oacute;n de veh&iacute;culos.</p>",
+      "style": "",
+      "readable": "Pregunta: En caso de producirse un incendio en el interior de un túnel, ¿qué medidas de seguridad, entre otras, adoptará el conductor? Respuesta A: Permanecerá dentro del vehículo hasta la llegada de los bomberos. Respuesta B: Dejará la llave puesta y abandonará el vehículo. Respuesta C: Cerrará las puertas del vehículo con llave y saldrá del túnel.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100111543,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de <span title='fuego.'>incendio</span> en el <span title='interno.'>interior</span> de un <span title='paso subterráneo.'>túnel</span> o <span title='cruce.'>paso</span> inferior, el <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> dejará...",
+      "foto": 18921,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.2 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "TNTP0903",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "el <span title='el que genera la fuerza del vehículo.'>motor</span> encendido y las puertas abiertas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la llave puesta y las puertas abiertas.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "el <span title='el que genera la fuerza del vehículo.'>motor</span> apagado y las puertas cerradas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Se aproximar&aacute; el veh&iacute;culo</strong> todo lo posible hacia <strong>la derecha</strong>, para no obstruir el paso a los veh&iacute;culos de emergencia.</p>\r\n\r\n<p><strong>Se parar&aacute; el motor</strong>, dejando <strong>la llave puesta</strong> y las <strong>puertas abiertas</strong>.</p>\r\n\r\n<p><strong>Los ocupantes</strong> abandonar&aacute;n el veh&iacute;culo dirigi&eacute;ndose r&aacute;pidamente <strong>al refugio o salida m&aacute;s pr&oacute;ximo</strong>, <strong>en sentido contrario al fuego</strong>, sin que <strong>en ning&uacute;n caso transiten por la calzada</strong> si existen zonas excluidas a la circulaci&oacute;n de veh&iacute;culos.</p>",
+      "style": "",
+      "readable": "Pregunta: En caso de incendio en el interior de un túnel o paso inferior, el conductor del vehículo dejará... Respuesta A: el motor encendido y las puertas abiertas. Respuesta B: la llave puesta y las puertas abiertas. Respuesta C: el motor apagado y las puertas cerradas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 8509355,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> de un <span title='automóvil, turismo, camión...'>vehículo</span> detenido en un <span title='cruce.'>paso</span> <span title='menor, bajo.'>inferior</span> por un <span title='estado del clima.'>tiempo</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a dos minutos está obligado a...",
+      "foto": 16994,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.3 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0905",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295233",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "apagar el <span title='el que genera la fuerza del vehículo.'>motor</span> y <span title='mantener, guardar.'>conservar</span> encendido el <span title='iluminación, luz.'>alumbrado</span> de posición.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "conservar encendido tanto el <span title='el que genera la fuerza del vehículo.'>motor</span> como la <span title='iluminación.'>luz</span> de posición.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "apagar la <span title='iluminación.'>luz</span> de <span title='situación, ubicación.'>posición</span> y <span title='mantener, guardar.'>conservar</span> encendido el motor.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295233/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b23144ecdce0595f1180d492eb0320139f2c2c68fa3e98675fa1c00c28c8f28b",
+      "daily_Preg": "k33T5iR7xIKgRNDZ9Ne",
+      "bunny_Preg": "86054d85-b84f-40ad-b375-c706f0240fb3",
+      "texts": "<p>Si por <strong>necesidades de la circulaci&oacute;n</strong> necesita <strong>detener su veh&iacute;culo en</strong> el interior de <strong>un t&uacute;nel</strong> o paso inferior, <strong>deber&aacute;</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Detenerse lo m&aacute;s lejos posible del</strong> veh&iacute;culo <strong>de delante</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> hasta que pueda proseguir la marcha;&nbsp;<strong><em>si se ve obligado a estar detenido m&aacute;s de 2 minutos,</em></strong> se <strong>debe cumplir con esta obligaci&oacute;n en cualquier lugar cerrado</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conservar <strong>encendida la luz de posici&oacute;n y conectar la luz de emergencia</strong> temporalmente para advertir a los que circulen detr&aacute;s.</li>\r\n</ul>\r\n\r\n\r\n<p>Ning&uacute;n usuario deber&aacute; penetrar en un t&uacute;nel o paso inferior si en la boca de &eacute;ste un sem&aacute;foro no le permite el paso, con excepci&oacute;n de los equipos de los servicios de urgencia, asistencia mec&aacute;nica y conservaci&oacute;n de carreteras.</p>\r\n\r\n<p>En todo momento los conductores y usuarios que circulen por un t&uacute;nel o paso inferior, deber&aacute;n obedecer las indicaciones de los sem&aacute;foros y paneles de mensaje variable, y seguir las instrucciones que les lleguen a trav&eacute;s de megafon&iacute;a o cualquier otro medio.</p>",
+      "style": "",
+      "readable": "Pregunta: El conductor de un vehículo detenido en un paso inferior por un tiempo superior a dos minutos está obligado a... Respuesta A: apagar el motor y conservar encendido el alumbrado de posición. Respuesta B: conservar encendido tanto el motor como la luz de posición. Respuesta C: apagar la luz de posición y conservar encendido el motor.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100055571,
+      "pregunta": "¿Qué debe <span title='efectuar, realizar.'>hacer</span> si se ve obligado a detener su <span title='automóvil, turismo, camión...'>vehículo</span> en el <span title='interno.'>interior</span> de un <span title='paso subterráneo.'>túnel</span> por motivos de la circulación?",
+      "foto": 17736,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.3 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0905",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295233",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Encender la <span title='signo.'>señal</span> de <span title='urgencia, peligro.'>emergencia</span> y las luces de carretera.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Detenerse lo más <span title='a mucha distancia.'>lejos</span> <span title='realizable, alcanzable.'>posible</span> del <span title='automóvil, turismo, camión...'>vehículo</span> de delante.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerse lo más cerca <span title='realizable, alcanzable.'>posible</span> del <span title='automóvil, turismo, camión...'>vehículo</span> de delante.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295233/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b23144ecdce0595f1180d492eb0320139f2c2c68fa3e98675fa1c00c28c8f28b",
+      "daily_Preg": "k33T5iR7xIKgRNDZ9Ne",
+      "bunny_Preg": "86054d85-b84f-40ad-b375-c706f0240fb3",
+      "texts": "<p>Si por <strong>necesidades de la circulaci&oacute;n</strong> necesita <strong>detener su veh&iacute;culo en</strong> el interior de <strong>un t&uacute;nel</strong> o paso inferior, <strong>deber&aacute;</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Detenerse lo m&aacute;s lejos posible del</strong> veh&iacute;culo <strong>de delante</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> hasta que pueda proseguir la marcha;&nbsp;<strong><em>si se ve obligado a estar detenido m&aacute;s de 2 minutos,</em></strong> se <strong>debe cumplir con esta obligaci&oacute;n en cualquier lugar cerrado</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conservar <strong>encendida la luz de posici&oacute;n y conectar la luz de emergencia</strong> temporalmente para advertir a los que circulen detr&aacute;s.</li>\r\n</ul>\r\n\r\n\r\n<p>Ning&uacute;n usuario deber&aacute; penetrar en un t&uacute;nel o paso inferior si en la boca de &eacute;ste un sem&aacute;foro no le permite el paso, con excepci&oacute;n de los equipos de los servicios de urgencia, asistencia mec&aacute;nica y conservaci&oacute;n de carreteras.</p>\r\n\r\n<p>En todo momento los conductores y usuarios que circulen por un t&uacute;nel o paso inferior, deber&aacute;n obedecer las indicaciones de los sem&aacute;foros y paneles de mensaje variable, y seguir las instrucciones que les lleguen a trav&eacute;s de megafon&iacute;a o cualquier otro medio.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué debe hacer si se ve obligado a detener su vehículo en el interior de un túnel por motivos de la circulación? Respuesta A: Encender la señal de emergencia y las luces de carretera. Respuesta B: Detenerse lo más lejos posible del vehículo de delante. Respuesta C: Detenerse lo más cerca posible del vehículo de delante.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 852116618,
+      "pregunta": "Si a la <span title='acceso.'>entrada</span> de un <span title='paso subterráneo.'>túnel</span> <span title='existe.'>hay</span> un <span title='señal luminosa.'>semáforo</span> en rojo, ¿qué debe hacer?",
+      "foto": 18240,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.3 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0905",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295233",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Entrar en el <span title='paso subterráneo.'>túnel</span> y <span title='redondo.'>circular</span> con precaución.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Circular <span title='velocidad, la, 2a, 3a'>marcha</span> <span title='detrás posterior.'>atrás</span> <span title='indica límite o tope.'>hasta</span> la salida más próxima.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No <span title='ingresar, acceder, penetrar.'>entrar</span> en el túnel.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295233/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b23144ecdce0595f1180d492eb0320139f2c2c68fa3e98675fa1c00c28c8f28b",
+      "daily_Preg": "k33T5iR7xIKgRNDZ9Ne",
+      "bunny_Preg": "86054d85-b84f-40ad-b375-c706f0240fb3",
+      "texts": "<p>Si por <strong>necesidades de la circulaci&oacute;n</strong> necesita <strong>detener su veh&iacute;culo en</strong> el interior de <strong>un t&uacute;nel</strong> o paso inferior, <strong>deber&aacute;</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Detenerse lo m&aacute;s lejos posible del</strong> veh&iacute;culo <strong>de delante</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> hasta que pueda proseguir la marcha;&nbsp;<strong><em>si se ve obligado a estar detenido m&aacute;s de 2 minutos,</em></strong> se <strong>debe cumplir con esta obligaci&oacute;n en cualquier lugar cerrado</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conservar <strong>encendida la luz de posici&oacute;n y conectar la luz de emergencia</strong> temporalmente para advertir a los que circulen detr&aacute;s.</li>\r\n</ul>\r\n\r\n\r\n<p>Ning&uacute;n usuario deber&aacute; penetrar en un t&uacute;nel o paso inferior si en la boca de &eacute;ste un sem&aacute;foro no le permite el paso, con excepci&oacute;n de los equipos de los servicios de urgencia, asistencia mec&aacute;nica y conservaci&oacute;n de carreteras.</p>\r\n\r\n<p>En todo momento los conductores y usuarios que circulen por un t&uacute;nel o paso inferior, deber&aacute;n obedecer las indicaciones de los sem&aacute;foros y paneles de mensaje variable, y seguir las instrucciones que les lleguen a trav&eacute;s de megafon&iacute;a o cualquier otro medio.</p>",
+      "style": "",
+      "readable": "Pregunta: Si a la entrada de un túnel hay un semáforo en rojo, ¿qué debe hacer? Respuesta A: Entrar en el túnel y circular con precaución. Respuesta B: Circular marcha atrás hasta la salida más próxima. Respuesta C: No entrar en el túnel.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100058362,
+      "pregunta": "Si por necesidades de la <span title='movimiento.'>circulación</span> queda detenido en el <span title='interno.'>interior</span> de un <span title='paso subterráneo.'>túnel</span> durante un <span title='estado del clima.'>tiempo</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a dos minutos, ¿qué debe hacer?",
+      "foto": 190949,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.3 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0905",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295233",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Circular con la <span title='signo.'>señal</span> de <span title='urgencia, peligro.'>emergencia</span> encendida <span title='indica límite o tope.'>hasta</span> <span title='abandonar.'>salir</span> del túnel.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Apagar el <span title='el que genera la fuerza del vehículo.'>motor</span> y <span title='conservar, sostener.'>mantener</span> encendidas las luces de posición.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerse lo más cerca <span title='realizable, alcanzable.'>posible</span> del <span title='automóvil, turismo, camión...'>vehículo</span> que circula delante.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295233/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b23144ecdce0595f1180d492eb0320139f2c2c68fa3e98675fa1c00c28c8f28b",
+      "daily_Preg": "k33T5iR7xIKgRNDZ9Ne",
+      "bunny_Preg": "86054d85-b84f-40ad-b375-c706f0240fb3",
+      "texts": "<p>Si por <strong>necesidades de la circulaci&oacute;n</strong> necesita <strong>detener su veh&iacute;culo en</strong> el interior de <strong>un t&uacute;nel</strong> o paso inferior, <strong>deber&aacute;</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Detenerse lo m&aacute;s lejos posible del</strong> veh&iacute;culo <strong>de delante</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> hasta que pueda proseguir la marcha;&nbsp;<strong><em>si se ve obligado a estar detenido m&aacute;s de 2 minutos,</em></strong> se <strong>debe cumplir con esta obligaci&oacute;n en cualquier lugar cerrado</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conservar <strong>encendida la luz de posici&oacute;n y conectar la luz de emergencia</strong> temporalmente para advertir a los que circulen detr&aacute;s.</li>\r\n</ul>\r\n\r\n\r\n<p>Ning&uacute;n usuario deber&aacute; penetrar en un t&uacute;nel o paso inferior si en la boca de &eacute;ste un sem&aacute;foro no le permite el paso, con excepci&oacute;n de los equipos de los servicios de urgencia, asistencia mec&aacute;nica y conservaci&oacute;n de carreteras.</p>\r\n\r\n<p>En todo momento los conductores y usuarios que circulen por un t&uacute;nel o paso inferior, deber&aacute;n obedecer las indicaciones de los sem&aacute;foros y paneles de mensaje variable, y seguir las instrucciones que les lleguen a trav&eacute;s de megafon&iacute;a o cualquier otro medio.</p>",
+      "style": "",
+      "readable": "Pregunta: Si por necesidades de la circulación queda detenido en el interior de un túnel durante un tiempo superior a dos minutos, ¿qué debe hacer? Respuesta A: Circular con la señal de emergencia encendida hasta salir del túnel. Respuesta B: Apagar el motor y mantener encendidas las luces de posición. Respuesta C: Detenerse lo más cerca posible del vehículo que circula delante.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 6534,
+      "pregunta": "Si debido a una avería, su <span title='automóvil, turismo, camión...'>vehículo</span> queda detenido en un <span title='cruce.'>paso</span> a nivel, ¿qué medidas, entre otras, está obligado a adoptar?",
+      "foto": 1191468,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.4 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0905",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295233",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Impedir que los ocupantes abandonen el vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Desalojar a los ocupantes y <span title='apartar, quitar, recoger.'>retirar</span> el <span title='automóvil, turismo, camión...'>vehículo</span> de la vía.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Acercarse a la estación de <span title='vía de hierro, vía de tren.'>ferrocarril</span> más cercana para <span title='indicar, advertir.'>avisar</span> de la situación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295233/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b23144ecdce0595f1180d492eb0320139f2c2c68fa3e98675fa1c00c28c8f28b",
+      "daily_Preg": "k33T5iR7xIKgRNDZ9Ne",
+      "bunny_Preg": "86054d85-b84f-40ad-b375-c706f0240fb3",
+      "texts": "<p>Cuando por <strong>razones de fuerza mayor quede</strong> un veh&iacute;culo <strong> detenido</strong> <strong> en un paso a nivel, </strong> puente m&oacute;vil<strong>, o se produzca la ca&iacute;da de la carga</strong> dentro de aqu&eacute;llos, <strong>el conductor</strong> adoptar&aacute; las medidas adecuadas para <strong> desalojar r&aacute;pidamente</strong> a los <strong> ocupantes</strong> del veh&iacute;culo <strong> y </strong> para dejar el <strong> paso libre en el menor tiempo</strong> posible. <strong> Si no lo consiguiese</strong>, adoptar&aacute; todas las medidas a su alcance para que <strong> los maquinistas y conductores</strong> que se aproximen <strong> sean advertidos</strong> del peligro <strong> con</strong> la suficiente <strong> antelaci&oacute;n</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si debido a una avería, su vehículo queda detenido en un paso a nivel, ¿qué medidas, entre otras, está obligado a adoptar? Respuesta A: Impedir que los ocupantes abandonen el vehículo. Respuesta B: Desalojar a los ocupantes y retirar el vehículo de la vía. Respuesta C: Acercarse a la estación de ferrocarril más cercana para avisar de la situación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 320621,
+      "pregunta": "Cuando se realiza una inmovilización para parar o <span title='aparcar.'>estacionar</span> deberá utilizarse el <span title='señal.'>indicador</span> de dirección...",
+      "foto": 1193604,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0907",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295236",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "del <span title='costado.'>lado</span> izquierdo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "correspondiente al <span title='costado.'>lado</span> en el que se pare o estacione.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "del <span title='costado.'>lado</span> derecho.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295236/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=df5b755cb0ce84d802339a2460e7d6d33fbc9ed28d0aba053ef1ff8811a59bca",
+      "daily_Preg": "k3zCd89FwKckPSDZ9Om",
+      "bunny_Preg": "727a9d03-b067-4af6-a447-61f09824e10c",
+      "texts": "<p>1&deg;&nbsp;<strong>Observar</strong>&nbsp;que puede hacerlo sin entorpecer ni poner en peligro a los dem&aacute;s.</p>\r\n\r\n<p>2&deg;&nbsp;<strong>Se&ntilde;alizar</strong>&nbsp;con el intermitente o el brazo en la posici&oacute;n adecuada y, si reduce la velocidad considerablemente, con la luz de freno o el brazo movi&eacute;ndolo de arriba abajo.</p>\r\n\r\n<p>3&deg;&nbsp;<strong>Realizar</strong>&nbsp;la maniobra,&nbsp;reduciendo progresivamente la velocidad y <strong>teniendo en cuenta&nbsp;el lugar y la forma de colocar el veh&iacute;culo</strong>, <strong>las prohibiciones</strong> que puedan existir y <strong>las precauciones necesarias</strong> para que el veh&iacute;culo quede bien inmovilizado.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando se realiza una inmovilización para parar o estacionar deberá utilizarse el indicador de dirección... Respuesta A: del lado izquierdo. Respuesta B: correspondiente al lado en el que se pare o estacione. Respuesta C: del lado derecho.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 891716,
+      "pregunta": "Debido a una retención de <span title='movimiento.'>circulación</span> tiene que reducir, de <span title='forma.'>modo</span> considerable, la <span title='rapidez, celeridad.'>velocidad</span> de su vehículo. ¿Debe advertir, <span title='en todos los casos o situaciones.'>siempre</span> que sea posible, a los vehículos que circulan detrás?",
+      "foto": 1194788,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0907",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295236",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, con el empleo de la <span title='iluminación.'>luz</span> de emergencia.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, con el empleo reiterado de las luces de frenado o moviendo el <span title='extremidad superior.'>brazo</span> <span title='una vez y otra no, una vez cada uno.'>alternativamente</span> de <span title='encima, en la parte alta.'>arriba</span> a abajo.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, está prohibido <span title='efectuar, realizar.'>hacer</span> advertencias, <span title='ahora.'>ya</span> que pueden crear confusión.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295236/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=df5b755cb0ce84d802339a2460e7d6d33fbc9ed28d0aba053ef1ff8811a59bca",
+      "daily_Preg": "k3zCd89FwKckPSDZ9Om",
+      "bunny_Preg": "727a9d03-b067-4af6-a447-61f09824e10c",
+      "texts": "<p>1&deg;&nbsp;<strong>Observar</strong>&nbsp;que puede hacerlo sin entorpecer ni poner en peligro a los dem&aacute;s.</p>\r\n\r\n<p>2&deg;&nbsp;<strong>Se&ntilde;alizar</strong>&nbsp;con el intermitente o el brazo en la posici&oacute;n adecuada y, si reduce la velocidad considerablemente, con la luz de freno o el brazo movi&eacute;ndolo de arriba abajo.</p>\r\n\r\n<p>3&deg;&nbsp;<strong>Realizar</strong>&nbsp;la maniobra,&nbsp;reduciendo progresivamente la velocidad y <strong>teniendo en cuenta&nbsp;el lugar y la forma de colocar el veh&iacute;culo</strong>, <strong>las prohibiciones</strong> que puedan existir y <strong>las precauciones necesarias</strong> para que el veh&iacute;culo quede bien inmovilizado.</p>",
+      "style": "",
+      "readable": "Pregunta: Debido a una retención de circulación tiene que reducir, de modo considerable, la velocidad de su vehículo. ¿Debe advertir, siempre que sea posible, a los vehículos que circulan detrás? Respuesta A: Sí, con el empleo de la luz de emergencia. Respuesta B: Sí, con el empleo reiterado de las luces de frenado o moviendo el brazo alternativamente de arriba a abajo. Respuesta C: No, está prohibido hacer advertencias, ya que pueden crear confusión.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    }
+  ],
+  "next_tests": [
+    20802,
+    20803,
+    20804
+  ],
+  "numTest": "20801"
+}

@@ -1,0 +1,1342 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "10503"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100010888,
+      "pregunta": "En un <span title='cruce.'>paso</span> a <span title='altura, cantidad.'>nivel</span> está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='entrar.'>pasar</span> cuando...",
+      "foto": 1191464,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.1 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la <span title='valla.'>barrera</span> está en movimiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "el <span title='señal luminosa.'>semáforo</span> que regula el <span title='cruce.'>paso</span> está en rojo y la <span title='valla.'>barrera</span> levantada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la <span title='valla.'>barrera</span> está <span title='totalmente.'>completamente</span> levantada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Queda prohibido</strong> <strong> penetrar</strong> en un <strong> paso a nivel o puente m&oacute;vil</strong> cuyas barreras o semibarreras est&eacute;n <strong> atravesadas o en movimiento</strong>, <strong> o</strong> cuando las indicaciones de sus <strong> sem&aacute;foros</strong> <strong> impidan</strong> el paso. En estos casos los veh&iacute;culos <strong> deber&aacute;n</strong> <strong> detenerse uno detr&aacute;s de otro</strong> en el carril correspondiente hasta que tengan paso libre.<br><br><strong>Si</strong> en un paso a nivel <strong> no existieran barreras, semibarreras o sem&aacute;foros</strong>, ning&uacute;n usuario de la v&iacute;a&nbsp;deber&aacute; <strong> penetrar</strong> en &eacute;l sin antes haberse asegurado de que <strong> no se acerca ning&uacute;n veh&iacute;culo</strong> que circule sobre ra&iacute;les.<br><br><strong>El cruce</strong> de la v&iacute;a f&eacute;rrea <strong> deber&aacute; realizarse sin demora</strong> <strong> y</strong> despu&eacute;s de haberse asegurado de que, por las circunstancias de la circulaci&oacute;n o por otras causas, <strong> no existe</strong> <strong> riesgo</strong> <strong> de quedar</strong> <strong> inmovilizado dentro</strong> del paso.</p>",
+      "style": "",
+      "readable": "Pregunta: En un paso a nivel está permitido pasar cuando... Respuesta A: la barrera está en movimiento. Respuesta B: el semáforo que regula el paso está en rojo y la barrera levantada. Respuesta C: la barrera está completamente levantada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90007830,
+      "pregunta": "Los conductores que llegan a un <span title='obra de paso en la vía.'>puente</span> <span title='en movimiento, que se puede mover.'>móvil</span> cerrado o con la <span title='valla.'>barrera</span> o <span title='barrera que cierra un sentido de la vía.'>semibarrera</span> en movimiento, deben...",
+      "foto": 1192226,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.1 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "dar la <span title='retorno.'>vuelta</span> y <span title='investigar, examinar.'>buscar</span> <span title='distinto.'>otro</span> itinerario.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "detenerse uno <span title='posterior, trasera.'>detrás</span> de <span title='distinto.'>otro</span> en el <span title='parte de la calzada.'>carril</span> adecuado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "acelerar y <span title='entrar.'>pasar</span> cuanto antes.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Queda prohibido</strong> <strong> penetrar</strong> en un <strong> paso a nivel o puente m&oacute;vil</strong> cuyas barreras o semibarreras est&eacute;n <strong> atravesadas o en movimiento</strong>, <strong> o</strong> cuando las indicaciones de sus <strong> sem&aacute;foros</strong> <strong> impidan</strong> el paso. En estos casos los veh&iacute;culos <strong> deber&aacute;n</strong> <strong> detenerse uno detr&aacute;s de otro</strong> en el carril correspondiente hasta que tengan paso libre.<br><br><strong>Si</strong> en un paso a nivel <strong> no existieran barreras, semibarreras o sem&aacute;foros</strong>, ning&uacute;n usuario de la v&iacute;a&nbsp;deber&aacute; <strong> penetrar</strong> en &eacute;l sin antes haberse asegurado de que <strong> no se acerca ning&uacute;n veh&iacute;culo</strong> que circule sobre ra&iacute;les.<br><br><strong>El cruce</strong> de la v&iacute;a f&eacute;rrea <strong> deber&aacute; realizarse sin demora</strong> <strong> y</strong> despu&eacute;s de haberse asegurado de que, por las circunstancias de la circulaci&oacute;n o por otras causas, <strong> no existe</strong> <strong> riesgo</strong> <strong> de quedar</strong> <strong> inmovilizado dentro</strong> del paso.</p>",
+      "style": "",
+      "readable": "Pregunta: Los conductores que llegan a un puente móvil cerrado o con la barrera o semibarrera en movimiento, deben... Respuesta A: dar la vuelta y buscar otro itinerario. Respuesta B: detenerse uno detrás de otro en el carril adecuado. Respuesta C: acelerar y pasar cuanto antes.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 6914,
+      "pregunta": "En un <span title='cruce.'>paso</span> a nivel, una <span title='barrera que cierra un sentido de la vía.'>semibarrera</span> <span title='en movimiento, que se puede mover.'>móvil</span> en movimiento...",
+      "foto": 17497,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.1 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "obliga a detenerse.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "no obliga a detenerse <span title='indica límite o tope.'>hasta</span> que no esté atravesada en la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> en <span title='situación, ubicación.'>posición</span> horizontal.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "obliga a <span title='esmerar, .exagerar.'>extremar</span> la precaución, pero no a detenerse si está subiendo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Queda prohibido</strong> <strong> penetrar</strong> en un <strong> paso a nivel o puente m&oacute;vil</strong> cuyas barreras o semibarreras est&eacute;n <strong> atravesadas o en movimiento</strong>, <strong> o</strong> cuando las indicaciones de sus <strong> sem&aacute;foros</strong> <strong> impidan</strong> el paso. En estos casos los veh&iacute;culos <strong> deber&aacute;n</strong> <strong> detenerse uno detr&aacute;s de otro</strong> en el carril correspondiente hasta que tengan paso libre.<br><br><strong>Si</strong> en un paso a nivel <strong> no existieran barreras, semibarreras o sem&aacute;foros</strong>, ning&uacute;n usuario de la v&iacute;a&nbsp;deber&aacute; <strong> penetrar</strong> en &eacute;l sin antes haberse asegurado de que <strong> no se acerca ning&uacute;n veh&iacute;culo</strong> que circule sobre ra&iacute;les.<br><br><strong>El cruce</strong> de la v&iacute;a f&eacute;rrea <strong> deber&aacute; realizarse sin demora</strong> <strong> y</strong> despu&eacute;s de haberse asegurado de que, por las circunstancias de la circulaci&oacute;n o por otras causas, <strong> no existe</strong> <strong> riesgo</strong> <strong> de quedar</strong> <strong> inmovilizado dentro</strong> del paso.</p>",
+      "style": "",
+      "readable": "Pregunta: En un paso a nivel, una semibarrera móvil en movimiento... Respuesta A: obliga a detenerse. Respuesta B: no obliga a detenerse hasta que no esté atravesada en la vía en posición horizontal. Respuesta C: obliga a extremar la precaución, pero no a detenerse si está subiendo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 320486,
+      "pregunta": "El <span title='intersección.'>cruce</span> de un <span title='cruce.'>paso</span> a <span title='altura, cantidad.'>nivel</span> debe realizarse...",
+      "foto": 1192639,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.1 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "muy rápidamente para no coincidir con el tren.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "muy despacio y con la <span title='iluminación.'>luz</span> de <span title='intersección.'>cruce</span> encendida para que nos vea el <span title='el que conduce el vehículo.'>conductor</span> del tren.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "sin <span title='retraso, tardanza.'>demora</span> y tras <span title='ver, mirar con atención.'>comprobar</span> que no <span title='existe.'>hay</span> <span title='peligro.'>riesgo</span> de quedarse detenido en la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> del tren.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Queda prohibido</strong> <strong> penetrar</strong> en un <strong> paso a nivel o puente m&oacute;vil</strong> cuyas barreras o semibarreras est&eacute;n <strong> atravesadas o en movimiento</strong>, <strong> o</strong> cuando las indicaciones de sus <strong> sem&aacute;foros</strong> <strong> impidan</strong> el paso. En estos casos los veh&iacute;culos <strong> deber&aacute;n</strong> <strong> detenerse uno detr&aacute;s de otro</strong> en el carril correspondiente hasta que tengan paso libre.<br><br><strong>Si</strong> en un paso a nivel <strong> no existieran barreras, semibarreras o sem&aacute;foros</strong>, ning&uacute;n usuario de la v&iacute;a&nbsp;deber&aacute; <strong> penetrar</strong> en &eacute;l sin antes haberse asegurado de que <strong> no se acerca ning&uacute;n veh&iacute;culo</strong> que circule sobre ra&iacute;les.<br><br><strong>El cruce</strong> de la v&iacute;a f&eacute;rrea <strong> deber&aacute; realizarse sin demora</strong> <strong> y</strong> despu&eacute;s de haberse asegurado de que, por las circunstancias de la circulaci&oacute;n o por otras causas, <strong> no existe</strong> <strong> riesgo</strong> <strong> de quedar</strong> <strong> inmovilizado dentro</strong> del paso.</p>",
+      "style": "",
+      "readable": "Pregunta: El cruce de un paso a nivel debe realizarse... Respuesta A: muy rápidamente para no coincidir con el tren. Respuesta B: muy despacio y con la luz de cruce encendida para que nos vea el conductor del tren. Respuesta C: sin demora y tras comprobar que no hay riesgo de quedarse detenido en la vía del tren.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 100057184,
+      "pregunta": "En un <span title='cruce.'>paso</span> a nivel, ¿qué debe <span title='efectuar, realizar.'>hacer</span> si la <span title='valla.'>barrera</span> está en <span title='marcha.'>movimiento</span> para levantarse?",
+      "foto": 1193417,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.1 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Pasar cuando lo hagan otros vehículos, aunque esté la <span title='valla.'>barrera</span> en movimiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Pasar cuando el <span title='automóvil, turismo, camión...'>vehículo</span> entre por <span title='abajo.'>debajo</span> de la barrera, aunque esta siga en movimiento.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerse <span title='indica límite o tope.'>hasta</span> que la <span title='valla.'>barrera</span> esté <span title='totalmente.'>completamente</span> <span title='ascenso.'>subida</span> y permita el paso.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Queda prohibido</strong> <strong> penetrar</strong> en un <strong> paso a nivel o puente m&oacute;vil</strong> cuyas barreras o semibarreras est&eacute;n <strong> atravesadas o en movimiento</strong>, <strong> o</strong> cuando las indicaciones de sus <strong> sem&aacute;foros</strong> <strong> impidan</strong> el paso. En estos casos los veh&iacute;culos <strong> deber&aacute;n</strong> <strong> detenerse uno detr&aacute;s de otro</strong> en el carril correspondiente hasta que tengan paso libre.<br><br><strong>Si</strong> en un paso a nivel <strong> no existieran barreras, semibarreras o sem&aacute;foros</strong>, ning&uacute;n usuario de la v&iacute;a&nbsp;deber&aacute; <strong> penetrar</strong> en &eacute;l sin antes haberse asegurado de que <strong> no se acerca ning&uacute;n veh&iacute;culo</strong> que circule sobre ra&iacute;les.<br><br><strong>El cruce</strong> de la v&iacute;a f&eacute;rrea <strong> deber&aacute; realizarse sin demora</strong> <strong> y</strong> despu&eacute;s de haberse asegurado de que, por las circunstancias de la circulaci&oacute;n o por otras causas, <strong> no existe</strong> <strong> riesgo</strong> <strong> de quedar</strong> <strong> inmovilizado dentro</strong> del paso.</p>",
+      "style": "",
+      "readable": "Pregunta: En un paso a nivel, ¿qué debe hacer si la barrera está en movimiento para levantarse? Respuesta A: Pasar cuando lo hagan otros vehículos, aunque esté la barrera en movimiento. Respuesta B: Pasar cuando el vehículo entre por debajo de la barrera, aunque esta siga en movimiento. Respuesta C: Detenerse hasta que la barrera esté completamente subida y permita el paso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 6341,
+      "pregunta": "Al aproximarse a un <span title='cruce.'>paso</span> a <span title='altura, cantidad.'>nivel</span> con las barreras en <span title='marcha.'>movimiento</span> <span title='hacia abajo, bajada, cuesta abajo.'>descendente</span> para <span title='no dejar, tapar.'>impedir</span> el <span title='cruce.'>paso</span> a los vehículos, ¿qué debe hacer?",
+      "foto": 1193417,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.1 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Acelerar para cruzar el <span title='cruce.'>paso</span> <span title='delante.'>antes</span> de que las barreras bajen del todo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Penetrar en el <span title='cruce.'>paso</span> a <span title='altura, cantidad.'>nivel</span> tras <span title='ver, mirar con atención.'>comprobar</span> que no se acerca ningún tren.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerse.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Queda prohibido</strong> <strong> penetrar</strong> en un <strong> paso a nivel o puente m&oacute;vil</strong> cuyas barreras o semibarreras est&eacute;n <strong> atravesadas o en movimiento</strong>, <strong> o</strong> cuando las indicaciones de sus <strong> sem&aacute;foros</strong> <strong> impidan</strong> el paso. En estos casos los veh&iacute;culos <strong> deber&aacute;n</strong> <strong> detenerse uno detr&aacute;s de otro</strong> en el carril correspondiente hasta que tengan paso libre.<br><br><strong>Si</strong> en un paso a nivel <strong> no existieran barreras, semibarreras o sem&aacute;foros</strong>, ning&uacute;n usuario de la v&iacute;a&nbsp;deber&aacute; <strong> penetrar</strong> en &eacute;l sin antes haberse asegurado de que <strong> no se acerca ning&uacute;n veh&iacute;culo</strong> que circule sobre ra&iacute;les.<br><br><strong>El cruce</strong> de la v&iacute;a f&eacute;rrea <strong> deber&aacute; realizarse sin demora</strong> <strong> y</strong> despu&eacute;s de haberse asegurado de que, por las circunstancias de la circulaci&oacute;n o por otras causas, <strong> no existe</strong> <strong> riesgo</strong> <strong> de quedar</strong> <strong> inmovilizado dentro</strong> del paso.</p>",
+      "style": "",
+      "readable": "Pregunta: Al aproximarse a un paso a nivel con las barreras en movimiento descendente para impedir el paso a los vehículos, ¿qué debe hacer? Respuesta A: Acelerar para cruzar el paso antes de que las barreras bajen del todo. Respuesta B: Penetrar en el paso a nivel tras comprobar que no se acerca ningún tren. Respuesta C: Detenerse.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90013031,
+      "pregunta": "En una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de <span title='dos, par.'>doble</span> sentido, se aproxima a este <span title='cruce.'>paso</span> a <span title='altura, cantidad.'>nivel</span> están las barreras bajadas o en movimiento, ¿dónde debe detenerse?",
+      "foto": 1192327,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.1 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "En el <span title='parte de la calzada.'>carril</span> derecho, <span title='posterior, trasera.'>detrás</span> del <span title='automóvil, turismo, camión...'>vehículo</span> rojo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En el <span title='parte de la calzada.'>carril</span> izquierdo, al <span title='costado.'>lado</span> del <span title='automóvil, turismo, camión...'>vehículo</span> rojo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En el <span title='parte de la calzada.'>carril</span> izquierdo o en el derecho, es indiferente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Queda prohibido</strong> <strong> penetrar</strong> en un <strong> paso a nivel o puente m&oacute;vil</strong> cuyas barreras o semibarreras est&eacute;n <strong> atravesadas o en movimiento</strong>, <strong> o</strong> cuando las indicaciones de sus <strong> sem&aacute;foros</strong> <strong> impidan</strong> el paso. En estos casos los veh&iacute;culos <strong> deber&aacute;n</strong> <strong> detenerse uno detr&aacute;s de otro</strong> en el carril correspondiente hasta que tengan paso libre.<br><br><strong>Si</strong> en un paso a nivel <strong> no existieran barreras, semibarreras o sem&aacute;foros</strong>, ning&uacute;n usuario de la v&iacute;a&nbsp;deber&aacute; <strong> penetrar</strong> en &eacute;l sin antes haberse asegurado de que <strong> no se acerca ning&uacute;n veh&iacute;culo</strong> que circule sobre ra&iacute;les.<br><br><strong>El cruce</strong> de la v&iacute;a f&eacute;rrea <strong> deber&aacute; realizarse sin demora</strong> <strong> y</strong> despu&eacute;s de haberse asegurado de que, por las circunstancias de la circulaci&oacute;n o por otras causas, <strong> no existe</strong> <strong> riesgo</strong> <strong> de quedar</strong> <strong> inmovilizado dentro</strong> del paso.</p>",
+      "style": "",
+      "readable": "Pregunta: En una vía de doble sentido, se aproxima a este paso a nivel están las barreras bajadas o en movimiento, ¿dónde debe detenerse? Respuesta A: En el carril derecho, detrás del vehículo rojo. Respuesta B: En el carril izquierdo, al lado del vehículo rojo. Respuesta C: En el carril izquierdo o en el derecho, es indiferente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90002047,
+      "pregunta": "Los ciclistas tienen <span title='preferencia.'>prioridad</span> de <span title='cruce.'>paso</span> respecto a los vehículos de motor...",
+      "foto": 190501,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "siempre que circulen en grupo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "únicamente en los pasos para ciclistas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "cuando circulen por un <span title='parte de la calzada.'>carril</span> bici <span title='correctamente.'>debidamente</span> señalizado.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores de un veh&iacute;culo de motor o ciclomotor tienen que <strong>ceder el paso a los ciclistas</strong>:</p>\r\n\r\n<ol>\r\n<li>Cuando <strong>atraviesen&nbsp;</strong>un<strong> carril-bici, paso para ciclistas </strong> o <strong> arc&eacute;n</strong> debidamente <strong> se&ntilde;alizado</strong>.</li>\r\n<li>Cuando giren para<strong> entrar en otra v&iacute;a y haya </strong> un<strong> ciclista</strong> en las <strong> proximidades</strong> de la intersecci&oacute;n.</li>\r\n<li>Cuando circulen <strong> en grupo </strong> y el<strong> primero haya iniciado</strong> <strong>el cruce</strong> o haya entrado en una glorieta. Cuando circulen en grupo se les considera como&nbsp;una &uacute;nica unidad m&oacute;vil.</li>\r\n<li>Cuando se tengan que aplicar las <strong> normas generales</strong> sobre <strong> prioridad de paso</strong> entre veh&iacute;culos (ceder el paso a la <strong> derecha</strong> como norma general).</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: Los ciclistas tienen prioridad de paso respecto a los vehículos de motor... Respuesta A: siempre que circulen en grupo. Respuesta B: únicamente en los pasos para ciclistas. Respuesta C: cuando circulen por un carril bici debidamente señalizado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 147308,
+      "pregunta": "En esta <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> sin señales de preferencia, circulan ciclistas, ¿cuándo debe cederles el paso?",
+      "foto": 1192365,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando se aproximen por la derecha.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cuando se aproximen por la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Nunca, los vehículos a <span title='el que genera la fuerza del vehículo.'>motor</span> <span title='en todos los casos o situaciones.'>siempre</span> tienen <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> <span title='encima.'>sobre</span> las bicicletas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores de un veh&iacute;culo de motor o ciclomotor tienen que <strong>ceder el paso a los ciclistas</strong>:</p>\r\n\r\n<ol>\r\n<li>Cuando <strong>atraviesen&nbsp;</strong>un<strong> carril-bici, paso para ciclistas </strong> o <strong> arc&eacute;n</strong> debidamente <strong> se&ntilde;alizado</strong>.</li>\r\n<li>Cuando giren para<strong> entrar en otra v&iacute;a y haya </strong> un<strong> ciclista</strong> en las <strong> proximidades</strong> de la intersecci&oacute;n.</li>\r\n<li>Cuando circulen <strong> en grupo </strong> y el<strong> primero haya iniciado</strong> <strong>el cruce</strong> o haya entrado en una glorieta. Cuando circulen en grupo se les considera como&nbsp;una &uacute;nica unidad m&oacute;vil.</li>\r\n<li>Cuando se tengan que aplicar las <strong> normas generales</strong> sobre <strong> prioridad de paso</strong> entre veh&iacute;culos (ceder el paso a la <strong> derecha</strong> como norma general).</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: En esta intersección sin señales de preferencia, circulan ciclistas, ¿cuándo debe cederles el paso? Respuesta A: Cuando se aproximen por la derecha. Respuesta B: Cuando se aproximen por la izquierda. Respuesta C: Nunca, los vehículos a motor siempre tienen preferencia sobre las bicicletas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 824070,
+      "pregunta": "En una intersección, ¿cuándo tienen <span title='preferencia.'>prioridad</span> de <span title='cruce.'>paso</span> los conductores de bicicletas respecto a los vehículos de motor?",
+      "foto": 1191869,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Siempre.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Nunca.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando, circulando en grupo, el primer <span title='conductor de bicicleta.'>ciclista</span> haya iniciado <span title='ahora.'>ya</span> el cruce.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores de un veh&iacute;culo de motor o ciclomotor tienen que <strong>ceder el paso a los ciclistas</strong>:</p>\r\n\r\n<ol>\r\n<li>Cuando <strong>atraviesen&nbsp;</strong>un<strong> carril-bici, paso para ciclistas </strong> o <strong> arc&eacute;n</strong> debidamente <strong> se&ntilde;alizado</strong>.</li>\r\n<li>Cuando giren para<strong> entrar en otra v&iacute;a y haya </strong> un<strong> ciclista</strong> en las <strong> proximidades</strong> de la intersecci&oacute;n.</li>\r\n<li>Cuando circulen <strong> en grupo </strong> y el<strong> primero haya iniciado</strong> <strong>el cruce</strong> o haya entrado en una glorieta. Cuando circulen en grupo se les considera como&nbsp;una &uacute;nica unidad m&oacute;vil.</li>\r\n<li>Cuando se tengan que aplicar las <strong> normas generales</strong> sobre <strong> prioridad de paso</strong> entre veh&iacute;culos (ceder el paso a la <strong> derecha</strong> como norma general).</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: En una intersección, ¿cuándo tienen prioridad de paso los conductores de bicicletas respecto a los vehículos de motor? Respuesta A: Siempre. Respuesta B: Nunca. Respuesta C: Cuando, circulando en grupo, el primer ciclista haya iniciado ya el cruce.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 852117007,
+      "pregunta": "Los ciclistas circulan en grupo, ¿quién pasará primero?",
+      "foto": 1191869,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Los ciclistas porque <span title='en todos los casos o situaciones.'>siempre</span> tienen <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> en los cruces.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El turismo, <span title='ahora.'>ya</span> que los ciclistas salen por la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los ciclistas, porque circulan en <span title='agrupación colectivo, conjunto.'>grupo</span> y el primero <span title='ahora.'>ya</span> está cruzando.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores de un veh&iacute;culo de motor o ciclomotor tienen que <strong>ceder el paso a los ciclistas</strong>:</p>\r\n\r\n<ol>\r\n<li>Cuando <strong>atraviesen&nbsp;</strong>un<strong> carril-bici, paso para ciclistas </strong> o <strong> arc&eacute;n</strong> debidamente <strong> se&ntilde;alizado</strong>.</li>\r\n<li>Cuando giren para<strong> entrar en otra v&iacute;a y haya </strong> un<strong> ciclista</strong> en las <strong> proximidades</strong> de la intersecci&oacute;n.</li>\r\n<li>Cuando circulen <strong> en grupo </strong> y el<strong> primero haya iniciado</strong> <strong>el cruce</strong> o haya entrado en una glorieta. Cuando circulen en grupo se les considera como&nbsp;una &uacute;nica unidad m&oacute;vil.</li>\r\n<li>Cuando se tengan que aplicar las <strong> normas generales</strong> sobre <strong> prioridad de paso</strong> entre veh&iacute;culos (ceder el paso a la <strong> derecha</strong> como norma general).</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: Los ciclistas circulan en grupo, ¿quién pasará primero? Respuesta A: Los ciclistas porque siempre tienen preferencia en los cruces. Respuesta B: El turismo, ya que los ciclistas salen por la izquierda. Respuesta C: Los ciclistas, porque circulan en grupo y el primero ya está cruzando.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 320327,
+      "pregunta": "Los conductores de bicicletas tienen <span title='preferencia.'>prioridad</span> de <span title='cruce.'>paso</span> respecto a los vehículos de motor...",
+      "foto": 1191500,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "cuando circulen por un <span title='cruce.'>paso</span> para ciclistas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "en las zonas peatonales <span title='correctamente.'>debidamente</span> señalizadas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "en todas las intersecciones.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores de un veh&iacute;culo de motor o ciclomotor tienen que <strong>ceder el paso a los ciclistas</strong>:</p>\r\n\r\n<ol>\r\n<li>Cuando <strong>atraviesen&nbsp;</strong>un<strong> carril-bici, paso para ciclistas </strong> o <strong> arc&eacute;n</strong> debidamente <strong> se&ntilde;alizado</strong>.</li>\r\n<li>Cuando giren para<strong> entrar en otra v&iacute;a y haya </strong> un<strong> ciclista</strong> en las <strong> proximidades</strong> de la intersecci&oacute;n.</li>\r\n<li>Cuando circulen <strong> en grupo </strong> y el<strong> primero haya iniciado</strong> <strong>el cruce</strong> o haya entrado en una glorieta. Cuando circulen en grupo se les considera como&nbsp;una &uacute;nica unidad m&oacute;vil.</li>\r\n<li>Cuando se tengan que aplicar las <strong> normas generales</strong> sobre <strong> prioridad de paso</strong> entre veh&iacute;culos (ceder el paso a la <strong> derecha</strong> como norma general).</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: Los conductores de bicicletas tienen prioridad de paso respecto a los vehículos de motor... Respuesta A: cuando circulen por un paso para ciclistas. Respuesta B: en las zonas peatonales debidamente señalizadas. Respuesta C: en todas las intersecciones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 891883,
+      "pregunta": "Para <span title='empezar a circular.'>incorporarse</span> a la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> principal, un <span title='coche.'>turismo</span> tiene que <span title='cruzar.'>atravesar</span> un <span title='parte de la calzada.'>carril</span> bici <span title='correctamente.'>debidamente</span> señalizado; ¿deberá ceder el <span title='cruce.'>paso</span> a los ciclistas que circulan por el mismo?",
+      "foto": 1194745,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí; los ciclistas tienen <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No; el <span title='coche.'>turismo</span> tiene <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo cuando los ciclistas circulen en grupo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores de un veh&iacute;culo de motor o ciclomotor tienen que <strong>ceder el paso a los ciclistas</strong>:</p>\r\n\r\n<ol>\r\n<li>Cuando <strong>atraviesen&nbsp;</strong>un<strong> carril-bici, paso para ciclistas </strong> o <strong> arc&eacute;n</strong> debidamente <strong> se&ntilde;alizado</strong>.</li>\r\n<li>Cuando giren para<strong> entrar en otra v&iacute;a y haya </strong> un<strong> ciclista</strong> en las <strong> proximidades</strong> de la intersecci&oacute;n.</li>\r\n<li>Cuando circulen <strong> en grupo </strong> y el<strong> primero haya iniciado</strong> <strong>el cruce</strong> o haya entrado en una glorieta. Cuando circulen en grupo se les considera como&nbsp;una &uacute;nica unidad m&oacute;vil.</li>\r\n<li>Cuando se tengan que aplicar las <strong> normas generales</strong> sobre <strong> prioridad de paso</strong> entre veh&iacute;culos (ceder el paso a la <strong> derecha</strong> como norma general).</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: Para incorporarse a la vía principal, un turismo tiene que atravesar un carril bici debidamente señalizado; ¿deberá ceder el paso a los ciclistas que circulan por el mismo? Respuesta A: Sí; los ciclistas tienen prioridad de paso. Respuesta B: No; el turismo tiene prioridad de paso. Respuesta C: Solo cuando los ciclistas circulen en grupo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 100057128,
+      "pregunta": "Un <span title='el que conduce el vehículo.'>conductor</span> gira con su <span title='automóvil, turismo, camión...'>vehículo</span> para <span title='ingresar, acceder, penetrar.'>entrar</span> en otra vía, ¿debe ceder el <span title='cruce.'>paso</span> a un <span title='persona caminante.'>peatón</span> que está cruzándola?",
+      "foto": 1193468,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, salvo que exista un <span title='cruce.'>paso</span> para peatones.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, aunque no exista un <span title='cruce.'>paso</span> para peatones.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si el <span title='persona caminante.'>peatón</span> no se da cuenta de la <span title='existencia, estancia.'>presencia</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores tienen que&nbsp;<strong>ceder el paso a los peatones</strong>:</p>\r\n\r\n<ol>\r\n<li>En los <strong>pasos para peatones</strong>, en las <strong>aceras</strong> y en las dem&aacute;s <strong>zonas peatonales</strong>.</li>\r\n<li>Cuando giren con su veh&iacute;culo para <strong> entrar en otra v&iacute;a </strong> y haya peatones cruz&aacute;ndola, aunque <strong> no exista paso</strong> para &eacute;stos.</li>\r\n<li>Cuando el veh&iacute;culo <strong> cruce un arc&eacute;n</strong> por el que est&eacute;n circulando peatones que no dispongan de zona peatonal.</li>\r\n<li>Cuando <strong> crucen las zonas peatonales</strong> por los pasos habilitados al efecto.</li>\r\n<li>Cuando vayan a&nbsp;subir&nbsp;o hayan bajado&nbsp;de un veh&iacute;culo de transporte colectivo de viajeros, en una parada se&ntilde;alizada, y est&eacute;n entre el&nbsp;veh&iacute;culo y la zona peatonal o refugio m&aacute;s cercano.</li>\r\n<li>Cuando transiten unidades militares a pie, filas escolares y comitivas organizadas.</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: Un conductor gira con su vehículo para entrar en otra vía, ¿debe ceder el paso a un peatón que está cruzándola? Respuesta A: No, salvo que exista un paso para peatones. Respuesta B: Sí, aunque no exista un paso para peatones. Respuesta C: Solo si el peatón no se da cuenta de la presencia del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 100011410,
+      "pregunta": "Al cruzar un arcén por el que circulan peatones en una <span title='espacio, lugar.'>zona</span> en la que no existe <span title='espacio, lugar.'>zona</span> peatonal, ¿qué debe hacer?",
+      "foto": 1194668,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Ceder el <span title='cruce.'>paso</span> a los peatones, pues tienen preferencia.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Avisar a los peatones de su <span title='existencia, estancia.'>presencia</span> con señales acústicas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Continuar circulando, <span title='ahora.'>ya</span> que tiene <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de paso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores tienen que&nbsp;<strong>ceder el paso a los peatones</strong>:</p>\r\n\r\n<ol>\r\n<li>En los <strong>pasos para peatones</strong>, en las <strong>aceras</strong> y en las dem&aacute;s <strong>zonas peatonales</strong>.</li>\r\n<li>Cuando giren con su veh&iacute;culo para <strong> entrar en otra v&iacute;a </strong> y haya peatones cruz&aacute;ndola, aunque <strong> no exista paso</strong> para &eacute;stos.</li>\r\n<li>Cuando el veh&iacute;culo <strong> cruce un arc&eacute;n</strong> por el que est&eacute;n circulando peatones que no dispongan de zona peatonal.</li>\r\n<li>Cuando <strong> crucen las zonas peatonales</strong> por los pasos habilitados al efecto.</li>\r\n<li>Cuando vayan a&nbsp;subir&nbsp;o hayan bajado&nbsp;de un veh&iacute;culo de transporte colectivo de viajeros, en una parada se&ntilde;alizada, y est&eacute;n entre el&nbsp;veh&iacute;culo y la zona peatonal o refugio m&aacute;s cercano.</li>\r\n<li>Cuando transiten unidades militares a pie, filas escolares y comitivas organizadas.</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: Al cruzar un arcén por el que circulan peatones en una zona en la que no existe zona peatonal, ¿qué debe hacer? Respuesta A: Ceder el paso a los peatones, pues tienen preferencia. Respuesta B: Avisar a los peatones de su presencia con señales acústicas. Respuesta C: Continuar circulando, ya que tiene preferencia de paso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 100010801,
+      "pregunta": "Tendrán <span title='preferencia.'>prioridad</span> de <span title='cruce.'>paso</span> <span title='encima.'>sobre</span> los vehículos los peatones que...",
+      "foto": 1193037,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "circulen por la calzada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "bajen de un <span title='autocar, vehículo para transporte colectivo.'>autobús</span> en una <span title='inmovilización.'>parada</span> señalizada y están entre el <span title='autocar, vehículo para transporte colectivo.'>autobús</span> y la <span title='espacio, lugar.'>zona</span> <span title='para los peatones.'>peatonal</span> más próxima.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "circulen por una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='adentro, en el interior.'>dentro</span> de poblado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores tienen que&nbsp;<strong>ceder el paso a los peatones</strong>:</p>\r\n\r\n<ol>\r\n<li>En los <strong>pasos para peatones</strong>, en las <strong>aceras</strong> y en las dem&aacute;s <strong>zonas peatonales</strong>.</li>\r\n<li>Cuando giren con su veh&iacute;culo para <strong> entrar en otra v&iacute;a </strong> y haya peatones cruz&aacute;ndola, aunque <strong> no exista paso</strong> para &eacute;stos.</li>\r\n<li>Cuando el veh&iacute;culo <strong> cruce un arc&eacute;n</strong> por el que est&eacute;n circulando peatones que no dispongan de zona peatonal.</li>\r\n<li>Cuando <strong> crucen las zonas peatonales</strong> por los pasos habilitados al efecto.</li>\r\n<li>Cuando vayan a&nbsp;subir&nbsp;o hayan bajado&nbsp;de un veh&iacute;culo de transporte colectivo de viajeros, en una parada se&ntilde;alizada, y est&eacute;n entre el&nbsp;veh&iacute;culo y la zona peatonal o refugio m&aacute;s cercano.</li>\r\n<li>Cuando transiten unidades militares a pie, filas escolares y comitivas organizadas.</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: Tendrán prioridad de paso sobre los vehículos los peatones que... Respuesta A: circulen por la calzada. Respuesta B: bajen de un autobús en una parada señalizada y están entre el autobús y la zona peatonal más próxima. Respuesta C: circulen por una vía dentro de poblado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 847513,
+      "pregunta": "¿En cuál de las siguientes situaciones, los peatones tienen <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de <span title='cruce.'>paso</span> <span title='encima.'>sobre</span> los conductores?",
+      "foto": 1194921,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando el <span title='el que conduce el vehículo.'>conductor</span> circule por una <span title='espacio, lugar.'>zona</span> peatonal.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cuando el <span title='el que conduce el vehículo.'>conductor</span> circule por las proximidades de centros escolares.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando el <span title='el que conduce el vehículo.'>conductor</span> circule cerca de recintos deportivos en día de <span title='excepcional, no común, diferente.'>especial</span> afluencia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores tienen que&nbsp;<strong>ceder el paso a los peatones</strong>:</p>\r\n\r\n<ol>\r\n<li>En los <strong>pasos para peatones</strong>, en las <strong>aceras</strong> y en las dem&aacute;s <strong>zonas peatonales</strong>.</li>\r\n<li>Cuando giren con su veh&iacute;culo para <strong> entrar en otra v&iacute;a </strong> y haya peatones cruz&aacute;ndola, aunque <strong> no exista paso</strong> para &eacute;stos.</li>\r\n<li>Cuando el veh&iacute;culo <strong> cruce un arc&eacute;n</strong> por el que est&eacute;n circulando peatones que no dispongan de zona peatonal.</li>\r\n<li>Cuando <strong> crucen las zonas peatonales</strong> por los pasos habilitados al efecto.</li>\r\n<li>Cuando vayan a&nbsp;subir&nbsp;o hayan bajado&nbsp;de un veh&iacute;culo de transporte colectivo de viajeros, en una parada se&ntilde;alizada, y est&eacute;n entre el&nbsp;veh&iacute;culo y la zona peatonal o refugio m&aacute;s cercano.</li>\r\n<li>Cuando transiten unidades militares a pie, filas escolares y comitivas organizadas.</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: ¿En cuál de las siguientes situaciones, los peatones tienen preferencia de paso sobre los conductores? Respuesta A: Cuando el conductor circule por una zona peatonal. Respuesta B: Cuando el conductor circule por las proximidades de centros escolares. Respuesta C: Cuando el conductor circule cerca de recintos deportivos en día de especial afluencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 8510052,
+      "pregunta": "Los conductores de vehículos deberán ceder el <span title='cruce.'>paso</span> a los peatones que suban a un <span title='autocar, vehículo para transporte colectivo.'>autobús</span> en una <span title='inmovilización.'>parada</span> señalizada...",
+      "foto": 191173,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "sólo cuando los peatones acceden al <span title='autocar, vehículo para transporte colectivo.'>autobús</span> por la <span title='entrada, acceso.'>puerta</span> delantera.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "siempre que los peatones se encuentren entre el <span title='autocar, vehículo para transporte colectivo.'>autobús</span> y la <span title='espacio, lugar.'>zona</span> <span title='para los peatones.'>peatonal</span> más próxima.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "sólo si el <span title='autocar, vehículo para transporte colectivo.'>autobús</span> es de <span title='traslado.'>transporte</span> <span title='colegial, estudiante.'>escolar</span> y de menores.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores tienen que&nbsp;<strong>ceder el paso a los peatones</strong>:</p>\r\n\r\n<ol>\r\n<li>En los <strong>pasos para peatones</strong>, en las <strong>aceras</strong> y en las dem&aacute;s <strong>zonas peatonales</strong>.</li>\r\n<li>Cuando giren con su veh&iacute;culo para <strong> entrar en otra v&iacute;a </strong> y haya peatones cruz&aacute;ndola, aunque <strong> no exista paso</strong> para &eacute;stos.</li>\r\n<li>Cuando el veh&iacute;culo <strong> cruce un arc&eacute;n</strong> por el que est&eacute;n circulando peatones que no dispongan de zona peatonal.</li>\r\n<li>Cuando <strong> crucen las zonas peatonales</strong> por los pasos habilitados al efecto.</li>\r\n<li>Cuando vayan a&nbsp;subir&nbsp;o hayan bajado&nbsp;de un veh&iacute;culo de transporte colectivo de viajeros, en una parada se&ntilde;alizada, y est&eacute;n entre el&nbsp;veh&iacute;culo y la zona peatonal o refugio m&aacute;s cercano.</li>\r\n<li>Cuando transiten unidades militares a pie, filas escolares y comitivas organizadas.</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: Los conductores de vehículos deberán ceder el paso a los peatones que suban a un autobús en una parada señalizada... Respuesta A: sólo cuando los peatones acceden al autobús por la puerta delantera. Respuesta B: siempre que los peatones se encuentren entre el autobús y la zona peatonal más próxima. Respuesta C: sólo si el autobús es de transporte escolar y de menores.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 100007809,
+      "pregunta": "Como <span title='ley.'>norma</span> general, los vehículos tienen <span title='preferencia.'>prioridad</span> <span title='encima.'>sobre</span> los peatones, aunque los conductores deberán cederle el <span title='cruce.'>paso</span> <span title='en todos los casos o situaciones.'>siempre</span> que...",
+      "foto": 1193903,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "los peatones se aproximen por su derecha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "los peatones estén cruzando la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> cerca de un <span title='cruce.'>paso</span> señalizado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "giren con su <span title='automóvil, turismo, camión...'>vehículo</span> en una <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> para <span title='ingresar, acceder, penetrar.'>entrar</span> en otra <span title='calzada, camino, carretera, calle, ruta.'>vía</span> y haya peatones cruzándola.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores tienen que&nbsp;<strong>ceder el paso a los peatones</strong>:</p>\r\n\r\n<ol>\r\n<li>En los <strong>pasos para peatones</strong>, en las <strong>aceras</strong> y en las dem&aacute;s <strong>zonas peatonales</strong>.</li>\r\n<li>Cuando giren con su veh&iacute;culo para <strong> entrar en otra v&iacute;a </strong> y haya peatones cruz&aacute;ndola, aunque <strong> no exista paso</strong> para &eacute;stos.</li>\r\n<li>Cuando el veh&iacute;culo <strong> cruce un arc&eacute;n</strong> por el que est&eacute;n circulando peatones que no dispongan de zona peatonal.</li>\r\n<li>Cuando <strong> crucen las zonas peatonales</strong> por los pasos habilitados al efecto.</li>\r\n<li>Cuando vayan a&nbsp;subir&nbsp;o hayan bajado&nbsp;de un veh&iacute;culo de transporte colectivo de viajeros, en una parada se&ntilde;alizada, y est&eacute;n entre el&nbsp;veh&iacute;culo y la zona peatonal o refugio m&aacute;s cercano.</li>\r\n<li>Cuando transiten unidades militares a pie, filas escolares y comitivas organizadas.</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, los vehículos tienen prioridad sobre los peatones, aunque los conductores deberán cederle el paso siempre que... Respuesta A: los peatones se aproximen por su derecha. Respuesta B: los peatones estén cruzando la vía cerca de un paso señalizado. Respuesta C: giren con su vehículo en una intersección para entrar en otra vía y haya peatones cruzándola.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 852115937,
+      "pregunta": "Un <span title='el que conduce el vehículo.'>conductor</span> tiene que <span title='cruzar.'>atravesar</span> la <span title='camino para los peatones.'>acera</span> para acceder a una gasolinera, ¿tiene <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de <span title='cruce.'>paso</span> <span title='encima.'>sobre</span> los peatones que circulan por dicha <span title='camino para los peatones.'>acera</span>?",
+      "foto": 190664,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, tiene <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de <span title='cruce.'>paso</span> el <span title='el que conduce el vehículo.'>conductor</span> <span title='encima.'>sobre</span> los peatones.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, excepto si los peatones circulan formando un grupo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, tienen <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de <span title='cruce.'>paso</span> los peatones <span title='encima.'>sobre</span> el conductor.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores tienen que&nbsp;<strong>ceder el paso a los peatones</strong>:</p>\r\n\r\n<ol>\r\n<li>En los <strong>pasos para peatones</strong>, en las <strong>aceras</strong> y en las dem&aacute;s <strong>zonas peatonales</strong>.</li>\r\n<li>Cuando giren con su veh&iacute;culo para <strong> entrar en otra v&iacute;a </strong> y haya peatones cruz&aacute;ndola, aunque <strong> no exista paso</strong> para &eacute;stos.</li>\r\n<li>Cuando el veh&iacute;culo <strong> cruce un arc&eacute;n</strong> por el que est&eacute;n circulando peatones que no dispongan de zona peatonal.</li>\r\n<li>Cuando <strong> crucen las zonas peatonales</strong> por los pasos habilitados al efecto.</li>\r\n<li>Cuando vayan a&nbsp;subir&nbsp;o hayan bajado&nbsp;de un veh&iacute;culo de transporte colectivo de viajeros, en una parada se&ntilde;alizada, y est&eacute;n entre el&nbsp;veh&iacute;culo y la zona peatonal o refugio m&aacute;s cercano.</li>\r\n<li>Cuando transiten unidades militares a pie, filas escolares y comitivas organizadas.</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: Un conductor tiene que atravesar la acera para acceder a una gasolinera, ¿tiene preferencia de paso sobre los peatones que circulan por dicha acera? Respuesta A: Sí, tiene preferencia de paso el conductor sobre los peatones. Respuesta B: Sí, excepto si los peatones circulan formando un grupo. Respuesta C: No, tienen preferencia de paso los peatones sobre el conductor.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90006805,
+      "pregunta": "Si encuentra esta señal, debe <span title='conocer.'>saber</span> que va a <span title='redondo.'>circular</span> por una vía...",
+      "foto": 1195172,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "donde se pueden <span title='hallar, descubrir.'>encontrar</span> animales salvajes en libertad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "destinada al <span title='cruce.'>paso</span> de ganado donde los animales tienen preferencia.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "destinada al <span title='cruce.'>paso</span> de ganado donde los vehículos tienen preferencia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores tienen prioridad de paso para sus veh&iacute;culos, respecto de los animales, salvo en los siguientes casos en los&nbsp;que deben&nbsp;<strong>ceder el paso</strong> a los <strong> animales: </strong></p>\r\n\r\n<ol>\r\n<li>En las <strong> ca&ntilde;adas debidamente se&ntilde;alizadas</strong>.</li>\r\n<li>Cuando vayan a girar con su veh&iacute;culo para <strong> entrar en otra v&iacute;a</strong> y haya animales cruz&aacute;ndola, aunque no exista paso para ellos.</li>\r\n<li>Cuando el veh&iacute;culo&nbsp;<strong>cruce un arc&eacute;n</strong> por el que est&eacute;n circulando animales que no dispongan de ca&ntilde;ada.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Para que las ca&ntilde;adas o pasos de ganado est&eacute;n bien se&ntilde;alizados, deber&aacute;n tener la se&ntilde;al P-23 \"Paso de animales dom&eacute;sticos\" y un panel complementario colocado debajo de la se&ntilde;al con la inscripci&oacute;n \"Ca&ntilde;ada\". Dicha se&ntilde;alizaci&oacute;n debe estar complementada con las correspondientes se&ntilde;ales de limitaci&oacute;n de velocidad.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Si encuentra esta señal, debe saber que va a circular por una vía... Respuesta A: donde se pueden encontrar animales salvajes en libertad. Respuesta B: destinada al paso de ganado donde los animales tienen preferencia. Respuesta C: destinada al paso de ganado donde los vehículos tienen preferencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 5995,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> tiene que <span title='cruzar.'>atravesar</span> un arcén por el que están transitando animales que no disponen de cañada; ¿quién tiene <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de paso?",
+      "foto": 1191488,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Los animales, pero sólo si forman rebaño.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='el que conduce el vehículo.'>conductor</span> del vehículo, al no tratarse de una cañada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los animales.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores tienen prioridad de paso para sus veh&iacute;culos, respecto de los animales, salvo en los siguientes casos en los&nbsp;que deben&nbsp;<strong>ceder el paso</strong> a los <strong> animales: </strong></p>\r\n\r\n<ol>\r\n<li>En las <strong> ca&ntilde;adas debidamente se&ntilde;alizadas</strong>.</li>\r\n<li>Cuando vayan a girar con su veh&iacute;culo para <strong> entrar en otra v&iacute;a</strong> y haya animales cruz&aacute;ndola, aunque no exista paso para ellos.</li>\r\n<li>Cuando el veh&iacute;culo&nbsp;<strong>cruce un arc&eacute;n</strong> por el que est&eacute;n circulando animales que no dispongan de ca&ntilde;ada.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Para que las ca&ntilde;adas o pasos de ganado est&eacute;n bien se&ntilde;alizados, deber&aacute;n tener la se&ntilde;al P-23 \"Paso de animales dom&eacute;sticos\" y un panel complementario colocado debajo de la se&ntilde;al con la inscripci&oacute;n \"Ca&ntilde;ada\". Dicha se&ntilde;alizaci&oacute;n debe estar complementada con las correspondientes se&ntilde;ales de limitaci&oacute;n de velocidad.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Un vehículo tiene que atravesar un arcén por el que están transitando animales que no disponen de cañada; ¿quién tiene preferencia de paso? Respuesta A: Los animales, pero sólo si forman rebaño. Respuesta B: El conductor del vehículo, al no tratarse de una cañada. Respuesta C: Los animales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 85209287,
+      "pregunta": "En esta situación, ¿tienen <span title='preferencia.'>prioridad</span> de <span title='cruce.'>paso</span> los animales <span title='encima.'>sobre</span> el vehículo?",
+      "foto": 1194577,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque la <span title='conjunto de señales.'>señalización</span> les da prioridad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque el <span title='automóvil, turismo, camión...'>vehículo</span> está cambiando de dirección.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, los animales en la <span title='zona por donde circulan los vehículos.'>calzada</span> <span title='jamás.'>nunca</span> tienen <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores tienen prioridad de paso para sus veh&iacute;culos, respecto de los animales, salvo en los siguientes casos en los&nbsp;que deben&nbsp;<strong>ceder el paso</strong> a los <strong> animales: </strong></p>\r\n\r\n<ol>\r\n<li>En las <strong> ca&ntilde;adas debidamente se&ntilde;alizadas</strong>.</li>\r\n<li>Cuando vayan a girar con su veh&iacute;culo para <strong> entrar en otra v&iacute;a</strong> y haya animales cruz&aacute;ndola, aunque no exista paso para ellos.</li>\r\n<li>Cuando el veh&iacute;culo&nbsp;<strong>cruce un arc&eacute;n</strong> por el que est&eacute;n circulando animales que no dispongan de ca&ntilde;ada.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Para que las ca&ntilde;adas o pasos de ganado est&eacute;n bien se&ntilde;alizados, deber&aacute;n tener la se&ntilde;al P-23 \"Paso de animales dom&eacute;sticos\" y un panel complementario colocado debajo de la se&ntilde;al con la inscripci&oacute;n \"Ca&ntilde;ada\". Dicha se&ntilde;alizaci&oacute;n debe estar complementada con las correspondientes se&ntilde;ales de limitaci&oacute;n de velocidad.</em></p>",
+      "style": "",
+      "readable": "Pregunta: En esta situación, ¿tienen prioridad de paso los animales sobre el vehículo? Respuesta A: Sí, porque la señalización les da prioridad. Respuesta B: Sí, porque el vehículo está cambiando de dirección. Respuesta C: No, los animales en la calzada nunca tienen prioridad de paso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90003042,
+      "pregunta": "Los animales tienen <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de <span title='cruce.'>paso</span> en el <span title='sitio, espacio, paraje.'>lugar</span> indicado con...",
+      "foto": 1193947,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": -1,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la <span title='signo.'>señal</span> C.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='signo.'>señal</span> A.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la <span title='signo.'>señal</span> B.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores tienen prioridad de paso para sus veh&iacute;culos, respecto de los animales, salvo en los siguientes casos en los&nbsp;que deben&nbsp;<strong>ceder el paso</strong> a los <strong> animales: </strong></p>\r\n\r\n<ol>\r\n<li>En las <strong> ca&ntilde;adas debidamente se&ntilde;alizadas</strong>.</li>\r\n<li>Cuando vayan a girar con su veh&iacute;culo para <strong> entrar en otra v&iacute;a</strong> y haya animales cruz&aacute;ndola, aunque no exista paso para ellos.</li>\r\n<li>Cuando el veh&iacute;culo&nbsp;<strong>cruce un arc&eacute;n</strong> por el que est&eacute;n circulando animales que no dispongan de ca&ntilde;ada.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Para que las ca&ntilde;adas o pasos de ganado est&eacute;n bien se&ntilde;alizados, deber&aacute;n tener la se&ntilde;al P-23 \"Paso de animales dom&eacute;sticos\" y un panel complementario colocado debajo de la se&ntilde;al con la inscripci&oacute;n \"Ca&ntilde;ada\". Dicha se&ntilde;alizaci&oacute;n debe estar complementada con las correspondientes se&ntilde;ales de limitaci&oacute;n de velocidad.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Los animales tienen preferencia de paso en el lugar indicado con... Respuesta A: la señal C. Respuesta B: la señal A. Respuesta C: la señal B.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 321377,
+      "pregunta": "Los conductores deben ceder el <span title='cruce.'>paso</span> a los animales...",
+      "foto": 1194577,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-3.2 (1-5.2)",
+      "refLibroRed": "1-5.2",
+      "video_Preg": "tntp0505",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "siempre que se crucen sus trayectorias.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "únicamente en las cañadas <span title='correctamente.'>debidamente</span> señalizadas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "cuando vayan a <span title='virar, torcer.'>girar</span> con su <span title='automóvil, turismo, camión...'>vehículo</span> para <span title='ingresar, acceder, penetrar.'>entrar</span> en otra <span title='calzada, camino, carretera, calle, ruta.'>vía</span> y haya animales cruzándola, aunque no exista <span title='cruce.'>paso</span> para éstos.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los conductores tienen prioridad de paso para sus veh&iacute;culos, respecto de los animales, salvo en los siguientes casos en los&nbsp;que deben&nbsp;<strong>ceder el paso</strong> a los <strong> animales: </strong></p>\r\n\r\n<ol>\r\n<li>En las <strong> ca&ntilde;adas debidamente se&ntilde;alizadas</strong>.</li>\r\n<li>Cuando vayan a girar con su veh&iacute;culo para <strong> entrar en otra v&iacute;a</strong> y haya animales cruz&aacute;ndola, aunque no exista paso para ellos.</li>\r\n<li>Cuando el veh&iacute;culo&nbsp;<strong>cruce un arc&eacute;n</strong> por el que est&eacute;n circulando animales que no dispongan de ca&ntilde;ada.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Para que las ca&ntilde;adas o pasos de ganado est&eacute;n bien se&ntilde;alizados, deber&aacute;n tener la se&ntilde;al P-23 \"Paso de animales dom&eacute;sticos\" y un panel complementario colocado debajo de la se&ntilde;al con la inscripci&oacute;n \"Ca&ntilde;ada\". Dicha se&ntilde;alizaci&oacute;n debe estar complementada con las correspondientes se&ntilde;ales de limitaci&oacute;n de velocidad.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Los conductores deben ceder el paso a los animales... Respuesta A: siempre que se crucen sus trayectorias. Respuesta B: únicamente en las cañadas debidamente señalizadas. Respuesta C: cuando vayan a girar con su vehículo para entrar en otra vía y haya animales cruzándola, aunque no exista paso para éstos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 100055983,
+      "pregunta": "¿Tiene <span title='preferencia.'>prioridad</span> de <span title='cruce.'>paso</span> una <span title='vehículo sanitario de urgencia.'>ambulancia</span> que circule con las señales luminosas apagadas?",
+      "foto": 1194728,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.1 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo tiene <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> en las vías urbanas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, tiene <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> en todo <span title='clase, modelo.'>tipo</span> de vías.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Son <strong> veh&iacute;culos prioritarios</strong> los de <strong> polic&iacute;a, extinci&oacute;n de incendios, protecci&oacute;n civil y salvamento, y asistencia sanitaria</strong>, que circulen <strong> en servicio urgente</strong> y <strong>se&ntilde;alicen su presencia&nbsp;</strong>con la&nbsp;utilizaci&oacute;n <strong>simult&aacute;nea </strong>de la se&ntilde;al <strong>luminosa </strong>y del aparato emisor de se&ntilde;ales <strong>ac&uacute;sticas </strong>especiales. <strong>Excepcionalmente</strong>, <strong>deber&aacute;n utilizar </strong>la se&ntilde;al <strong>luminosa aisladamente</strong>, <strong>cuando </strong>la omisi&oacute;n de las se&ntilde;ales ac&uacute;sticas especiales <strong>no entra&ntilde;e peligro</strong> alguno para los dem&aacute;s usuarios.<br><br>La se&ntilde;al <strong>luminosa</strong> (V-1 veh&iacute;culo prioritario), est&aacute; <strong>formada </strong>por un dispositivo luminoso, con <strong>una o varias</strong> luces, de color <strong> azul</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Tiene prioridad de paso una ambulancia que circule con las señales luminosas apagadas? Respuesta A: No. Respuesta B: Solo tiene preferencia en las vías urbanas. Respuesta C: Sí, tiene preferencia en todo tipo de vías.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 85209309,
+      "pregunta": "Como <span title='ley.'>norma</span> general, los vehículos <span title='que tienen prioridad o preferencia sobre los demás.'>prioritarios</span> que circulen en servicio urgente advertirán su presencia...",
+      "foto": 17113,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.1 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "con la <span title='aplicación.'>utilización</span> simultánea de la <span title='signo.'>señal</span> de <span title='urgencia, peligro.'>emergencia</span> y la <span title='signo.'>señal</span> acústica.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "mediante la <span title='aplicación.'>utilización</span> simultánea de la <span title='signo.'>señal</span> luminosa y la <span title='signo.'>señal</span> acústica.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "solamente con la <span title='signo.'>señal</span> acústica.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Son <strong> veh&iacute;culos prioritarios</strong> los de <strong> polic&iacute;a, extinci&oacute;n de incendios, protecci&oacute;n civil y salvamento, y asistencia sanitaria</strong>, que circulen <strong> en servicio urgente</strong> y <strong>se&ntilde;alicen su presencia&nbsp;</strong>con la&nbsp;utilizaci&oacute;n <strong>simult&aacute;nea </strong>de la se&ntilde;al <strong>luminosa </strong>y del aparato emisor de se&ntilde;ales <strong>ac&uacute;sticas </strong>especiales. <strong>Excepcionalmente</strong>, <strong>deber&aacute;n utilizar </strong>la se&ntilde;al <strong>luminosa aisladamente</strong>, <strong>cuando </strong>la omisi&oacute;n de las se&ntilde;ales ac&uacute;sticas especiales <strong>no entra&ntilde;e peligro</strong> alguno para los dem&aacute;s usuarios.<br><br>La se&ntilde;al <strong>luminosa</strong> (V-1 veh&iacute;culo prioritario), est&aacute; <strong>formada </strong>por un dispositivo luminoso, con <strong>una o varias</strong> luces, de color <strong> azul</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, los vehículos prioritarios que circulen en servicio urgente advertirán su presencia... Respuesta A: con la utilización simultánea de la señal de emergencia y la señal acústica. Respuesta B: mediante la utilización simultánea de la señal luminosa y la señal acústica. Respuesta C: solamente con la señal acústica.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 852113714,
+      "pregunta": "¿Está <span title='que se pueda hacer, autorizado.'>permitido</span> que los vehículos <span title='que tienen prioridad o preferencia sobre los demás.'>prioritarios</span> en servicio de <span title='prisa, apremio.'>urgencia</span> utilicen únicamente la <span title='signo.'>señal</span> luminosa?",
+      "foto": 17822,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.1 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "TNTP0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sólo en vías urbanas; en vías interurbanas deben <span title='utilizar.'>usar</span> <span title='en todos los casos o situaciones.'>siempre</span> la <span title='signo.'>señal</span> acústica.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, cuando no suponga un <span title='riesgo.'>peligro</span> para los <span title='otros.'>demás</span> usuarios.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, tienen que <span title='aplicar, usar.'>utilizar</span> simultáneamente la <span title='signo.'>señal</span> luminosa y acústica.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Son <strong> veh&iacute;culos prioritarios</strong> los de <strong> polic&iacute;a, extinci&oacute;n de incendios, protecci&oacute;n civil y salvamento, y asistencia sanitaria</strong>, que circulen <strong> en servicio urgente</strong> y <strong>se&ntilde;alicen su presencia&nbsp;</strong>con la&nbsp;utilizaci&oacute;n <strong>simult&aacute;nea </strong>de la se&ntilde;al <strong>luminosa </strong>y del aparato emisor de se&ntilde;ales <strong>ac&uacute;sticas </strong>especiales. <strong>Excepcionalmente</strong>, <strong>deber&aacute;n utilizar </strong>la se&ntilde;al <strong>luminosa aisladamente</strong>, <strong>cuando </strong>la omisi&oacute;n de las se&ntilde;ales ac&uacute;sticas especiales <strong>no entra&ntilde;e peligro</strong> alguno para los dem&aacute;s usuarios.<br><br>La se&ntilde;al <strong>luminosa</strong> (V-1 veh&iacute;culo prioritario), est&aacute; <strong>formada </strong>por un dispositivo luminoso, con <strong>una o varias</strong> luces, de color <strong> azul</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Está permitido que los vehículos prioritarios en servicio de urgencia utilicen únicamente la señal luminosa? Respuesta A: Sólo en vías urbanas; en vías interurbanas deben usar siempre la señal acústica. Respuesta B: Sí, cuando no suponga un peligro para los demás usuarios. Respuesta C: No, tienen que utilizar simultáneamente la señal luminosa y acústica.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 100034580,
+      "pregunta": "¿Están todos los usuarios de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> obligados a cumplir las señales de circulación?",
+      "foto": 17821,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.1 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp1001",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152673581",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, excepto los vehículos de urgencia, públicos o privados, cuando se hallen en servicio.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los conductores sí, los peatones no.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152673581/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=3807c88bc43cc9d9f9bd26d9348733fec543534dd29eb3fa6d6c414776aa23ac",
+      "daily_Preg": "k7gODzDWjXQg1YDZ9Nq",
+      "bunny_Preg": "86a1a000-a684-467f-b45f-c0243e512ad8",
+      "texts": "<p>En el caso de que estos veh&iacute;culos <strong> circulen realizando un servicio de urgencia y lo se&ntilde;alicen </strong> de la forma comentada, <strong> tendr&aacute;n prioridad de paso sobre los dem&aacute;s </strong> veh&iacute;culos y usuarios de la v&iacute;a. As&iacute; mismo, tendr&aacute;n prioridad de paso los equipos de mantenimiento de las instalaciones y de la infraestructura de la v&iacute;a y los veh&iacute;culos que acudan a realizar un servicio de auxilio en carretera.</p>\r\n\r\n<p>Adem&aacute;s, podr&aacute;n circular por encima de los l&iacute;mites de velocidad y <strong> estar&aacute;n exentos de cumplir</strong> otras <strong>normas o se&ntilde;ales</strong>,<strong> </strong> bajo su exclusiva responsabilidad, excepto la de los Agentes.</p>\r\n\r\n<p>No obstante, <strong>cuidar&aacute;n de no vulnerar la prioridad de paso en las intersecciones o las se&ntilde;ales de los sem&aacute;foros</strong>, sin antes asegurarse de que no existe riesgo de atropello y que los dem&aacute;s conductores han detenido su marcha o se disponen a facilitar la suya.</p>\r\n\r\n<p>En <strong>autopista y autov&iacute;a</strong>, cuando circulen en servicio urgente y no comprometan la seguridad, <strong>excepcionalmente podr&aacute;n dar media vuelta o marchar hacia atr&aacute;s, circular en sentido contrario, siempre que lo hagan por el arc&eacute;n</strong>, o penetrar en la mediana o en sus pasos transversales.</p>\r\n\r\n<p>Tambi&eacute;n se les permite pasar por las v&iacute;as que est&eacute;n siendo reparadas siempre que puedan hacerlo sin peligro y sin crear da&ntilde;os a la obra.</p>\r\n\r\n<p>Los veh&iacute;culos de&nbsp;<strong>auxilio en v&iacute;as p&uacute;blicas</strong>&nbsp;que acudan a realizar un servicio&nbsp;<strong>tendr&aacute;n preferencia de paso</strong>&nbsp;cuando desarrollen una operaci&oacute;n de auxilio y as&iacute; lo hayan comunicado a la autoridad competente en materia de regulaci&oacute;n, ordenaci&oacute;n y gesti&oacute;n del tr&aacute;fico.&nbsp;<strong>Cuando el veh&iacute;culo est&eacute; en misi&oacute;n de acceso o llegada al escenario har&aacute; uso de la se&ntilde;al luminosa</strong> (V-2 amarillo auto) y, en caso de disponer de ella, de la ac&uacute;stica tritonal (bip-bip-bip). Cuando se encuentre realizando las tareas de auxilio, &uacute;nicamente har&aacute; uso de la se&ntilde;al luminosa.&nbsp;<strong>No podr&aacute;n realizar ninguna operaci&oacute;n que tenga por objeto la reparaci&oacute;n del veh&iacute;culo en la propia v&iacute;a, salvo que requiera menos tiempo</strong>&nbsp;que la retirada del veh&iacute;culo inmovilizado <strong>o</strong> sea&nbsp;<strong>imprescindible para poder retirarlo.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Están todos los usuarios de la vía obligados a cumplir las señales de circulación? Respuesta A: Sí, excepto los vehículos de urgencia, públicos o privados, cuando se hallen en servicio. Respuesta B: No. Respuesta C: Los conductores sí, los peatones no.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 6356,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> de un <span title='automóvil, turismo, camión...'>vehículo</span> de auxilio en vías públicas que acuda a <span title='ejecutar, hacer.'>realizar</span> una <span title='actuación, trabajo, maniobra.'>operación</span> de auxilio en carretera, ¿tiene <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de <span title='cruce.'>paso</span> <span title='encima.'>sobre</span> los <span title='otros.'>demás</span> vehículos?",
+      "foto": 18975,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.1 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No; debe respetar las normas de <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de paso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sólo si el <span title='circulación.'>tráfico</span> está <span title='atascado.'>saturado</span> a <span title='motivo, porqué, razón.'>causa</span> del <span title='automóvil, turismo, camión...'>vehículo</span> accidentado o averiado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, y <span title='también.'>además</span> está <span title='libre.'>exento</span> de cumplir otras normas o señales.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En el caso de que estos veh&iacute;culos <strong> circulen realizando un servicio de urgencia y lo se&ntilde;alicen </strong> de la forma comentada, <strong> tendr&aacute;n prioridad de paso sobre los dem&aacute;s </strong> veh&iacute;culos y usuarios de la v&iacute;a. As&iacute; mismo, tendr&aacute;n prioridad de paso los equipos de mantenimiento de las instalaciones y de la infraestructura de la v&iacute;a y los veh&iacute;culos que acudan a realizar un servicio de auxilio en carretera.</p>\r\n\r\n<p>Adem&aacute;s, podr&aacute;n circular por encima de los l&iacute;mites de velocidad y <strong> estar&aacute;n exentos de cumplir</strong> otras <strong>normas o se&ntilde;ales</strong>,<strong> </strong> bajo su exclusiva responsabilidad, excepto la de los Agentes.</p>\r\n\r\n<p>No obstante, <strong>cuidar&aacute;n de no vulnerar la prioridad de paso en las intersecciones o las se&ntilde;ales de los sem&aacute;foros</strong>, sin antes asegurarse de que no existe riesgo de atropello y que los dem&aacute;s conductores han detenido su marcha o se disponen a facilitar la suya.</p>\r\n\r\n<p>En <strong>autopista y autov&iacute;a</strong>, cuando circulen en servicio urgente y no comprometan la seguridad, <strong>excepcionalmente podr&aacute;n dar media vuelta o marchar hacia atr&aacute;s, circular en sentido contrario, siempre que lo hagan por el arc&eacute;n</strong>, o penetrar en la mediana o en sus pasos transversales.</p>\r\n\r\n<p>Tambi&eacute;n se les permite pasar por las v&iacute;as que est&eacute;n siendo reparadas siempre que puedan hacerlo sin peligro y sin crear da&ntilde;os a la obra.</p>\r\n\r\n<p>Los veh&iacute;culos de&nbsp;<strong>auxilio en v&iacute;as p&uacute;blicas</strong>&nbsp;que acudan a realizar un servicio&nbsp;<strong>tendr&aacute;n preferencia de paso</strong>&nbsp;cuando desarrollen una operaci&oacute;n de auxilio y as&iacute; lo hayan comunicado a la autoridad competente en materia de regulaci&oacute;n, ordenaci&oacute;n y gesti&oacute;n del tr&aacute;fico.&nbsp;<strong>Cuando el veh&iacute;culo est&eacute; en misi&oacute;n de acceso o llegada al escenario har&aacute; uso de la se&ntilde;al luminosa</strong> (V-2 amarillo auto) y, en caso de disponer de ella, de la ac&uacute;stica tritonal (bip-bip-bip). Cuando se encuentre realizando las tareas de auxilio, &uacute;nicamente har&aacute; uso de la se&ntilde;al luminosa.&nbsp;<strong>No podr&aacute;n realizar ninguna operaci&oacute;n que tenga por objeto la reparaci&oacute;n del veh&iacute;culo en la propia v&iacute;a, salvo que requiera menos tiempo</strong>&nbsp;que la retirada del veh&iacute;culo inmovilizado <strong>o</strong> sea&nbsp;<strong>imprescindible para poder retirarlo.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: El conductor de un vehículo de auxilio en vías públicas que acuda a realizar una operación de auxilio en carretera, ¿tiene preferencia de paso sobre los demás vehículos? Respuesta A: No; debe respetar las normas de preferencia de paso. Respuesta B: Sólo si el tráfico está saturado a causa del vehículo accidentado o averiado. Respuesta C: Sí, y además está exento de cumplir otras normas o señales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    }
+  ],
+  "next_tests": [
+    10503,
+    20101,
+    20102
+  ],
+  "numTest": "10502"
+}

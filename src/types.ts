@@ -19,12 +19,24 @@ export interface Question {
 export interface TestItem {
   id: number;
   title: string;
+  tema?: string;
+  subtema?: string;
   questions: Question[];
+}
+
+export interface FamilySummary {
+  id: number;
+  name: string;
+  description: string;
+  isThematic: boolean;
+  testsCount: number;
+  questionsCount: number;
 }
 
 export interface TestsDataset {
   familyId: number;
   familyName: string;
+  isThematic?: boolean;
   tests: TestItem[];
 }
 
@@ -40,17 +52,18 @@ export interface TestAttempt {
 }
 
 export interface InProgressSession {
+  familyId: number;
   testId: number | null;
   title: string;
   mode: TestMode;
   currentIndex: number;
-  answers: Record<number, number>; // questionId -> selected option index (0, 1, 2)
+  answers: Record<number, number>;
   questionIds: number[];
   startedAt: number;
 }
 
 export interface UserProgress {
-  attemptsByTest: Record<number, TestAttempt[]>;
+  attemptsByTest: Record<string, TestAttempt[]>; // key: `${familyId}:${testId}`
   questionErrors: Record<number, number>; // questionId -> failure count
   flaggedQuestions: number[];
   lastSession: InProgressSession | null;

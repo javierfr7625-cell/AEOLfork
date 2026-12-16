@@ -5,6 +5,8 @@ import { ModalDialog } from './ModalDialog';
 type ThemePref = 'light dark' | 'light' | 'dark';
 
 interface HeaderProps {
+  familyId: number;
+  familyName: string;
   approvedCount: number;
   totalTests: number;
   bestStreak: number;
@@ -13,6 +15,8 @@ interface HeaderProps {
 }
 
 export function Header({
+  familyId,
+  familyName,
   approvedCount,
   totalTests,
   bestStreak,
@@ -85,7 +89,7 @@ export function Header({
                   AEOL <span className="text-sky-600 dark:text-sky-400">Permiso B</span>
                 </div>
                 <div className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                  [134] Examen DGT · {totalTests} tests
+                  [{familyId}] {familyName} · {totalTests} {totalTests === 1 ? 'test' : 'tests'}
                 </div>
               </div>
             </button>

@@ -4,13 +4,22 @@ import type { TestAttempt, TestItem, TestMode } from '../types';
 import { ModalDialog } from './ModalDialog';
 
 interface TestLaunchModalProps {
+  familyId: number;
+  familyName: string;
   test: TestItem | null;
   attempts: TestAttempt[];
   onClose: () => void;
   onStart: (test: TestItem, mode: TestMode) => void;
 }
 
-export function TestLaunchModal({ test, attempts, onClose, onStart }: TestLaunchModalProps) {
+export function TestLaunchModal({
+  familyId,
+  familyName,
+  test,
+  attempts,
+  onClose,
+  onStart,
+}: TestLaunchModalProps) {
   const [showStats, setShowStats] = useState(false);
 
   if (!test) return null;
@@ -36,11 +45,14 @@ export function TestLaunchModal({ test, attempts, onClose, onStart }: TestLaunch
             </div>
             <div>
               <span className="text-[11px] font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">
-                [134] Examen permiso B
+                [{familyId}] {familyName}
               </span>
               <h1 id="launch-modal-title" className="text-xl font-bold leading-tight">
                 Test {test.id}
               </h1>
+              {test.subtema && (
+                <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">{test.subtema}</p>
+              )}
             </div>
           </div>
           <button

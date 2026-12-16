@@ -1,0 +1,1405 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "60104"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100055990,
+      "pregunta": "Un <span title='coche.'>turismo</span> acaba de <span title='entrar.'>pasar</span> satisfactoriamente la <span title='la de delante.'>primera</span> <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> periódica, ¿cuándo debe <span title='entrar.'>pasar</span> la siguiente?",
+      "foto": 18011,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.1 (6-2.2.1)",
+      "refLibroRed": "6-2.2.1",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "A los cuatro años.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A los dos años.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Al año siguiente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<p>Los veh&iacute;culos matriculados deben pasar la inspecci&oacute;n t&eacute;cnica peri&oacute;dica antes de finalizar la vigencia indicada en su tarjeta ITV, pudiendo pasar dicha inspecci&oacute;n <strong>hasta 30 d&iacute;as naturales antes </strong>de dicha fecha. No obstante, la nueva vigencia empezar&aacute; a contar cuando finalice la vigencia anterior.</p>\r\n\r\n<p><strong>Frecuencia de las inspecciones t&eacute;cnicas peri&oacute;dicas:</strong></p>\r\n\r\n<ul>\r\n<li>Ciclomotores de dos ruedas:\r\n<ul>\r\n<li>Hasta tres a&ntilde;os,&nbsp;no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de tres a&ntilde;os,&nbsp;cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores de tres ruedas, cuadriciclos ligeros, motocicletas, veh&iacute;culos de tres ruedas, cuadriciclos y quads:\r\n<ul>\r\n<li>Hasta cuatro a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de cuatro a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para el transporte de personas hasta 9 plazas incluido el conductor. (Turismos de uso privado y autocaravanas):\r\n<ul>\r\n<li>Hasta cuatro a&ntilde;os,&nbsp;no la pasan (Exentos).</li>\r\n<li>De cuatro a diez a&ntilde;os,&nbsp;cada 2 a&ntilde;os (Bienal).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os,&nbsp;cada a&ntilde;o (Anual).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor concebidos y fabricados principalmente para el transporte de mercanc&iacute;as y veh&iacute;culos mixtos cuya MMA no supere 3,5 toneladas:\r\n<ul>\r\n<li>Hasta dos a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De dos a seis a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n<li>De seis a diez a&ntilde;os, cada a&ntilde;o (Anual).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os, cada 6 meses (Semestral).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Remolques con MMA superior a 750 kg:\r\n<ul>\r\n<li>Hasta diez a&ntilde;os, cada a&ntilde;o (Anual).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os, cada 6 meses (Semestral).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Caravanas remolcadas de m&aacute;s de 750 kg hasta 3,5 toneladas de MMA:\r\n<ul>\r\n<li>Hasta seis a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de seis a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: Un turismo acaba de pasar satisfactoriamente la primera inspección técnica periódica, ¿cuándo debe pasar la siguiente? Respuesta A: A los cuatro años. Respuesta B: A los dos años. Respuesta C: Al año siguiente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100058235,
+      "pregunta": "¿Cuándo debe <span title='entrar.'>pasar</span> una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> su <span title='la de delante.'>primera</span> <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> periódica?",
+      "foto": 1191143,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.1 (6-2.2.1)",
+      "refLibroRed": "6-2.2.1",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "A los cinco años de antigüedad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A los cuatro años de antigüedad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A los seis años de antigüedad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<p>Los veh&iacute;culos matriculados deben pasar la inspecci&oacute;n t&eacute;cnica peri&oacute;dica antes de finalizar la vigencia indicada en su tarjeta ITV, pudiendo pasar dicha inspecci&oacute;n <strong>hasta 30 d&iacute;as naturales antes </strong>de dicha fecha. No obstante, la nueva vigencia empezar&aacute; a contar cuando finalice la vigencia anterior.</p>\r\n\r\n<p><strong>Frecuencia de las inspecciones t&eacute;cnicas peri&oacute;dicas:</strong></p>\r\n\r\n<ul>\r\n<li>Ciclomotores de dos ruedas:\r\n<ul>\r\n<li>Hasta tres a&ntilde;os,&nbsp;no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de tres a&ntilde;os,&nbsp;cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores de tres ruedas, cuadriciclos ligeros, motocicletas, veh&iacute;culos de tres ruedas, cuadriciclos y quads:\r\n<ul>\r\n<li>Hasta cuatro a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de cuatro a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para el transporte de personas hasta 9 plazas incluido el conductor. (Turismos de uso privado y autocaravanas):\r\n<ul>\r\n<li>Hasta cuatro a&ntilde;os,&nbsp;no la pasan (Exentos).</li>\r\n<li>De cuatro a diez a&ntilde;os,&nbsp;cada 2 a&ntilde;os (Bienal).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os,&nbsp;cada a&ntilde;o (Anual).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor concebidos y fabricados principalmente para el transporte de mercanc&iacute;as y veh&iacute;culos mixtos cuya MMA no supere 3,5 toneladas:\r\n<ul>\r\n<li>Hasta dos a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De dos a seis a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n<li>De seis a diez a&ntilde;os, cada a&ntilde;o (Anual).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os, cada 6 meses (Semestral).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Remolques con MMA superior a 750 kg:\r\n<ul>\r\n<li>Hasta diez a&ntilde;os, cada a&ntilde;o (Anual).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os, cada 6 meses (Semestral).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Caravanas remolcadas de m&aacute;s de 750 kg hasta 3,5 toneladas de MMA:\r\n<ul>\r\n<li>Hasta seis a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de seis a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Cuándo debe pasar una motocicleta su primera inspección técnica periódica? Respuesta A: A los cinco años de antigüedad. Respuesta B: A los cuatro años de antigüedad. Respuesta C: A los seis años de antigüedad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 8510371,
+      "pregunta": "Si una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> acaba de <span title='entrar.'>pasar</span> su <span title='la de delante.'>primera</span> <span title='examen.'>revisión</span> <span title='mecánica.'>técnica</span> periódica, debe <span title='entrar.'>pasar</span> su siguiente <span title='examen.'>revisión</span> periódica en un plazo de...",
+      "foto": 1193349,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.1 (6-2.2.1)",
+      "refLibroRed": "6-2.2.1",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "2 años.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "1 año.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "6 meses.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<p>Los veh&iacute;culos matriculados deben pasar la inspecci&oacute;n t&eacute;cnica peri&oacute;dica antes de finalizar la vigencia indicada en su tarjeta ITV, pudiendo pasar dicha inspecci&oacute;n <strong>hasta 30 d&iacute;as naturales antes </strong>de dicha fecha. No obstante, la nueva vigencia empezar&aacute; a contar cuando finalice la vigencia anterior.</p>\r\n\r\n<p><strong>Frecuencia de las inspecciones t&eacute;cnicas peri&oacute;dicas:</strong></p>\r\n\r\n<ul>\r\n<li>Ciclomotores de dos ruedas:\r\n<ul>\r\n<li>Hasta tres a&ntilde;os,&nbsp;no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de tres a&ntilde;os,&nbsp;cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores de tres ruedas, cuadriciclos ligeros, motocicletas, veh&iacute;culos de tres ruedas, cuadriciclos y quads:\r\n<ul>\r\n<li>Hasta cuatro a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de cuatro a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para el transporte de personas hasta 9 plazas incluido el conductor. (Turismos de uso privado y autocaravanas):\r\n<ul>\r\n<li>Hasta cuatro a&ntilde;os,&nbsp;no la pasan (Exentos).</li>\r\n<li>De cuatro a diez a&ntilde;os,&nbsp;cada 2 a&ntilde;os (Bienal).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os,&nbsp;cada a&ntilde;o (Anual).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor concebidos y fabricados principalmente para el transporte de mercanc&iacute;as y veh&iacute;culos mixtos cuya MMA no supere 3,5 toneladas:\r\n<ul>\r\n<li>Hasta dos a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De dos a seis a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n<li>De seis a diez a&ntilde;os, cada a&ntilde;o (Anual).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os, cada 6 meses (Semestral).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Remolques con MMA superior a 750 kg:\r\n<ul>\r\n<li>Hasta diez a&ntilde;os, cada a&ntilde;o (Anual).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os, cada 6 meses (Semestral).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Caravanas remolcadas de m&aacute;s de 750 kg hasta 3,5 toneladas de MMA:\r\n<ul>\r\n<li>Hasta seis a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de seis a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: Si una motocicleta acaba de pasar su primera revisión técnica periódica, debe pasar su siguiente revisión periódica en un plazo de... Respuesta A: 2 años. Respuesta B: 1 año. Respuesta C: 6 meses.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100058337,
+      "pregunta": "¿Cuándo debe <span title='entrar.'>pasar</span> un <span title='coche.'>turismo</span> su <span title='la de delante.'>primera</span> <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> periódica?",
+      "foto": 18011,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.1 (6-2.2.1)",
+      "refLibroRed": "6-2.2.1",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "A los 3 años, a <span title='salir, marchar.'>partir</span> de la <span title='día mes y año.'>fecha</span> de la <span title='la de delante.'>primera</span> matriculación.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A los 4 años, a <span title='salir, marchar.'>partir</span> de la <span title='día mes y año.'>fecha</span> de fabricación o importación.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A los 4 años, a <span title='salir, marchar.'>partir</span> de la <span title='día mes y año.'>fecha</span> de la <span title='la de delante.'>primera</span> matriculación.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<p>Los veh&iacute;culos matriculados deben pasar la inspecci&oacute;n t&eacute;cnica peri&oacute;dica antes de finalizar la vigencia indicada en su tarjeta ITV, pudiendo pasar dicha inspecci&oacute;n <strong>hasta 30 d&iacute;as naturales antes </strong>de dicha fecha. No obstante, la nueva vigencia empezar&aacute; a contar cuando finalice la vigencia anterior.</p>\r\n\r\n<p><strong>Frecuencia de las inspecciones t&eacute;cnicas peri&oacute;dicas:</strong></p>\r\n\r\n<ul>\r\n<li>Ciclomotores de dos ruedas:\r\n<ul>\r\n<li>Hasta tres a&ntilde;os,&nbsp;no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de tres a&ntilde;os,&nbsp;cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores de tres ruedas, cuadriciclos ligeros, motocicletas, veh&iacute;culos de tres ruedas, cuadriciclos y quads:\r\n<ul>\r\n<li>Hasta cuatro a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de cuatro a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para el transporte de personas hasta 9 plazas incluido el conductor. (Turismos de uso privado y autocaravanas):\r\n<ul>\r\n<li>Hasta cuatro a&ntilde;os,&nbsp;no la pasan (Exentos).</li>\r\n<li>De cuatro a diez a&ntilde;os,&nbsp;cada 2 a&ntilde;os (Bienal).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os,&nbsp;cada a&ntilde;o (Anual).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor concebidos y fabricados principalmente para el transporte de mercanc&iacute;as y veh&iacute;culos mixtos cuya MMA no supere 3,5 toneladas:\r\n<ul>\r\n<li>Hasta dos a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De dos a seis a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n<li>De seis a diez a&ntilde;os, cada a&ntilde;o (Anual).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os, cada 6 meses (Semestral).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Remolques con MMA superior a 750 kg:\r\n<ul>\r\n<li>Hasta diez a&ntilde;os, cada a&ntilde;o (Anual).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os, cada 6 meses (Semestral).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Caravanas remolcadas de m&aacute;s de 750 kg hasta 3,5 toneladas de MMA:\r\n<ul>\r\n<li>Hasta seis a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de seis a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Cuándo debe pasar un turismo su primera inspección técnica periódica? Respuesta A: A los 3 años, a partir de la fecha de la primera matriculación. Respuesta B: A los 4 años, a partir de la fecha de fabricación o importación. Respuesta C: A los 4 años, a partir de la fecha de la primera matriculación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 90002052,
+      "pregunta": "Un <span title='coche.'>turismo</span> de uso <span title='particular, personal, propio.'>privado</span> con once años de antigüedad, debe someterse a la <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> periódica...",
+      "foto": 18011,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.1 (6-2.2.1)",
+      "refLibroRed": "6-2.2.1",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "cada año.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "cada dos años.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "cada cuatro años.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<p>Los veh&iacute;culos matriculados deben pasar la inspecci&oacute;n t&eacute;cnica peri&oacute;dica antes de finalizar la vigencia indicada en su tarjeta ITV, pudiendo pasar dicha inspecci&oacute;n <strong>hasta 30 d&iacute;as naturales antes </strong>de dicha fecha. No obstante, la nueva vigencia empezar&aacute; a contar cuando finalice la vigencia anterior.</p>\r\n\r\n<p><strong>Frecuencia de las inspecciones t&eacute;cnicas peri&oacute;dicas:</strong></p>\r\n\r\n<ul>\r\n<li>Ciclomotores de dos ruedas:\r\n<ul>\r\n<li>Hasta tres a&ntilde;os,&nbsp;no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de tres a&ntilde;os,&nbsp;cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores de tres ruedas, cuadriciclos ligeros, motocicletas, veh&iacute;culos de tres ruedas, cuadriciclos y quads:\r\n<ul>\r\n<li>Hasta cuatro a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de cuatro a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para el transporte de personas hasta 9 plazas incluido el conductor. (Turismos de uso privado y autocaravanas):\r\n<ul>\r\n<li>Hasta cuatro a&ntilde;os,&nbsp;no la pasan (Exentos).</li>\r\n<li>De cuatro a diez a&ntilde;os,&nbsp;cada 2 a&ntilde;os (Bienal).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os,&nbsp;cada a&ntilde;o (Anual).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor concebidos y fabricados principalmente para el transporte de mercanc&iacute;as y veh&iacute;culos mixtos cuya MMA no supere 3,5 toneladas:\r\n<ul>\r\n<li>Hasta dos a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De dos a seis a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n<li>De seis a diez a&ntilde;os, cada a&ntilde;o (Anual).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os, cada 6 meses (Semestral).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Remolques con MMA superior a 750 kg:\r\n<ul>\r\n<li>Hasta diez a&ntilde;os, cada a&ntilde;o (Anual).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os, cada 6 meses (Semestral).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Caravanas remolcadas de m&aacute;s de 750 kg hasta 3,5 toneladas de MMA:\r\n<ul>\r\n<li>Hasta seis a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de seis a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: Un turismo de uso privado con once años de antigüedad, debe someterse a la inspección técnica periódica... Respuesta A: cada año. Respuesta B: cada dos años. Respuesta C: cada cuatro años.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 85212591,
+      "pregunta": "Una furgoneta con una <span title='el tiempo que ha pasado.'>antigüedad</span> de 8 años, ¿con qué frecuencia debe <span title='entrar.'>pasar</span> la <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> periódica?",
+      "foto": 1192068,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.1 (6-2.2.1)",
+      "refLibroRed": "6-2.2.1",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Anual.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Semestral.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Bienal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<p>Los veh&iacute;culos matriculados deben pasar la inspecci&oacute;n t&eacute;cnica peri&oacute;dica antes de finalizar la vigencia indicada en su tarjeta ITV, pudiendo pasar dicha inspecci&oacute;n <strong>hasta 30 d&iacute;as naturales antes </strong>de dicha fecha. No obstante, la nueva vigencia empezar&aacute; a contar cuando finalice la vigencia anterior.</p>\r\n\r\n<p><strong>Frecuencia de las inspecciones t&eacute;cnicas peri&oacute;dicas:</strong></p>\r\n\r\n<ul>\r\n<li>Ciclomotores de dos ruedas:\r\n<ul>\r\n<li>Hasta tres a&ntilde;os,&nbsp;no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de tres a&ntilde;os,&nbsp;cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores de tres ruedas, cuadriciclos ligeros, motocicletas, veh&iacute;culos de tres ruedas, cuadriciclos y quads:\r\n<ul>\r\n<li>Hasta cuatro a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de cuatro a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para el transporte de personas hasta 9 plazas incluido el conductor. (Turismos de uso privado y autocaravanas):\r\n<ul>\r\n<li>Hasta cuatro a&ntilde;os,&nbsp;no la pasan (Exentos).</li>\r\n<li>De cuatro a diez a&ntilde;os,&nbsp;cada 2 a&ntilde;os (Bienal).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os,&nbsp;cada a&ntilde;o (Anual).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor concebidos y fabricados principalmente para el transporte de mercanc&iacute;as y veh&iacute;culos mixtos cuya MMA no supere 3,5 toneladas:\r\n<ul>\r\n<li>Hasta dos a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De dos a seis a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n<li>De seis a diez a&ntilde;os, cada a&ntilde;o (Anual).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os, cada 6 meses (Semestral).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Remolques con MMA superior a 750 kg:\r\n<ul>\r\n<li>Hasta diez a&ntilde;os, cada a&ntilde;o (Anual).</li>\r\n<li>De m&aacute;s de diez a&ntilde;os, cada 6 meses (Semestral).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Caravanas remolcadas de m&aacute;s de 750 kg hasta 3,5 toneladas de MMA:\r\n<ul>\r\n<li>Hasta seis a&ntilde;os, no la pasan (Exentos).</li>\r\n<li>De m&aacute;s de seis a&ntilde;os, cada 2 a&ntilde;os (Bienal).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: Una furgoneta con una antigüedad de 8 años, ¿con qué frecuencia debe pasar la inspección técnica periódica? Respuesta A: Anual. Respuesta B: Semestral. Respuesta C: Bienal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 90006666,
+      "pregunta": "¿Quién es el responsable de <span title='entrar.'>pasar</span> la ITV a un turismo?",
+      "foto": 1191143,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.1 (6-2.2.1)",
+      "refLibroRed": "6-2.2.1",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "El <span title='dueño, propietario.'>titular</span> del vehículo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='el que conduce el vehículo.'>conductor</span> habitual.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='el que firma o contrata un seguro.'>tomador</span> del seguro.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<ul>\r\n<li>Para saber cu&aacute;ndo se tiene que pasar <strong>la 1&ordf; ITV</strong><strong>, </strong>debe conocer la antig&uuml;edad del veh&iacute;culo. Para ello se <strong>consulta</strong><strong> </strong>el <strong>permiso de circulaci&oacute;n</strong>, ya que en &eacute;l se anota la fecha de la <strong>1&ordf; matriculaci&oacute;n. </strong>Para pasar la <strong>2&ordf; y sucesivas</strong><strong> </strong>se debe <strong>consultar en la tarjeta de ITV</strong><strong>, </strong>ya que en ella se anota el per&iacute;odo de validez de la inspecci&oacute;n, <strong>o el distintivo V-19.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Las estaciones de ITV requerir&aacute;n la acreditaci&oacute;n del seguro obligatorio en cada inspecci&oacute;n, como requisito para determinar su resultado favorable.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>responsable </strong>de pasar la ITV ser&aacute; el <strong>titular </strong>del veh&iacute;culo. Si el veh&iacute;culo sufre una reforma de importancia, debe pasar una inspecci&oacute;n t&eacute;cnica extraordinaria antes de volver a&nbsp; circular.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los <strong>remolques ligeros (hasta 750 kg) no pasar&aacute;n ITV peri&oacute;dicas, pero s&iacute; deben tener tarjeta de inspecci&oacute;n t&eacute;cnica.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si el veh&iacute;culo no est&aacute; al corriente de la inspecci&oacute;n t&eacute;cnica, los Agentes, adem&aacute;s de la correspondiente <strong>denuncia</strong>, conceder&aacute;n al titular o arrendatario del veh&iacute;culo <strong>un plazo de 10 d&iacute;as </strong>para someter al mismo a inspecci&oacute;n t&eacute;cnica.<strong>Transcurrido el plazo </strong>indicado sin que se hubiera acreditado la presentaci&oacute;n del mismo a la citada inspecci&oacute;n, la Jefatura de Tr&aacute;fico iniciar&aacute; el procedimiento para acordar la <strong>baja de oficio del veh&iacute;culo</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong>estaci&oacute;n ITV podr&aacute; facilitar </strong>al usuario una <strong>copia impresa </strong>de la tarjeta ITV actualizada tras la inspecci&oacute;n, firmada mediante firma electr&oacute;nica avanzada, correspondiente al director t&eacute;cnico de la estaci&oacute;n ITV o un delegado, previa autorizaci&oacute;n del &oacute;rgano competente de la comunidad aut&oacute;noma.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los <strong>camiones y veh&iacute;culos comerciales</strong> podr&aacute;n ser sometidos a <strong>inspecciones t&eacute;cnicas en carretera</strong>, y <strong>el inspector podr&aacute; determinar</strong> que deben someterse a <strong>una inspecci&oacute;n m&aacute;s minuciosa</strong> en una <strong>unidad m&oacute;vil</strong> de inspecci&oacute;n o en una <strong>estaci&oacute;n ITV fija </strong>pr&oacute;xima.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Quién es el responsable de pasar la ITV a un turismo? Respuesta A: El titular del vehículo. Respuesta B: El conductor habitual. Respuesta C: El tomador del seguro.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100041401,
+      "pregunta": "Si realiza una <span title='cambio.'>reforma</span> de importancia de su vehículo, ¿debe <span title='entrar.'>pasar</span> <span title='alguno, uno o más.'>algún</span> <span title='clase, modelo.'>tipo</span> de <span title='revisión.'>inspección</span> técnica <span title='delante.'>antes</span> de <span title='capacidad de hacer.'>poder</span> <span title='regresar, tornar;'>volver</span> a <span title='redondo.'>circular</span> con él?",
+      "foto": 1192553,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.1 (6-2.2.1)",
+      "refLibroRed": "6-2.2.1",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, debe <span title='sobrepasar.'>superar</span> una <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> extraordinaria.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, una <span title='revisión.'>inspección</span> periódica, salvo que la <span title='cambio.'>reforma</span> se realice en un <span title='lugar de reparación.'>taller</span> oficial.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, solo pasará las inspecciones que le correspondan por antigüedad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<ul>\r\n<li>Para saber cu&aacute;ndo se tiene que pasar <strong>la 1&ordf; ITV</strong><strong>, </strong>debe conocer la antig&uuml;edad del veh&iacute;culo. Para ello se <strong>consulta</strong><strong> </strong>el <strong>permiso de circulaci&oacute;n</strong>, ya que en &eacute;l se anota la fecha de la <strong>1&ordf; matriculaci&oacute;n. </strong>Para pasar la <strong>2&ordf; y sucesivas</strong><strong> </strong>se debe <strong>consultar en la tarjeta de ITV</strong><strong>, </strong>ya que en ella se anota el per&iacute;odo de validez de la inspecci&oacute;n, <strong>o el distintivo V-19.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Las estaciones de ITV requerir&aacute;n la acreditaci&oacute;n del seguro obligatorio en cada inspecci&oacute;n, como requisito para determinar su resultado favorable.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>responsable </strong>de pasar la ITV ser&aacute; el <strong>titular </strong>del veh&iacute;culo. Si el veh&iacute;culo sufre una reforma de importancia, debe pasar una inspecci&oacute;n t&eacute;cnica extraordinaria antes de volver a&nbsp; circular.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los <strong>remolques ligeros (hasta 750 kg) no pasar&aacute;n ITV peri&oacute;dicas, pero s&iacute; deben tener tarjeta de inspecci&oacute;n t&eacute;cnica.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si el veh&iacute;culo no est&aacute; al corriente de la inspecci&oacute;n t&eacute;cnica, los Agentes, adem&aacute;s de la correspondiente <strong>denuncia</strong>, conceder&aacute;n al titular o arrendatario del veh&iacute;culo <strong>un plazo de 10 d&iacute;as </strong>para someter al mismo a inspecci&oacute;n t&eacute;cnica.<strong>Transcurrido el plazo </strong>indicado sin que se hubiera acreditado la presentaci&oacute;n del mismo a la citada inspecci&oacute;n, la Jefatura de Tr&aacute;fico iniciar&aacute; el procedimiento para acordar la <strong>baja de oficio del veh&iacute;culo</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong>estaci&oacute;n ITV podr&aacute; facilitar </strong>al usuario una <strong>copia impresa </strong>de la tarjeta ITV actualizada tras la inspecci&oacute;n, firmada mediante firma electr&oacute;nica avanzada, correspondiente al director t&eacute;cnico de la estaci&oacute;n ITV o un delegado, previa autorizaci&oacute;n del &oacute;rgano competente de la comunidad aut&oacute;noma.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los <strong>camiones y veh&iacute;culos comerciales</strong> podr&aacute;n ser sometidos a <strong>inspecciones t&eacute;cnicas en carretera</strong>, y <strong>el inspector podr&aacute; determinar</strong> que deben someterse a <strong>una inspecci&oacute;n m&aacute;s minuciosa</strong> en una <strong>unidad m&oacute;vil</strong> de inspecci&oacute;n o en una <strong>estaci&oacute;n ITV fija </strong>pr&oacute;xima.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si realiza una reforma de importancia de su vehículo, ¿debe pasar algún tipo de inspección técnica antes de poder volver a circular con él? Respuesta A: Sí, debe superar una inspección técnica extraordinaria. Respuesta B: Sí, una inspección periódica, salvo que la reforma se realice en un taller oficial. Respuesta C: No, solo pasará las inspecciones que le correspondan por antigüedad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 893875,
+      "pregunta": "Un <span title='vehículo para el transporte de mercancías.'>camión</span> de 3.400 kg de MMA dedicado al <span title='traslado.'>transporte</span> de mercancías, ¿podrá <span title='formar parte de.'>ser</span> sometido a una <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> aleatoria en carretera?",
+      "foto": 1195046,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.1 (6-2.2.1)",
+      "refLibroRed": "6-2.2.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, y se podrá inspeccionar <span title='además.'>también</span> la sujeción de la carga.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sólo si el <span title='vehículo para el transporte de mercancías.'>camión</span> no tiene en vigor la <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> periódica.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No; las inspecciones técnicas sólo se pueden <span title='ejecutar, hacer.'>realizar</span> en una estación ITV.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Para saber cu&aacute;ndo se tiene que pasar <strong>la 1&ordf; ITV</strong><strong>, </strong>debe conocer la antig&uuml;edad del veh&iacute;culo. Para ello se <strong>consulta</strong><strong> </strong>el <strong>permiso de circulaci&oacute;n</strong>, ya que en &eacute;l se anota la fecha de la <strong>1&ordf; matriculaci&oacute;n. </strong>Para pasar la <strong>2&ordf; y sucesivas</strong><strong> </strong>se debe <strong>consultar en la tarjeta de ITV</strong><strong>, </strong>ya que en ella se anota el per&iacute;odo de validez de la inspecci&oacute;n, <strong>o el distintivo V-19.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Las estaciones de ITV requerir&aacute;n la acreditaci&oacute;n del seguro obligatorio en cada inspecci&oacute;n, como requisito para determinar su resultado favorable.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>responsable </strong>de pasar la ITV ser&aacute; el <strong>titular </strong>del veh&iacute;culo. Si el veh&iacute;culo sufre una reforma de importancia, debe pasar una inspecci&oacute;n t&eacute;cnica extraordinaria antes de volver a&nbsp; circular.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los <strong>remolques ligeros (hasta 750 kg) no pasar&aacute;n ITV peri&oacute;dicas, pero s&iacute; deben tener tarjeta de inspecci&oacute;n t&eacute;cnica.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si el veh&iacute;culo no est&aacute; al corriente de la inspecci&oacute;n t&eacute;cnica, los Agentes, adem&aacute;s de la correspondiente <strong>denuncia</strong>, conceder&aacute;n al titular o arrendatario del veh&iacute;culo <strong>un plazo de 10 d&iacute;as </strong>para someter al mismo a inspecci&oacute;n t&eacute;cnica.<strong>Transcurrido el plazo </strong>indicado sin que se hubiera acreditado la presentaci&oacute;n del mismo a la citada inspecci&oacute;n, la Jefatura de Tr&aacute;fico iniciar&aacute; el procedimiento para acordar la <strong>baja de oficio del veh&iacute;culo</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong>estaci&oacute;n ITV podr&aacute; facilitar </strong>al usuario una <strong>copia impresa </strong>de la tarjeta ITV actualizada tras la inspecci&oacute;n, firmada mediante firma electr&oacute;nica avanzada, correspondiente al director t&eacute;cnico de la estaci&oacute;n ITV o un delegado, previa autorizaci&oacute;n del &oacute;rgano competente de la comunidad aut&oacute;noma.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los <strong>camiones y veh&iacute;culos comerciales</strong> podr&aacute;n ser sometidos a <strong>inspecciones t&eacute;cnicas en carretera</strong>, y <strong>el inspector podr&aacute; determinar</strong> que deben someterse a <strong>una inspecci&oacute;n m&aacute;s minuciosa</strong> en una <strong>unidad m&oacute;vil</strong> de inspecci&oacute;n o en una <strong>estaci&oacute;n ITV fija </strong>pr&oacute;xima.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Un camión de 3.400 kg de MMA dedicado al transporte de mercancías, ¿podrá ser sometido a una inspección técnica aleatoria en carretera? Respuesta A: Sí, y se podrá inspeccionar también la sujeción de la carga. Respuesta B: Sólo si el camión no tiene en vigor la inspección técnica periódica. Respuesta C: No; las inspecciones técnicas sólo se pueden realizar en una estación ITV.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100041222,
+      "pregunta": "Para <span title='conocer.'>saber</span> la <span title='día mes y año.'>fecha</span> en que un <span title='automóvil, turismo, camión...'>vehículo</span> debe <span title='entrar.'>pasar</span> su <span title='la de delante.'>primera</span> <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> periódica, su <span title='el tiempo que ha pasado.'>antigüedad</span> empieza a <span title='enumerar.'>contar</span> a <span title='salir, marchar.'>partir</span> de...",
+      "foto": 1194569,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.1 (6-2.2.1)",
+      "refLibroRed": "6-2.2.1",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "el día de la compra del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='día mes y año.'>fecha</span> de su <span title='la de delante.'>primera</span> matriculación.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la <span title='día mes y año.'>fecha</span> en que pasó la <span title='revisión.'>inspección</span> de fábrica.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<ul>\r\n<li>Para saber cu&aacute;ndo se tiene que pasar <strong>la 1&ordf; ITV</strong><strong>, </strong>debe conocer la antig&uuml;edad del veh&iacute;culo. Para ello se <strong>consulta</strong><strong> </strong>el <strong>permiso de circulaci&oacute;n</strong>, ya que en &eacute;l se anota la fecha de la <strong>1&ordf; matriculaci&oacute;n. </strong>Para pasar la <strong>2&ordf; y sucesivas</strong><strong> </strong>se debe <strong>consultar en la tarjeta de ITV</strong><strong>, </strong>ya que en ella se anota el per&iacute;odo de validez de la inspecci&oacute;n, <strong>o el distintivo V-19.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Las estaciones de ITV requerir&aacute;n la acreditaci&oacute;n del seguro obligatorio en cada inspecci&oacute;n, como requisito para determinar su resultado favorable.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>responsable </strong>de pasar la ITV ser&aacute; el <strong>titular </strong>del veh&iacute;culo. Si el veh&iacute;culo sufre una reforma de importancia, debe pasar una inspecci&oacute;n t&eacute;cnica extraordinaria antes de volver a&nbsp; circular.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los <strong>remolques ligeros (hasta 750 kg) no pasar&aacute;n ITV peri&oacute;dicas, pero s&iacute; deben tener tarjeta de inspecci&oacute;n t&eacute;cnica.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si el veh&iacute;culo no est&aacute; al corriente de la inspecci&oacute;n t&eacute;cnica, los Agentes, adem&aacute;s de la correspondiente <strong>denuncia</strong>, conceder&aacute;n al titular o arrendatario del veh&iacute;culo <strong>un plazo de 10 d&iacute;as </strong>para someter al mismo a inspecci&oacute;n t&eacute;cnica.<strong>Transcurrido el plazo </strong>indicado sin que se hubiera acreditado la presentaci&oacute;n del mismo a la citada inspecci&oacute;n, la Jefatura de Tr&aacute;fico iniciar&aacute; el procedimiento para acordar la <strong>baja de oficio del veh&iacute;culo</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong>estaci&oacute;n ITV podr&aacute; facilitar </strong>al usuario una <strong>copia impresa </strong>de la tarjeta ITV actualizada tras la inspecci&oacute;n, firmada mediante firma electr&oacute;nica avanzada, correspondiente al director t&eacute;cnico de la estaci&oacute;n ITV o un delegado, previa autorizaci&oacute;n del &oacute;rgano competente de la comunidad aut&oacute;noma.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los <strong>camiones y veh&iacute;culos comerciales</strong> podr&aacute;n ser sometidos a <strong>inspecciones t&eacute;cnicas en carretera</strong>, y <strong>el inspector podr&aacute; determinar</strong> que deben someterse a <strong>una inspecci&oacute;n m&aacute;s minuciosa</strong> en una <strong>unidad m&oacute;vil</strong> de inspecci&oacute;n o en una <strong>estaci&oacute;n ITV fija </strong>pr&oacute;xima.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Para saber la fecha en que un vehículo debe pasar su primera inspección técnica periódica, su antigüedad empieza a contar a partir de... Respuesta A: el día de la compra del vehículo. Respuesta B: la fecha de su primera matriculación. Respuesta C: la fecha en que pasó la inspección de fábrica.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100058145,
+      "pregunta": "Si un <span title='policía, guardia.'>agente</span> de <span title='circulación.'>tráfico</span> interviene el <span title='autorización, carné.'>permiso</span> de <span title='movimiento.'>circulación</span> de un <span title='automóvil, turismo, camión...'>vehículo</span> por no <span title='hallarse.'>estar</span> al día de las inspecciones técnicas, ¿qué plazo tiene su <span title='dueño.'>propietario</span> para <span title='entrar.'>pasar</span> la ITV?",
+      "foto": 18011,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.1 (6-2.2.1)",
+      "refLibroRed": "6-2.2.1",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "24 horas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "30 días.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "10 días.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<ul>\r\n<li>Para saber cu&aacute;ndo se tiene que pasar <strong>la 1&ordf; ITV</strong><strong>, </strong>debe conocer la antig&uuml;edad del veh&iacute;culo. Para ello se <strong>consulta</strong><strong> </strong>el <strong>permiso de circulaci&oacute;n</strong>, ya que en &eacute;l se anota la fecha de la <strong>1&ordf; matriculaci&oacute;n. </strong>Para pasar la <strong>2&ordf; y sucesivas</strong><strong> </strong>se debe <strong>consultar en la tarjeta de ITV</strong><strong>, </strong>ya que en ella se anota el per&iacute;odo de validez de la inspecci&oacute;n, <strong>o el distintivo V-19.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Las estaciones de ITV requerir&aacute;n la acreditaci&oacute;n del seguro obligatorio en cada inspecci&oacute;n, como requisito para determinar su resultado favorable.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>responsable </strong>de pasar la ITV ser&aacute; el <strong>titular </strong>del veh&iacute;culo. Si el veh&iacute;culo sufre una reforma de importancia, debe pasar una inspecci&oacute;n t&eacute;cnica extraordinaria antes de volver a&nbsp; circular.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los <strong>remolques ligeros (hasta 750 kg) no pasar&aacute;n ITV peri&oacute;dicas, pero s&iacute; deben tener tarjeta de inspecci&oacute;n t&eacute;cnica.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si el veh&iacute;culo no est&aacute; al corriente de la inspecci&oacute;n t&eacute;cnica, los Agentes, adem&aacute;s de la correspondiente <strong>denuncia</strong>, conceder&aacute;n al titular o arrendatario del veh&iacute;culo <strong>un plazo de 10 d&iacute;as </strong>para someter al mismo a inspecci&oacute;n t&eacute;cnica.<strong>Transcurrido el plazo </strong>indicado sin que se hubiera acreditado la presentaci&oacute;n del mismo a la citada inspecci&oacute;n, la Jefatura de Tr&aacute;fico iniciar&aacute; el procedimiento para acordar la <strong>baja de oficio del veh&iacute;culo</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong>estaci&oacute;n ITV podr&aacute; facilitar </strong>al usuario una <strong>copia impresa </strong>de la tarjeta ITV actualizada tras la inspecci&oacute;n, firmada mediante firma electr&oacute;nica avanzada, correspondiente al director t&eacute;cnico de la estaci&oacute;n ITV o un delegado, previa autorizaci&oacute;n del &oacute;rgano competente de la comunidad aut&oacute;noma.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los <strong>camiones y veh&iacute;culos comerciales</strong> podr&aacute;n ser sometidos a <strong>inspecciones t&eacute;cnicas en carretera</strong>, y <strong>el inspector podr&aacute; determinar</strong> que deben someterse a <strong>una inspecci&oacute;n m&aacute;s minuciosa</strong> en una <strong>unidad m&oacute;vil</strong> de inspecci&oacute;n o en una <strong>estaci&oacute;n ITV fija </strong>pr&oacute;xima.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si un agente de tráfico interviene el permiso de circulación de un vehículo por no estar al día de las inspecciones técnicas, ¿qué plazo tiene su propietario para pasar la ITV? Respuesta A: 24 horas. Respuesta B: 30 días. Respuesta C: 10 días.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100087138,
+      "pregunta": "En una <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> en carretera, el inspector determina que su <span title='vehículo para el transporte de mercancías.'>camión</span> debe someterse a una <span title='revisión.'>inspección</span> más minuciosa; ¿Dónde se realizará esta <span title='revisión.'>inspección</span>?",
+      "foto": 1194929,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.1 (6-2.2.1)",
+      "refLibroRed": "6-2.2.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "En una <span title='conjunto.'>unidad</span> <span title='en movimiento, que se puede mover.'>móvil</span> de <span title='revisión.'>inspección</span> o en una estación ITV fija próxima.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Siempre en una estación ITV fija, próxima.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Siempre en una <span title='conjunto.'>unidad</span> <span title='en movimiento, que se puede mover.'>móvil</span> de inspección.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Para saber cu&aacute;ndo se tiene que pasar <strong>la 1&ordf; ITV</strong><strong>, </strong>debe conocer la antig&uuml;edad del veh&iacute;culo. Para ello se <strong>consulta</strong><strong> </strong>el <strong>permiso de circulaci&oacute;n</strong>, ya que en &eacute;l se anota la fecha de la <strong>1&ordf; matriculaci&oacute;n. </strong>Para pasar la <strong>2&ordf; y sucesivas</strong><strong> </strong>se debe <strong>consultar en la tarjeta de ITV</strong><strong>, </strong>ya que en ella se anota el per&iacute;odo de validez de la inspecci&oacute;n, <strong>o el distintivo V-19.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Las estaciones de ITV requerir&aacute;n la acreditaci&oacute;n del seguro obligatorio en cada inspecci&oacute;n, como requisito para determinar su resultado favorable.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>responsable </strong>de pasar la ITV ser&aacute; el <strong>titular </strong>del veh&iacute;culo. Si el veh&iacute;culo sufre una reforma de importancia, debe pasar una inspecci&oacute;n t&eacute;cnica extraordinaria antes de volver a&nbsp; circular.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los <strong>remolques ligeros (hasta 750 kg) no pasar&aacute;n ITV peri&oacute;dicas, pero s&iacute; deben tener tarjeta de inspecci&oacute;n t&eacute;cnica.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si el veh&iacute;culo no est&aacute; al corriente de la inspecci&oacute;n t&eacute;cnica, los Agentes, adem&aacute;s de la correspondiente <strong>denuncia</strong>, conceder&aacute;n al titular o arrendatario del veh&iacute;culo <strong>un plazo de 10 d&iacute;as </strong>para someter al mismo a inspecci&oacute;n t&eacute;cnica.<strong>Transcurrido el plazo </strong>indicado sin que se hubiera acreditado la presentaci&oacute;n del mismo a la citada inspecci&oacute;n, la Jefatura de Tr&aacute;fico iniciar&aacute; el procedimiento para acordar la <strong>baja de oficio del veh&iacute;culo</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong>estaci&oacute;n ITV podr&aacute; facilitar </strong>al usuario una <strong>copia impresa </strong>de la tarjeta ITV actualizada tras la inspecci&oacute;n, firmada mediante firma electr&oacute;nica avanzada, correspondiente al director t&eacute;cnico de la estaci&oacute;n ITV o un delegado, previa autorizaci&oacute;n del &oacute;rgano competente de la comunidad aut&oacute;noma.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los <strong>camiones y veh&iacute;culos comerciales</strong> podr&aacute;n ser sometidos a <strong>inspecciones t&eacute;cnicas en carretera</strong>, y <strong>el inspector podr&aacute; determinar</strong> que deben someterse a <strong>una inspecci&oacute;n m&aacute;s minuciosa</strong> en una <strong>unidad m&oacute;vil</strong> de inspecci&oacute;n o en una <strong>estaci&oacute;n ITV fija </strong>pr&oacute;xima.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En una inspección técnica en carretera, el inspector determina que su camión debe someterse a una inspección más minuciosa; ¿Dónde se realizará esta inspección? Respuesta A: En una unidad móvil de inspección o en una estación ITV fija próxima. Respuesta B: Siempre en una estación ITV fija, próxima. Respuesta C: Siempre en una unidad móvil de inspección.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 85209318,
+      "pregunta": "¿Qué está obligado a <span title='trasladar, transportar.'>llevar</span> en su <span title='automóvil, turismo, camión...'>vehículo</span> si el resultado de la <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> periódica es favorable?",
+      "foto": 1193534,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "11",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.2 (6-2.2.2)",
+      "refLibroRed": "6-2.2.2",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "La <span title='documento de pago o identidad.'>tarjeta</span> de <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> del <span title='automóvil, turismo, camión...'>vehículo</span> sellada únicamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='señal, etiqueta.'>distintivo</span> acreditativo de la ITV y el <span title='testimonio.'>informe</span> de la inspección.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='señal, etiqueta.'>distintivo</span> acreditativo en el <span title='costado.'>lado</span> izquierdo del <span title='luna delantera.'>parabrisas</span> y la <span title='documento de pago o identidad.'>tarjeta</span> ITV.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<p>El veh&iacute;culo <strong>est&aacute; en condiciones de circular </strong>o ha superado la inspecci&oacute;n con <strong>defectos leves </strong>(DL), los cuales deber&aacute;n ser reparados en un plazo m&aacute;ximo de dos meses sin necesidad de someterse a una nueva inspecci&oacute;n. El centro que realiza la inspecci&oacute;n anota en la tarjeta ITV el per&iacute;odo de validez y la fecha de la pr&oacute;xima inspecci&oacute;n, a su vez, entrega el <strong>distintivo V-19</strong>, que ser&aacute; colocado:</p>\r\n\r\n<ul>\r\n<li>En los veh&iacute;culos que tengan parabrisas, en el &aacute;ngulo <strong>superior derecho del parabrisas </strong>por su cara interior.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el resto de veh&iacute;culos en <strong>sitio bien visible.</strong></li>\r\n</ul>\r\n\r\n\r\n<p>Igualmente <strong>deber&aacute;n llevar el &uacute;ltimo informe de inspecci&oacute;n </strong>que el conductor deber&aacute; exhibir a los agentes de la autoridad que lo soliciten.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué está obligado a llevar en su vehículo si el resultado de la inspección técnica periódica es favorable? Respuesta A: La tarjeta de inspección técnica del vehículo sellada únicamente. Respuesta B: El distintivo acreditativo de la ITV y el informe de la inspección. Respuesta C: El distintivo acreditativo en el lado izquierdo del parabrisas y la tarjeta ITV.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100058021,
+      "pregunta": "Si el resultado de la <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> de su <span title='automóvil, turismo, camión...'>vehículo</span> es desfavorable, ¿qué debe hacer?",
+      "foto": 1191143,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "11",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.2 (6-2.2.2)",
+      "refLibroRed": "6-2.2.2",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Dar de baja el <span title='automóvil, turismo, camión...'>vehículo</span> temporalmente, <span title='indica límite o tope.'>hasta</span> que se subsanen los defectos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Dirigirse <span title='en el momento.'>inmediatamente</span> a otra estación ITV, para contrastar el resultado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Reparar los defectos observados y <span title='entrar.'>pasar</span> una nueva revisión.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<p>Los <strong>defectos </strong>calificados como <strong>graves </strong>(DG), <strong>inhabilitan </strong>al veh&iacute;culo <strong>para circular excepto </strong>para su <strong>traslado al taller o</strong>, en su caso, regular su situaci&oacute;n y <strong>volver a una estaci&oacute;n ITV </strong>para nueva inspecci&oacute;n en un <strong>plazo no superior a dos meses</strong><strong>,</strong> contados desde la primera inspecci&oacute;n t&eacute;cnica desfavorable.</p>",
+      "style": "",
+      "readable": "Pregunta: Si el resultado de la inspección técnica de su vehículo es desfavorable, ¿qué debe hacer? Respuesta A: Dar de baja el vehículo temporalmente, hasta que se subsanen los defectos. Respuesta B: Dirigirse inmediatamente a otra estación ITV, para contrastar el resultado. Respuesta C: Reparar los defectos observados y pasar una nueva revisión.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100057248,
+      "pregunta": "¿Qué tiene que <span title='efectuar, realizar.'>hacer</span> si el resultado de la ITV resulta negativo?",
+      "foto": 18011,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "11",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.2.2 (6-2.2.2)",
+      "refLibroRed": "6-2.2.2",
+      "video_Preg": "tntp1707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291712",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Circular con el <span title='automóvil, turismo, camión...'>vehículo</span> <span title='indica límite o tope.'>hasta</span> el <span title='lugar de reparación.'>taller</span> para reparar los defectos encontrados.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Llevar el <span title='automóvil, turismo, camión...'>vehículo</span> al <span title='lugar de reparación.'>taller</span> en una <span title='Camión para remolcar vehículos.'>grúa</span> y <span title='regresar, tornar;'>volver</span> a <span title='entrar.'>pasar</span> una <span title='revisión.'>inspección</span> en un plazo no <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 2 meses.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Reparar los defectos encontrados en el plazo de un año como máximo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291712/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5716628faf2f143a43f3d3b9e2c81a7044a7367837ad4957c7fb2bc920f4139f",
+      "daily_Preg": "k5SBmCc47FOG9KDZ9C0",
+      "bunny_Preg": "e72baf71-c206-423a-8612-6b14ffc8a714",
+      "texts": "<p>Los <strong>defectos </strong>calificados como <strong>muy graves </strong>(DMG), <strong>inhabilitan </strong>al veh&iacute;culo para circular. En este supuesto, el <strong>traslado del veh&iacute;culo </strong>desde la estaci&oacute;n hasta su destino se realizar&aacute; <strong>por medios ajenos </strong>al propio veh&iacute;culo (gr&uacute;a). Una vez subsanados los defectos, <strong>se deber&aacute; presentar </strong>el veh&iacute;culo a inspecci&oacute;n en un <strong>plazo no superior a dos meses</strong>, contados desde la primera inspecci&oacute;n negativa.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Qué tiene que hacer si el resultado de la ITV resulta negativo? Respuesta A: Circular con el vehículo hasta el taller para reparar los defectos encontrados. Respuesta B: Llevar el vehículo al taller en una grúa y volver a pasar una inspección en un plazo no superior a 2 meses. Respuesta C: Reparar los defectos encontrados en el plazo de un año como máximo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 823981,
+      "pregunta": "¿Qué vehículos deben <span title='poseer.'>tener</span> concertado el Seguro Obligatorio?",
+      "foto": 1193813,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.3.1 (6-2.3.1)",
+      "refLibroRed": "6-2.3.1",
+      "video_Preg": "tntp1709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291714",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Los vehículos a <span title='el que genera la fuerza del vehículo.'>motor</span> y ciclomotores.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Todos los vehículos a <span title='el que genera la fuerza del vehículo.'>motor</span> excepto los ciclomotores.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Todos los vehículos que circulen por las vías públicas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291714/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=f632bc962a47d0243402d0930bdac744367d5bc47758c99186dd2d48f07b90e4",
+      "daily_Preg": "k5XUUDbMu8qGx8DZ9C8",
+      "bunny_Preg": "537bae57-211e-47ed-9304-d7f5c359b00a",
+      "texts": "<ul>\r\n<li>Todos los <strong>veh&iacute;culos a motor</strong>.</li>\r\n<li><strong>Remolques y semirremolques</strong> cuya MMA <strong>exceda de 750 kg</strong>.</li>\r\n<li>Ciclos de motor con propulsi&oacute;n auxiliar superior a 25 km/h.</li>\r\n<li>Cualquier otro veh&iacute;culo de la categor&iacute;a L1e-B (ciclomotor de dos ruedas).</li>\r\n<li>Cualquier otro veh&iacute;culo dise&ntilde;ado para funcionar a pedal que no puede incluirse en ninguna de las categor&iacute;as L1e (veh&iacute;culo de motor de dos ruedas ligero), por contar con propulsi&oacute;n auxiliar superior a los 45 km/h.</li>\r\n<li>Veh&iacute;culos personales ligeros.</li>\r\n</ul>\r\n\r\n<p>Se entiende por&nbsp;<strong>veh&iacute;culo a motor</strong> todo veh&iacute;culo autom&oacute;vil accionado exclusivamente mediante una fuerza mec&aacute;nica que circula por el suelo y que no utiliza una v&iacute;a f&eacute;rrea, con una velocidad m&aacute;xima de fabricaci&oacute;n superior a 25 km/h, o un peso neto m&aacute;ximo superior a 25 kg y una velocidad m&aacute;xima de fabricaci&oacute;n superior a 14 km/h.<br>No son veh&iacute;culos a motor las sillas de ruedas ni otros veh&iacute;culos motorizados construidos y destinados exclusivamente como apoyo a la movilidad de personas con movilidad reducida.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué vehículos deben tener concertado el Seguro Obligatorio? Respuesta A: Los vehículos a motor y ciclomotores. Respuesta B: Todos los vehículos a motor excepto los ciclomotores. Respuesta C: Todos los vehículos que circulen por las vías públicas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 90010056,
+      "pregunta": "En su <span title='coche.'>turismo</span> lleva enganchado un remolque, ¿debe <span title='pactar sobre un tema, ponerse de acuerdo, acordar.'>concertar</span> el <span title='contrato con aseguradora.'>seguro</span> obligatorio para el remolque?",
+      "foto": 1193817,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.3.1 (6-2.3.1)",
+      "refLibroRed": "6-2.3.1",
+      "video_Preg": "tntp1709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291714",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "No, sólo para el turismo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, cualquiera que sea la MMA del remolque.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero sólo si la MMA del <span title='vehículo sin motor arrastrado por otro.'>remolque</span> supera los 750 Kg.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291714/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=f632bc962a47d0243402d0930bdac744367d5bc47758c99186dd2d48f07b90e4",
+      "daily_Preg": "k5XUUDbMu8qGx8DZ9C8",
+      "bunny_Preg": "537bae57-211e-47ed-9304-d7f5c359b00a",
+      "texts": "<ul>\r\n<li>Todos los <strong>veh&iacute;culos a motor</strong>.</li>\r\n<li><strong>Remolques y semirremolques</strong> cuya MMA <strong>exceda de 750 kg</strong>.</li>\r\n<li>Ciclos de motor con propulsi&oacute;n auxiliar superior a 25 km/h.</li>\r\n<li>Cualquier otro veh&iacute;culo de la categor&iacute;a L1e-B (ciclomotor de dos ruedas).</li>\r\n<li>Cualquier otro veh&iacute;culo dise&ntilde;ado para funcionar a pedal que no puede incluirse en ninguna de las categor&iacute;as L1e (veh&iacute;culo de motor de dos ruedas ligero), por contar con propulsi&oacute;n auxiliar superior a los 45 km/h.</li>\r\n<li>Veh&iacute;culos personales ligeros.</li>\r\n</ul>\r\n\r\n<p>Se entiende por&nbsp;<strong>veh&iacute;culo a motor</strong> todo veh&iacute;culo autom&oacute;vil accionado exclusivamente mediante una fuerza mec&aacute;nica que circula por el suelo y que no utiliza una v&iacute;a f&eacute;rrea, con una velocidad m&aacute;xima de fabricaci&oacute;n superior a 25 km/h, o un peso neto m&aacute;ximo superior a 25 kg y una velocidad m&aacute;xima de fabricaci&oacute;n superior a 14 km/h.<br>No son veh&iacute;culos a motor las sillas de ruedas ni otros veh&iacute;culos motorizados construidos y destinados exclusivamente como apoyo a la movilidad de personas con movilidad reducida.</p>",
+      "style": "",
+      "readable": "Pregunta: En su turismo lleva enganchado un remolque, ¿debe concertar el seguro obligatorio para el remolque? Respuesta A: No, sólo para el turismo. Respuesta B: Sí, cualquiera que sea la MMA del remolque. Respuesta C: Sí, pero sólo si la MMA del remolque supera los 750 Kg.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100058387,
+      "pregunta": "Para que pueda <span title='redondo.'>circular</span> un ciclomotor, ¿es obligatorio que esté asegurado?",
+      "foto": 1191504,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.3.1 (6-2.3.1)",
+      "refLibroRed": "6-2.3.1",
+      "video_Preg": "tntp1709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291714",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero solo si tiene más de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291714/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=f632bc962a47d0243402d0930bdac744367d5bc47758c99186dd2d48f07b90e4",
+      "daily_Preg": "k5XUUDbMu8qGx8DZ9C8",
+      "bunny_Preg": "537bae57-211e-47ed-9304-d7f5c359b00a",
+      "texts": "<ul>\r\n<li>Todos los <strong>veh&iacute;culos a motor</strong>.</li>\r\n<li><strong>Remolques y semirremolques</strong> cuya MMA <strong>exceda de 750 kg</strong>.</li>\r\n<li>Ciclos de motor con propulsi&oacute;n auxiliar superior a 25 km/h.</li>\r\n<li>Cualquier otro veh&iacute;culo de la categor&iacute;a L1e-B (ciclomotor de dos ruedas).</li>\r\n<li>Cualquier otro veh&iacute;culo dise&ntilde;ado para funcionar a pedal que no puede incluirse en ninguna de las categor&iacute;as L1e (veh&iacute;culo de motor de dos ruedas ligero), por contar con propulsi&oacute;n auxiliar superior a los 45 km/h.</li>\r\n<li>Veh&iacute;culos personales ligeros.</li>\r\n</ul>\r\n\r\n<p>Se entiende por&nbsp;<strong>veh&iacute;culo a motor</strong> todo veh&iacute;culo autom&oacute;vil accionado exclusivamente mediante una fuerza mec&aacute;nica que circula por el suelo y que no utiliza una v&iacute;a f&eacute;rrea, con una velocidad m&aacute;xima de fabricaci&oacute;n superior a 25 km/h, o un peso neto m&aacute;ximo superior a 25 kg y una velocidad m&aacute;xima de fabricaci&oacute;n superior a 14 km/h.<br>No son veh&iacute;culos a motor las sillas de ruedas ni otros veh&iacute;culos motorizados construidos y destinados exclusivamente como apoyo a la movilidad de personas con movilidad reducida.</p>",
+      "style": "",
+      "readable": "Pregunta: Para que pueda circular un ciclomotor, ¿es obligatorio que esté asegurado? Respuesta A: No. Respuesta B: Sí, pero solo si tiene más de dos ruedas. Respuesta C: Sí.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 90010057,
+      "pregunta": "¿Cuáles son los daños no cubiertos por el <span title='contrato con aseguradora.'>seguro</span> obligatorio al causante de un accidente?",
+      "foto": 18475,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.3.2 (6-2.3.2)",
+      "refLibroRed": "6-2.3.2",
+      "video_Preg": "tntp1709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291714",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Los daños personales que sufra el <span title='el que conduce el vehículo.'>conductor</span> responsable.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Los daños personales que sufran los ocupantes del <span title='automóvil, turismo, camión...'>vehículo</span> causante del accidente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los daños que se produzcan en el <span title='automóvil, turismo, camión...'>vehículo</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291714/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=f632bc962a47d0243402d0930bdac744367d5bc47758c99186dd2d48f07b90e4",
+      "daily_Preg": "k5XUUDbMu8qGx8DZ9C8",
+      "bunny_Preg": "537bae57-211e-47ed-9304-d7f5c359b00a",
+      "texts": "<p><strong>Quedan cubiertos los da&ntilde;os causados</strong></p>\r\n\r\n<ul>\r\n<li>A las <strong> personas</strong>, <strong> salvo</strong>:\r\n<ul>\r\n<li>los da&ntilde;os debidos &uacute;nicamente a la <strong> conducta</strong> o la <strong> negligencia</strong> del perjudicado o,</li>\r\n<li>a fuerza mayor extra&ntilde;a a la conducci&oacute;n o al funcionamiento del veh&iacute;culo; no se considerar&aacute;n casos de fuerza mayor los defectos o roturas del veh&iacute;culo.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>A los <strong> bienes</strong>, de <strong> terceras personas</strong> cuando <strong> resulte civilmente responsable</strong>.</li>\r\n</ul>\r\n<p><br>&nbsp;</p>\r\n<p><strong>No quedan cubiertos los da&ntilde;os</strong><strong>:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Personales</strong> del conductor del veh&iacute;culo causante del accidente.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sufridos por el veh&iacute;culo asegurado, por las cosas transportadas en &eacute;l, y los bienes que sean titulares el tomador, el asegurado, el propietario o el conductor, as&iacute; como los del c&oacute;nyuge o los parientes hasta el tercer grado de consanguinidad o afinidad de los anteriores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Personales y materiales si el <strong>veh&iacute;culo </strong>responsable del accidente hubiera sido <strong>robado</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuáles son los daños no cubiertos por el seguro obligatorio al causante de un accidente? Respuesta A: Los daños personales que sufra el conductor responsable. Respuesta B: Los daños personales que sufran los ocupantes del vehículo causante del accidente. Respuesta C: Los daños que se produzcan en el vehículo contrario.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100087227,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de siniestro, el <span title='contrato con aseguradora.'>seguro</span> obligatorio del <span title='automóvil, turismo, camión...'>vehículo</span> responsable del accidente, ¿cubre los daños producidos a la parte contraria?",
+      "foto": 1193373,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.3.2 (6-2.3.2)",
+      "refLibroRed": "6-2.3.2",
+      "video_Preg": "tntp1709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291714",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, y <span title='además.'>también</span> cubre los daños producidos en el <span title='automóvil, turismo, camión...'>vehículo</span> <span title='con seguro, cubierto por el seguro.'>asegurado</span> aunque sea responsable del accidente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, excepto si el <span title='automóvil, turismo, camión...'>vehículo</span> responsable del <span title='siniestro, golpe.'>accidente</span> hubiera sido robado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No; solo cubre los daños producidos en el <span title='automóvil, turismo, camión...'>vehículo</span> asegurado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291714/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=f632bc962a47d0243402d0930bdac744367d5bc47758c99186dd2d48f07b90e4",
+      "daily_Preg": "k5XUUDbMu8qGx8DZ9C8",
+      "bunny_Preg": "537bae57-211e-47ed-9304-d7f5c359b00a",
+      "texts": "<p><strong>Quedan cubiertos los da&ntilde;os causados</strong></p>\r\n\r\n<ul>\r\n<li>A las <strong> personas</strong>, <strong> salvo</strong>:\r\n<ul>\r\n<li>los da&ntilde;os debidos &uacute;nicamente a la <strong> conducta</strong> o la <strong> negligencia</strong> del perjudicado o,</li>\r\n<li>a fuerza mayor extra&ntilde;a a la conducci&oacute;n o al funcionamiento del veh&iacute;culo; no se considerar&aacute;n casos de fuerza mayor los defectos o roturas del veh&iacute;culo.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>A los <strong> bienes</strong>, de <strong> terceras personas</strong> cuando <strong> resulte civilmente responsable</strong>.</li>\r\n</ul>\r\n<p><br>&nbsp;</p>\r\n<p><strong>No quedan cubiertos los da&ntilde;os</strong><strong>:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Personales</strong> del conductor del veh&iacute;culo causante del accidente.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sufridos por el veh&iacute;culo asegurado, por las cosas transportadas en &eacute;l, y los bienes que sean titulares el tomador, el asegurado, el propietario o el conductor, as&iacute; como los del c&oacute;nyuge o los parientes hasta el tercer grado de consanguinidad o afinidad de los anteriores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Personales y materiales si el <strong>veh&iacute;culo </strong>responsable del accidente hubiera sido <strong>robado</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En caso de siniestro, el seguro obligatorio del vehículo responsable del accidente, ¿cubre los daños producidos a la parte contraria? Respuesta A: Sí, y también cubre los daños producidos en el vehículo asegurado aunque sea responsable del accidente. Respuesta B: Sí, excepto si el vehículo responsable del accidente hubiera sido robado. Respuesta C: No; solo cubre los daños producidos en el vehículo asegurado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 320318,
+      "pregunta": "¿Cuáles son los daños que cubre el <span title='contrato con aseguradora.'>seguro</span> obligatorio al causante de un accidente?",
+      "foto": 1191482,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.3.2 (6-2.3.2)",
+      "refLibroRed": "6-2.3.2",
+      "video_Preg": "tntp1709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291714",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Los daños del <span title='automóvil, turismo, camión...'>vehículo</span> del causante.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Los daños del <span title='distinto.'>otro</span> vehículo.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los daños de los dos vehículos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291714/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=f632bc962a47d0243402d0930bdac744367d5bc47758c99186dd2d48f07b90e4",
+      "daily_Preg": "k5XUUDbMu8qGx8DZ9C8",
+      "bunny_Preg": "537bae57-211e-47ed-9304-d7f5c359b00a",
+      "texts": "<p><strong>Quedan cubiertos los da&ntilde;os causados</strong></p>\r\n\r\n<ul>\r\n<li>A las <strong> personas</strong>, <strong> salvo</strong>:\r\n<ul>\r\n<li>los da&ntilde;os debidos &uacute;nicamente a la <strong> conducta</strong> o la <strong> negligencia</strong> del perjudicado o,</li>\r\n<li>a fuerza mayor extra&ntilde;a a la conducci&oacute;n o al funcionamiento del veh&iacute;culo; no se considerar&aacute;n casos de fuerza mayor los defectos o roturas del veh&iacute;culo.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>A los <strong> bienes</strong>, de <strong> terceras personas</strong> cuando <strong> resulte civilmente responsable</strong>.</li>\r\n</ul>\r\n<p><br>&nbsp;</p>\r\n<p><strong>No quedan cubiertos los da&ntilde;os</strong><strong>:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Personales</strong> del conductor del veh&iacute;culo causante del accidente.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sufridos por el veh&iacute;culo asegurado, por las cosas transportadas en &eacute;l, y los bienes que sean titulares el tomador, el asegurado, el propietario o el conductor, as&iacute; como los del c&oacute;nyuge o los parientes hasta el tercer grado de consanguinidad o afinidad de los anteriores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Personales y materiales si el <strong>veh&iacute;culo </strong>responsable del accidente hubiera sido <strong>robado</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuáles son los daños que cubre el seguro obligatorio al causante de un accidente? Respuesta A: Los daños del vehículo del causante. Respuesta B: Los daños del otro vehículo. Respuesta C: Los daños de los dos vehículos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100021809,
+      "pregunta": "En un <span title='siniestro, golpe.'>accidente</span> entre dos vehículos, ¿qué <span title='clase, modelo.'>tipo</span> de daños cubre el <span title='contrato con aseguradora.'>seguro</span> de <span title='obligación.'>responsabilidad</span> <span title='cívico, ciudadano.'>civil</span> de suscripción obligatoria?",
+      "foto": 1193373,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.3.2 (6-2.3.2)",
+      "refLibroRed": "6-2.3.2",
+      "video_Preg": "tntp1709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291714",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Los daños materiales del <span title='automóvil, turismo, camión...'>vehículo</span> no causante del accidente, pero no los daños personales.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Los daños personales y los materiales del <span title='automóvil, turismo, camión...'>vehículo</span> no causante del accidente.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los daños personales de los ocupantes de <span title='los dos.'>ambos</span> vehículos, pero no los daños materiales.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291714/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=f632bc962a47d0243402d0930bdac744367d5bc47758c99186dd2d48f07b90e4",
+      "daily_Preg": "k5XUUDbMu8qGx8DZ9C8",
+      "bunny_Preg": "537bae57-211e-47ed-9304-d7f5c359b00a",
+      "texts": "<p><strong>Quedan cubiertos los da&ntilde;os causados</strong></p>\r\n\r\n<ul>\r\n<li>A las <strong> personas</strong>, <strong> salvo</strong>:\r\n<ul>\r\n<li>los da&ntilde;os debidos &uacute;nicamente a la <strong> conducta</strong> o la <strong> negligencia</strong> del perjudicado o,</li>\r\n<li>a fuerza mayor extra&ntilde;a a la conducci&oacute;n o al funcionamiento del veh&iacute;culo; no se considerar&aacute;n casos de fuerza mayor los defectos o roturas del veh&iacute;culo.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>A los <strong> bienes</strong>, de <strong> terceras personas</strong> cuando <strong> resulte civilmente responsable</strong>.</li>\r\n</ul>\r\n<p><br>&nbsp;</p>\r\n<p><strong>No quedan cubiertos los da&ntilde;os</strong><strong>:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Personales</strong> del conductor del veh&iacute;culo causante del accidente.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sufridos por el veh&iacute;culo asegurado, por las cosas transportadas en &eacute;l, y los bienes que sean titulares el tomador, el asegurado, el propietario o el conductor, as&iacute; como los del c&oacute;nyuge o los parientes hasta el tercer grado de consanguinidad o afinidad de los anteriores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Personales y materiales si el <strong>veh&iacute;culo </strong>responsable del accidente hubiera sido <strong>robado</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En un accidente entre dos vehículos, ¿qué tipo de daños cubre el seguro de responsabilidad civil de suscripción obligatoria? Respuesta A: Los daños materiales del vehículo no causante del accidente, pero no los daños personales. Respuesta B: Los daños personales y los materiales del vehículo no causante del accidente. Respuesta C: Los daños personales de los ocupantes de ambos vehículos, pero no los daños materiales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 885160,
+      "pregunta": "El <span title='contrato con aseguradora.'>seguro</span> obligatorio, ¿cubre los daños en la <span title='conductor, peatón, viajero.'>persona</span> del <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> asegurado?",
+      "foto": 1193817,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.3.2 (6-2.3.2)",
+      "refLibroRed": "6-2.3.2",
+      "video_Preg": "tntp1709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291714",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, en todo caso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, salvo cuando el <span title='el que conduce el vehículo.'>conductor</span> es el <span title='el que firma o contrata un seguro.'>tomador</span> del seguro.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291714/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=f632bc962a47d0243402d0930bdac744367d5bc47758c99186dd2d48f07b90e4",
+      "daily_Preg": "k5XUUDbMu8qGx8DZ9C8",
+      "bunny_Preg": "537bae57-211e-47ed-9304-d7f5c359b00a",
+      "texts": "<p><strong>Quedan cubiertos los da&ntilde;os causados</strong></p>\r\n\r\n<ul>\r\n<li>A las <strong> personas</strong>, <strong> salvo</strong>:\r\n<ul>\r\n<li>los da&ntilde;os debidos &uacute;nicamente a la <strong> conducta</strong> o la <strong> negligencia</strong> del perjudicado o,</li>\r\n<li>a fuerza mayor extra&ntilde;a a la conducci&oacute;n o al funcionamiento del veh&iacute;culo; no se considerar&aacute;n casos de fuerza mayor los defectos o roturas del veh&iacute;culo.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>A los <strong> bienes</strong>, de <strong> terceras personas</strong> cuando <strong> resulte civilmente responsable</strong>.</li>\r\n</ul>\r\n<p><br>&nbsp;</p>\r\n<p><strong>No quedan cubiertos los da&ntilde;os</strong><strong>:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Personales</strong> del conductor del veh&iacute;culo causante del accidente.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sufridos por el veh&iacute;culo asegurado, por las cosas transportadas en &eacute;l, y los bienes que sean titulares el tomador, el asegurado, el propietario o el conductor, as&iacute; como los del c&oacute;nyuge o los parientes hasta el tercer grado de consanguinidad o afinidad de los anteriores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Personales y materiales si el <strong>veh&iacute;culo </strong>responsable del accidente hubiera sido <strong>robado</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El seguro obligatorio, ¿cubre los daños en la persona del conductor del vehículo asegurado? Respuesta A: Sí, en todo caso. Respuesta B: Sí, salvo cuando el conductor es el tomador del seguro. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 886044,
+      "pregunta": "¿Qué <span title='clase, modelo.'>tipo</span> de daños en general, cubre el <span title='contrato con aseguradora.'>seguro</span> de <span title='obligación.'>responsabilidad</span> <span title='cívico, ciudadano.'>civil</span> de suscripción obligatoria?",
+      "foto": 190258,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.3.2 (6-2.3.2)",
+      "refLibroRed": "6-2.3.2",
+      "video_Preg": "tntp1709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291714",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Solamente los daños materiales.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Los daños personales y los materiales.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solamente los daños personales.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291714/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=f632bc962a47d0243402d0930bdac744367d5bc47758c99186dd2d48f07b90e4",
+      "daily_Preg": "k5XUUDbMu8qGx8DZ9C8",
+      "bunny_Preg": "537bae57-211e-47ed-9304-d7f5c359b00a",
+      "texts": "<p><strong>Quedan cubiertos los da&ntilde;os causados</strong></p>\r\n\r\n<ul>\r\n<li>A las <strong> personas</strong>, <strong> salvo</strong>:\r\n<ul>\r\n<li>los da&ntilde;os debidos &uacute;nicamente a la <strong> conducta</strong> o la <strong> negligencia</strong> del perjudicado o,</li>\r\n<li>a fuerza mayor extra&ntilde;a a la conducci&oacute;n o al funcionamiento del veh&iacute;culo; no se considerar&aacute;n casos de fuerza mayor los defectos o roturas del veh&iacute;culo.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>A los <strong> bienes</strong>, de <strong> terceras personas</strong> cuando <strong> resulte civilmente responsable</strong>.</li>\r\n</ul>\r\n<p><br>&nbsp;</p>\r\n<p><strong>No quedan cubiertos los da&ntilde;os</strong><strong>:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Personales</strong> del conductor del veh&iacute;culo causante del accidente.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sufridos por el veh&iacute;culo asegurado, por las cosas transportadas en &eacute;l, y los bienes que sean titulares el tomador, el asegurado, el propietario o el conductor, as&iacute; como los del c&oacute;nyuge o los parientes hasta el tercer grado de consanguinidad o afinidad de los anteriores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Personales y materiales si el <strong>veh&iacute;culo </strong>responsable del accidente hubiera sido <strong>robado</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué tipo de daños en general, cubre el seguro de responsabilidad civil de suscripción obligatoria? Respuesta A: Solamente los daños materiales. Respuesta B: Los daños personales y los materiales. Respuesta C: Solamente los daños personales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 85208877,
+      "pregunta": "Un turismo, ¿qué <span title='papeles, permisos, autorizaciones.'>documentos</span> debe llevar?",
+      "foto": 18478,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.3.3 (6-2.3.3)",
+      "refLibroRed": "6-2.3.3",
+      "video_Preg": "tntp1709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291714",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "El <span title='autorización, carné.'>permiso</span> de conducción y la <span title='autorización.'>licencia</span> de conducción.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='justificante de pago.'>recibo</span> del <span title='tributo, tasa.'>impuesto</span> de <span title='movimiento.'>circulación</span> y <span title='autorización.'>certificado</span> de garantía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='autorización, carné.'>permiso</span> de circulación, la <span title='documento de pago o identidad.'>tarjeta</span> de <span title='revisión.'>inspección</span> <span title='mecánica.'>técnica</span> y el <span title='justificante de pago.'>recibo</span> del <span title='contrato con aseguradora.'>seguro</span> obligatorio.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291714/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=f632bc962a47d0243402d0930bdac744367d5bc47758c99186dd2d48f07b90e4",
+      "daily_Preg": "k5XUUDbMu8qGx8DZ9C8",
+      "bunny_Preg": "537bae57-211e-47ed-9304-d7f5c359b00a",
+      "texts": "<p>Los veh&iacute;culos que deban estar asegurados deber&aacute;n ir provistos de la documentaci&oacute;n acreditativa de la vigencia del seguro obligatorio. No obstante, la vigencia del seguro obligatorio podr&aacute; ser constatada por los agentes de la Autoridad mediante la consulta al Fichero Informativo de Veh&iacute;culos Asegurados (FIVA).</p>\r\n\r\n\r\n\r\n<p>En caso de no poder hacerlo, quedar&aacute; acreditada la vigencia del seguro mediante el justificante de pago de la prima del periodo de seguro en curso, siempre que contenga, al menos, la identificaci&oacute;n de la entidad aseguradora, la matr&iacute;cula, placa de seguro o signo distintivo del veh&iacute;culo, el periodo de cobertura y la indicaci&oacute;n de la cobertura del seguro obligatorio. El hecho de no llevar el justificante, no ser&aacute; sancionable.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Un turismo, ¿qué documentos debe llevar? Respuesta A: El permiso de conducción y la licencia de conducción. Respuesta B: El recibo del impuesto de circulación y certificado de garantía. Respuesta C: El permiso de circulación, la tarjeta de inspección técnica y el recibo del seguro obligatorio.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100041213,
+      "pregunta": "¿Qué <span title='multa, castigo.'>sanción</span> podrá imponerse al <span title='dueño.'>propietario</span> de un <span title='automóvil, turismo, camión...'>vehículo</span> que circula sin seguro?",
+      "foto": 1193447,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "7",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-2.3.4 (6-2.3.4)",
+      "refLibroRed": "6-2.3.4",
+      "video_Preg": "tntp1709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291714",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Una <span title='castigo.'>multa</span> y la inmovilización del vehículo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Una <span title='castigo.'>multa</span> y la <span title='disminución.'>pérdida</span> de puntos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Una <span title='castigo.'>multa</span> fija de 300 euros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291714/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=f632bc962a47d0243402d0930bdac744367d5bc47758c99186dd2d48f07b90e4",
+      "daily_Preg": "k5XUUDbMu8qGx8DZ9C8",
+      "bunny_Preg": "537bae57-211e-47ed-9304-d7f5c359b00a",
+      "texts": "<p>El incumplimiento de la obligaci&oacute;n de asegurarse determinar&aacute;:</p>\r\n\r\n<ul>\r\n<li>La <strong> prohibici&oacute;n de circulaci&oacute;n</strong><strong> </strong> por territorio nacional.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong> dep&oacute;sito o precinto</strong><strong> </strong> p&uacute;blico o domiciliario del veh&iacute;culo, por el tiempo de un mes, que en caso de reincidencia ser&aacute; de tres meses y en el supuesto de quebrantamiento del dep&oacute;sito ser&aacute; de un a&ntilde;o, debiendo demostrar al finalizar el plazo, que se dispone del correspondiente seguro. Asimismo, el propietario del veh&iacute;culo deber&aacute; abonar los gastos que se originen como requisito previo a su devoluci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una <strong> sanci&oacute;n</strong><strong> </strong> pecuniaria de 601 a 3.005 &euro;, graduada seg&uacute;n que el veh&iacute;culo circulase o no, su categor&iacute;a, el servicio que preste, la gravedad del perjuicio creado, la duraci&oacute;n de la falta de aseguramiento y la reiteraci&oacute;n de la misma infracci&oacute;n.</li>\r\n</ul>\r\n\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Qué sanción podrá imponerse al propietario de un vehículo que circula sin seguro? Respuesta A: Una multa y la inmovilización del vehículo. Respuesta B: Una multa y la pérdida de puntos. Respuesta C: Una multa fija de 300 euros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100023073,
+      "pregunta": "Si un <span title='el que conduce el vehículo.'>conductor</span> tiene más de dos años el carnet de <span title='manejar, llevar, guiar.'>conducir</span> y no ha cometido ninguna <span title='falta, delito.'>infracción</span> ¿cuántos puntos tiene?",
+      "foto": 0,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "13",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.1 (6-3.1)",
+      "refLibroRed": "6-3.1",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "8 puntos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "10 puntos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "12 puntos.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "foto64": "0",
+      "texts": "<p>Al titular de un permiso o licencia de conducci&oacute;n se le asignar&aacute; un <strong> cr&eacute;dito inicial de doce puntos.</strong></p>\r\n\r\n<p><strong>Excepcionalmente</strong> se asignar&aacute; un cr&eacute;dito inicial de <strong> ocho puntos</strong> en los siguientes casos:</p>\r\n\r\n<ul>\r\n<li>Los que <strong>obtengan por primera vez un permiso o licencia</strong> de conducci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los titulares de un permiso o licencia de conducci&oacute;n que, <strong>tras perder su asignaci&oacute;n total de puntos, obtengan nuevamente el permiso o licencia</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos, los titulares de un permiso o licencia de conducci&oacute;n transcurrido el plazo de <strong> dos a&ntilde;os sin haber sido sancionados</strong> en firme en v&iacute;a administrativa por la comisi&oacute;n de infracciones que impliquen la p&eacute;rdida de puntos, pasar&aacute;n a disponer de un total de <strong> doce puntos.</strong></p>\r\n\r\n<p>Los conductores que mantengan la totalidad de puntos al no haber sido sancionados en firme en v&iacute;a administrativa por cometer infracciones, recibir&aacute;n como <strong> bonificaci&oacute;n 2 puntos</strong><strong> </strong> durante los <strong> 3 primeros a&ntilde;os y, 1 punto</strong><strong> </strong> por los <strong> 3 siguientes</strong>, pudiendo llegar a acumular <strong> hasta</strong><strong> </strong> un m&aacute;ximo de <strong> 15</strong><strong> </strong> en lugar de los 12 iniciales.</p>\r\n\r\n\r\n<p><em><strong>El cr&eacute;dito de puntos es &uacute;nico para todas las autorizaciones administrativas de las que sea titular el conductor.</strong></em></p>\r\n\r\n\r\n<p><strong>La superaci&oacute;n de cursos de conducci&oacute;n segura y eficiente</strong>, siempre que se cumplan los requisitos establecidos y se tenga saldo positivo, <strong>compensar&aacute; con dos puntos adicionales hasta un m&aacute;ximo de quince puntos</strong> y con una <strong>frecuencia m&aacute;xima de un curso</strong> de cada tipo <strong>cada dos a&ntilde;os</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un conductor tiene más de dos años el carnet de conducir y no ha cometido ninguna infracción ¿cuántos puntos tiene? Respuesta A: 8 puntos. Respuesta B: 10 puntos. Respuesta C: 12 puntos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 320002,
+      "pregunta": "¿Cuál es el crédito máximo de puntos que puede acumular un conductor?",
+      "foto": 1193973,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "13",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.1 (6-3.1)",
+      "refLibroRed": "6-3.1",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "8 puntos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "15 puntos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "12 puntos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Al titular de un permiso o licencia de conducci&oacute;n se le asignar&aacute; un <strong> cr&eacute;dito inicial de doce puntos.</strong></p>\r\n\r\n<p><strong>Excepcionalmente</strong> se asignar&aacute; un cr&eacute;dito inicial de <strong> ocho puntos</strong> en los siguientes casos:</p>\r\n\r\n<ul>\r\n<li>Los que <strong>obtengan por primera vez un permiso o licencia</strong> de conducci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los titulares de un permiso o licencia de conducci&oacute;n que, <strong>tras perder su asignaci&oacute;n total de puntos, obtengan nuevamente el permiso o licencia</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos, los titulares de un permiso o licencia de conducci&oacute;n transcurrido el plazo de <strong> dos a&ntilde;os sin haber sido sancionados</strong> en firme en v&iacute;a administrativa por la comisi&oacute;n de infracciones que impliquen la p&eacute;rdida de puntos, pasar&aacute;n a disponer de un total de <strong> doce puntos.</strong></p>\r\n\r\n<p>Los conductores que mantengan la totalidad de puntos al no haber sido sancionados en firme en v&iacute;a administrativa por cometer infracciones, recibir&aacute;n como <strong> bonificaci&oacute;n 2 puntos</strong><strong> </strong> durante los <strong> 3 primeros a&ntilde;os y, 1 punto</strong><strong> </strong> por los <strong> 3 siguientes</strong>, pudiendo llegar a acumular <strong> hasta</strong><strong> </strong> un m&aacute;ximo de <strong> 15</strong><strong> </strong> en lugar de los 12 iniciales.</p>\r\n\r\n\r\n<p><em><strong>El cr&eacute;dito de puntos es &uacute;nico para todas las autorizaciones administrativas de las que sea titular el conductor.</strong></em></p>\r\n\r\n\r\n<p><strong>La superaci&oacute;n de cursos de conducci&oacute;n segura y eficiente</strong>, siempre que se cumplan los requisitos establecidos y se tenga saldo positivo, <strong>compensar&aacute; con dos puntos adicionales hasta un m&aacute;ximo de quince puntos</strong> y con una <strong>frecuencia m&aacute;xima de un curso</strong> de cada tipo <strong>cada dos a&ntilde;os</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuál es el crédito máximo de puntos que puede acumular un conductor? Respuesta A: 8 puntos. Respuesta B: 15 puntos. Respuesta C: 12 puntos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 85208906,
+      "pregunta": "¿De cuántos puntos dispone un <span title='el que conduce el vehículo.'>conductor</span> novel?",
+      "foto": 1193753,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "13",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.1 (6-3.1)",
+      "refLibroRed": "6-3.1",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "De 12 puntos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "De 14 puntos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "De 8 puntos.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Al titular de un permiso o licencia de conducci&oacute;n se le asignar&aacute; un <strong> cr&eacute;dito inicial de doce puntos.</strong></p>\r\n\r\n<p><strong>Excepcionalmente</strong> se asignar&aacute; un cr&eacute;dito inicial de <strong> ocho puntos</strong> en los siguientes casos:</p>\r\n\r\n<ul>\r\n<li>Los que <strong>obtengan por primera vez un permiso o licencia</strong> de conducci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los titulares de un permiso o licencia de conducci&oacute;n que, <strong>tras perder su asignaci&oacute;n total de puntos, obtengan nuevamente el permiso o licencia</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos, los titulares de un permiso o licencia de conducci&oacute;n transcurrido el plazo de <strong> dos a&ntilde;os sin haber sido sancionados</strong> en firme en v&iacute;a administrativa por la comisi&oacute;n de infracciones que impliquen la p&eacute;rdida de puntos, pasar&aacute;n a disponer de un total de <strong> doce puntos.</strong></p>\r\n\r\n<p>Los conductores que mantengan la totalidad de puntos al no haber sido sancionados en firme en v&iacute;a administrativa por cometer infracciones, recibir&aacute;n como <strong> bonificaci&oacute;n 2 puntos</strong><strong> </strong> durante los <strong> 3 primeros a&ntilde;os y, 1 punto</strong><strong> </strong> por los <strong> 3 siguientes</strong>, pudiendo llegar a acumular <strong> hasta</strong><strong> </strong> un m&aacute;ximo de <strong> 15</strong><strong> </strong> en lugar de los 12 iniciales.</p>\r\n\r\n\r\n<p><em><strong>El cr&eacute;dito de puntos es &uacute;nico para todas las autorizaciones administrativas de las que sea titular el conductor.</strong></em></p>\r\n\r\n\r\n<p><strong>La superaci&oacute;n de cursos de conducci&oacute;n segura y eficiente</strong>, siempre que se cumplan los requisitos establecidos y se tenga saldo positivo, <strong>compensar&aacute; con dos puntos adicionales hasta un m&aacute;ximo de quince puntos</strong> y con una <strong>frecuencia m&aacute;xima de un curso</strong> de cada tipo <strong>cada dos a&ntilde;os</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿De cuántos puntos dispone un conductor novel? Respuesta A: De 12 puntos. Respuesta B: De 14 puntos. Respuesta C: De 8 puntos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100058645,
+      "pregunta": "Una vez superada la <span title='evaluación, ensayo, examen.'>prueba</span> correspondiente, ¿cuál será su saldo de puntos si obtiene un nuevo <span title='autorización, carné.'>permiso</span> tras una <span title='disminución.'>pérdida</span> de vigencia por la <span title='disminución.'>pérdida</span> <span title='completo.'>total</span> de puntos?",
+      "foto": 1194688,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "13",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.1 (6-3.1)",
+      "refLibroRed": "6-3.1",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "8 puntos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "6 puntos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "12 puntos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Al titular de un permiso o licencia de conducci&oacute;n se le asignar&aacute; un <strong> cr&eacute;dito inicial de doce puntos.</strong></p>\r\n\r\n<p><strong>Excepcionalmente</strong> se asignar&aacute; un cr&eacute;dito inicial de <strong> ocho puntos</strong> en los siguientes casos:</p>\r\n\r\n<ul>\r\n<li>Los que <strong>obtengan por primera vez un permiso o licencia</strong> de conducci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los titulares de un permiso o licencia de conducci&oacute;n que, <strong>tras perder su asignaci&oacute;n total de puntos, obtengan nuevamente el permiso o licencia</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos, los titulares de un permiso o licencia de conducci&oacute;n transcurrido el plazo de <strong> dos a&ntilde;os sin haber sido sancionados</strong> en firme en v&iacute;a administrativa por la comisi&oacute;n de infracciones que impliquen la p&eacute;rdida de puntos, pasar&aacute;n a disponer de un total de <strong> doce puntos.</strong></p>\r\n\r\n<p>Los conductores que mantengan la totalidad de puntos al no haber sido sancionados en firme en v&iacute;a administrativa por cometer infracciones, recibir&aacute;n como <strong> bonificaci&oacute;n 2 puntos</strong><strong> </strong> durante los <strong> 3 primeros a&ntilde;os y, 1 punto</strong><strong> </strong> por los <strong> 3 siguientes</strong>, pudiendo llegar a acumular <strong> hasta</strong><strong> </strong> un m&aacute;ximo de <strong> 15</strong><strong> </strong> en lugar de los 12 iniciales.</p>\r\n\r\n\r\n<p><em><strong>El cr&eacute;dito de puntos es &uacute;nico para todas las autorizaciones administrativas de las que sea titular el conductor.</strong></em></p>\r\n\r\n\r\n<p><strong>La superaci&oacute;n de cursos de conducci&oacute;n segura y eficiente</strong>, siempre que se cumplan los requisitos establecidos y se tenga saldo positivo, <strong>compensar&aacute; con dos puntos adicionales hasta un m&aacute;ximo de quince puntos</strong> y con una <strong>frecuencia m&aacute;xima de un curso</strong> de cada tipo <strong>cada dos a&ntilde;os</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Una vez superada la prueba correspondiente, ¿cuál será su saldo de puntos si obtiene un nuevo permiso tras una pérdida de vigencia por la pérdida total de puntos? Respuesta A: 8 puntos. Respuesta B: 6 puntos. Respuesta C: 12 puntos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    }
+  ],
+  "next_tests": [
+    60104,
+    60301,
+    70101
+  ],
+  "numTest": "60103"
+}

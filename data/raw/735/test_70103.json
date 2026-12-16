@@ -1,0 +1,1451 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "70104"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 887626,
+      "pregunta": "Durante el día, ¿cuándo se produce el <span title='más grande.'>mayor</span> <span title='dígito.'>número</span> de accidentes?",
+      "foto": 1193174,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-3 (7-1.3)",
+      "refLibroRed": "7-1.3",
+      "video_Preg": "tntp1805",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227523",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A <span title='la de delante.'>primera</span> <span title='sesenta minutos.'>hora</span> de la mañana.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A la <span title='sesenta minutos.'>hora</span> de <span title='acceso.'>entrada</span> en los trabajos, solamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A las horas de <span title='acceso.'>entrada</span> o salida del trabajo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227523/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b728c2dd313258d8d40b5a9a35eec99e9f1c243e94591626c60626e495a513ac",
+      "daily_Preg": "k54zaT4gAwHzclDZ9G8",
+      "bunny_Preg": "6b040375-9372-4b6b-9e7c-646cd27347e3",
+      "texts": "<p>Las <strong> horas </strong> del d&iacute;a m&aacute;s peligrosas son las de <strong> entrada o salida del trabajo</strong>.</p>\r\n\r\n<p>Los <strong> d&iacute;as </strong> m&aacute;s peligrosos son los <strong> fines de semana y </strong> los <strong> festivos</strong>, especialmente durante la <strong> madrugada</strong>.</p>\r\n\r\n<p>Se producen <strong> m&aacute;s accidentes durante las vacaciones</strong>, especialmente en las de <strong> Semana Santa, verano y diciembre</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Durante el día, ¿cuándo se produce el mayor número de accidentes? Respuesta A: A primera hora de la mañana. Respuesta B: A la hora de entrada en los trabajos, solamente. Respuesta C: A las horas de entrada o salida del trabajo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 852114180,
+      "pregunta": "Conforme a las estadísticas de accidentalidad, la <span title='más grande.'>mayor</span> parte de los accidentes de <span title='circulación.'>tráfico</span> con víctimas tienen lugar...",
+      "foto": 1193227,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-3 (7-1.3)",
+      "refLibroRed": "7-1.3",
+      "video_Preg": "tntp1805",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227523",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "durante la jornada laboral.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "en periodos de vacaciones, como semana santa o verano.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "durante la primavera, debido a las alergias.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227523/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b728c2dd313258d8d40b5a9a35eec99e9f1c243e94591626c60626e495a513ac",
+      "daily_Preg": "k54zaT4gAwHzclDZ9G8",
+      "bunny_Preg": "6b040375-9372-4b6b-9e7c-646cd27347e3",
+      "texts": "<p>Las <strong> horas </strong> del d&iacute;a m&aacute;s peligrosas son las de <strong> entrada o salida del trabajo</strong>.</p>\r\n\r\n<p>Los <strong> d&iacute;as </strong> m&aacute;s peligrosos son los <strong> fines de semana y </strong> los <strong> festivos</strong>, especialmente durante la <strong> madrugada</strong>.</p>\r\n\r\n<p>Se producen <strong> m&aacute;s accidentes durante las vacaciones</strong>, especialmente en las de <strong> Semana Santa, verano y diciembre</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Conforme a las estadísticas de accidentalidad, la mayor parte de los accidentes de tráfico con víctimas tienen lugar... Respuesta A: durante la jornada laboral. Respuesta B: en periodos de vacaciones, como semana santa o verano. Respuesta C: durante la primavera, debido a las alergias.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 90001433,
+      "pregunta": "En el <span title='campo, espacio.'>ámbito</span> del tráfico, ¿a qué se le <span title='fuego.'>llama</span> grupos vulnerables?",
+      "foto": 19016,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1807",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227522",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A las personas que fallecen en <span title='siniestro, golpe.'>accidente</span> de <span title='circulación.'>tráfico</span> sin <span title='formar parte de.'>ser</span> conductores.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A los grupos de personas con <span title='más grande.'>mayor</span> probabilidad de <span title='padecer.'>sufrir</span> un accidente.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A los menores de <span title='años, tiempo pasado.'>edad</span> que sufren heridas graves en un <span title='siniestro, golpe.'>accidente</span> de tráfico.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227522/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ef62c42d18c02ba773147477bfa3805e85d43c036006b375ce9ee57b4619c551",
+      "daily_Preg": "k3AGuoB5QQN0W7DZ9ES",
+      "bunny_Preg": "c074caa9-0a8c-4895-aa3d-5101224f7626",
+      "texts": "<p>Existen determinados <strong>grupos de poblaci&oacute;n</strong> que por sus caracter&iacute;sticas son m&aacute;s propensos a sufrir un accidente o que son m&aacute;s sensibles a sus consecuencias negativas y, por ello, se denominan grupos vulnerables.</p>\r\n\r\n<p>Los principales son <strong>los ni&ntilde;os, los j&oacute;venes y las personas mayores</strong> como conductores y como peatones, as&iacute; como las personas con discapacidad, <strong>los ciclistas</strong> y los conductores de&nbsp;<strong>motocicletas, ciclomotores o veh&iacute;culos de movilidad personal.&nbsp;</strong></p>",
+      "style": "",
+      "readable": "Pregunta: En el ámbito del tráfico, ¿a qué se le llama grupos vulnerables? Respuesta A: A las personas que fallecen en accidente de tráfico sin ser conductores. Respuesta B: A los grupos de personas con mayor probabilidad de sufrir un accidente. Respuesta C: A los menores de edad que sufren heridas graves en un accidente de tráfico.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 6180,
+      "pregunta": "Conforme a los datos de accidentalidad, ¿en qué <span title='clase, modelo.'>tipo</span> de <span title='automóvil, turismo, camión...'>vehículo</span> fallece un <span title='más grande.'>mayor</span> <span title='dígito.'>número</span> de conductores en accidentes de tráfico?",
+      "foto": 1195054,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1807",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227522",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Furgoneta.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Turismo.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Motocicleta.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227522/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ef62c42d18c02ba773147477bfa3805e85d43c036006b375ce9ee57b4619c551",
+      "daily_Preg": "k3AGuoB5QQN0W7DZ9ES",
+      "bunny_Preg": "c074caa9-0a8c-4895-aa3d-5101224f7626",
+      "texts": "<p>Existen determinados <strong>grupos de poblaci&oacute;n</strong> que por sus caracter&iacute;sticas son m&aacute;s propensos a sufrir un accidente o que son m&aacute;s sensibles a sus consecuencias negativas y, por ello, se denominan grupos vulnerables.</p>\r\n\r\n<p>Los principales son <strong>los ni&ntilde;os, los j&oacute;venes y las personas mayores</strong> como conductores y como peatones, as&iacute; como las personas con discapacidad, <strong>los ciclistas</strong> y los conductores de&nbsp;<strong>motocicletas, ciclomotores o veh&iacute;culos de movilidad personal.&nbsp;</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Conforme a los datos de accidentalidad, ¿en qué tipo de vehículo fallece un mayor número de conductores en accidentes de tráfico? Respuesta A: Furgoneta. Respuesta B: Turismo. Respuesta C: Motocicleta.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 884575,
+      "pregunta": "Cuando estamos conduciendo un vehículo, ¿es <span title='correcto, apropiado, adecuado.'>conveniente</span> prestar una <span title='excepcional, no común, diferente.'>especial</span> <span title='cuidado, interés, dedicación.'>atención</span> a los peatones?",
+      "foto": 17394,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1807",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227522",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, porque no representan ningún peligro.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque son muy vulnerables en <span title='ocasión, situación, circunstancia.'>caso</span> de accidente.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero sólo cuando circulamos por vías urbanas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227522/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ef62c42d18c02ba773147477bfa3805e85d43c036006b375ce9ee57b4619c551",
+      "daily_Preg": "k3AGuoB5QQN0W7DZ9ES",
+      "bunny_Preg": "c074caa9-0a8c-4895-aa3d-5101224f7626",
+      "texts": "<p>Existen determinados <strong>grupos de poblaci&oacute;n</strong> que por sus caracter&iacute;sticas son m&aacute;s propensos a sufrir un accidente o que son m&aacute;s sensibles a sus consecuencias negativas y, por ello, se denominan grupos vulnerables.</p>\r\n\r\n<p>Los principales son <strong>los ni&ntilde;os, los j&oacute;venes y las personas mayores</strong> como conductores y como peatones, as&iacute; como las personas con discapacidad, <strong>los ciclistas</strong> y los conductores de&nbsp;<strong>motocicletas, ciclomotores o veh&iacute;culos de movilidad personal.&nbsp;</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Cuando estamos conduciendo un vehículo, ¿es conveniente prestar una especial atención a los peatones? Respuesta A: No, porque no representan ningún peligro. Respuesta B: Sí, porque son muy vulnerables en caso de accidente. Respuesta C: Sí, pero sólo cuando circulamos por vías urbanas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 7032,
+      "pregunta": "¿Qué dos colectivos presentan un <span title='más grande.'>mayor</span> <span title='dígito.'>número</span> de víctimas mortales por siniestros de tráfico?",
+      "foto": 1195054,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1807",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227522",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Conductores de vehículos pesados y conductores de turismos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Conductores de turismos y ocupantes del <span title='automóvil, turismo, camión...'>vehículo</span> distintos del conductor.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Conductores de turismos y usuarios vulnerables, como peatones, ciclistas o motoristas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227522/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ef62c42d18c02ba773147477bfa3805e85d43c036006b375ce9ee57b4619c551",
+      "daily_Preg": "k3AGuoB5QQN0W7DZ9ES",
+      "bunny_Preg": "c074caa9-0a8c-4895-aa3d-5101224f7626",
+      "texts": "<p>Existen determinados <strong>grupos de poblaci&oacute;n</strong> que por sus caracter&iacute;sticas son m&aacute;s propensos a sufrir un accidente o que son m&aacute;s sensibles a sus consecuencias negativas y, por ello, se denominan grupos vulnerables.</p>\r\n\r\n<p>Los principales son <strong>los ni&ntilde;os, los j&oacute;venes y las personas mayores</strong> como conductores y como peatones, as&iacute; como las personas con discapacidad, <strong>los ciclistas</strong> y los conductores de&nbsp;<strong>motocicletas, ciclomotores o veh&iacute;culos de movilidad personal.&nbsp;</strong></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué dos colectivos presentan un mayor número de víctimas mortales por siniestros de tráfico? Respuesta A: Conductores de vehículos pesados y conductores de turismos. Respuesta B: Conductores de turismos y ocupantes del vehículo distintos del conductor. Respuesta C: Conductores de turismos y usuarios vulnerables, como peatones, ciclistas o motoristas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 100022089,
+      "pregunta": "¿A qué usuarios de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> incluye el término usuarios vulnerables del tráfico?",
+      "foto": 1195099,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1807",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227522",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A peatones, ciclistas y conductores de vehículos de dos ruedas y de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A los conductores de turismos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A los ocupantes de los vehículos a motor.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227522/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ef62c42d18c02ba773147477bfa3805e85d43c036006b375ce9ee57b4619c551",
+      "daily_Preg": "k3AGuoB5QQN0W7DZ9ES",
+      "bunny_Preg": "c074caa9-0a8c-4895-aa3d-5101224f7626",
+      "texts": "<p>Existen determinados <strong>grupos de poblaci&oacute;n</strong> que por sus caracter&iacute;sticas son m&aacute;s propensos a sufrir un accidente o que son m&aacute;s sensibles a sus consecuencias negativas y, por ello, se denominan grupos vulnerables.</p>\r\n\r\n<p>Los principales son <strong>los ni&ntilde;os, los j&oacute;venes y las personas mayores</strong> como conductores y como peatones, as&iacute; como las personas con discapacidad, <strong>los ciclistas</strong> y los conductores de&nbsp;<strong>motocicletas, ciclomotores o veh&iacute;culos de movilidad personal.&nbsp;</strong></p>",
+      "style": "",
+      "readable": "Pregunta: ¿A qué usuarios de la vía incluye el término usuarios vulnerables del tráfico? Respuesta A: A peatones, ciclistas y conductores de vehículos de dos ruedas y de movilidad personal. Respuesta B: A los conductores de turismos. Respuesta C: A los ocupantes de los vehículos a motor.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 100086697,
+      "pregunta": "¿En qué momento del día sufren más siniestralidad los furgones?",
+      "foto": 18191,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "00",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-5 (7-1.5)",
+      "refLibroRed": "7-1.5",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "De 15:00 a 16:00 horas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A las 7:00 horas o al anochecer.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Festivos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Lugar del accidente, temporalidad y lesividad</strong></p>\r\n\r\n<p>En v&iacute;as urbanas se producen m&aacute;s accidentes con v&iacute;ctimas con alguna furgoneta implicada, sin embargo, en v&iacute;as interurbanas se producen m&aacute;s fallecidos ocupantes de furgonetas, la mayor&iacute;a de ellos en carreteras convencionales, m&aacute;s del doble que en autopistas y autov&iacute;as. No obstante, cabe destacar que la mayor&iacute;a de fallecidos o heridos en accidente de furgoneta son terceros implicados, como ocupantes de veh&iacute;culos distintos de la furgoneta y peatones. M&aacute;s de la mitad de los accidentes ocurridos en v&iacute;as interurbanas se produce en rectas.</p>\r\n\r\n<p>En v&iacute;as interurbanas, 3 de cada 4 accidentes de furgonetas se producen entre semana, en horario de 7h a 23:59 h, sobre todo los viernes. No obstante, el momento del d&iacute;a en el que mayor siniestralidad se concentra es de 15:00 a 16:00 horas. En v&iacute;as urbanas, los lunes y los martes son los d&iacute;as de la semana en los que m&aacute;s accidentes de furgonetas se producen, 4 de cada 5, en horario de 7h a 23:59 h.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿En qué momento del día sufren más siniestralidad los furgones? Respuesta A: De 15:00 a 16:00 horas. Respuesta B: A las 7:00 horas o al anochecer. Respuesta C: Festivos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 824598,
+      "pregunta": "¿Dónde tienen más accidentes las furgonetas?",
+      "foto": 1194646,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "00",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-5 (7-1.5)",
+      "refLibroRed": "7-1.5",
+      "video_Preg": "tntp1805",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227523",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "En autopistas y autovías.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En vías interurbanas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En vías urbanas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227523/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b728c2dd313258d8d40b5a9a35eec99e9f1c243e94591626c60626e495a513ac",
+      "daily_Preg": "k54zaT4gAwHzclDZ9G8",
+      "bunny_Preg": "6b040375-9372-4b6b-9e7c-646cd27347e3",
+      "texts": "<p><strong>Lugar del accidente, temporalidad y lesividad</strong></p>\r\n\r\n<p>En v&iacute;as urbanas se producen m&aacute;s accidentes con v&iacute;ctimas con alguna furgoneta implicada, sin embargo, en v&iacute;as interurbanas se producen m&aacute;s fallecidos ocupantes de furgonetas, la mayor&iacute;a de ellos en carreteras convencionales, m&aacute;s del doble que en autopistas y autov&iacute;as. No obstante, cabe destacar que la mayor&iacute;a de fallecidos o heridos en accidente de furgoneta son terceros implicados, como ocupantes de veh&iacute;culos distintos de la furgoneta y peatones. M&aacute;s de la mitad de los accidentes ocurridos en v&iacute;as interurbanas se produce en rectas.</p>\r\n\r\n<p>En v&iacute;as interurbanas, 3 de cada 4 accidentes de furgonetas se producen entre semana, en horario de 7h a 23:59 h, sobre todo los viernes. No obstante, el momento del d&iacute;a en el que mayor siniestralidad se concentra es de 15:00 a 16:00 horas. En v&iacute;as urbanas, los lunes y los martes son los d&iacute;as de la semana en los que m&aacute;s accidentes de furgonetas se producen, 4 de cada 5, en horario de 7h a 23:59 h.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Dónde tienen más accidentes las furgonetas? Respuesta A: En autopistas y autovías. Respuesta B: En vías interurbanas. Respuesta C: En vías urbanas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 8027,
+      "pregunta": "¿Cuándo tienen más accidentes las furgonetas?",
+      "foto": 0,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "00",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-5 (7-1.5)",
+      "refLibroRed": "7-1.5",
+      "video_Preg": "tntp1805",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227523",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Los domingos de 07:00h a 23:59h.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Entre semana de 07:00h a 23:59h.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Por la mañana en los fines de semana y vacaciones.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "foto64": "0",
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227523/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b728c2dd313258d8d40b5a9a35eec99e9f1c243e94591626c60626e495a513ac",
+      "daily_Preg": "k54zaT4gAwHzclDZ9G8",
+      "bunny_Preg": "6b040375-9372-4b6b-9e7c-646cd27347e3",
+      "texts": "<p><strong>Lugar del accidente, temporalidad y lesividad</strong></p>\r\n\r\n<p>En v&iacute;as urbanas se producen m&aacute;s accidentes con v&iacute;ctimas con alguna furgoneta implicada, sin embargo, en v&iacute;as interurbanas se producen m&aacute;s fallecidos ocupantes de furgonetas, la mayor&iacute;a de ellos en carreteras convencionales, m&aacute;s del doble que en autopistas y autov&iacute;as. No obstante, cabe destacar que la mayor&iacute;a de fallecidos o heridos en accidente de furgoneta son terceros implicados, como ocupantes de veh&iacute;culos distintos de la furgoneta y peatones. M&aacute;s de la mitad de los accidentes ocurridos en v&iacute;as interurbanas se produce en rectas.</p>\r\n\r\n<p>En v&iacute;as interurbanas, 3 de cada 4 accidentes de furgonetas se producen entre semana, en horario de 7h a 23:59 h, sobre todo los viernes. No obstante, el momento del d&iacute;a en el que mayor siniestralidad se concentra es de 15:00 a 16:00 horas. En v&iacute;as urbanas, los lunes y los martes son los d&iacute;as de la semana en los que m&aacute;s accidentes de furgonetas se producen, 4 de cada 5, en horario de 7h a 23:59 h.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuándo tienen más accidentes las furgonetas? Respuesta A: Los domingos de 07:00h a 23:59h. Respuesta B: Entre semana de 07:00h a 23:59h. Respuesta C: Por la mañana en los fines de semana y vacaciones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 100086790,
+      "pregunta": "En vías urbanas, ¿cuál es el <span title='clase, modelo.'>tipo</span> de <span title='siniestro, golpe.'>accidente</span> con víctimas más <span title='a menudo, cada poco tiempo.'>frecuente</span> en el que se ven implicadas las furgonetas?",
+      "foto": 1194915,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "00",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-5 (7-1.5)",
+      "refLibroRed": "7-1.5",
+      "video_Preg": "tntp1805",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227523",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Atropello a peatones.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Colisión <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> y frontolateral.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Salida de la vía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227523/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b728c2dd313258d8d40b5a9a35eec99e9f1c243e94591626c60626e495a513ac",
+      "daily_Preg": "k54zaT4gAwHzclDZ9G8",
+      "bunny_Preg": "6b040375-9372-4b6b-9e7c-646cd27347e3",
+      "texts": "<p><strong>Tipo de accidente y factores concurrentes</strong></p>\r\n\r\n<p>En v&iacute;as interurbanas, el tipo de accidente m&aacute;s frecuente de furgoneta es...</p>\r\n\r\n<ul>\r\n<li>la colisi&oacute;n trasera (alcance) y m&uacute;ltiple;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>seguido de la colisi&oacute;n lateral y frontolateral;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y de la salida de v&iacute;a.</li>\r\n</ul>\r\n\r\n\r\n<p>En v&iacute;as urbanas, el m&aacute;s frecuente es...</p>\r\n\r\n<ul>\r\n<li>la colisi&oacute;n lateral y frontolateral;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>seguido de la colisi&oacute;n trasera (alcance) y m&uacute;ltiple;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y del atropello a peat&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>Los factores concurrentes en accidentes con v&iacute;ctimas en v&iacute;as interurbanas con al menos una furgoneta implicada son en este orden:</p>\r\n\r\n<ul>\r\n<li>las distracciones;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>no respetar la distancia de seguridad;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>incumplimiento de la prioridad;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y la velocidad inadecuada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En vías urbanas, ¿cuál es el tipo de accidente con víctimas más frecuente en el que se ven implicadas las furgonetas? Respuesta A: Atropello a peatones. Respuesta B: Colisión lateral y frontolateral. Respuesta C: Salida de la vía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 8510049,
+      "pregunta": "En vías interurbanas, ¿cuál es el <span title='clase, modelo.'>tipo</span> de <span title='siniestro, golpe.'>accidente</span> con víctimas más <span title='a menudo, cada poco tiempo.'>frecuente</span> en el que se ven implicadas las furgonetas?",
+      "foto": 1194646,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "00",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-5 (7-1.5)",
+      "refLibroRed": "7-1.5",
+      "video_Preg": "tntp1805",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227523",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Colisión frontal.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Salida de la vía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Colisión <span title='posterior, detrás.'>trasera</span> y múltiple.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227523/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b728c2dd313258d8d40b5a9a35eec99e9f1c243e94591626c60626e495a513ac",
+      "daily_Preg": "k54zaT4gAwHzclDZ9G8",
+      "bunny_Preg": "6b040375-9372-4b6b-9e7c-646cd27347e3",
+      "texts": "<p><strong>Tipo de accidente y factores concurrentes</strong></p>\r\n\r\n<p>En v&iacute;as interurbanas, el tipo de accidente m&aacute;s frecuente de furgoneta es...</p>\r\n\r\n<ul>\r\n<li>la colisi&oacute;n trasera (alcance) y m&uacute;ltiple;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>seguido de la colisi&oacute;n lateral y frontolateral;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y de la salida de v&iacute;a.</li>\r\n</ul>\r\n\r\n\r\n<p>En v&iacute;as urbanas, el m&aacute;s frecuente es...</p>\r\n\r\n<ul>\r\n<li>la colisi&oacute;n lateral y frontolateral;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>seguido de la colisi&oacute;n trasera (alcance) y m&uacute;ltiple;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y del atropello a peat&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>Los factores concurrentes en accidentes con v&iacute;ctimas en v&iacute;as interurbanas con al menos una furgoneta implicada son en este orden:</p>\r\n\r\n<ul>\r\n<li>las distracciones;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>no respetar la distancia de seguridad;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>incumplimiento de la prioridad;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y la velocidad inadecuada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En vías interurbanas, ¿cuál es el tipo de accidente con víctimas más frecuente en el que se ven implicadas las furgonetas? Respuesta A: Colisión frontal. Respuesta B: Salida de la vía. Respuesta C: Colisión trasera y múltiple.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 85209226,
+      "pregunta": "En vías interurbanas, ¿cuáles son las infracciones que cometen con <span title='más grande.'>mayor</span> frecuencia los conductores de furgonetas implicados en accidentes con víctimas?",
+      "foto": 1195153,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "00",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-5 (7-1.5)",
+      "refLibroRed": "7-1.5",
+      "video_Preg": "tntp1805",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227523",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Invadir parcialmente el <span title='orientación dentro de una dirección.'>sentido</span> <span title='opuesto.'>contrario</span> y exceso o mala colocación de la carga.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Adelantar de <span title='figura, imagen.'>forma</span> antirreglamentaria y <span title='redondo.'>circular</span> por <span title='sitio, espacio, paraje.'>lugar</span> prohibido.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No respetar la <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> y <span title='redondo.'>circular</span> a <span title='rapidez, celeridad.'>velocidad</span> inadecuada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227523/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b728c2dd313258d8d40b5a9a35eec99e9f1c243e94591626c60626e495a513ac",
+      "daily_Preg": "k54zaT4gAwHzclDZ9G8",
+      "bunny_Preg": "6b040375-9372-4b6b-9e7c-646cd27347e3",
+      "texts": "<p><strong>Tipo de accidente y factores concurrentes</strong></p>\r\n\r\n<p>En v&iacute;as interurbanas, el tipo de accidente m&aacute;s frecuente de furgoneta es...</p>\r\n\r\n<ul>\r\n<li>la colisi&oacute;n trasera (alcance) y m&uacute;ltiple;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>seguido de la colisi&oacute;n lateral y frontolateral;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y de la salida de v&iacute;a.</li>\r\n</ul>\r\n\r\n\r\n<p>En v&iacute;as urbanas, el m&aacute;s frecuente es...</p>\r\n\r\n<ul>\r\n<li>la colisi&oacute;n lateral y frontolateral;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>seguido de la colisi&oacute;n trasera (alcance) y m&uacute;ltiple;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y del atropello a peat&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>Los factores concurrentes en accidentes con v&iacute;ctimas en v&iacute;as interurbanas con al menos una furgoneta implicada son en este orden:</p>\r\n\r\n<ul>\r\n<li>las distracciones;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>no respetar la distancia de seguridad;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>incumplimiento de la prioridad;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y la velocidad inadecuada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En vías interurbanas, ¿cuáles son las infracciones que cometen con mayor frecuencia los conductores de furgonetas implicados en accidentes con víctimas? Respuesta A: Invadir parcialmente el sentido contrario y exceso o mala colocación de la carga. Respuesta B: Adelantar de forma antirreglamentaria y circular por lugar prohibido. Respuesta C: No respetar la distancia de seguridad y circular a velocidad inadecuada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 33729,
+      "pregunta": "Según el porcentaje de accidentalidad, ¿qué dos factores son los principales, en un <span title='siniestro, golpe.'>accidente</span> con víctimas en vías interurbanas, donde una furgoneta esté implicada?",
+      "foto": 18765,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "00",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-5 (7-1.5)",
+      "refLibroRed": "7-1.5",
+      "video_Preg": "tntp1805",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227523",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Distracciones y <span title='infracción.'>falta</span> de <span title='espacio, separación.'>distancia</span> de seguridad.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Consumo de drogas y <span title='correspondencia.'>relación</span> con el sueño.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Agresividad y <span title='rapidez, celeridad.'>velocidad</span> excesiva.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227523/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b728c2dd313258d8d40b5a9a35eec99e9f1c243e94591626c60626e495a513ac",
+      "daily_Preg": "k54zaT4gAwHzclDZ9G8",
+      "bunny_Preg": "6b040375-9372-4b6b-9e7c-646cd27347e3",
+      "texts": "<p><strong>Tipo de accidente y factores concurrentes</strong></p>\r\n\r\n<p>En v&iacute;as interurbanas, el tipo de accidente m&aacute;s frecuente de furgoneta es...</p>\r\n\r\n<ul>\r\n<li>la colisi&oacute;n trasera (alcance) y m&uacute;ltiple;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>seguido de la colisi&oacute;n lateral y frontolateral;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y de la salida de v&iacute;a.</li>\r\n</ul>\r\n\r\n\r\n<p>En v&iacute;as urbanas, el m&aacute;s frecuente es...</p>\r\n\r\n<ul>\r\n<li>la colisi&oacute;n lateral y frontolateral;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>seguido de la colisi&oacute;n trasera (alcance) y m&uacute;ltiple;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y del atropello a peat&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>Los factores concurrentes en accidentes con v&iacute;ctimas en v&iacute;as interurbanas con al menos una furgoneta implicada son en este orden:</p>\r\n\r\n<ul>\r\n<li>las distracciones;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>no respetar la distancia de seguridad;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>incumplimiento de la prioridad;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y la velocidad inadecuada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Según el porcentaje de accidentalidad, ¿qué dos factores son los principales, en un accidente con víctimas en vías interurbanas, donde una furgoneta esté implicada? Respuesta A: Distracciones y falta de distancia de seguridad. Respuesta B: Consumo de drogas y relación con el sueño. Respuesta C: Agresividad y velocidad excesiva.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 100111445,
+      "pregunta": "En vías urbanas, ¿cuáles son las infracciones que cometen con <span title='más grande.'>mayor</span> frecuencia los conductores de furgonetas implicados en accidentes con víctimas?",
+      "foto": 1194646,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "00",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-5 (7-1.5)",
+      "refLibroRed": "7-1.5",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Circular en <span title='orientación dentro de una dirección.'>sentido</span> <span title='opuesto.'>contrario</span> y abrir las puertas sin la <span title='cuidado.'>precaución</span> debida.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No respetar la <span title='preferencia.'>prioridad</span> de <span title='cruce.'>paso</span> y <span title='conservar, sostener.'>mantener</span> una <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> inadecuada.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No respetar los pasos para peatones y <span title='rebasar, pasar, sobrepasar.'>adelantar</span> de <span title='figura, imagen.'>forma</span> antirreglamentaria.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Tipo de accidente y factores concurrentes</strong></p>\r\n\r\n<p>En v&iacute;as interurbanas, el tipo de accidente m&aacute;s frecuente de furgoneta es...</p>\r\n\r\n<ul>\r\n<li>la colisi&oacute;n trasera (alcance) y m&uacute;ltiple;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>seguido de la colisi&oacute;n lateral y frontolateral;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y de la salida de v&iacute;a.</li>\r\n</ul>\r\n\r\n\r\n<p>En v&iacute;as urbanas, el m&aacute;s frecuente es...</p>\r\n\r\n<ul>\r\n<li>la colisi&oacute;n lateral y frontolateral;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>seguido de la colisi&oacute;n trasera (alcance) y m&uacute;ltiple;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y del atropello a peat&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>Los factores concurrentes en accidentes con v&iacute;ctimas en v&iacute;as interurbanas con al menos una furgoneta implicada son en este orden:</p>\r\n\r\n<ul>\r\n<li>las distracciones;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>no respetar la distancia de seguridad;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>incumplimiento de la prioridad;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>y la velocidad inadecuada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En vías urbanas, ¿cuáles son las infracciones que cometen con mayor frecuencia los conductores de furgonetas implicados en accidentes con víctimas? Respuesta A: Circular en sentido contrario y abrir las puertas sin la precaución debida. Respuesta B: No respetar la prioridad de paso y mantener una distancia de seguridad inadecuada. Respuesta C: No respetar los pasos para peatones y adelantar de forma antirreglamentaria.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 321458,
+      "pregunta": "Los accidentes de tráfico, ¿son una de las causas principales de mortalidad?",
+      "foto": 1193159,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, especialmente entre las personas de la <span title='una de las marchas o velocidades.'>tercera</span> edad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, especialmente entre los jóvenes.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Los accidentes de tr&aacute;fico son una de las principales causas de mortalidad y de lesiones, especialmente entre la poblaci&oacute;n m&aacute;s joven. De hecho, en Espa&ntilde;a son la <strong> principal causa de mortalidad juvenil</strong>, concretamente en el intervalo <strong> entre los 15 y 29 a&ntilde;os</strong>, y de <strong> lesiones medulares</strong> como consecuencia de un traumatismo.</p>\r\n\r\n<p><strong>La mayor parte de los conductores con una antig&uuml;edad del permiso de entre 1 y 2 a&ntilde;os implicados en accidentes con v&iacute;ctimas, tiene entre 18 y 24 a&ntilde;os.</strong></p>\r\n\r\n<p><strong>A partir de los 15 a&ntilde;os aumenta la mortalidad</strong> de forma importante, coincidiendo con la aparici&oacute;n de los <strong>primeros conductores de ciclomotores</strong>. Adem&aacute;s, conforme a los datos de accidentalidad, la mayor parte de los conductores menores de 24 a&ntilde;os fallecidos en accidente de tr&aacute;fico son varones.</p>",
+      "style": "",
+      "readable": "Pregunta: Los accidentes de tráfico, ¿son una de las causas principales de mortalidad? Respuesta A: No. Respuesta B: Sí, especialmente entre las personas de la tercera edad. Respuesta C: Sí, especialmente entre los jóvenes.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 100010674,
+      "pregunta": "Entre la <span title='zona urbana.'>población</span> joven española, los accidentes de tráfico...",
+      "foto": 1191087,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "son una de las principales causas de lesiones físicas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "no representan una <span title='motivo, porqué, razón.'>causa</span> importante de lesiones físicas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "son la <span title='una de las marchas o velocidades.'>tercera</span> <span title='motivo, porqué, razón.'>causa</span> de muerte, por <span title='posterior, trasera.'>detrás</span> del cáncer y de las enfermedades pulmonares.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Los accidentes de tr&aacute;fico son una de las principales causas de mortalidad y de lesiones, especialmente entre la poblaci&oacute;n m&aacute;s joven. De hecho, en Espa&ntilde;a son la <strong> principal causa de mortalidad juvenil</strong>, concretamente en el intervalo <strong> entre los 15 y 29 a&ntilde;os</strong>, y de <strong> lesiones medulares</strong> como consecuencia de un traumatismo.</p>\r\n\r\n<p><strong>La mayor parte de los conductores con una antig&uuml;edad del permiso de entre 1 y 2 a&ntilde;os implicados en accidentes con v&iacute;ctimas, tiene entre 18 y 24 a&ntilde;os.</strong></p>\r\n\r\n<p><strong>A partir de los 15 a&ntilde;os aumenta la mortalidad</strong> de forma importante, coincidiendo con la aparici&oacute;n de los <strong>primeros conductores de ciclomotores</strong>. Adem&aacute;s, conforme a los datos de accidentalidad, la mayor parte de los conductores menores de 24 a&ntilde;os fallecidos en accidente de tr&aacute;fico son varones.</p>",
+      "style": "",
+      "readable": "Pregunta: Entre la población joven española, los accidentes de tráfico... Respuesta A: son una de las principales causas de lesiones físicas. Respuesta B: no representan una causa importante de lesiones físicas. Respuesta C: son la tercera causa de muerte, por detrás del cáncer y de las enfermedades pulmonares.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 852117481,
+      "pregunta": "Los accidentes de <span title='circulación.'>tráfico</span> en España son una de las causas de muerte de la población...",
+      "foto": 1195040,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "entre los 85 y los 89 años.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "entre los 60 y los 64 años.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "entre los 25 y los 29 años.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Los accidentes de tr&aacute;fico son una de las principales causas de mortalidad y de lesiones, especialmente entre la poblaci&oacute;n m&aacute;s joven. De hecho, en Espa&ntilde;a son la <strong> principal causa de mortalidad juvenil</strong>, concretamente en el intervalo <strong> entre los 15 y 29 a&ntilde;os</strong>, y de <strong> lesiones medulares</strong> como consecuencia de un traumatismo.</p>\r\n\r\n<p><strong>La mayor parte de los conductores con una antig&uuml;edad del permiso de entre 1 y 2 a&ntilde;os implicados en accidentes con v&iacute;ctimas, tiene entre 18 y 24 a&ntilde;os.</strong></p>\r\n\r\n<p><strong>A partir de los 15 a&ntilde;os aumenta la mortalidad</strong> de forma importante, coincidiendo con la aparici&oacute;n de los <strong>primeros conductores de ciclomotores</strong>. Adem&aacute;s, conforme a los datos de accidentalidad, la mayor parte de los conductores menores de 24 a&ntilde;os fallecidos en accidente de tr&aacute;fico son varones.</p>",
+      "style": "",
+      "readable": "Pregunta: Los accidentes de tráfico en España son una de las causas de muerte de la población... Respuesta A: entre los 85 y los 89 años. Respuesta B: entre los 60 y los 64 años. Respuesta C: entre los 25 y los 29 años.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 85208800,
+      "pregunta": "Los accidentes de tráfico, ¿son una de las principales causas de mortalidad juvenil en España?",
+      "foto": 1191546,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, pero sí en otros países.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, pero sí es la <span title='más importante.'>principal</span> <span title='motivo, porqué, razón.'>causa</span> de lesiones.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, son una de las principales causas de mortalidad y lesiones de los jóvenes.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Los accidentes de tr&aacute;fico son una de las principales causas de mortalidad y de lesiones, especialmente entre la poblaci&oacute;n m&aacute;s joven. De hecho, en Espa&ntilde;a son la <strong> principal causa de mortalidad juvenil</strong>, concretamente en el intervalo <strong> entre los 15 y 29 a&ntilde;os</strong>, y de <strong> lesiones medulares</strong> como consecuencia de un traumatismo.</p>\r\n\r\n<p><strong>La mayor parte de los conductores con una antig&uuml;edad del permiso de entre 1 y 2 a&ntilde;os implicados en accidentes con v&iacute;ctimas, tiene entre 18 y 24 a&ntilde;os.</strong></p>\r\n\r\n<p><strong>A partir de los 15 a&ntilde;os aumenta la mortalidad</strong> de forma importante, coincidiendo con la aparici&oacute;n de los <strong>primeros conductores de ciclomotores</strong>. Adem&aacute;s, conforme a los datos de accidentalidad, la mayor parte de los conductores menores de 24 a&ntilde;os fallecidos en accidente de tr&aacute;fico son varones.</p>",
+      "style": "",
+      "readable": "Pregunta: Los accidentes de tráfico, ¿son una de las principales causas de mortalidad juvenil en España? Respuesta A: No, pero sí en otros países. Respuesta B: No, pero sí es la principal causa de lesiones. Respuesta C: Sí, son una de las principales causas de mortalidad y lesiones de los jóvenes.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 884363,
+      "pregunta": "Conforme a las cifras de accidentalidad, la mayoría de los jóvenes de entre 16 y 24 años implicados en accidentes son víctimas que...",
+      "foto": 1192470,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "tenían un <span title='autorización, carné.'>permiso</span> de conducción con una <span title='el tiempo que ha pasado.'>antigüedad</span> de 1 y 2 años.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "tenían un <span title='autorización, carné.'>permiso</span> de conducción con una <span title='el tiempo que ha pasado.'>antigüedad</span> <span title='menor, bajo.'>inferior</span> a un año.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "conducían un ciclomotor, una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> o un cuadriciclo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Los accidentes de tr&aacute;fico son una de las principales causas de mortalidad y de lesiones, especialmente entre la poblaci&oacute;n m&aacute;s joven. De hecho, en Espa&ntilde;a son la <strong> principal causa de mortalidad juvenil</strong>, concretamente en el intervalo <strong> entre los 15 y 29 a&ntilde;os</strong>, y de <strong> lesiones medulares</strong> como consecuencia de un traumatismo.</p>\r\n\r\n<p><strong>La mayor parte de los conductores con una antig&uuml;edad del permiso de entre 1 y 2 a&ntilde;os implicados en accidentes con v&iacute;ctimas, tiene entre 18 y 24 a&ntilde;os.</strong></p>\r\n\r\n<p><strong>A partir de los 15 a&ntilde;os aumenta la mortalidad</strong> de forma importante, coincidiendo con la aparici&oacute;n de los <strong>primeros conductores de ciclomotores</strong>. Adem&aacute;s, conforme a los datos de accidentalidad, la mayor parte de los conductores menores de 24 a&ntilde;os fallecidos en accidente de tr&aacute;fico son varones.</p>",
+      "style": "",
+      "readable": "Pregunta: Conforme a las cifras de accidentalidad, la mayoría de los jóvenes de entre 16 y 24 años implicados en accidentes son víctimas que... Respuesta A: tenían un permiso de conducción con una antigüedad de 1 y 2 años. Respuesta B: tenían un permiso de conducción con una antigüedad inferior a un año. Respuesta C: conducían un ciclomotor, una motocicleta o un cuadriciclo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 7509009,
+      "pregunta": "¿Por qué los accidentes de <span title='circulación.'>tráfico</span> son un problema que afecta especialmente a los jóvenes de entre los 15 y los 24 años?",
+      "foto": 1195168,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Porque ninguna compañía les asegura les asegura si sufren un accidente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Porque son la <span title='más importante.'>principal</span> <span title='motivo, porqué, razón.'>causa</span> de mortalidad entre la <span title='zona urbana.'>población</span> de ese <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de edad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Porque tardan más en recuperarse de las lesiones que las personas mayores.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Los accidentes de tr&aacute;fico son una de las principales causas de mortalidad y de lesiones, especialmente entre la poblaci&oacute;n m&aacute;s joven. De hecho, en Espa&ntilde;a son la <strong> principal causa de mortalidad juvenil</strong>, concretamente en el intervalo <strong> entre los 15 y 29 a&ntilde;os</strong>, y de <strong> lesiones medulares</strong> como consecuencia de un traumatismo.</p>\r\n\r\n<p><strong>La mayor parte de los conductores con una antig&uuml;edad del permiso de entre 1 y 2 a&ntilde;os implicados en accidentes con v&iacute;ctimas, tiene entre 18 y 24 a&ntilde;os.</strong></p>\r\n\r\n<p><strong>A partir de los 15 a&ntilde;os aumenta la mortalidad</strong> de forma importante, coincidiendo con la aparici&oacute;n de los <strong>primeros conductores de ciclomotores</strong>. Adem&aacute;s, conforme a los datos de accidentalidad, la mayor parte de los conductores menores de 24 a&ntilde;os fallecidos en accidente de tr&aacute;fico son varones.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Por qué los accidentes de tráfico son un problema que afecta especialmente a los jóvenes de entre los 15 y los 24 años? Respuesta A: Porque ninguna compañía les asegura les asegura si sufren un accidente. Respuesta B: Porque son la principal causa de mortalidad entre la población de ese tramo de edad. Respuesta C: Porque tardan más en recuperarse de las lesiones que las personas mayores.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 852115538,
+      "pregunta": "Los accidentes de tráfico, ¿son una de las principales causas de mortalidad juvenil en España?",
+      "foto": 1191087,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "En España no, pero sí en los países subdesarrollados.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, pero sí son la <span title='más importante.'>principal</span> <span title='motivo, porqué, razón.'>causa</span> de lesiones físicas permanentes.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, son la <span title='más importante.'>principal</span> <span title='motivo, porqué, razón.'>causa</span> de mortalidad entre los jóvenes.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Los accidentes de tr&aacute;fico son una de las principales causas de mortalidad y de lesiones, especialmente entre la poblaci&oacute;n m&aacute;s joven. De hecho, en Espa&ntilde;a son la <strong> principal causa de mortalidad juvenil</strong>, concretamente en el intervalo <strong> entre los 15 y 29 a&ntilde;os</strong>, y de <strong> lesiones medulares</strong> como consecuencia de un traumatismo.</p>\r\n\r\n<p><strong>La mayor parte de los conductores con una antig&uuml;edad del permiso de entre 1 y 2 a&ntilde;os implicados en accidentes con v&iacute;ctimas, tiene entre 18 y 24 a&ntilde;os.</strong></p>\r\n\r\n<p><strong>A partir de los 15 a&ntilde;os aumenta la mortalidad</strong> de forma importante, coincidiendo con la aparici&oacute;n de los <strong>primeros conductores de ciclomotores</strong>. Adem&aacute;s, conforme a los datos de accidentalidad, la mayor parte de los conductores menores de 24 a&ntilde;os fallecidos en accidente de tr&aacute;fico son varones.</p>",
+      "style": "",
+      "readable": "Pregunta: Los accidentes de tráfico, ¿son una de las principales causas de mortalidad juvenil en España? Respuesta A: En España no, pero sí en los países subdesarrollados. Respuesta B: No, pero sí son la principal causa de lesiones físicas permanentes. Respuesta C: Sí, son la principal causa de mortalidad entre los jóvenes.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 90007705,
+      "pregunta": "¿A qué <span title='agrupación colectivo, conjunto.'>grupo</span> de <span title='años, tiempo pasado.'>edad</span> pertenecen la mayoría de los conductores implicados en un <span title='siniestro, golpe.'>accidente</span> de <span title='circulación.'>tráfico</span> con víctimas y un <span title='autorización, carné.'>permiso</span> de conducción con <span title='el tiempo que ha pasado.'>antigüedad</span> <span title='menor, bajo.'>inferior</span> a dos años?",
+      "foto": 1192216,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "De 45 a 64 años.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "De 14 a 17 años.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "De 18 a 24 años.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Los accidentes de tr&aacute;fico son una de las principales causas de mortalidad y de lesiones, especialmente entre la poblaci&oacute;n m&aacute;s joven. De hecho, en Espa&ntilde;a son la <strong> principal causa de mortalidad juvenil</strong>, concretamente en el intervalo <strong> entre los 15 y 29 a&ntilde;os</strong>, y de <strong> lesiones medulares</strong> como consecuencia de un traumatismo.</p>\r\n\r\n<p><strong>La mayor parte de los conductores con una antig&uuml;edad del permiso de entre 1 y 2 a&ntilde;os implicados en accidentes con v&iacute;ctimas, tiene entre 18 y 24 a&ntilde;os.</strong></p>\r\n\r\n<p><strong>A partir de los 15 a&ntilde;os aumenta la mortalidad</strong> de forma importante, coincidiendo con la aparici&oacute;n de los <strong>primeros conductores de ciclomotores</strong>. Adem&aacute;s, conforme a los datos de accidentalidad, la mayor parte de los conductores menores de 24 a&ntilde;os fallecidos en accidente de tr&aacute;fico son varones.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿A qué grupo de edad pertenecen la mayoría de los conductores implicados en un accidente de tráfico con víctimas y un permiso de conducción con antigüedad inferior a dos años? Respuesta A: De 45 a 64 años. Respuesta B: De 14 a 17 años. Respuesta C: De 18 a 24 años.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 100011102,
+      "pregunta": "¿A <span title='salir, marchar.'>partir</span> de qué <span title='años, tiempo pasado.'>edad</span> aumenta, de <span title='figura, imagen.'>forma</span> importante, la mortalidad en los accidentes de tráfico?",
+      "foto": 1191087,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A <span title='salir, marchar.'>partir</span> de los 15 años, cuando se puede <span title='conseguir, lograr, adquirir.'>obtener</span> el <span title='autorización, carné.'>permiso</span> de conducción de ciclomotores.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A <span title='salir, marchar.'>partir</span> de los 65 años.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No existe una <span title='años, tiempo pasado.'>edad</span> específica, el <span title='dígito.'>número</span> de fallecidos aumenta en todos los tramos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Los accidentes de tr&aacute;fico son una de las principales causas de mortalidad y de lesiones, especialmente entre la poblaci&oacute;n m&aacute;s joven. De hecho, en Espa&ntilde;a son la <strong> principal causa de mortalidad juvenil</strong>, concretamente en el intervalo <strong> entre los 15 y 29 a&ntilde;os</strong>, y de <strong> lesiones medulares</strong> como consecuencia de un traumatismo.</p>\r\n\r\n<p><strong>La mayor parte de los conductores con una antig&uuml;edad del permiso de entre 1 y 2 a&ntilde;os implicados en accidentes con v&iacute;ctimas, tiene entre 18 y 24 a&ntilde;os.</strong></p>\r\n\r\n<p><strong>A partir de los 15 a&ntilde;os aumenta la mortalidad</strong> de forma importante, coincidiendo con la aparici&oacute;n de los <strong>primeros conductores de ciclomotores</strong>. Adem&aacute;s, conforme a los datos de accidentalidad, la mayor parte de los conductores menores de 24 a&ntilde;os fallecidos en accidente de tr&aacute;fico son varones.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿A partir de qué edad aumenta, de forma importante, la mortalidad en los accidentes de tráfico? Respuesta A: A partir de los 15 años, cuando se puede obtener el permiso de conducción de ciclomotores. Respuesta B: A partir de los 65 años. Respuesta C: No existe una edad específica, el número de fallecidos aumenta en todos los tramos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 90002078,
+      "pregunta": "Una de las principales causas de <span title='siniestro, golpe.'>accidente</span> en personas jóvenes es...",
+      "foto": 1192306,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la <span title='infracción.'>falta</span> de reflejos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "el exceso de velocidad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la <span title='infracción.'>falta</span> de confianza en su <span title='conjunto de cualidades, aptitud, destreza.'>capacidad</span> de conducción.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Las <strong> principales causas</strong> que los originan son:</p>\r\n\r\n<ul>\r\n<li>El <strong>exceso</strong> de <strong> velocidad.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El consumo de <strong> alcohol </strong> y <strong> drogas.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong><strong>No respetar </strong> las normas</strong> de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong>falta de <strong> experiencia</strong></strong> al volante.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Asumir</strong> muchos <strong><strong> riesgos</strong></strong> conduciendo.</li>\r\n</ul>\r\n\r\n\r\n<p>Entre las <strong> caracter&iacute;sticas personales </strong> de <strong> los m&aacute;s propensos </strong> se encuentran:</p>\r\n\r\n<ul>\r\n<li><strong>Sobrevaloran su capacidad de conducci&oacute;n, </strong> por lo que no consideran necesario tomar medidas de seguridad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Perciben menos riesgo, </strong> por lo que <strong> no eval&uacute;an correctamente </strong> las situaciones y<strong> asumen mucho riesgo </strong> al conducir.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tienen una excesiva necesidad de autoafirmaci&oacute;n, </strong> lo que los hace m&aacute;s competitivos y m&aacute;s dispuestos a desobedecer las normas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se comportan de forma exhibicionista en grupo, </strong> lo que les lleva a realizar maniobras de riesgo cuando van acompa&ntilde;ados.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Est&aacute;n muy influenciados por la publicidad, </strong> principalmente por aquellos anuncios que incitan claramente al riesgo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Una de las principales causas de accidente en personas jóvenes es... Respuesta A: la falta de reflejos. Respuesta B: el exceso de velocidad. Respuesta C: la falta de confianza en su capacidad de conducción.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 33269,
+      "pregunta": "¿Con qué dos factores suelen relacionarse muchos de los accidentes más graves que sufren los jóvenes conductores?",
+      "foto": 1192380,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Con el <span title='gasto.'>consumo</span> de <span title='bebidas alcohólicas.'>alcohol</span> y drogas y una <span title='postura ante una determinada situación, posición.'>actitud</span> prudente al volante.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Con la <span title='infracción.'>falta</span> de experiencia al <span title='mando de la dirección.'>volante</span> y el <span title='gasto.'>consumo</span> de <span title='bebidas alcohólicas.'>alcohol</span> y drogas.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Con la <span title='rapidez, celeridad.'>velocidad</span> excesiva y una adecuada <span title='sensación.'>percepción</span> del riesgo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Las <strong> principales causas</strong> que los originan son:</p>\r\n\r\n<ul>\r\n<li>El <strong>exceso</strong> de <strong> velocidad.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El consumo de <strong> alcohol </strong> y <strong> drogas.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong><strong>No respetar </strong> las normas</strong> de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong>falta de <strong> experiencia</strong></strong> al volante.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Asumir</strong> muchos <strong><strong> riesgos</strong></strong> conduciendo.</li>\r\n</ul>\r\n\r\n\r\n<p>Entre las <strong> caracter&iacute;sticas personales </strong> de <strong> los m&aacute;s propensos </strong> se encuentran:</p>\r\n\r\n<ul>\r\n<li><strong>Sobrevaloran su capacidad de conducci&oacute;n, </strong> por lo que no consideran necesario tomar medidas de seguridad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Perciben menos riesgo, </strong> por lo que <strong> no eval&uacute;an correctamente </strong> las situaciones y<strong> asumen mucho riesgo </strong> al conducir.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tienen una excesiva necesidad de autoafirmaci&oacute;n, </strong> lo que los hace m&aacute;s competitivos y m&aacute;s dispuestos a desobedecer las normas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se comportan de forma exhibicionista en grupo, </strong> lo que les lleva a realizar maniobras de riesgo cuando van acompa&ntilde;ados.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Est&aacute;n muy influenciados por la publicidad, </strong> principalmente por aquellos anuncios que incitan claramente al riesgo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Con qué dos factores suelen relacionarse muchos de los accidentes más graves que sufren los jóvenes conductores? Respuesta A: Con el consumo de alcohol y drogas y una actitud prudente al volante. Respuesta B: Con la falta de experiencia al volante y el consumo de alcohol y drogas. Respuesta C: Con la velocidad excesiva y una adecuada percepción del riesgo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 886917,
+      "pregunta": "Sobrevalorar su <span title='conjunto de cualidades, aptitud, destreza.'>capacidad</span> de conducción o <span title='poseer.'>tener</span> una menor <span title='sensación.'>percepción</span> del <span title='peligro.'>riesgo</span> son conductas que, en general, hacen que los conductores jóvenes...",
+      "foto": 191678,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "tengan menos probabilidad de <span title='padecer.'>sufrir</span> un accidente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "tengan más probabilidad de <span title='padecer.'>sufrir</span> un accidente.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "sean más prudentes al volante.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Las <strong> principales causas</strong> que los originan son:</p>\r\n\r\n<ul>\r\n<li>El <strong>exceso</strong> de <strong> velocidad.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El consumo de <strong> alcohol </strong> y <strong> drogas.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong><strong>No respetar </strong> las normas</strong> de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong>falta de <strong> experiencia</strong></strong> al volante.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Asumir</strong> muchos <strong><strong> riesgos</strong></strong> conduciendo.</li>\r\n</ul>\r\n\r\n\r\n<p>Entre las <strong> caracter&iacute;sticas personales </strong> de <strong> los m&aacute;s propensos </strong> se encuentran:</p>\r\n\r\n<ul>\r\n<li><strong>Sobrevaloran su capacidad de conducci&oacute;n, </strong> por lo que no consideran necesario tomar medidas de seguridad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Perciben menos riesgo, </strong> por lo que <strong> no eval&uacute;an correctamente </strong> las situaciones y<strong> asumen mucho riesgo </strong> al conducir.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tienen una excesiva necesidad de autoafirmaci&oacute;n, </strong> lo que los hace m&aacute;s competitivos y m&aacute;s dispuestos a desobedecer las normas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se comportan de forma exhibicionista en grupo, </strong> lo que les lleva a realizar maniobras de riesgo cuando van acompa&ntilde;ados.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Est&aacute;n muy influenciados por la publicidad, </strong> principalmente por aquellos anuncios que incitan claramente al riesgo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Sobrevalorar su capacidad de conducción o tener una menor percepción del riesgo son conductas que, en general, hacen que los conductores jóvenes... Respuesta A: tengan menos probabilidad de sufrir un accidente. Respuesta B: tengan más probabilidad de sufrir un accidente. Respuesta C: sean más prudentes al volante.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 852115185,
+      "pregunta": "Ciertos anuncios publicitarios relacionados con la conducción, ¿pueden <span title='persuadir, afectar.'>influir</span> en el <span title='actuación, como hacer.'>comportamiento</span> al <span title='mando de la dirección.'>volante</span> de algunos jóvenes conductores?",
+      "foto": 1195168,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí,especialmente los que incitan a <span title='manejar, llevar, guiar.'>conducir</span> de <span title='figura, imagen.'>forma</span> arriesgada.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, la publicidad no influye en el <span title='actuación, como hacer.'>comportamiento</span> de los jóvenes.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La publicidad sólo influye en el <span title='actuación, como hacer.'>comportamiento</span> de los conductores noveles.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Las <strong> principales causas</strong> que los originan son:</p>\r\n\r\n<ul>\r\n<li>El <strong>exceso</strong> de <strong> velocidad.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El consumo de <strong> alcohol </strong> y <strong> drogas.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong><strong>No respetar </strong> las normas</strong> de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong>falta de <strong> experiencia</strong></strong> al volante.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Asumir</strong> muchos <strong><strong> riesgos</strong></strong> conduciendo.</li>\r\n</ul>\r\n\r\n\r\n<p>Entre las <strong> caracter&iacute;sticas personales </strong> de <strong> los m&aacute;s propensos </strong> se encuentran:</p>\r\n\r\n<ul>\r\n<li><strong>Sobrevaloran su capacidad de conducci&oacute;n, </strong> por lo que no consideran necesario tomar medidas de seguridad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Perciben menos riesgo, </strong> por lo que <strong> no eval&uacute;an correctamente </strong> las situaciones y<strong> asumen mucho riesgo </strong> al conducir.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tienen una excesiva necesidad de autoafirmaci&oacute;n, </strong> lo que los hace m&aacute;s competitivos y m&aacute;s dispuestos a desobedecer las normas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se comportan de forma exhibicionista en grupo, </strong> lo que les lleva a realizar maniobras de riesgo cuando van acompa&ntilde;ados.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Est&aacute;n muy influenciados por la publicidad, </strong> principalmente por aquellos anuncios que incitan claramente al riesgo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Ciertos anuncios publicitarios relacionados con la conducción, ¿pueden influir en el comportamiento al volante de algunos jóvenes conductores? Respuesta A: Sí,especialmente los que incitan a conducir de forma arriesgada. Respuesta B: No, la publicidad no influye en el comportamiento de los jóvenes. Respuesta C: La publicidad sólo influye en el comportamiento de los conductores noveles.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 500486,
+      "pregunta": "Los conductores jóvenes, en general, ¿evalúan peor los riesgos de la circulación?",
+      "foto": 1193773,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, lo que reduce la posibilidad de <span title='padecer.'>sufrir</span> un <span title='siniestro, golpe.'>accidente</span> de tráfico.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, lo que aumenta la posibilidad de <span title='padecer.'>sufrir</span> un <span title='siniestro, golpe.'>accidente</span> de tráfico.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Las <strong> principales causas</strong> que los originan son:</p>\r\n\r\n<ul>\r\n<li>El <strong>exceso</strong> de <strong> velocidad.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El consumo de <strong> alcohol </strong> y <strong> drogas.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong><strong>No respetar </strong> las normas</strong> de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong>falta de <strong> experiencia</strong></strong> al volante.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Asumir</strong> muchos <strong><strong> riesgos</strong></strong> conduciendo.</li>\r\n</ul>\r\n\r\n\r\n<p>Entre las <strong> caracter&iacute;sticas personales </strong> de <strong> los m&aacute;s propensos </strong> se encuentran:</p>\r\n\r\n<ul>\r\n<li><strong>Sobrevaloran su capacidad de conducci&oacute;n, </strong> por lo que no consideran necesario tomar medidas de seguridad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Perciben menos riesgo, </strong> por lo que <strong> no eval&uacute;an correctamente </strong> las situaciones y<strong> asumen mucho riesgo </strong> al conducir.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tienen una excesiva necesidad de autoafirmaci&oacute;n, </strong> lo que los hace m&aacute;s competitivos y m&aacute;s dispuestos a desobedecer las normas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se comportan de forma exhibicionista en grupo, </strong> lo que les lleva a realizar maniobras de riesgo cuando van acompa&ntilde;ados.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Est&aacute;n muy influenciados por la publicidad, </strong> principalmente por aquellos anuncios que incitan claramente al riesgo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Los conductores jóvenes, en general, ¿evalúan peor los riesgos de la circulación? Respuesta A: No. Respuesta B: Sí, lo que reduce la posibilidad de sufrir un accidente de tráfico. Respuesta C: Sí, lo que aumenta la posibilidad de sufrir un accidente de tráfico.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 85209269,
+      "pregunta": "¿Cuál de las siguientes es una conducta de <span title='peligro.'>riesgo</span> al <span title='mando de la dirección.'>volante</span> asociado a los conductores jóvenes?",
+      "foto": 1193474,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.1 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1809",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227525",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Comportamiento exibicionista cuando van en grupo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Mayor prudencia al <span title='mando de la dirección.'>volante</span> cuando van acompañados de niños.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Respeto a las normas y señales cuando son noveles.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227525/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=35f36eae9a3f1d1924431f31af2eb2f9f5ad81f72501c0907e2aebc842bfe109",
+      "daily_Preg": "k56GjCUQ6nuuxvDZ9FU",
+      "bunny_Preg": "b5cbfc2f-9b5e-4e91-ba7f-f9660c38d8e9",
+      "texts": "<p>Las <strong> principales causas</strong> que los originan son:</p>\r\n\r\n<ul>\r\n<li>El <strong>exceso</strong> de <strong> velocidad.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El consumo de <strong> alcohol </strong> y <strong> drogas.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong><strong>No respetar </strong> las normas</strong> de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong>falta de <strong> experiencia</strong></strong> al volante.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Asumir</strong> muchos <strong><strong> riesgos</strong></strong> conduciendo.</li>\r\n</ul>\r\n\r\n\r\n<p>Entre las <strong> caracter&iacute;sticas personales </strong> de <strong> los m&aacute;s propensos </strong> se encuentran:</p>\r\n\r\n<ul>\r\n<li><strong>Sobrevaloran su capacidad de conducci&oacute;n, </strong> por lo que no consideran necesario tomar medidas de seguridad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Perciben menos riesgo, </strong> por lo que <strong> no eval&uacute;an correctamente </strong> las situaciones y<strong> asumen mucho riesgo </strong> al conducir.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tienen una excesiva necesidad de autoafirmaci&oacute;n, </strong> lo que los hace m&aacute;s competitivos y m&aacute;s dispuestos a desobedecer las normas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se comportan de forma exhibicionista en grupo, </strong> lo que les lleva a realizar maniobras de riesgo cuando van acompa&ntilde;ados.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Est&aacute;n muy influenciados por la publicidad, </strong> principalmente por aquellos anuncios que incitan claramente al riesgo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuál de las siguientes es una conducta de riesgo al volante asociado a los conductores jóvenes? Respuesta A: Comportamiento exibicionista cuando van en grupo. Respuesta B: Mayor prudencia al volante cuando van acompañados de niños. Respuesta C: Respeto a las normas y señales cuando son noveles.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    }
+  ],
+  "next_tests": [
+    70104,
+    70105,
+    70106
+  ],
+  "numTest": "70103"
+}

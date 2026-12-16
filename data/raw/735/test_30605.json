@@ -1,0 +1,66 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "30701"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100041395,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica el <span title='sitio, espacio, paraje.'>lugar</span> a <span title='salir, marchar.'>partir</span> del cual...",
+      "foto": 1192998,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "09",
+      "mm_subPunto": "07",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-7 (3-5.2.6)",
+      "refLibroRed": "3-5.2.6",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "termina la <span title='deber.'>obligación</span> de circular, al menos, a 30 km/h.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "comienza la <span title='deber.'>obligación</span> de <span title='redondo.'>circular</span> a más de 30 km/h.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "termina la recomendación de <span title='redondo.'>circular</span> a más de 30 km/h.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-506<br><strong>FIN DE VELOCIDAD M&Iacute;NIMA </strong><br><br>Se&ntilde;ala el lugar desde donde deja de ser aplicable una se&ntilde;al anterior de velocidad m&iacute;nima.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica el lugar a partir del cual... Respuesta A: termina la obligación de circular, al menos, a 30 km/h. Respuesta B: comienza la obligación de circular a más de 30 km/h. Respuesta C: termina la recomendación de circular a más de 30 km/h.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    }
+  ],
+  "next_tests": [
+    30701,
+    30702,
+    30703
+  ],
+  "numTest": "30605"
+}

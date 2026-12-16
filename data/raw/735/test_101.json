@@ -1,0 +1,1028 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "[\"c\"]",
+    "estado": "1",
+    "nexttest": "10101"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 85208863,
+      "pregunta": "Se considera <span title='el que conduce el vehículo.'>conductor</span> a la persona...",
+      "foto": 1190949,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-1 (Def-1)",
+      "refLibroRed": "Def-1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "opciones": [
+        {
+          "respuesta": "que conduce a pie un <span title='bicicleta, triciclo.'>ciclo</span> o ciclomotor de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "que maneja el <span title='mando de la dirección.'>volante</span> de un <span title='automóvil, turismo, camión...'>vehículo</span> cuando está aprendiendo a coducir..",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "que maneja el mecanismo de <span title='orientación, destino.'>dirección</span> o va al <span title='palanca, interruptor, pedal... del puesto de conducción.'>mando</span> de un vehículo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Es la persona que <span class=\"tcolor1\"><strong>maneja</strong></span> el mecanismo de<span class=\"tcolor1\"><strong> direcci&oacute;n</strong></span> o va<span class=\"tcolor1\"><strong> al mando</strong></span> de un <span class=\"tcolor1\"><strong>veh&iacute;culo</strong></span> o a cuyo<span class=\"tcolor1\"><strong> cargo est&aacute; un animal</strong></span> o animales. <br><br>En <span class=\"tcolor1\"><strong>veh&iacute;culos</strong></span> que circulan en funci&oacute;n de <span class=\"tcolor1\"><strong> aprendizaje</strong></span> de la <span class=\"tcolor1\"><strong>conducci&oacute;n</strong></span>, el <span class=\"tcolor1\"><strong>conductor</strong></span> es la persona que est&aacute; a <span class=\"tcolor1\"><strong> cargo</strong></span> de los <span class=\"tcolor1\"><strong>mandos</strong></span> adicionales.</p>",
+      "style": "",
+      "readable": "Pregunta: Se considera conductor a la persona... Respuesta A: que conduce a pie un ciclo o ciclomotor de dos ruedas. Respuesta B: que maneja el volante de un vehículo cuando está aprendiendo a coducir.. Respuesta C: que maneja el mecanismo de dirección o va al mando de un vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 884879,
+      "pregunta": "Vehículo es todo aparato...",
+      "foto": 1193705,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-1 (Def-1)",
+      "refLibroRed": "Def-1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "opciones": [
+        {
+          "respuesta": "apto para <span title='redondo.'>circular</span> por las vías públicas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "que está en la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> pública.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "que sólo tiene un motor.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>A</strong><strong>parato</strong><strong> apto para circular</strong> <strong>por</strong> las <strong>v&iacute;as</strong> o terrenos <strong>p&uacute;blicos o&nbsp;</strong><strong>privados</strong>, de uso com&uacute;n.</p>",
+      "style": "",
+      "readable": "Pregunta: Vehículo es todo aparato... Respuesta A: apto para circular por las vías públicas. Respuesta B: que está en la vía pública. Respuesta C: que sólo tiene un motor.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 884994,
+      "pregunta": "Un <span title='vehículo de motor.'>automóvil</span> es un <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='el que genera la fuerza del vehículo.'>motor</span> que sirve normalmente...",
+      "foto": 1193521,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "05",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-1 (Def-1)",
+      "refLibroRed": "Def-1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "opciones": [
+        {
+          "respuesta": "para transportar personas o cosas o ambas a la vez, o para la <span title='tirar de algo.'>tracción</span> de otros vehículos con ese fin.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "para <span title='ejecutar, hacer.'>realizar</span> <span title='trabajos.'>obras</span> o servicios determinados.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "para <span title='ejecutar, hacer.'>realizar</span> trabajos agrícolas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Veh&iacute;culo&nbsp;a&nbsp;motor</strong> que sirve, <strong>para</strong><strong> transportar personas, cosas, ambas </strong>a la vez<strong> </strong><strong>o, para la tracci&oacute;n de otros&nbsp;</strong>veh&iacute;culos<strong> </strong>con estos fines.</p>\r\n\r\n\r\n\r\n<p><strong>Se excluyen</strong> de esta definici&oacute;n <strong> los veh&iacute;culos especiales</strong>.<br />\r\n&nbsp;</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Un automóvil es un vehículo de motor que sirve normalmente... Respuesta A: para transportar personas o cosas o ambas a la vez, o para la tracción de otros vehículos con ese fin. Respuesta B: para realizar obras o servicios determinados. Respuesta C: para realizar trabajos agrícolas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 90003094,
+      "pregunta": "Ciclo es el <span title='automóvil, turismo, camión...'>vehículo</span> de...",
+      "foto": 1193137,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "08",
+      "mm_punto": "01",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.1 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "dos ruedas accionado con un motor.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "dos o más ruedas accionado con un <span title='el que genera la fuerza del vehículo.'>motor</span> o con pedales.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "dos ruedas por lo menos, accionado por su <span title='el que conduce el vehículo.'>conductor</span> mediante pedales.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Veh&iacute;culo de <strong>dos</strong>&nbsp;ruedas como <strong>m&iacute;nimo</strong>, <strong>accionado </strong>por el <strong>esfuerzo muscular </strong>de las personas mediante pedales o manivelas.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Ciclo es el vehículo de... Respuesta A: dos ruedas accionado con un motor. Respuesta B: dos o más ruedas accionado con un motor o con pedales. Respuesta C: dos ruedas por lo menos, accionado por su conductor mediante pedales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 85208865,
+      "pregunta": "Son remolques ligeros aquellos cuya MMA...",
+      "foto": 18772,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "08",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.1 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "es <span title='lo mismo, idéntico.'>igual</span> a 750 kg.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "supera los 750 kg.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "no supera los 750 kg.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Veh&iacute;culo <strong> no autopropulsado</strong> dise&ntilde;ado <strong> para ser remolcado</strong> por un veh&iacute;culo a&nbsp;motor.</p>\r\n\r\n<p>Ejemplos...</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Remolque de enganche o completo.</strong>&nbsp;Tiene dos ejes como m&iacute;nimo, siendo al menos uno de direcci&oacute;n.</li>\r\n\t<li><strong>Remolque con eje central.</strong>&nbsp;Su eje o ejes est&aacute;n pr&oacute;ximos al centro de gravedad y su dispositivo de enganche es fijo.</li>\r\n</ul>\r\n\r\n\r\n\r\n<p>Seg&uacute;n su masa m&aacute;xima autorizada (MMA) se clasifican en...</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Remolques <strong>ligeros,</strong>&nbsp;los que tienen una <strong>MMA de hasta 750</strong> kg.</li>\r\n\t<li>Remolques <strong>no ligeros,</strong>&nbsp;los que tienen una <strong>MMA superior a 750</strong> kg.</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: Son remolques ligeros aquellos cuya MMA... Respuesta A: es igual a 750 kg. Respuesta B: supera los 750 kg. Respuesta C: no supera los 750 kg.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 852116675,
+      "pregunta": "Un ciclomotor es un <span title='automóvil, turismo, camión...'>vehículo</span> de dos o tres ruedas con una <span title='rapidez, celeridad.'>velocidad</span> máxima no <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 45 <span title='mil metros.'>kilómetros</span> por <span title='sesenta minutos.'>hora</span> y un <span title='el que genera la fuerza del vehículo.'>motor</span> de combustión interna de cilindrada...",
+      "foto": 1192203,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "09",
+      "mm_punto": "01",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.2 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "superior a 50 e <span title='menor, bajo.'>inferior</span> a 125 centímetros cúbicos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "no <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 50 centímetros cúbicos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "superior a 50 centímetros cúbicos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Tienen la consideraci&oacute;n de ciclomotores los siguientes veh&iacute;culos...</p>\r\n\r\n<ul>\r\n<li><strong>Ciclomotor de dos o tres ruedas.</strong><br>Veh&iacute;culo provisto de un motor de <strong> cilindrada</strong> <strong>no superior</strong> a <strong>50 cm&sup3;</strong>&nbsp;(cent&iacute;metros c&uacute;bicos), si es de combusti&oacute;n interna, y con una <strong> velocidad</strong> m&aacute;xima por construcci&oacute;n <strong> no superior a 45 km/h.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Ciclomotor de 4 ruedas (Cuadriciclo ligero).</strong><br>\r\n<p>Veh&iacute;culo con un<strong> m&aacute;ximo de 2 plazas</strong>, incluido el conducor y un motor de<strong> cilindrada no superior a 50 cm3</strong>, si es de explosi&oacute;n (chispa positiva), o inferior o igual a 500 cm3 para los dem&aacute;s motores de combusti&oacute;n interna y que por construcci&oacute;n, no puede superar la velocidad de <strong>45 km/h</strong>.</p>\r\n<p>Su masa en orden de marcha ser&aacute; inferior o igual a 425 kg sin incluir la masa de las bater&iacute;as de los veh&iacute;culos el&eacute;ctricos, y su potencia m&aacute;xima ser&aacute; inferior o igual a 4 kW, o a 6 kW, dependiendo de su categor&iacute;a de homologaci&oacute;n.</p>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Un ciclomotor es un vehículo de dos o tres ruedas con una velocidad máxima no superior a 45 kilómetros por hora y un motor de combustión interna de cilindrada... Respuesta A: superior a 50 e inferior a 125 centímetros cúbicos. Respuesta B: no superior a 50 centímetros cúbicos. Respuesta C: superior a 50 centímetros cúbicos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 6823,
+      "pregunta": "¿Qué <span title='rapidez, celeridad.'>velocidad</span> máxima, por construcción, podrá alcanzar un <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='capacidad de moverse.'>movilidad</span> personal?",
+      "foto": 1194829,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "09",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.2 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "45 km/h.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "25 km/h.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "30 km/h.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Veh&iacute;culo de Movilidad Personal (VMP)</strong>: Veh&iacute;culo de una o m&aacute;s ruedas dotado de una &uacute;nica plaza y propulsado exclusivamente por motores el&eacute;ctricos que pueden proporcionar al veh&iacute;culo una velocidad m&aacute;xima por dise&ntilde;o comprendida entre 6 y 25 km/h. Solo pueden estar equipados con un asiento o sill&iacute;n si est&aacute;n dotados de sistema de autoequilibrado. Se excluyen de esta definici&oacute;n los veh&iacute;culos sin sistema de autoequilibrado y con sill&iacute;n, los veh&iacute;culos concebidos para competici&oacute;n, los veh&iacute;culos para personas con movilidad reducida y los veh&iacute;culos con una tensi&oacute;n de trabajo mayor a 100 VCC o 240 VCA y los ciclomotores.</p>\r\n\r\n<p><strong>Veh&iacute;culo personal ligero</strong>: Veh&iacute;culo de movilidad personal con una velocidad m&aacute;xima de fabricaci&oacute;n entre 6 y 25 km/h, si su peso es inferior a 25 kg, o una velocidad m&aacute;xima de fabricaci&oacute;n entre 6 y 14 km/h, si su peso es superior a 25 kg. Se excluyen de esta definici&oacute;n los veh&iacute;culos dise&ntilde;ados y fabricados para ser utilizados exclusivamente por las Fuerzas Armadas, los veh&iacute;culos motorizados o elementos de apoyo a la movilidad y autonom&iacute;a personal que son destinados exclusivamente para ser utilizados por personas con discapacidad o con movilidad reducida, y los ciclos o las bicicletas de pedales con pedaleo asistido.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Qué velocidad máxima, por construcción, podrá alcanzar un vehículo de movilidad personal? Respuesta A: 45 km/h. Respuesta B: 25 km/h. Respuesta C: 30 km/h.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 893118,
+      "pregunta": "¿Está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='redondo.'>circular</span> con un Vehículo de Movilidad Personal (VMP) que dispone de un sillín?",
+      "foto": 1194897,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "09",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.2 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sólo si el VMP está equipado con un <span title='mecanismo.'>sistema</span> de autoequilibrado.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Únicamente en zonas peatonales.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, está prohibido si el VMP tiene un sillín.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Veh&iacute;culo de Movilidad Personal (VMP)</strong>: Veh&iacute;culo de una o m&aacute;s ruedas dotado de una &uacute;nica plaza y propulsado exclusivamente por motores el&eacute;ctricos que pueden proporcionar al veh&iacute;culo una velocidad m&aacute;xima por dise&ntilde;o comprendida entre 6 y 25 km/h. Solo pueden estar equipados con un asiento o sill&iacute;n si est&aacute;n dotados de sistema de autoequilibrado. Se excluyen de esta definici&oacute;n los veh&iacute;culos sin sistema de autoequilibrado y con sill&iacute;n, los veh&iacute;culos concebidos para competici&oacute;n, los veh&iacute;culos para personas con movilidad reducida y los veh&iacute;culos con una tensi&oacute;n de trabajo mayor a 100 VCC o 240 VCA y los ciclomotores.</p>\r\n\r\n<p><strong>Veh&iacute;culo personal ligero</strong>: Veh&iacute;culo de movilidad personal con una velocidad m&aacute;xima de fabricaci&oacute;n entre 6 y 25 km/h, si su peso es inferior a 25 kg, o una velocidad m&aacute;xima de fabricaci&oacute;n entre 6 y 14 km/h, si su peso es superior a 25 kg. Se excluyen de esta definici&oacute;n los veh&iacute;culos dise&ntilde;ados y fabricados para ser utilizados exclusivamente por las Fuerzas Armadas, los veh&iacute;culos motorizados o elementos de apoyo a la movilidad y autonom&iacute;a personal que son destinados exclusivamente para ser utilizados por personas con discapacidad o con movilidad reducida, y los ciclos o las bicicletas de pedales con pedaleo asistido.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Está permitido circular con un Vehículo de Movilidad Personal (VMP) que dispone de un sillín? Respuesta A: Sólo si el VMP está equipado con un sistema de autoequilibrado. Respuesta B: Únicamente en zonas peatonales. Respuesta C: No, está prohibido si el VMP tiene un sillín.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 847514,
+      "pregunta": "¿Qué <span title='clase, modelo.'>tipo</span> de <span title='el que genera la fuerza del vehículo.'>motor</span> deben <span title='trasladar, transportar.'>llevar</span> los vehículos de <span title='capacidad de moverse.'>movilidad</span> personal?",
+      "foto": 1194829,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "09",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.2 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Eléctrico o híbrido.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Eléctrico únicamente.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Eléctrico, híbrido o de combustión, indistintamente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Veh&iacute;culo de Movilidad Personal (VMP)</strong>: Veh&iacute;culo de una o m&aacute;s ruedas dotado de una &uacute;nica plaza y propulsado exclusivamente por motores el&eacute;ctricos que pueden proporcionar al veh&iacute;culo una velocidad m&aacute;xima por dise&ntilde;o comprendida entre 6 y 25 km/h. Solo pueden estar equipados con un asiento o sill&iacute;n si est&aacute;n dotados de sistema de autoequilibrado. Se excluyen de esta definici&oacute;n los veh&iacute;culos sin sistema de autoequilibrado y con sill&iacute;n, los veh&iacute;culos concebidos para competici&oacute;n, los veh&iacute;culos para personas con movilidad reducida y los veh&iacute;culos con una tensi&oacute;n de trabajo mayor a 100 VCC o 240 VCA y los ciclomotores.</p>\r\n\r\n<p><strong>Veh&iacute;culo personal ligero</strong>: Veh&iacute;culo de movilidad personal con una velocidad m&aacute;xima de fabricaci&oacute;n entre 6 y 25 km/h, si su peso es inferior a 25 kg, o una velocidad m&aacute;xima de fabricaci&oacute;n entre 6 y 14 km/h, si su peso es superior a 25 kg. Se excluyen de esta definici&oacute;n los veh&iacute;culos dise&ntilde;ados y fabricados para ser utilizados exclusivamente por las Fuerzas Armadas, los veh&iacute;culos motorizados o elementos de apoyo a la movilidad y autonom&iacute;a personal que son destinados exclusivamente para ser utilizados por personas con discapacidad o con movilidad reducida, y los ciclos o las bicicletas de pedales con pedaleo asistido.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Qué tipo de motor deben llevar los vehículos de movilidad personal? Respuesta A: Eléctrico o híbrido. Respuesta B: Eléctrico únicamente. Respuesta C: Eléctrico, híbrido o de combustión, indistintamente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 6077,
+      "pregunta": "De los siguientes, ¿cuál es un <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='capacidad de moverse.'>movilidad</span> personal?",
+      "foto": 1195237,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "09",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.2 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Una <span title='vehículo de dos ruedas y pedales.'>bicicleta</span> con pedaleo asistido.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> para personas con <span title='capacidad de moverse.'>movilidad</span> reducida.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Un patinete eléctrico.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Veh&iacute;culo de Movilidad Personal (VMP)</strong>: Veh&iacute;culo de una o m&aacute;s ruedas dotado de una &uacute;nica plaza y propulsado exclusivamente por motores el&eacute;ctricos que pueden proporcionar al veh&iacute;culo una velocidad m&aacute;xima por dise&ntilde;o comprendida entre 6 y 25 km/h. Solo pueden estar equipados con un asiento o sill&iacute;n si est&aacute;n dotados de sistema de autoequilibrado. Se excluyen de esta definici&oacute;n los veh&iacute;culos sin sistema de autoequilibrado y con sill&iacute;n, los veh&iacute;culos concebidos para competici&oacute;n, los veh&iacute;culos para personas con movilidad reducida y los veh&iacute;culos con una tensi&oacute;n de trabajo mayor a 100 VCC o 240 VCA y los ciclomotores.</p>\r\n\r\n<p><strong>Veh&iacute;culo personal ligero</strong>: Veh&iacute;culo de movilidad personal con una velocidad m&aacute;xima de fabricaci&oacute;n entre 6 y 25 km/h, si su peso es inferior a 25 kg, o una velocidad m&aacute;xima de fabricaci&oacute;n entre 6 y 14 km/h, si su peso es superior a 25 kg. Se excluyen de esta definici&oacute;n los veh&iacute;culos dise&ntilde;ados y fabricados para ser utilizados exclusivamente por las Fuerzas Armadas, los veh&iacute;culos motorizados o elementos de apoyo a la movilidad y autonom&iacute;a personal que son destinados exclusivamente para ser utilizados por personas con discapacidad o con movilidad reducida, y los ciclos o las bicicletas de pedales con pedaleo asistido.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: De los siguientes, ¿cuál es un vehículo de movilidad personal? Respuesta A: Una bicicleta con pedaleo asistido. Respuesta B: Un vehículo para personas con movilidad reducida. Respuesta C: Un patinete eléctrico.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 7509076,
+      "pregunta": "Los vehículos de <span title='capacidad de moverse.'>movilidad</span> <span title='particular, individual.'>personal</span> para <span title='traslado.'>transporte</span> de personas, ¿deben <span title='trasladar, transportar.'>llevar</span> catadióptricos?",
+      "foto": 1195229,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "09",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.2 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, y sustituirán al <span title='iluminación, luz.'>alumbrado</span> en condiciones de baja visibilidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, llevarán catadióptricos en la parte delantera, en la <span title='posterior, detrás.'>trasera</span> y en los laterales.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, es un <span title='parte, componente.'>elemento</span> opcional.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Todos los veh&iacute;culos de movilidad personal deber&aacute;n disponer de:</p>\r\n\r\n<ul>\r\n<li><strong>Dos frenos independientes</strong> (pueden ser accionados desde la misma palanca, excepto en los VMP para transporte de mercanc&iacute;as u otros servicios).\r\n<ul>\r\n<li>Los de m&aacute;s de dos ruedas dispondr&aacute;n de <strong>freno de estacionamiento</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sistema de estabilizaci&oacute;n (solo para los de menos de tres ruedas), como pata de cabra lateral, caballete u otro sistema que evite que se caigan al suelo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ruedas de 203,2 mm (8&rdquo;) como m&iacute;nimo, incluido el neum&aacute;tico.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Sistema de iluminaci&oacute;n</strong> en la parte delantera (blanca) y trasera (roja), con opci&oacute;n de apagado/encendido y activaci&oacute;n autom&aacute;tica.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Luz de freno</strong> diferenciada o combinada con la luz trasera.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Porta-identificador</strong> en la parte trasera para llevar la etiqueta identificativa.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Catadi&oacute;ptricos </strong>frontal (blanco), en ambos laterales (blanco o color amarillo auto)&nbsp;y trasero (rojo).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Avisador ac&uacute;stico</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sistemas de antimanipulaci&oacute;n tanto para la velocidad como para la potencia.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Indicador de informaci&oacute;n</strong> visible en el que conste la velocidad a la que va y el nivel de bater&iacute;a.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Marcaje de f&aacute;brica</strong> &uacute;nico, permanente, legible, ubicado de forma claramente visible.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Ficha de caracter&iacute;sticas t&eacute;cnicas de VMP.</strong><br>&nbsp;</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Los vehículos de movilidad personal para transporte de personas, ¿deben llevar catadióptricos? Respuesta A: Sí, y sustituirán al alumbrado en condiciones de baja visibilidad. Respuesta B: Sí, llevarán catadióptricos en la parte delantera, en la trasera y en los laterales. Respuesta C: No, es un elemento opcional.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 90008638,
+      "pregunta": "Los vehículos de <span title='capacidad de moverse.'>movilidad</span> <span title='particular, individual.'>personal</span> (VMP), ¿deben disponer de un <span title='mecanismo.'>sistema</span> de frenado que permita <span title='disminuir la velocidad, más lento, aflojar la velocidad.'>desacelerar</span> el <span title='automóvil, turismo, camión...'>vehículo</span> <span title='indica límite o tope.'>hasta</span> su <span title='completo.'>total</span> detención?",
+      "foto": 1194829,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "09",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.2 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No; el <span title='mecanismo.'>sistema</span> de frenado es un <span title='parte, componente.'>elemento</span> opcional en los VMP.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No; solo es obligatorio para los VMP para <span title='traslado.'>transporte</span> de mercancías.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí; todos los VMP deberán disponer de dos frenos independientes.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Todos los veh&iacute;culos de movilidad personal deber&aacute;n disponer de:</p>\r\n\r\n<ul>\r\n<li><strong>Dos frenos independientes</strong> (pueden ser accionados desde la misma palanca, excepto en los VMP para transporte de mercanc&iacute;as u otros servicios).\r\n<ul>\r\n<li>Los de m&aacute;s de dos ruedas dispondr&aacute;n de <strong>freno de estacionamiento</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sistema de estabilizaci&oacute;n (solo para los de menos de tres ruedas), como pata de cabra lateral, caballete u otro sistema que evite que se caigan al suelo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ruedas de 203,2 mm (8&rdquo;) como m&iacute;nimo, incluido el neum&aacute;tico.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Sistema de iluminaci&oacute;n</strong> en la parte delantera (blanca) y trasera (roja), con opci&oacute;n de apagado/encendido y activaci&oacute;n autom&aacute;tica.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Luz de freno</strong> diferenciada o combinada con la luz trasera.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Porta-identificador</strong> en la parte trasera para llevar la etiqueta identificativa.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Catadi&oacute;ptricos </strong>frontal (blanco), en ambos laterales (blanco o color amarillo auto)&nbsp;y trasero (rojo).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Avisador ac&uacute;stico</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sistemas de antimanipulaci&oacute;n tanto para la velocidad como para la potencia.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Indicador de informaci&oacute;n</strong> visible en el que conste la velocidad a la que va y el nivel de bater&iacute;a.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Marcaje de f&aacute;brica</strong> &uacute;nico, permanente, legible, ubicado de forma claramente visible.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Ficha de caracter&iacute;sticas t&eacute;cnicas de VMP.</strong><br>&nbsp;</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Los vehículos de movilidad personal (VMP), ¿deben disponer de un sistema de frenado que permita desacelerar el vehículo hasta su total detención? Respuesta A: No; el sistema de frenado es un elemento opcional en los VMP. Respuesta B: No; solo es obligatorio para los VMP para transporte de mercancías. Respuesta C: Sí; todos los VMP deberán disponer de dos frenos independientes.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 852116534,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> de dos ruedas que, por <span title='obra.'>construcción</span> desarrolla una <span title='rapidez, celeridad.'>velocidad</span> máxima <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 45 <span title='mil metros.'>kilómetros</span> por hora, es...",
+      "foto": 17406,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "10",
+      "mm_punto": "01",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.3 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "una motocicleta.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "un ciclomotor.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "una bicicleta.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Veh&iacute;culo de <strong> 2 ruedas </strong>sin sidecar.<br><br>Su motor tiene una <strong>cilindrada superior a 50 cm&sup3;</strong>&nbsp;(cent&iacute;metros c&uacute;bicos) si es de combusti&oacute;n interna <strong> y/o,</strong> puede desarrollar una <strong>velocidad</strong> m&aacute;xima por construcci&oacute;n <strong>superior a 45 km/h.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Un vehículo de dos ruedas que, por construcción desarrolla una velocidad máxima superior a 45 kilómetros por hora, es... Respuesta A: una motocicleta. Respuesta B: un ciclomotor. Respuesta C: una bicicleta.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 100056205,
+      "pregunta": "Desde el <span title='sitio, lugar.'>punto</span> de <span title='visión.'>vista</span> de la circulación, una motocicleta, ¿es un automóvil?",
+      "foto": 1191216,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "10",
+      "mm_punto": "01",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.3 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque los automóviles son los turismos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo las de <span title='medida de la potencia de un motor.'>cilindrada</span> <span title='lo mismo, idéntico.'>igual</span> o <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 125 cc.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Veh&iacute;culo de <strong> 2 ruedas </strong>sin sidecar.<br><br>Su motor tiene una <strong>cilindrada superior a 50 cm&sup3;</strong>&nbsp;(cent&iacute;metros c&uacute;bicos) si es de combusti&oacute;n interna <strong> y/o,</strong> puede desarrollar una <strong>velocidad</strong> m&aacute;xima por construcci&oacute;n <strong>superior a 45 km/h.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Desde el punto de vista de la circulación, una motocicleta, ¿es un automóvil? Respuesta A: Sí. Respuesta B: No, porque los automóviles son los turismos. Respuesta C: Sólo las de cilindrada igual o superior a 125 cc.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 100058412,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> de dos ruedas provisto de un <span title='el que genera la fuerza del vehículo.'>motor</span> de combustión interna podrá <span title='formar parte de.'>ser</span> catalogado como <span title='vehículo de motor de dos ruedas.'>motocicleta</span> <span title='en todos los casos o situaciones.'>siempre</span> que...",
+      "foto": 1191216,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "10",
+      "mm_punto": "01",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.3 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "su <span title='medida de la potencia de un motor.'>cilindrada</span> sea <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 50 centímetros cúbicos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "pueda alcanzar una <span title='rapidez, celeridad.'>velocidad</span> máxima <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 40 km/h.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "disponga de al menos dos plazas, incluida la del conductor.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Veh&iacute;culo de <strong> 2 ruedas </strong>sin sidecar.<br><br>Su motor tiene una <strong>cilindrada superior a 50 cm&sup3;</strong>&nbsp;(cent&iacute;metros c&uacute;bicos) si es de combusti&oacute;n interna <strong> y/o,</strong> puede desarrollar una <strong>velocidad</strong> m&aacute;xima por construcci&oacute;n <strong>superior a 45 km/h.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Un vehículo de dos ruedas provisto de un motor de combustión interna podrá ser catalogado como motocicleta siempre que... Respuesta A: su cilindrada sea superior a 50 centímetros cúbicos. Respuesta B: pueda alcanzar una velocidad máxima superior a 40 km/h. Respuesta C: disponga de al menos dos plazas, incluida la del conductor.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 100057171,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> de dos ruedas sin sidecar, con un <span title='el que genera la fuerza del vehículo.'>motor</span> de combustión interna <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 50 centímetros cúbicos, se considera...",
+      "foto": 1193530,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "10",
+      "mm_punto": "01",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.3 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "un ciclomotor o un cuadriciclo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "una motocicleta.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "un ciclomotor de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Veh&iacute;culo de <strong> 2 ruedas </strong>sin sidecar.<br><br>Su motor tiene una <strong>cilindrada superior a 50 cm&sup3;</strong>&nbsp;(cent&iacute;metros c&uacute;bicos) si es de combusti&oacute;n interna <strong> y/o,</strong> puede desarrollar una <strong>velocidad</strong> m&aacute;xima por construcci&oacute;n <strong>superior a 45 km/h.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Un vehículo de dos ruedas sin sidecar, con un motor de combustión interna superior a 50 centímetros cúbicos, se considera... Respuesta A: un ciclomotor o un cuadriciclo. Respuesta B: una motocicleta. Respuesta C: un ciclomotor de dos ruedas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 90010047,
+      "pregunta": "Se define como <span title='vehículo de motor de dos ruedas.'>motocicleta</span> al automóvil...",
+      "foto": 1193683,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "10",
+      "mm_punto": "01",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.3 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "de dos o tres ruedas con una <span title='medida de la potencia de un motor.'>cilindrada</span> <span title='menor, bajo.'>inferior</span> a 50 centímetros cúbicos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "de dos ruedas con un <span title='el que genera la fuerza del vehículo.'>motor</span> de <span title='medida de la potencia de un motor.'>cilindrada</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 50 centímetros cúbicos, y/o con una <span title='rapidez, celeridad.'>velocidad</span> máxima <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 45 km/h.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "con una <span title='medida de la potencia de un motor.'>cilindrada</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 125 centímetros cúbicos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Veh&iacute;culo de <strong> 2 ruedas </strong>sin sidecar.<br><br>Su motor tiene una <strong>cilindrada superior a 50 cm&sup3;</strong>&nbsp;(cent&iacute;metros c&uacute;bicos) si es de combusti&oacute;n interna <strong> y/o,</strong> puede desarrollar una <strong>velocidad</strong> m&aacute;xima por construcci&oacute;n <strong>superior a 45 km/h.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Se define como motocicleta al automóvil... Respuesta A: de dos o tres ruedas con una cilindrada inferior a 50 centímetros cúbicos. Respuesta B: de dos ruedas con un motor de cilindrada superior a 50 centímetros cúbicos, y/o con una velocidad máxima superior a 45 km/h. Respuesta C: con una cilindrada superior a 125 centímetros cúbicos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 85209025,
+      "pregunta": "El <span title='automóvil, turismo, camión...'>vehículo</span> derivado de <span title='coche.'>turismo</span> está destinado...",
+      "foto": 18797,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "10",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.3 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "a <span title='traslado.'>transporte</span> de personas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "a servicios o a <span title='traslado.'>transporte</span> exclusivo de mercancías.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "a transporte, <span title='que se hace al mismo tiempo, sincronizado, conjuntamente.'>simultáneo</span> o no, de personas y mercancías.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Autom&oacute;vil&nbsp;destinado a<strong> servicios o </strong> al<strong> transporte exclusivo de mercanc&iacute;as,&nbsp;</strong>derivado de un turismo del&nbsp;cual conserva la carrocer&iacute;a y solo dispone de<strong> una fila de asientos</strong>.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: El vehículo derivado de turismo está destinado... Respuesta A: a transporte de personas. Respuesta B: a servicios o a transporte exclusivo de mercancías. Respuesta C: a transporte, simultáneo o no, de personas y mercancías.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 100057291,
+      "pregunta": "Un <span title='vehículo de motor.'>automóvil</span> construido para el <span title='traslado.'>transporte</span> de <span title='cosas.'>mercancías</span> cuya <span title='espacio desde donde se conduce un camión, habitáculo.'>cabina</span> está integrada en el <span title='lo que queda.'>resto</span> de la <span title='estructura del vehículo, chapa.'>carrocería</span> y con un máximo de 9 plazas, incluido el <span title='el que conduce el vehículo.'>conductor</span> es...",
+      "foto": 0,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "10",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.3 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "una furgoneta.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "un camión.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "un tractocamión.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "foto64": "0",
+      "texts": "<p>Autom&oacute;vil con <strong>cuatro ruedas o m&aacute;s</strong>, concebido y construido para el transporte de <strong>mercanc&iacute;as</strong>, cuya <strong>cabina est&aacute; integrada</strong> en el resto de la carrocer&iacute;a y con un <strong>m&aacute;ximo de 9 plazas</strong>, incluido el conductor.</p>",
+      "style": "",
+      "readable": "Pregunta: Un automóvil construido para el transporte de mercancías cuya cabina está integrada en el resto de la carrocería y con un máximo de 9 plazas, incluido el conductor es... Respuesta A: una furgoneta. Respuesta B: un camión. Respuesta C: un tractocamión.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 100057078,
+      "pregunta": "¿Cuál es el <span title='dígito.'>número</span> máximo de plazas autorizadas, incluida la del conductor, que puede <span title='poseer.'>tener</span> una furgoneta para <span title='capacidad de hacer.'>poder</span> circular?",
+      "foto": 1193749,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "10",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.3 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "9 plazas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "3 plazas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "5 plazas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Autom&oacute;vil con <strong>cuatro ruedas o m&aacute;s</strong>, concebido y construido para el transporte de <strong>mercanc&iacute;as</strong>, cuya <strong>cabina est&aacute; integrada</strong> en el resto de la carrocer&iacute;a y con un <strong>m&aacute;ximo de 9 plazas</strong>, incluido el conductor.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuál es el número máximo de plazas autorizadas, incluida la del conductor, que puede tener una furgoneta para poder circular? Respuesta A: 9 plazas. Respuesta B: 3 plazas. Respuesta C: 5 plazas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 100087222,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> cuya <span title='cantidad de materia (peso).'>masa</span> máxima no supera los 3.500 kilogramos, en el que las plazas de <span title='silla, sillón, plaza.'>asiento</span> y la <span title='espacio, lugar.'>zona</span> de <span title='mercancías, cosas que se transportan.'>carga</span> no están situadas en un compartimento único, es un:",
+      "foto": 1194901,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "10",
+      "mm_punto": "17",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.3 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Pick-up.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Vehículo mixto.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Furgón o furgoneta.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Veh&iacute;culo </strong>cuya masa m&aacute;xima <strong>no sea superior a 3.500 kg</strong>, en el que las plazas de asiento y la zona de carga no est&aacute;n situadas en un compartimento &uacute;nico y cuya altura <strong>no sea superior a 2 m.</strong> A este tipo de veh&iacute;culo se le aplican las mismas normas de circulaci&oacute;n que a los turismos.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Un vehículo cuya masa máxima no supera los 3.500 kilogramos, en el que las plazas de asiento y la zona de carga no están situadas en un compartimento único, es un: Respuesta A: Pick-up. Respuesta B: Vehículo mixto. Respuesta C: Furgón o furgoneta.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 847529,
+      "pregunta": "¿Qué requisitos, entre otros, debe cumplir un <span title='coche.'>turismo</span> para <span title='hallarse.'>estar</span> clasificado como “vehículo de uso compartido” y <span title='capacidad de hacer.'>poder</span> <span title='trasladar, transportar.'>llevar</span> el <span title='señal, etiqueta.'>distintivo</span> de la imagen?",
+      "foto": "1194731",
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "11",
+      "mm_punto": "17",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.6 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": null,
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Se debe alquilar sin conductor, de <span title='figura, imagen.'>forma</span> intensiva a un <span title='dígito.'>número</span> indeterminado de usuarios.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Se debe <span title='capacidad de hacer.'>poder</span> alquilar con <span title='el que conduce el vehículo.'>conductor</span> a <span title='atravesar.'>través</span> de aplicaciones móviles.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Se debe <span title='capacidad de hacer.'>poder</span> alquilar con <span title='el que conduce el vehículo.'>conductor</span> los días laborables y sin <span title='el que conduce el vehículo.'>conductor</span> los festivos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué requisitos, entre otros, debe cumplir un turismo para estar clasificado como “vehículo de uso compartido” y poder llevar el distintivo de la imagen? Respuesta A: Se debe alquilar sin conductor, de forma intensiva a un número indeterminado de usuarios. Respuesta B: Se debe poder alquilar con conductor a través de aplicaciones móviles. Respuesta C: Se debe poder alquilar con conductor los días laborables y sin conductor los festivos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 100010681,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> destinado al alquiler sin <span title='el que conduce el vehículo.'>conductor</span> que se dedica a un uso concatenado e intensivo por un <span title='dígito.'>número</span> indeterminado de usuarios <span title='adentro, en el interior.'>dentro</span> de una <span title='espacio, lugar.'>zona</span> de servicios delimitada. ¿Debe <span title='hallarse.'>estar</span> disponible, en cualquier momento, para <span title='formar parte de.'>ser</span> utilizado?",
+      "foto": 1194731,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "11",
+      "mm_punto": "17",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.6 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, y <span title='pedir.'>solicitar</span> su servicio mediante el empleo de aplicaciones móviles.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='adentro, en el interior.'>dentro</span> de un horario.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, los fines de semana con <span title='el que conduce el vehículo.'>conductor</span> y entre semana sin <span title='el que conduce el vehículo.'>conductor</span>.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Un vehículo destinado al alquiler sin conductor que se dedica a un uso concatenado e intensivo por un número indeterminado de usuarios dentro de una zona de servicios delimitada. ¿Debe estar disponible, en cualquier momento, para ser utilizado? Respuesta A: Sí, y solicitar su servicio mediante el empleo de aplicaciones móviles. Respuesta B: Sí, dentro de un horario. Respuesta C: Sí, los fines de semana con conductor y entre semana sin conductor.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    }
+  ],
+  "next_tests": [
+    10101,
+    10201,
+    10202
+  ],
+  "numTest": "101"
+}

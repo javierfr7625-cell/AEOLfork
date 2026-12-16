@@ -1,0 +1,1398 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "30301"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 321379,
+      "pregunta": "Las órdenes de los agentes de tráfico...",
+      "foto": 1192402,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "00",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "sólo deben cumplirse en las intersecciones.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "solamente <span title='existe.'>hay</span> que cumplirlas cuando exista una <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de peligro.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "hay que cumplirlas siempre.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los agentes de la autoridad encargados de la vigilancia del tr&aacute;fico que est&eacute;n regulando la circulaci&oacute;n, lo har&aacute;n de forma que sean f&aacute;cilmente reconocibles a distancia, tanto de d&iacute;a como de &nbsp;noche.</p>\r\n\r\n<p>Los usuarios deber&aacute;n <strong> obedecer inmediatamente</strong> sus se&ntilde;ales y &oacute;rdenes, que <strong> prevalecen</strong> <strong> sobre las dem&aacute;s</strong> se&ntilde;ales y normas de circulaci&oacute;n, aunque est&eacute;n en contradicci&oacute;n con ellas.</p>\r\n<p>&Eacute;stas se realizar&aacute;n:</p>\r\n\r\n<ul>\r\n<li>Con los <strong> brazos</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Con el <strong> silbato</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Desde</strong> el <strong> veh&iacute;culo</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Las órdenes de los agentes de tráfico... Respuesta A: sólo deben cumplirse en las intersecciones. Respuesta B: solamente hay que cumplirlas cuando exista una situación de peligro. Respuesta C: hay que cumplirlas siempre.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 321453,
+      "pregunta": "¿Qué indica este Agente?",
+      "foto": 1193830,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Detención para todos los usuarios que se acerquen de <span title='delante.'>frente</span> al Agente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Detención para los vehículos que se acerquen de <span title='delante.'>frente</span> al Agente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detención para todos los usuarios que se acerquen al Agente.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p><strong>Obliga</strong> <strong> a</strong> <strong> detenerse</strong> <strong> a</strong> todos los <strong> usuarios</strong> que se <strong> acerquen a &eacute;l</strong>, <strong> salvo</strong> a los conductores que <strong> no</strong> puedan <strong> hacerlo con</strong> <strong> seguridad</strong>.</p>\r\n\r\n<p>La detenci&oacute;n debe realizarse:</p>\r\n\r\n<ul>\r\n<li><strong>Ante la l&iacute;nea</strong><strong> </strong> de detenci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si no existe l&iacute;nea, <strong> antes</strong> <strong> del agente</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>En una intersecci&oacute;n, antes de entrar en ella&nbsp;</strong>(los conductores que ya est&eacute;n dentro no est&aacute;n obligados a detenerse).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>En el lugar que se&ntilde;ale el agente</strong> despu&eacute;s de hacer la se&ntilde;al.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica este Agente? Respuesta A: Detención para todos los usuarios que se acerquen de frente al Agente. Respuesta B: Detención para los vehículos que se acerquen de frente al Agente. Respuesta C: Detención para todos los usuarios que se acerquen al Agente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 100087098,
+      "pregunta": "Si un <span title='el que conduce el vehículo.'>conductor</span> se encuentra de <span title='delante.'>frente</span> a un Agente con el <span title='extremidad superior.'>brazo</span> levantado verticalmente, ¿qué debe hacer?",
+      "foto": 1193830,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Detenerse, salvo que no pueda hacerlo con la <span title='bastante.'>suficiente</span> seguridad.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Seguir circulando con normalidad; la <span title='signo.'>señal</span> solo obliga a los peatones.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Girar a la <span title='diestra.'>derecha</span> o a la <span title='lado izquierdo.'>izquierda</span> cuando llegue a la <span title='longitud a lo alto, tamaño.'>altura</span> del agente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p><strong>Obliga</strong> <strong> a</strong> <strong> detenerse</strong> <strong> a</strong> todos los <strong> usuarios</strong> que se <strong> acerquen a &eacute;l</strong>, <strong> salvo</strong> a los conductores que <strong> no</strong> puedan <strong> hacerlo con</strong> <strong> seguridad</strong>.</p>\r\n\r\n<p>La detenci&oacute;n debe realizarse:</p>\r\n\r\n<ul>\r\n<li><strong>Ante la l&iacute;nea</strong><strong> </strong> de detenci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si no existe l&iacute;nea, <strong> antes</strong> <strong> del agente</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>En una intersecci&oacute;n, antes de entrar en ella&nbsp;</strong>(los conductores que ya est&eacute;n dentro no est&aacute;n obligados a detenerse).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>En el lugar que se&ntilde;ale el agente</strong> despu&eacute;s de hacer la se&ntilde;al.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si un conductor se encuentra de frente a un Agente con el brazo levantado verticalmente, ¿qué debe hacer? Respuesta A: Detenerse, salvo que no pueda hacerlo con la suficiente seguridad. Respuesta B: Seguir circulando con normalidad; la señal solo obliga a los peatones. Respuesta C: Girar a la derecha o a la izquierda cuando llegue a la altura del agente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 893325,
+      "pregunta": "¿Qué debe <span title='efectuar, realizar.'>hacer</span> un <span title='persona caminante.'>peatón</span> si, cuando va a cruzar una vía, se encuentra de <span title='delante.'>frente</span> a un Agente con el <span title='extremidad superior.'>brazo</span> levantado verticalmente?",
+      "foto": 1192406,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Detenerse, excepto si un <span title='señal luminosa.'>semáforo</span> le da <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de paso, en cuyo <span title='ocasión, situación, circunstancia.'>caso</span> debe cruzar.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Detenerse.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cruzar; las señales de los Agentes sólo obligan a los conductores de vehículos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p><strong>Obliga</strong> <strong> a</strong> <strong> detenerse</strong> <strong> a</strong> todos los <strong> usuarios</strong> que se <strong> acerquen a &eacute;l</strong>, <strong> salvo</strong> a los conductores que <strong> no</strong> puedan <strong> hacerlo con</strong> <strong> seguridad</strong>.</p>\r\n\r\n<p>La detenci&oacute;n debe realizarse:</p>\r\n\r\n<ul>\r\n<li><strong>Ante la l&iacute;nea</strong><strong> </strong> de detenci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si no existe l&iacute;nea, <strong> antes</strong> <strong> del agente</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>En una intersecci&oacute;n, antes de entrar en ella&nbsp;</strong>(los conductores que ya est&eacute;n dentro no est&aacute;n obligados a detenerse).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>En el lugar que se&ntilde;ale el agente</strong> despu&eacute;s de hacer la se&ntilde;al.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué debe hacer un peatón si, cuando va a cruzar una vía, se encuentra de frente a un Agente con el brazo levantado verticalmente? Respuesta A: Detenerse, excepto si un semáforo le da preferencia de paso, en cuyo caso debe cruzar. Respuesta B: Detenerse. Respuesta C: Cruzar; las señales de los Agentes sólo obligan a los conductores de vehículos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 8509218,
+      "pregunta": "En una intersección, el Agente de la imagen, ¿obliga a detenerse a los conductores de los vehículos que se acerquen a él de <span title='delante.'>frente</span> y <span title='ahora.'>ya</span> hayan entrado en la intersección?",
+      "foto": 1192403,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo cuando acompañe la <span title='signo.'>señal</span> del <span title='extremidad superior.'>brazo</span> con un toque largo de silbato.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p><strong>Obliga</strong> <strong> a</strong> <strong> detenerse</strong> <strong> a</strong> todos los <strong> usuarios</strong> que se <strong> acerquen a &eacute;l</strong>, <strong> salvo</strong> a los conductores que <strong> no</strong> puedan <strong> hacerlo con</strong> <strong> seguridad</strong>.</p>\r\n\r\n<p>La detenci&oacute;n debe realizarse:</p>\r\n\r\n<ul>\r\n<li><strong>Ante la l&iacute;nea</strong><strong> </strong> de detenci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si no existe l&iacute;nea, <strong> antes</strong> <strong> del agente</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>En una intersecci&oacute;n, antes de entrar en ella&nbsp;</strong>(los conductores que ya est&eacute;n dentro no est&aacute;n obligados a detenerse).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>En el lugar que se&ntilde;ale el agente</strong> despu&eacute;s de hacer la se&ntilde;al.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En una intersección, el Agente de la imagen, ¿obliga a detenerse a los conductores de los vehículos que se acerquen a él de frente y ya hayan entrado en la intersección? Respuesta A: Sí. Respuesta B: No. Respuesta C: Sólo cuando acompañe la señal del brazo con un toque largo de silbato.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 90003090,
+      "pregunta": "El <span title='policía, guardia.'>agente</span> tenía los brazos en cruz y ha bajado los brazos. ¿Qué debe hacer?",
+      "foto": 17565,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Continuar detenido <span title='indica límite o tope.'>hasta</span> que realice <span title='distinto.'>otro</span> <span title='clase, modelo.'>tipo</span> de señal.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Obedecer las señales o semáforos. ",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Continuar circulando.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p><strong>Obliga a detenerse a todos los usuarios que se acerquen al agente</strong>, desde las direcciones que corten la indicada por el/los brazo/s&nbsp;extendido/s y cualquiera que sea el sentido de su marcha.</p>\r\n\r\n<p>Esta se&ntilde;al <strong>permanece en vigor</strong> aunque el agente baje el/los brazo/s, <strong>hasta que cambie de posici&oacute;n o realice otra se&ntilde;al</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: El agente tenía los brazos en cruz y ha bajado los brazos. ¿Qué debe hacer? Respuesta A: Continuar detenido hasta que realice otro tipo de señal. Respuesta B: Obedecer las señales o semáforos.  Respuesta C: Continuar circulando.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 320778,
+      "pregunta": "Un <span title='policía, guardia.'>agente</span> con los dos brazos extendidos horizontalmente...",
+      "foto": 1192411,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "prohíbe el <span title='cruce.'>paso</span> a todos los usuarios de la vía, salvo los que estén <span title='ahora.'>ya</span> <span title='adentro, en el interior.'>dentro</span> de la intersección.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "indica <span title='parar, detenerse.'>alto</span> sólo a los vehículos que se acerquen de <span title='delante.'>frente</span> al agente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "indica <span title='parar, detenerse.'>alto</span> a los vehículos cuya <span title='recorrido, itinerario, ruta, desplazamiento.'>trayectoria</span> corte a la indicada por los brazos.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p><strong>Obliga a detenerse a todos los usuarios que se acerquen al agente</strong>, desde las direcciones que corten la indicada por el/los brazo/s&nbsp;extendido/s y cualquiera que sea el sentido de su marcha.</p>\r\n\r\n<p>Esta se&ntilde;al <strong>permanece en vigor</strong> aunque el agente baje el/los brazo/s, <strong>hasta que cambie de posici&oacute;n o realice otra se&ntilde;al</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Un agente con los dos brazos extendidos horizontalmente... Respuesta A: prohíbe el paso a todos los usuarios de la vía, salvo los que estén ya dentro de la intersección. Respuesta B: indica alto sólo a los vehículos que se acerquen de frente al agente. Respuesta C: indica alto a los vehículos cuya trayectoria corte a la indicada por los brazos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 100057411,
+      "pregunta": "A la <span title='visión.'>vista</span> de la <span title='signo.'>señal</span> que realiza el agente, ¿cuándo podrá <span title='proseguir, reemprender, reiniciar.'>reanudar</span> la marcha?",
+      "foto": 17718,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando baje los brazos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo cuando cambie de <span title='situación, ubicación.'>posición</span> o efectúe otra señal.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo cuando lo indique con otra señal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p><strong>Obliga a detenerse a todos los usuarios que se acerquen al agente</strong>, desde las direcciones que corten la indicada por el/los brazo/s&nbsp;extendido/s y cualquiera que sea el sentido de su marcha.</p>\r\n\r\n<p>Esta se&ntilde;al <strong>permanece en vigor</strong> aunque el agente baje el/los brazo/s, <strong>hasta que cambie de posici&oacute;n o realice otra se&ntilde;al</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: A la vista de la señal que realiza el agente, ¿cuándo podrá reanudar la marcha? Respuesta A: Cuando baje los brazos. Respuesta B: Solo cuando cambie de posición o efectúe otra señal. Respuesta C: Solo cuando lo indique con otra señal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 90007639,
+      "pregunta": "El Agente, ¿a quién ordena detenerse?",
+      "foto": 17718,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A los usuarios que se aproximen tanto por <span title='adelante.'>delante</span> como por detrás.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A los que se aproximen desde los lados.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A todos los usuarios de la vía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p><strong>Obliga a detenerse a todos los usuarios que se acerquen al agente</strong>, desde las direcciones que corten la indicada por el/los brazo/s&nbsp;extendido/s y cualquiera que sea el sentido de su marcha.</p>\r\n\r\n<p>Esta se&ntilde;al <strong>permanece en vigor</strong> aunque el agente baje el/los brazo/s, <strong>hasta que cambie de posici&oacute;n o realice otra se&ntilde;al</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: El Agente, ¿a quién ordena detenerse? Respuesta A: A los usuarios que se aproximen tanto por delante como por detrás. Respuesta B: A los que se aproximen desde los lados. Respuesta C: A todos los usuarios de la vía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 321299,
+      "pregunta": "El Agente balancea una <span title='iluminación.'>luz</span> amarilla. ¿Qué indica?",
+      "foto": 190285,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Obliga a detenerse a los conductores hacia los que dirige la luz.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Precaución al circular.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='parte de la calzada.'>carril</span> por el que se debe circular.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p>Obliga a <strong> detenerse</strong> a los <strong> usuarios</strong> de la v&iacute;a hacia los que el agente <strong> dirija la luz</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: El Agente balancea una luz amarilla. ¿Qué indica? Respuesta A: Obliga a detenerse a los conductores hacia los que dirige la luz. Respuesta B: Precaución al circular. Respuesta C: El carril por el que se debe circular.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 85209321,
+      "pregunta": "Si un <span title='policía, guardia.'>agente</span> de la autoridad balancea una <span title='iluminación.'>luz</span> amarilla dirigiéndose a tu <span title='automóvil, turismo, camión...'>vehículo</span> en un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> en obras, ¿qué debe hacer?",
+      "foto": 1195187,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Disminuir la velocidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Detenerme.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Seguir circulando.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p>Obliga a <strong> detenerse</strong> a los <strong> usuarios</strong> de la v&iacute;a hacia los que el agente <strong> dirija la luz</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un agente de la autoridad balancea una luz amarilla dirigiéndose a tu vehículo en un tramo en obras, ¿qué debe hacer? Respuesta A: Disminuir la velocidad. Respuesta B: Detenerme. Respuesta C: Seguir circulando.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 100057736,
+      "pregunta": "El Agente balancea una <span title='iluminación.'>luz</span> roja o amarilla. ¿A qué obliga?",
+      "foto": 1192945,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A <span title='menguar, reducir, aminorar.'>disminuir</span> la velocidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A <span title='entrar.'>pasar</span> por el <span title='costado.'>lado</span> <span title='perteneciente.'>correspondiente</span> al <span title='extremidad superior.'>brazo</span> con el que realiza la señal.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A detenerse a los usuarios de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> a los que dirige la luz.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p>Obliga a <strong> detenerse</strong> a los <strong> usuarios</strong> de la v&iacute;a hacia los que el agente <strong> dirija la luz</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: El Agente balancea una luz roja o amarilla. ¿A qué obliga? Respuesta A: A disminuir la velocidad. Respuesta B: A pasar por el lado correspondiente al brazo con el que realiza la señal. Respuesta C: A detenerse a los usuarios de la vía a los que dirige la luz.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 321620,
+      "pregunta": "Un <span title='policía, guardia.'>agente</span> le hace señas moviendo el <span title='extremidad superior.'>brazo</span> <span title='una vez y otra no, una vez cada uno.'>alternativamente</span> de <span title='encima, en la parte alta.'>arriba</span> abajo, ¿qué debe hacer?",
+      "foto": 1192995,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Disminuir la velocidad.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Detenerse <span title='en el momento.'>inmediatamente</span> a la derecha.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Girar hacia el <span title='costado.'>lado</span> que indica el brazo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p>Obliga a <span class=\"tcolor1\"><strong> disminuir</strong></span> la <span class=\"tcolor1\"><strong> velocidad</strong></span> a los conductores que se <span class=\"tcolor1\"><strong> acerquen</strong> <strong> perpendicularmente</strong> </span> al brazo del <span class=\"tcolor1\"><strong> agente</strong></span> que ejecuta la se&ntilde;al. <br>�</p>",
+      "style": "",
+      "readable": "Pregunta: Un agente le hace señas moviendo el brazo alternativamente de arriba abajo, ¿qué debe hacer? Respuesta A: Disminuir la velocidad. Respuesta B: Detenerse inmediatamente a la derecha. Respuesta C: Girar hacia el lado que indica el brazo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 320434,
+      "pregunta": "Un <span title='policía, guardia.'>agente</span> mueve el <span title='extremidad superior.'>brazo</span> <span title='repartido.'>extendido</span> de <span title='encima, en la parte alta.'>arriba</span> a abajo, ¿qué debe hacer?",
+      "foto": 190284,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-1 (3-2.1)",
+      "refLibroRed": "3-2.1",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Reducir la <span title='rapidez, celeridad.'>velocidad</span> si circula por el <span title='costado.'>lado</span> del <span title='extremidad superior.'>brazo</span> que ejecuta la señal.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Detener el vehículo, en condiciones de seguridad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detener el <span title='automóvil, turismo, camión...'>vehículo</span> si circula por el <span title='costado.'>lado</span> del <span title='extremidad superior.'>brazo</span> que ejecuta la señal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p>Obliga a <span class=\"tcolor1\"><strong> disminuir</strong></span> la <span class=\"tcolor1\"><strong> velocidad</strong></span> a los conductores que se <span class=\"tcolor1\"><strong> acerquen</strong> <strong> perpendicularmente</strong> </span> al brazo del <span class=\"tcolor1\"><strong> agente</strong></span> que ejecuta la se&ntilde;al. <br>�</p>",
+      "style": "",
+      "readable": "Pregunta: Un agente mueve el brazo extendido de arriba a abajo, ¿qué debe hacer? Respuesta A: Reducir la velocidad si circula por el lado del brazo que ejecuta la señal. Respuesta B: Detener el vehículo, en condiciones de seguridad. Respuesta C: Detener el vehículo si circula por el lado del brazo que ejecuta la señal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 320425,
+      "pregunta": "El agente, con toques de <span title='pito.'>silbato</span> cortos y frecuentes, ordena...",
+      "foto": 18915,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-2 (3-2.2)",
+      "refLibroRed": "3-2.2",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "acelerar para <span title='impedir, eludir.'>evitar</span> los atascos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "reanudar la marcha.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "detenerse.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p>Cuando <strong>el agente</strong> realiza con su <strong>silbato</strong>:</p>\r\n\r\n<ul>\r\n<li>Una <strong>serie de toques cortos y frecuentes</strong>, <strong>ordena la detenci&oacute;n</strong> de los veh&iacute;culos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un <strong>toque largo</strong>, <strong>ordena reanudar</strong> la marcha.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El agente, con toques de silbato cortos y frecuentes, ordena... Respuesta A: acelerar para evitar los atascos. Respuesta B: reanudar la marcha. Respuesta C: detenerse.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 887784,
+      "pregunta": "Un <span title='policía, guardia.'>agente</span> de <span title='movimiento.'>circulación</span> ordena <span title='proseguir, reemprender, reiniciar.'>reanudar</span> la <span title='velocidad, la, 2a, 3a'>marcha</span> con <span title='colaboración.'>ayuda</span> de un silbato, ¿cómo serán los toques?",
+      "foto": 1194552,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-2 (3-2.2)",
+      "refLibroRed": "3-2.2",
+      "video_Preg": "tntp1003",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557047",
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cortos y frecuentes.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No se utiliza el <span title='pito.'>silbato</span> para este <span title='clase, modelo.'>tipo</span> de órdenes.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Largos.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557047/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=244f42cd66172a93c8d61406d22097709ce75a14843d6358bd985d8477130e23",
+      "daily_Preg": "kmUENJePQsvAtvDZ9O0",
+      "bunny_Preg": "8fb04fcc-d9b0-4cd5-a34e-76a3f1991788",
+      "texts": "<p>Cuando <strong>el agente</strong> realiza con su <strong>silbato</strong>:</p>\r\n\r\n<ul>\r\n<li>Una <strong>serie de toques cortos y frecuentes</strong>, <strong>ordena la detenci&oacute;n</strong> de los veh&iacute;culos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un <strong>toque largo</strong>, <strong>ordena reanudar</strong> la marcha.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Un agente de circulación ordena reanudar la marcha con ayuda de un silbato, ¿cómo serán los toques? Respuesta A: Cortos y frecuentes. Respuesta B: No se utiliza el silbato para este tipo de órdenes. Respuesta C: Largos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 893293,
+      "pregunta": "Circula por una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> y se encuentra a este Agente, ¿qué indica con la bandera roja?",
+      "foto": 1192988,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-3 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1005",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que debe <span title='esmerar, .exagerar.'>extremar</span> la <span title='cuidado, interés, dedicación.'>atención</span> por la <span title='cercanía.'>proximidad</span> de un peligro.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que debe detenerse en el <span title='costado.'>lado</span> derecho.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> queda <span title='por un tiempo.'>temporalmente</span> <span title='clausurada.'>cerrada</span> al <span title='circulación.'>tráfico</span> a <span title='salir, marchar.'>partir</span> del <span title='cruce.'>paso</span> de esa moto.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Indica que a partir del paso del veh&iacute;culo que la lleva</strong>, <strong>la calzada queda temporalmente cerrada</strong> al tr&aacute;fico de todos los usuarios, excepto para aquellos que son acompa&ntilde;ados o escoltados por los agentes encargados de la vigilancia del tr&aacute;fico.</p>",
+      "style": "",
+      "readable": "Pregunta: Circula por una vía y se encuentra a este Agente, ¿qué indica con la bandera roja? Respuesta A: Que debe extremar la atención por la proximidad de un peligro. Respuesta B: Que debe detenerse en el lado derecho. Respuesta C: Que la vía queda temporalmente cerrada al tráfico a partir del paso de esa moto.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 320701,
+      "pregunta": "Un <span title='policía, guardia.'>agente</span> de <span title='circulación.'>tráfico</span> que circula <span title='adelante.'>delante</span> muestra una bandera de <span title='colorido.'>color</span> rojo, ¿qué está indicando?",
+      "foto": 191046,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-3 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1005",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que la <span title='zona por donde circulan los vehículos.'>calzada</span> queda de nuevo abierta al tráfico.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que la <span title='zona por donde circulan los vehículos.'>calzada</span> queda <span title='por un tiempo.'>temporalmente</span> <span title='clausurada.'>cerrada</span> al <span title='circulación.'>tráfico</span> a todos los vehículos y usuarios.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La necesidad de <span title='esmerar, .exagerar.'>extremar</span> la <span title='cuidado.'>precaución</span> <span title='delante de.'>ante</span> la <span title='cercanía.'>proximidad</span> de un peligro.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Indica que a partir del paso del veh&iacute;culo que la lleva</strong>, <strong>la calzada queda temporalmente cerrada</strong> al tr&aacute;fico de todos los usuarios, excepto para aquellos que son acompa&ntilde;ados o escoltados por los agentes encargados de la vigilancia del tr&aacute;fico.</p>",
+      "style": "",
+      "readable": "Pregunta: Un agente de tráfico que circula delante muestra una bandera de color rojo, ¿qué está indicando? Respuesta A: Que la calzada queda de nuevo abierta al tráfico. Respuesta B: Que la calzada queda temporalmente cerrada al tráfico a todos los vehículos y usuarios. Respuesta C: La necesidad de extremar la precaución ante la proximidad de un peligro.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 886047,
+      "pregunta": "Un <span title='policía, guardia.'>agente</span> de <span title='circulación.'>tráfico</span> que circula <span title='adelante.'>delante</span> nuestro muestra una bandera de <span title='colorido.'>color</span> amarillo, ¿qué está indicando?",
+      "foto": 1192987,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-3 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1005",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que la <span title='zona por donde circulan los vehículos.'>calzada</span> queda abierta al tráfico.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La necesidad de <span title='esmerar, .exagerar.'>extremar</span> la <span title='cuidado, interés, dedicación.'>atención</span> o la <span title='cercanía.'>proximidad</span> de un peligro.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que la <span title='zona por donde circulan los vehículos.'>calzada</span> queda <span title='por un tiempo.'>temporalmente</span> <span title='clausurada.'>cerrada</span> al tráfico.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>indica al resto de los conductores y usuarios la&nbsp;necesidad de extremar la atenci&oacute;n o la proximidad de un peligro.</p>\r\n\r\n<p>Esta bandera&nbsp;podr&aacute; ser tambi&eacute;n utilizada por el personal auxiliar habilitado que realice funciones&nbsp;de orden, control o seguridad durante el desarrollo de marchas ciclistas o de&nbsp;cualquiera otra actividad, deportiva o no, en las v&iacute;as objeto de la legislaci&oacute;n sobre&nbsp;tr&aacute;fico, circulaci&oacute;n de veh&iacute;culos a motor y seguridad vial.</p>",
+      "style": "",
+      "readable": "Pregunta: Un agente de tráfico que circula delante nuestro muestra una bandera de color amarillo, ¿qué está indicando? Respuesta A: Que la calzada queda abierta al tráfico. Respuesta B: La necesidad de extremar la atención o la proximidad de un peligro. Respuesta C: Que la calzada queda temporalmente cerrada al tráfico.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 90007596,
+      "pregunta": "¿Qué indica este agente?",
+      "foto": 1192986,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-3 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1005",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Indica que a <span title='salir, marchar.'>partir</span> de su paso, la <span title='zona por donde circulan los vehículos.'>calzada</span> queda de nuevo abierta al tráfico. ",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Indica al <span title='lo que queda.'>resto</span> de los conductores y usuarios la necesidad de <span title='esmerar, .exagerar.'>extremar</span> la precaución.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Indica que la <span title='zona por donde circulan los vehículos.'>calzada</span> por la que circula queda <span title='por un tiempo.'>temporalmente</span> <span title='clausurada.'>cerrada</span> al tráfico.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Indica que a partir del paso del veh&iacute;culo que la lleva, la <span class=\"tcolor1\"><strong> calzada</strong></span> queda de nuevo <span class=\"tcolor1\"><strong> abierta</strong></span> al tr&aacute;fico.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica este agente? Respuesta A: Indica que a partir de su paso, la calzada queda de nuevo abierta al tráfico.  Respuesta B: Indica al resto de los conductores y usuarios la necesidad de extremar la precaución. Respuesta C: Indica que la calzada por la que circula queda temporalmente cerrada al tráfico.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 100121651,
+      "pregunta": "Un <span title='policía, guardia.'>agente</span> le indica, desde su vehículo, que debe detenerse en el <span title='costado.'>lado</span> derecho, ¿cómo lo señaliza?",
+      "foto": 1194598,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-3 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1005",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Con una bandera roja.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Con una bandera amarilla.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Con el <span title='extremidad superior.'>brazo</span> <span title='repartido.'>extendido</span> hacia <span title='en la parte inferior.'>abajo</span> inclinado y fijo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los agentes podr&aacute;n dar &oacute;rdenes o indicaciones a los usuarios, mientras utilizan la se&ntilde;al luminosa (V-1), a trav&eacute;s de la megafon&iacute;a o por cualquier otro medio, entre los cuales est&aacute;&nbsp;el&nbsp;siguiente:</p>\r\n\r\n<ul>\r\n<li><strong>Brazo extendido hacia abajo inclinado y fijo</strong>.</li>\r\n</ul>\r\n\r\n<p>El agente <strong>desde un veh&iacute;culo indica la obligaci&oacute;n de detenerse en el lado derecho</strong>, a los usuarios a los que va dirigida la se&ntilde;al.</p>",
+      "style": "",
+      "readable": "Pregunta: Un agente le indica, desde su vehículo, que debe detenerse en el lado derecho, ¿cómo lo señaliza? Respuesta A: Con una bandera roja. Respuesta B: Con una bandera amarilla. Respuesta C: Con el brazo extendido hacia abajo inclinado y fijo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 889428,
+      "pregunta": "¿Qué le indica el <span title='policía, guardia.'>agente</span> con la <span title='signo.'>señal</span> que está realizando?",
+      "foto": 1190929,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-3 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "TNTP1005",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que va a <span title='virar, torcer.'>girar</span> a la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que puede <span title='formar parte de.'>ser</span> <span title='vehículo al que se adelanta.'>adelantado</span> por el <span title='costado.'>lado</span> derecho.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Le ordena detenerse en el <span title='costado.'>lado</span> derecho de la calzada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los agentes podr&aacute;n dar &oacute;rdenes o indicaciones a los usuarios, mientras utilizan la se&ntilde;al luminosa (V-1), a trav&eacute;s de la megafon&iacute;a o por cualquier otro medio, entre los cuales est&aacute;&nbsp;el&nbsp;siguiente:</p>\r\n\r\n<ul>\r\n<li><strong>Brazo extendido hacia abajo inclinado y fijo</strong>.</li>\r\n</ul>\r\n\r\n<p>El agente <strong>desde un veh&iacute;culo indica la obligaci&oacute;n de detenerse en el lado derecho</strong>, a los usuarios a los que va dirigida la se&ntilde;al.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué le indica el agente con la señal que está realizando? Respuesta A: Que va a girar a la izquierda. Respuesta B: Que puede ser adelantado por el lado derecho. Respuesta C: Le ordena detenerse en el lado derecho de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 100121650,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> policial hace señales al <span title='el que conduce el vehículo.'>conductor</span> de un <span title='coche.'>turismo</span> que circula <span title='adelante.'>delante</span> para que se detenga, ¿qué debe <span title='efectuar, realizar.'>hacer</span> el <span title='el que conduce el vehículo.'>conductor</span> del <span title='coche.'>turismo</span>?",
+      "foto": 1194598,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-3 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1005",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Detenerse <span title='posterior, trasera.'>detrás</span> del <span title='automóvil, turismo, camión...'>vehículo</span> policial y permanecer en el <span title='interno.'>interior</span> del turismo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Detenerse en el <span title='costado.'>lado</span> derecho de la <span title='zona por donde circulan los vehículos.'>calzada</span> y descender del turismo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerse <span title='adelante.'>delante</span> del <span title='automóvil, turismo, camión...'>vehículo</span> policial y permanecer en el <span title='interno.'>interior</span> del turismo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los agentes podr&aacute;n dar &oacute;rdenes o indicaciones a los usuarios, mientras utilizan la se&ntilde;al luminosa (V-1), a trav&eacute;s de la megafon&iacute;a o por cualquier otro medio, entre los cuales est&aacute;&nbsp;el&nbsp;siguiente:</p>\r\n\r\n<ul>\r\n<li><strong>Luz roja intermitente o destellante hacia delante</strong>.</li>\r\n</ul>\r\n\r\n<p>Luz roja intermitente o destellante hacia delante: el agente desde un veh&iacute;culo indica al conductor del que le precede que debe detener el veh&iacute;culo en el lado derecho, delante del veh&iacute;culo policial, en un lugar donde no genere mayores riesgos o molestias para el resto de los usuarios, y siguiendo las instrucciones que&nbsp;imparta el agente mediante la megafon&iacute;a.</p>",
+      "style": "",
+      "readable": "Pregunta: Un vehículo policial hace señales al conductor de un turismo que circula delante para que se detenga, ¿qué debe hacer el conductor del turismo? Respuesta A: Detenerse detrás del vehículo policial y permanecer en el interior del turismo. Respuesta B: Detenerse en el lado derecho de la calzada y descender del turismo. Respuesta C: Detenerse delante del vehículo policial y permanecer en el interior del turismo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 100121652,
+      "pregunta": "Si un <span title='policía, guardia.'>agente</span> de tráfico, desde su vehículo, le ordena detenerse mediante el encendido de un <span title='mecanismo, elemento.'>dispositivo</span> con una <span title='iluminación.'>luz</span> roja <span title='alternativo.'>intermitente</span> hacia delante, ¿dónde deberá hacerlo?",
+      "foto": 1194598,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-3 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1005",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "En el <span title='costado.'>lado</span> derecho de la calzada, <span title='posterior, trasera.'>detrás</span> del <span title='automóvil, turismo, camión...'>vehículo</span> policial.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Donde no genere mayores riesgos ni molestias para el <span title='lo que queda.'>resto</span> de usuarios.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En el <span title='costado.'>lado</span> izquierdo de la calzada, <span title='adelante.'>delante</span> del <span title='automóvil, turismo, camión...'>vehículo</span> policial.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los agentes podr&aacute;n dar &oacute;rdenes o indicaciones a los usuarios, mientras utilizan la se&ntilde;al luminosa (V-1), a trav&eacute;s de la megafon&iacute;a o por cualquier otro medio, entre los cuales est&aacute;&nbsp;el&nbsp;siguiente:</p>\r\n\r\n<ul>\r\n<li><strong>Luz roja intermitente o destellante hacia delante</strong>.</li>\r\n</ul>\r\n\r\n<p>Luz roja intermitente o destellante hacia delante: el agente desde un veh&iacute;culo indica al conductor del que le precede que debe detener el veh&iacute;culo en el lado derecho, delante del veh&iacute;culo policial, en un lugar donde no genere mayores riesgos o molestias para el resto de los usuarios, y siguiendo las instrucciones que&nbsp;imparta el agente mediante la megafon&iacute;a.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un agente de tráfico, desde su vehículo, le ordena detenerse mediante el encendido de un dispositivo con una luz roja intermitente hacia delante, ¿dónde deberá hacerlo? Respuesta A: En el lado derecho de la calzada, detrás del vehículo policial. Respuesta B: Donde no genere mayores riesgos ni molestias para el resto de usuarios. Respuesta C: En el lado izquierdo de la calzada, delante del vehículo policial.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 826489,
+      "pregunta": "Si a <span title='atravesar.'>través</span> del <span title='refleja las imágenes.'>espejo</span> <span title='espejo del vehículo.'>retrovisor</span> observa al <span title='automóvil, turismo, camión...'>vehículo</span> policial que se ve en la fotografía, ¿qué debe hacer?",
+      "foto": 1194003,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-3 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1005",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Detener el <span title='automóvil, turismo, camión...'>vehículo</span> inmediatamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Aumentar la velocidad, <span title='ahora.'>ya</span> que me está indicando que voy despacio.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detener el <span title='automóvil, turismo, camión...'>vehículo</span> en el <span title='costado.'>lado</span> derecho, <span title='adelante.'>delante</span> del <span title='automóvil, turismo, camión...'>vehículo</span> policial, sin <span title='causar, inducir.'>provocar</span> riesgos a los <span title='otros.'>demás</span> usuarios.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los agentes podr&aacute;n dar &oacute;rdenes o indicaciones a los usuarios, mientras utilizan la se&ntilde;al luminosa (V-1), a trav&eacute;s de la megafon&iacute;a o por cualquier otro medio, entre los cuales est&aacute;&nbsp;el&nbsp;siguiente:</p>\r\n\r\n<ul>\r\n<li><strong>Luz roja intermitente o destellante hacia delante</strong>.</li>\r\n</ul>\r\n\r\n<p>Luz roja intermitente o destellante hacia delante: el agente desde un veh&iacute;culo indica al conductor del que le precede que debe detener el veh&iacute;culo en el lado derecho, delante del veh&iacute;culo policial, en un lugar donde no genere mayores riesgos o molestias para el resto de los usuarios, y siguiendo las instrucciones que&nbsp;imparta el agente mediante la megafon&iacute;a.</p>",
+      "style": "",
+      "readable": "Pregunta: Si a través del espejo retrovisor observa al vehículo policial que se ve en la fotografía, ¿qué debe hacer? Respuesta A: Detener el vehículo inmediatamente. Respuesta B: Aumentar la velocidad, ya que me está indicando que voy despacio. Respuesta C: Detener el vehículo en el lado derecho, delante del vehículo policial, sin provocar riesgos a los demás usuarios.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 668375,
+      "pregunta": "¿Qué debe <span title='efectuar, realizar.'>hacer</span> el <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> <span title='delante de.'>ante</span> las indicaciones que le realiza el <span title='policía, guardia.'>agente</span> del <span title='automóvil, turismo, camión...'>vehículo</span> policial con la <span title='signo.'>señal</span> V-1 encendida?",
+      "foto": 1194598,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-3 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1005",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Reducir la marcha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Detenerse en el <span title='costado.'>lado</span> derecho, <span title='adelante.'>delante</span> del <span title='automóvil, turismo, camión...'>vehículo</span> policial.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerse en el <span title='costado.'>lado</span> izquierdo, <span title='posterior, trasera.'>detrás</span> del <span title='automóvil, turismo, camión...'>vehículo</span> policial.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los agentes podr&aacute;n dar &oacute;rdenes o indicaciones a los usuarios, mientras utilizan la se&ntilde;al luminosa (V-1), a trav&eacute;s de la megafon&iacute;a o por cualquier otro medio, entre los cuales est&aacute;&nbsp;el&nbsp;siguiente:</p>\r\n\r\n<ul>\r\n<li><strong>Luz roja intermitente o destellante hacia delante</strong>.</li>\r\n</ul>\r\n\r\n<p>Luz roja intermitente o destellante hacia delante: el agente desde un veh&iacute;culo indica al conductor del que le precede que debe detener el veh&iacute;culo en el lado derecho, delante del veh&iacute;culo policial, en un lugar donde no genere mayores riesgos o molestias para el resto de los usuarios, y siguiendo las instrucciones que&nbsp;imparta el agente mediante la megafon&iacute;a.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué debe hacer el conductor del vehículo ante las indicaciones que le realiza el agente del vehículo policial con la señal V-1 encendida? Respuesta A: Reducir la marcha. Respuesta B: Detenerse en el lado derecho, delante del vehículo policial. Respuesta C: Detenerse en el lado izquierdo, detrás del vehículo policial.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 100121682,
+      "pregunta": "Si un <span title='automóvil, turismo, camión...'>vehículo</span> de la <span title='agente.'>policía</span> de <span title='circulación.'>tráfico</span> se sitúa <span title='posterior, trasera.'>detrás</span> de usted y enciende un <span title='mecanismo, elemento.'>dispositivo</span> con una <span title='iluminación.'>luz</span> roja destellante hacia delante, ¿qué debe hacer?",
+      "foto": 1194598,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-3 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1005",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Detenerse y, en su caso, <span title='continuar.'>seguir</span> las instrucciones del agente.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Reducir la <span title='rapidez, celeridad.'>velocidad</span> y apartarse a la derecha, para <span title='ayudar, simplificar.'>facilitar</span> el adelantamiento.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerse en el <span title='costado.'>lado</span> izquierdo de la calzada, <span title='adelante.'>delante</span> del <span title='automóvil, turismo, camión...'>vehículo</span> policial.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los agentes podr&aacute;n dar &oacute;rdenes o indicaciones a los usuarios, mientras utilizan la se&ntilde;al luminosa (V-1), a trav&eacute;s de la megafon&iacute;a o por cualquier otro medio, entre los cuales est&aacute;&nbsp;el&nbsp;siguiente:</p>\r\n\r\n<ul>\r\n<li><strong>Luz roja intermitente o destellante hacia delante</strong>.</li>\r\n</ul>\r\n\r\n<p>Luz roja intermitente o destellante hacia delante: el agente desde un veh&iacute;culo indica al conductor del que le precede que debe detener el veh&iacute;culo en el lado derecho, delante del veh&iacute;culo policial, en un lugar donde no genere mayores riesgos o molestias para el resto de los usuarios, y siguiendo las instrucciones que&nbsp;imparta el agente mediante la megafon&iacute;a.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un vehículo de la policía de tráfico se sitúa detrás de usted y enciende un dispositivo con una luz roja destellante hacia delante, ¿qué debe hacer? Respuesta A: Detenerse y, en su caso, seguir las instrucciones del agente. Respuesta B: Reducir la velocidad y apartarse a la derecha, para facilitar el adelantamiento. Respuesta C: Detenerse en el lado izquierdo de la calzada, delante del vehículo policial.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 85209367,
+      "pregunta": "Los Agentes de la autoridad y el <span title='particular, individual.'>personal</span> de obras, ¿están obligados a <span title='aplicar, usar.'>utilizar</span> dispositivos retrorreflectantes que permitan distinguirlos a una <span title='espacio, separación.'>distancia</span> mínima de 150 metros?",
+      "foto": 18881,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-5 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1007",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, pero sólo de noche.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, siempre.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p data-pm-slice=\"1 1 []\"><strong>En ausencia de agentes o para auxiliar a estos:</strong></p>\r\n\r\n<ul>\r\n<li>El <strong>personal de obras</strong> en la v&iacute;a y el de <strong>acompa&ntilde;amiento de veh&iacute;culos de transporte especial</strong>, podr&aacute;n regular el paso, debiendo los conductores obedecer sus indicaciones.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Las <strong>patrullas escolares</strong> podr&aacute;n &ldquo;invitar&rdquo; a los usuarios de la v&iacute;a a que detengan su marcha.</li>\r\n</ul>\r\n\r\n<p><strong>En ambos casos</strong>, utilizar&aacute;n las se&ntilde;ales verticales incorporadas a una paleta.</p>\r\n\r\n<p>La Polic&iacute;a Militar podr&aacute; regular la circulaci&oacute;n. Cuando las Fuerzas y Cuerpos de Seguridad del Estado, establezcan controles policiales de seguridad ciudadana en la v&iacute;a p&uacute;blica, podr&aacute;n regular el tr&aacute;fico exclusivamente en el caso de ausencia de agentes de circulaci&oacute;n.</p>\r\n\r\n<p>Tanto los agentes que regulen la circulaci&oacute;n como la Polic&iacute;a Militar, el personal de obras y el de acompa&ntilde;amiento de los veh&iacute;culos en r&eacute;gimen de transporte especial, que regulen el paso de veh&iacute;culos y, en su caso, las patrullas escolares, el personal de protecci&oacute;n civil y el de organizaciones de actividades deportivas o de cualquier otro acto, deber&aacute;n utilizar prendas de colores llamativos y dispositivos o elementos retrorreflectantes que permitan a los conductores y dem&aacute;s usuarios que se aproximen distinguirlos a una distancia m&iacute;nima de 150 metros.</p>",
+      "style": "",
+      "readable": "Pregunta: Los Agentes de la autoridad y el personal de obras, ¿están obligados a utilizar dispositivos retrorreflectantes que permitan distinguirlos a una distancia mínima de 150 metros? Respuesta A: Sí, pero sólo de noche. Respuesta B: Sí, siempre. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 100010142,
+      "pregunta": "El <span title='particular, individual.'>personal</span> <span title='acondicionado, preparado, adaptado, autorizado.'>habilitado</span> de la <span title='ordenación.'>organización</span> de una <span title='evaluación, ensayo, examen.'>prueba</span> deportiva prohíbe el <span title='entrada, paso, puerta.'>acceso</span> de su <span title='automóvil, turismo, camión...'>vehículo</span> a la <span title='espacio, lugar.'>zona</span> donde se está celebrando la misma; ¿está obligado a obedecerlo?",
+      "foto": 1194708,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-5 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1007",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, al no tratarse de <span title='policía, guardia.'>agente</span> de Tráfico o de <span title='defensa.'>protección</span> civil.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si se acerca <span title='alguno, uno o más.'>algún</span> participante de la <span title='evaluación, ensayo, examen.'>prueba</span> deportiva.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p data-pm-slice=\"1 1 []\"><strong>En ausencia de agentes o para auxiliar a estos:</strong></p>\r\n\r\n<ul>\r\n<li>El <strong>personal de obras</strong> en la v&iacute;a y el de <strong>acompa&ntilde;amiento de veh&iacute;culos de transporte especial</strong>, podr&aacute;n regular el paso, debiendo los conductores obedecer sus indicaciones.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Las <strong>patrullas escolares</strong> podr&aacute;n &ldquo;invitar&rdquo; a los usuarios de la v&iacute;a a que detengan su marcha.</li>\r\n</ul>\r\n\r\n<p><strong>En ambos casos</strong>, utilizar&aacute;n las se&ntilde;ales verticales incorporadas a una paleta.</p>\r\n\r\n<p>La Polic&iacute;a Militar podr&aacute; regular la circulaci&oacute;n. Cuando las Fuerzas y Cuerpos de Seguridad del Estado, establezcan controles policiales de seguridad ciudadana en la v&iacute;a p&uacute;blica, podr&aacute;n regular el tr&aacute;fico exclusivamente en el caso de ausencia de agentes de circulaci&oacute;n.</p>\r\n\r\n<p>Tanto los agentes que regulen la circulaci&oacute;n como la Polic&iacute;a Militar, el personal de obras y el de acompa&ntilde;amiento de los veh&iacute;culos en r&eacute;gimen de transporte especial, que regulen el paso de veh&iacute;culos y, en su caso, las patrullas escolares, el personal de protecci&oacute;n civil y el de organizaciones de actividades deportivas o de cualquier otro acto, deber&aacute;n utilizar prendas de colores llamativos y dispositivos o elementos retrorreflectantes que permitan a los conductores y dem&aacute;s usuarios que se aproximen distinguirlos a una distancia m&iacute;nima de 150 metros.</p>",
+      "style": "",
+      "readable": "Pregunta: El personal habilitado de la organización de una prueba deportiva prohíbe el acceso de su vehículo a la zona donde se está celebrando la misma; ¿está obligado a obedecerlo? Respuesta A: Sí. Respuesta B: No, al no tratarse de agente de Tráfico o de protección civil. Respuesta C: Solo si se acerca algún participante de la prueba deportiva.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    },
+    {
+      "preguntaCodigo": 321388,
+      "pregunta": "¿Es obligatorio <span title='acatar, cumplir la norma o indicación.'>obedecer</span> la indicación de este operario?",
+      "foto": 16508,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "02",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 2,
+      "refLibro": "TC 3.2-5 (3-2.3)",
+      "refLibroRed": "3-2.3",
+      "video_Preg": "tntp1007",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, porque no es un <span title='policía, guardia.'>agente</span> de circulación.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque regula la <span title='movimiento.'>circulación</span> de un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> en obras.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, porque sus indicaciones no hacen referencia a la circulación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p data-pm-slice=\"1 1 []\"><strong>En ausencia de agentes o para auxiliar a estos:</strong></p>\r\n\r\n<ul>\r\n<li>El <strong>personal de obras</strong> en la v&iacute;a y el de <strong>acompa&ntilde;amiento de veh&iacute;culos de transporte especial</strong>, podr&aacute;n regular el paso, debiendo los conductores obedecer sus indicaciones.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Las <strong>patrullas escolares</strong> podr&aacute;n &ldquo;invitar&rdquo; a los usuarios de la v&iacute;a a que detengan su marcha.</li>\r\n</ul>\r\n\r\n<p><strong>En ambos casos</strong>, utilizar&aacute;n las se&ntilde;ales verticales incorporadas a una paleta.</p>\r\n\r\n<p>La Polic&iacute;a Militar podr&aacute; regular la circulaci&oacute;n. Cuando las Fuerzas y Cuerpos de Seguridad del Estado, establezcan controles policiales de seguridad ciudadana en la v&iacute;a p&uacute;blica, podr&aacute;n regular el tr&aacute;fico exclusivamente en el caso de ausencia de agentes de circulaci&oacute;n.</p>\r\n\r\n<p>Tanto los agentes que regulen la circulaci&oacute;n como la Polic&iacute;a Militar, el personal de obras y el de acompa&ntilde;amiento de los veh&iacute;culos en r&eacute;gimen de transporte especial, que regulen el paso de veh&iacute;culos y, en su caso, las patrullas escolares, el personal de protecci&oacute;n civil y el de organizaciones de actividades deportivas o de cualquier otro acto, deber&aacute;n utilizar prendas de colores llamativos y dispositivos o elementos retrorreflectantes que permitan a los conductores y dem&aacute;s usuarios que se aproximen distinguirlos a una distancia m&iacute;nima de 150 metros.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Es obligatorio obedecer la indicación de este operario? Respuesta A: No, porque no es un agente de circulación. Respuesta B: Sí, porque regula la circulación de un tramo en obras. Respuesta C: No, porque sus indicaciones no hacen referencia a la circulación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-2/?v=5_1788346338"
+    }
+  ],
+  "next_tests": [
+    30301,
+    30401,
+    30402
+  ],
+  "numTest": "30201"
+}

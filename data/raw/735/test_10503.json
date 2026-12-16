@@ -1,0 +1,1370 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "20101"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 8509340,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='agente.'>policía</span> en servicio urgente, ¿podrá <span title='redondo.'>circular</span> en <span title='orientación dentro de una dirección.'>sentido</span> <span title='opuesto.'>contrario</span> por el arcén de una autopista?",
+      "foto": 1194004,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.1 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sólo cuando esté  persiguiendo a <span title='distinto.'>otro</span> vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que no exista <span title='riesgo.'>peligro</span> para los <span title='otros.'>demás</span> usuarios.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En el caso de que estos veh&iacute;culos <strong> circulen realizando un servicio de urgencia y lo se&ntilde;alicen </strong> de la forma comentada, <strong> tendr&aacute;n prioridad de paso sobre los dem&aacute;s </strong> veh&iacute;culos y usuarios de la v&iacute;a. As&iacute; mismo, tendr&aacute;n prioridad de paso los equipos de mantenimiento de las instalaciones y de la infraestructura de la v&iacute;a y los veh&iacute;culos que acudan a realizar un servicio de auxilio en carretera.</p>\r\n\r\n<p>Adem&aacute;s, podr&aacute;n circular por encima de los l&iacute;mites de velocidad y <strong> estar&aacute;n exentos de cumplir</strong> otras <strong>normas o se&ntilde;ales</strong>,<strong> </strong> bajo su exclusiva responsabilidad, excepto la de los Agentes.</p>\r\n\r\n<p>No obstante, <strong>cuidar&aacute;n de no vulnerar la prioridad de paso en las intersecciones o las se&ntilde;ales de los sem&aacute;foros</strong>, sin antes asegurarse de que no existe riesgo de atropello y que los dem&aacute;s conductores han detenido su marcha o se disponen a facilitar la suya.</p>\r\n\r\n<p>En <strong>autopista y autov&iacute;a</strong>, cuando circulen en servicio urgente y no comprometan la seguridad, <strong>excepcionalmente podr&aacute;n dar media vuelta o marchar hacia atr&aacute;s, circular en sentido contrario, siempre que lo hagan por el arc&eacute;n</strong>, o penetrar en la mediana o en sus pasos transversales.</p>\r\n\r\n<p>Tambi&eacute;n se les permite pasar por las v&iacute;as que est&eacute;n siendo reparadas siempre que puedan hacerlo sin peligro y sin crear da&ntilde;os a la obra.</p>\r\n\r\n<p>Los veh&iacute;culos de&nbsp;<strong>auxilio en v&iacute;as p&uacute;blicas</strong>&nbsp;que acudan a realizar un servicio&nbsp;<strong>tendr&aacute;n preferencia de paso</strong>&nbsp;cuando desarrollen una operaci&oacute;n de auxilio y as&iacute; lo hayan comunicado a la autoridad competente en materia de regulaci&oacute;n, ordenaci&oacute;n y gesti&oacute;n del tr&aacute;fico.&nbsp;<strong>Cuando el veh&iacute;culo est&eacute; en misi&oacute;n de acceso o llegada al escenario har&aacute; uso de la se&ntilde;al luminosa</strong> (V-2 amarillo auto) y, en caso de disponer de ella, de la ac&uacute;stica tritonal (bip-bip-bip). Cuando se encuentre realizando las tareas de auxilio, &uacute;nicamente har&aacute; uso de la se&ntilde;al luminosa.&nbsp;<strong>No podr&aacute;n realizar ninguna operaci&oacute;n que tenga por objeto la reparaci&oacute;n del veh&iacute;culo en la propia v&iacute;a, salvo que requiera menos tiempo</strong>&nbsp;que la retirada del veh&iacute;culo inmovilizado <strong>o</strong> sea&nbsp;<strong>imprescindible para poder retirarlo.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Un vehículo de policía en servicio urgente, ¿podrá circular en sentido contrario por el arcén de una autopista? Respuesta A: Sólo cuando esté  persiguiendo a otro vehículo. Respuesta B: Sí, siempre que no exista peligro para los demás usuarios. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 6626,
+      "pregunta": "El <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='personas de extinción de incendios.'>bomberos</span> circula en servicio urgente; ¿debe <span title='acatar, cumplir la norma o indicación.'>obedecer</span> las indicaciones de los agentes?",
+      "foto": 1192940,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.1 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, pero bajo su exclusiva responsabilidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, <span title='en todos los casos o situaciones.'>siempre</span> que no ponga en <span title='riesgo.'>peligro</span> a ningún <span title='el que utiliza o usa una cosa.'>usuario</span> de la vía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, siempre.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En el caso de que estos veh&iacute;culos <strong> circulen realizando un servicio de urgencia y lo se&ntilde;alicen </strong> de la forma comentada, <strong> tendr&aacute;n prioridad de paso sobre los dem&aacute;s </strong> veh&iacute;culos y usuarios de la v&iacute;a. As&iacute; mismo, tendr&aacute;n prioridad de paso los equipos de mantenimiento de las instalaciones y de la infraestructura de la v&iacute;a y los veh&iacute;culos que acudan a realizar un servicio de auxilio en carretera.</p>\r\n\r\n<p>Adem&aacute;s, podr&aacute;n circular por encima de los l&iacute;mites de velocidad y <strong> estar&aacute;n exentos de cumplir</strong> otras <strong>normas o se&ntilde;ales</strong>,<strong> </strong> bajo su exclusiva responsabilidad, excepto la de los Agentes.</p>\r\n\r\n<p>No obstante, <strong>cuidar&aacute;n de no vulnerar la prioridad de paso en las intersecciones o las se&ntilde;ales de los sem&aacute;foros</strong>, sin antes asegurarse de que no existe riesgo de atropello y que los dem&aacute;s conductores han detenido su marcha o se disponen a facilitar la suya.</p>\r\n\r\n<p>En <strong>autopista y autov&iacute;a</strong>, cuando circulen en servicio urgente y no comprometan la seguridad, <strong>excepcionalmente podr&aacute;n dar media vuelta o marchar hacia atr&aacute;s, circular en sentido contrario, siempre que lo hagan por el arc&eacute;n</strong>, o penetrar en la mediana o en sus pasos transversales.</p>\r\n\r\n<p>Tambi&eacute;n se les permite pasar por las v&iacute;as que est&eacute;n siendo reparadas siempre que puedan hacerlo sin peligro y sin crear da&ntilde;os a la obra.</p>\r\n\r\n<p>Los veh&iacute;culos de&nbsp;<strong>auxilio en v&iacute;as p&uacute;blicas</strong>&nbsp;que acudan a realizar un servicio&nbsp;<strong>tendr&aacute;n preferencia de paso</strong>&nbsp;cuando desarrollen una operaci&oacute;n de auxilio y as&iacute; lo hayan comunicado a la autoridad competente en materia de regulaci&oacute;n, ordenaci&oacute;n y gesti&oacute;n del tr&aacute;fico.&nbsp;<strong>Cuando el veh&iacute;culo est&eacute; en misi&oacute;n de acceso o llegada al escenario har&aacute; uso de la se&ntilde;al luminosa</strong> (V-2 amarillo auto) y, en caso de disponer de ella, de la ac&uacute;stica tritonal (bip-bip-bip). Cuando se encuentre realizando las tareas de auxilio, &uacute;nicamente har&aacute; uso de la se&ntilde;al luminosa.&nbsp;<strong>No podr&aacute;n realizar ninguna operaci&oacute;n que tenga por objeto la reparaci&oacute;n del veh&iacute;culo en la propia v&iacute;a, salvo que requiera menos tiempo</strong>&nbsp;que la retirada del veh&iacute;culo inmovilizado <strong>o</strong> sea&nbsp;<strong>imprescindible para poder retirarlo.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: El vehículo de bomberos circula en servicio urgente; ¿debe obedecer las indicaciones de los agentes? Respuesta A: No, pero bajo su exclusiva responsabilidad. Respuesta B: No, siempre que no ponga en peligro a ningún usuario de la vía. Respuesta C: Sí, siempre.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 6872,
+      "pregunta": "Si se <span title='rotura.'>avería</span> el <span title='el que genera la fuerza del vehículo.'>motor</span> de su vehículo, ¿le está <span title='que se pueda hacer, autorizado.'>permitido</span> repararlo en una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> pública?",
+      "foto": 1194773,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.1 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "TNTP0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, como <span title='ley.'>norma</span> general.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, salvo que, de <span title='figura, imagen.'>forma</span> excepcional, la <span title='arreglo.'>reparación</span> la realice el operario de una grúa.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que no se dificulte la <span title='movimiento.'>circulación</span> a otros usuarios de la vía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En el caso de que estos veh&iacute;culos <strong> circulen realizando un servicio de urgencia y lo se&ntilde;alicen </strong> de la forma comentada, <strong> tendr&aacute;n prioridad de paso sobre los dem&aacute;s </strong> veh&iacute;culos y usuarios de la v&iacute;a. As&iacute; mismo, tendr&aacute;n prioridad de paso los equipos de mantenimiento de las instalaciones y de la infraestructura de la v&iacute;a y los veh&iacute;culos que acudan a realizar un servicio de auxilio en carretera.</p>\r\n\r\n<p>Adem&aacute;s, podr&aacute;n circular por encima de los l&iacute;mites de velocidad y <strong> estar&aacute;n exentos de cumplir</strong> otras <strong>normas o se&ntilde;ales</strong>,<strong> </strong> bajo su exclusiva responsabilidad, excepto la de los Agentes.</p>\r\n\r\n<p>No obstante, <strong>cuidar&aacute;n de no vulnerar la prioridad de paso en las intersecciones o las se&ntilde;ales de los sem&aacute;foros</strong>, sin antes asegurarse de que no existe riesgo de atropello y que los dem&aacute;s conductores han detenido su marcha o se disponen a facilitar la suya.</p>\r\n\r\n<p>En <strong>autopista y autov&iacute;a</strong>, cuando circulen en servicio urgente y no comprometan la seguridad, <strong>excepcionalmente podr&aacute;n dar media vuelta o marchar hacia atr&aacute;s, circular en sentido contrario, siempre que lo hagan por el arc&eacute;n</strong>, o penetrar en la mediana o en sus pasos transversales.</p>\r\n\r\n<p>Tambi&eacute;n se les permite pasar por las v&iacute;as que est&eacute;n siendo reparadas siempre que puedan hacerlo sin peligro y sin crear da&ntilde;os a la obra.</p>\r\n\r\n<p>Los veh&iacute;culos de&nbsp;<strong>auxilio en v&iacute;as p&uacute;blicas</strong>&nbsp;que acudan a realizar un servicio&nbsp;<strong>tendr&aacute;n preferencia de paso</strong>&nbsp;cuando desarrollen una operaci&oacute;n de auxilio y as&iacute; lo hayan comunicado a la autoridad competente en materia de regulaci&oacute;n, ordenaci&oacute;n y gesti&oacute;n del tr&aacute;fico.&nbsp;<strong>Cuando el veh&iacute;culo est&eacute; en misi&oacute;n de acceso o llegada al escenario har&aacute; uso de la se&ntilde;al luminosa</strong> (V-2 amarillo auto) y, en caso de disponer de ella, de la ac&uacute;stica tritonal (bip-bip-bip). Cuando se encuentre realizando las tareas de auxilio, &uacute;nicamente har&aacute; uso de la se&ntilde;al luminosa.&nbsp;<strong>No podr&aacute;n realizar ninguna operaci&oacute;n que tenga por objeto la reparaci&oacute;n del veh&iacute;culo en la propia v&iacute;a, salvo que requiera menos tiempo</strong>&nbsp;que la retirada del veh&iacute;culo inmovilizado <strong>o</strong> sea&nbsp;<strong>imprescindible para poder retirarlo.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Si se avería el motor de su vehículo, ¿le está permitido repararlo en una vía pública? Respuesta A: Sí, como norma general. Respuesta B: No, salvo que, de forma excepcional, la reparación la realice el operario de una grúa. Respuesta C: Sí, siempre que no se dificulte la circulación a otros usuarios de la vía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90007836,
+      "pregunta": "Los conductores de los vehículos <span title='que tienen prioridad o preferencia sobre los demás.'>prioritarios</span> que circulen en servicio urgente...",
+      "foto": 17113,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.1 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "están exentos de cumplir cualquier <span title='ley.'>norma</span> de circulación.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "obedecerán los semáforos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "procurarán no vulnerar la <span title='preferencia.'>prioridad</span> de <span title='cruce.'>paso</span> en las intersecciones.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En el caso de que estos veh&iacute;culos <strong> circulen realizando un servicio de urgencia y lo se&ntilde;alicen </strong> de la forma comentada, <strong> tendr&aacute;n prioridad de paso sobre los dem&aacute;s </strong> veh&iacute;culos y usuarios de la v&iacute;a. As&iacute; mismo, tendr&aacute;n prioridad de paso los equipos de mantenimiento de las instalaciones y de la infraestructura de la v&iacute;a y los veh&iacute;culos que acudan a realizar un servicio de auxilio en carretera.</p>\r\n\r\n<p>Adem&aacute;s, podr&aacute;n circular por encima de los l&iacute;mites de velocidad y <strong> estar&aacute;n exentos de cumplir</strong> otras <strong>normas o se&ntilde;ales</strong>,<strong> </strong> bajo su exclusiva responsabilidad, excepto la de los Agentes.</p>\r\n\r\n<p>No obstante, <strong>cuidar&aacute;n de no vulnerar la prioridad de paso en las intersecciones o las se&ntilde;ales de los sem&aacute;foros</strong>, sin antes asegurarse de que no existe riesgo de atropello y que los dem&aacute;s conductores han detenido su marcha o se disponen a facilitar la suya.</p>\r\n\r\n<p>En <strong>autopista y autov&iacute;a</strong>, cuando circulen en servicio urgente y no comprometan la seguridad, <strong>excepcionalmente podr&aacute;n dar media vuelta o marchar hacia atr&aacute;s, circular en sentido contrario, siempre que lo hagan por el arc&eacute;n</strong>, o penetrar en la mediana o en sus pasos transversales.</p>\r\n\r\n<p>Tambi&eacute;n se les permite pasar por las v&iacute;as que est&eacute;n siendo reparadas siempre que puedan hacerlo sin peligro y sin crear da&ntilde;os a la obra.</p>\r\n\r\n<p>Los veh&iacute;culos de&nbsp;<strong>auxilio en v&iacute;as p&uacute;blicas</strong>&nbsp;que acudan a realizar un servicio&nbsp;<strong>tendr&aacute;n preferencia de paso</strong>&nbsp;cuando desarrollen una operaci&oacute;n de auxilio y as&iacute; lo hayan comunicado a la autoridad competente en materia de regulaci&oacute;n, ordenaci&oacute;n y gesti&oacute;n del tr&aacute;fico.&nbsp;<strong>Cuando el veh&iacute;culo est&eacute; en misi&oacute;n de acceso o llegada al escenario har&aacute; uso de la se&ntilde;al luminosa</strong> (V-2 amarillo auto) y, en caso de disponer de ella, de la ac&uacute;stica tritonal (bip-bip-bip). Cuando se encuentre realizando las tareas de auxilio, &uacute;nicamente har&aacute; uso de la se&ntilde;al luminosa.&nbsp;<strong>No podr&aacute;n realizar ninguna operaci&oacute;n que tenga por objeto la reparaci&oacute;n del veh&iacute;culo en la propia v&iacute;a, salvo que requiera menos tiempo</strong>&nbsp;que la retirada del veh&iacute;culo inmovilizado <strong>o</strong> sea&nbsp;<strong>imprescindible para poder retirarlo.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Los conductores de los vehículos prioritarios que circulen en servicio urgente... Respuesta A: están exentos de cumplir cualquier norma de circulación. Respuesta B: obedecerán los semáforos. Respuesta C: procurarán no vulnerar la prioridad de paso en las intersecciones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90007729,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> prioritario circula en servicio de urgencia, ¿están obligados los <span title='otros.'>demás</span> conductores a facilitarle el paso?",
+      "foto": 1192948,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.1 (1-5.4.1)",
+      "refLibroRed": "1-5.4.1",
+      "video_Preg": "TNTP0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sólo si el <span title='automóvil, turismo, camión...'>vehículo</span> prioritario utiliza las señales acústicas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, incluso tendrán que detenerse si fuera preciso.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En el caso de que estos veh&iacute;culos <strong> circulen realizando un servicio de urgencia y lo se&ntilde;alicen </strong> de la forma comentada, <strong> tendr&aacute;n prioridad de paso sobre los dem&aacute;s </strong> veh&iacute;culos y usuarios de la v&iacute;a. As&iacute; mismo, tendr&aacute;n prioridad de paso los equipos de mantenimiento de las instalaciones y de la infraestructura de la v&iacute;a y los veh&iacute;culos que acudan a realizar un servicio de auxilio en carretera.</p>\r\n\r\n<p>Adem&aacute;s, podr&aacute;n circular por encima de los l&iacute;mites de velocidad y <strong> estar&aacute;n exentos de cumplir</strong> otras <strong>normas o se&ntilde;ales</strong>,<strong> </strong> bajo su exclusiva responsabilidad, excepto la de los Agentes.</p>\r\n\r\n<p>No obstante, <strong>cuidar&aacute;n de no vulnerar la prioridad de paso en las intersecciones o las se&ntilde;ales de los sem&aacute;foros</strong>, sin antes asegurarse de que no existe riesgo de atropello y que los dem&aacute;s conductores han detenido su marcha o se disponen a facilitar la suya.</p>\r\n\r\n<p>En <strong>autopista y autov&iacute;a</strong>, cuando circulen en servicio urgente y no comprometan la seguridad, <strong>excepcionalmente podr&aacute;n dar media vuelta o marchar hacia atr&aacute;s, circular en sentido contrario, siempre que lo hagan por el arc&eacute;n</strong>, o penetrar en la mediana o en sus pasos transversales.</p>\r\n\r\n<p>Tambi&eacute;n se les permite pasar por las v&iacute;as que est&eacute;n siendo reparadas siempre que puedan hacerlo sin peligro y sin crear da&ntilde;os a la obra.</p>\r\n\r\n<p>Los veh&iacute;culos de&nbsp;<strong>auxilio en v&iacute;as p&uacute;blicas</strong>&nbsp;que acudan a realizar un servicio&nbsp;<strong>tendr&aacute;n preferencia de paso</strong>&nbsp;cuando desarrollen una operaci&oacute;n de auxilio y as&iacute; lo hayan comunicado a la autoridad competente en materia de regulaci&oacute;n, ordenaci&oacute;n y gesti&oacute;n del tr&aacute;fico.&nbsp;<strong>Cuando el veh&iacute;culo est&eacute; en misi&oacute;n de acceso o llegada al escenario har&aacute; uso de la se&ntilde;al luminosa</strong> (V-2 amarillo auto) y, en caso de disponer de ella, de la ac&uacute;stica tritonal (bip-bip-bip). Cuando se encuentre realizando las tareas de auxilio, &uacute;nicamente har&aacute; uso de la se&ntilde;al luminosa.&nbsp;<strong>No podr&aacute;n realizar ninguna operaci&oacute;n que tenga por objeto la reparaci&oacute;n del veh&iacute;culo en la propia v&iacute;a, salvo que requiera menos tiempo</strong>&nbsp;que la retirada del veh&iacute;culo inmovilizado <strong>o</strong> sea&nbsp;<strong>imprescindible para poder retirarlo.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Un vehículo prioritario circula en servicio de urgencia, ¿están obligados los demás conductores a facilitarle el paso? Respuesta A: Sólo si el vehículo prioritario utiliza las señales acústicas. Respuesta B: Sí, incluso tendrán que detenerse si fuera preciso. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 893122,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> de un <span title='automóvil, turismo, camión...'>vehículo</span> que se vea obligado a <span title='ejecutar, hacer.'>realizar</span> un servicio de urgencia...",
+      "foto": 190597,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.2 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "está obligado a respetar las normas y las señales de circulación.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "no está obligado a respetar los semáforos, pero si las señales.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "no está obligado a respetar las normas de circulación, pero si las señales.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si como consecuencia de&nbsp;circunstancias especialmente graves, el conductor de un <strong> veh&iacute;culo no prioritario </strong> se viera <strong> obligado a realizar</strong> un servicio de los reservados a veh&iacute;culos prioritarios, procurar&aacute; que los <strong> dem&aacute;s usuarios adviertan</strong>&nbsp;su presencia y&nbsp;situaci&oacute;n,<strong>&nbsp;utilizando </strong> el avisador ac&uacute;stico (<strong>claxon</strong>) de forma intermitente <strong> y</strong> conectando la <strong> luz de emergencia</strong>, si dispusiera de ella, o agitando un pa&ntilde;uelo o procedimiento similar (tambi&eacute;n podr&aacute;n hacer <strong>destellos o r&aacute;fagas</strong>).<br><br>Estos conductores deber&aacute;n <strong> respetar TODAS las normas de circulaci&oacute;n, sobre todo en las intersecciones</strong>.<br><br>En cualquier momento, los agentes de la autoridad podr&aacute;n exigir al conductor que justifique el motivo por el cual circula en servicio urgente.</p>",
+      "style": "",
+      "readable": "Pregunta: El conductor de un vehículo que se vea obligado a realizar un servicio de urgencia... Respuesta A: está obligado a respetar las normas y las señales de circulación. Respuesta B: no está obligado a respetar los semáforos, pero si las señales. Respuesta C: no está obligado a respetar las normas de circulación, pero si las señales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 321057,
+      "pregunta": "Se ve obligado a <span title='transportar.'>trasladar</span> en su <span title='coche.'>turismo</span> a un herido. ¿Debe respetar las normas de circulación?",
+      "foto": 1194145,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.2 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, pero sólo las que regulan las intersecciones.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, sólo debe respetar las señales de los Agentes.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, y asegurarse de que no pone en <span title='riesgo.'>peligro</span> a otros usuarios.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si como consecuencia de&nbsp;circunstancias especialmente graves, el conductor de un <strong> veh&iacute;culo no prioritario </strong> se viera <strong> obligado a realizar</strong> un servicio de los reservados a veh&iacute;culos prioritarios, procurar&aacute; que los <strong> dem&aacute;s usuarios adviertan</strong>&nbsp;su presencia y&nbsp;situaci&oacute;n,<strong>&nbsp;utilizando </strong> el avisador ac&uacute;stico (<strong>claxon</strong>) de forma intermitente <strong> y</strong> conectando la <strong> luz de emergencia</strong>, si dispusiera de ella, o agitando un pa&ntilde;uelo o procedimiento similar (tambi&eacute;n podr&aacute;n hacer <strong>destellos o r&aacute;fagas</strong>).<br><br>Estos conductores deber&aacute;n <strong> respetar TODAS las normas de circulaci&oacute;n, sobre todo en las intersecciones</strong>.<br><br>En cualquier momento, los agentes de la autoridad podr&aacute;n exigir al conductor que justifique el motivo por el cual circula en servicio urgente.</p>",
+      "style": "",
+      "readable": "Pregunta: Se ve obligado a trasladar en su turismo a un herido. ¿Debe respetar las normas de circulación? Respuesta A: Sí, pero sólo las que regulan las intersecciones. Respuesta B: No, sólo debe respetar las señales de los Agentes. Respuesta C: Sí, y asegurarse de que no pone en peligro a otros usuarios.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 8515103,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> de un <span title='coche.'>turismo</span> que traslada de <span title='figura, imagen.'>forma</span> <span title='extraordinario.'>excepcional</span> a un <span title='lesionado, accidentado.'>herido</span> al hospital, ¿debe respetar las normas de circulación?",
+      "foto": 1194521,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.2 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='encima.'>sobre</span> todo en las intersecciones.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, no está obligado a respetar las normas de circulación.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo debe respetar las normas que regulan las intersecciones.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si como consecuencia de&nbsp;circunstancias especialmente graves, el conductor de un <strong> veh&iacute;culo no prioritario </strong> se viera <strong> obligado a realizar</strong> un servicio de los reservados a veh&iacute;culos prioritarios, procurar&aacute; que los <strong> dem&aacute;s usuarios adviertan</strong>&nbsp;su presencia y&nbsp;situaci&oacute;n,<strong>&nbsp;utilizando </strong> el avisador ac&uacute;stico (<strong>claxon</strong>) de forma intermitente <strong> y</strong> conectando la <strong> luz de emergencia</strong>, si dispusiera de ella, o agitando un pa&ntilde;uelo o procedimiento similar (tambi&eacute;n podr&aacute;n hacer <strong>destellos o r&aacute;fagas</strong>).<br><br>Estos conductores deber&aacute;n <strong> respetar TODAS las normas de circulaci&oacute;n, sobre todo en las intersecciones</strong>.<br><br>En cualquier momento, los agentes de la autoridad podr&aacute;n exigir al conductor que justifique el motivo por el cual circula en servicio urgente.</p>",
+      "style": "",
+      "readable": "Pregunta: El conductor de un turismo que traslada de forma excepcional a un herido al hospital, ¿debe respetar las normas de circulación? Respuesta A: Sí, sobre todo en las intersecciones. Respuesta B: No, no está obligado a respetar las normas de circulación. Respuesta C: Sólo debe respetar las normas que regulan las intersecciones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 100021871,
+      "pregunta": "Si por circunstancias especialmente graves un <span title='el que conduce el vehículo.'>conductor</span> traslada en su <span title='automóvil, turismo, camión...'>vehículo</span> <span title='propio de una persona (mí coche, mis cosas).'>particular</span> a una <span title='conductor, peatón, viajero.'>persona</span> enferma, ¿cómo advertirá de su presencia?",
+      "foto": 190531,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.2 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Agitando el <span title='extremidad superior.'>brazo</span> de <span title='encima, en la parte alta.'>arriba</span> <span title='en la parte inferior.'>abajo</span> con movimientos cortos y rápidos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Instalando en el techo de su <span title='automóvil, turismo, camión...'>vehículo</span> una <span title='signo.'>señal</span> luminosa especial.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Haciendo sonar el <span title='bocina, pito.'>claxon</span> y conectando la <span title='iluminación.'>luz</span> de emergencia.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si como consecuencia de&nbsp;circunstancias especialmente graves, el conductor de un <strong> veh&iacute;culo no prioritario </strong> se viera <strong> obligado a realizar</strong> un servicio de los reservados a veh&iacute;culos prioritarios, procurar&aacute; que los <strong> dem&aacute;s usuarios adviertan</strong>&nbsp;su presencia y&nbsp;situaci&oacute;n,<strong>&nbsp;utilizando </strong> el avisador ac&uacute;stico (<strong>claxon</strong>) de forma intermitente <strong> y</strong> conectando la <strong> luz de emergencia</strong>, si dispusiera de ella, o agitando un pa&ntilde;uelo o procedimiento similar (tambi&eacute;n podr&aacute;n hacer <strong>destellos o r&aacute;fagas</strong>).<br><br>Estos conductores deber&aacute;n <strong> respetar TODAS las normas de circulaci&oacute;n, sobre todo en las intersecciones</strong>.<br><br>En cualquier momento, los agentes de la autoridad podr&aacute;n exigir al conductor que justifique el motivo por el cual circula en servicio urgente.</p>",
+      "style": "",
+      "readable": "Pregunta: Si por circunstancias especialmente graves un conductor traslada en su vehículo particular a una persona enferma, ¿cómo advertirá de su presencia? Respuesta A: Agitando el brazo de arriba abajo con movimientos cortos y rápidos. Respuesta B: Instalando en el techo de su vehículo una señal luminosa especial. Respuesta C: Haciendo sonar el claxon y conectando la luz de emergencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 100057119,
+      "pregunta": "Si un <span title='automóvil, turismo, camión...'>vehículo</span> no prioritario efectúa un servicio de los <span title='comúnmente, casi siempre.'>normalmente</span> reservados a los <span title='que tienen prioridad o preferencia sobre los demás.'>prioritarios</span> y <span title='de esta manera.'>así</span> lo advierte su <span title='el que conduce el vehículo.'>conductor</span> con señales acústicas y luminosas, los <span title='otros.'>demás</span> conductores...",
+      "foto": 1194152,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "14",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.3 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "le facilitarán el paso, llegando a detenerse si fuera preciso.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "no están obligados a facilitarle el paso, al no tratarse de un <span title='automóvil, turismo, camión...'>vehículo</span> prioritario.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "se apartaran a la derecha, pero en ningún <span title='ocasión, situación, circunstancia.'>caso</span> detendrán sus vehículos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando los <strong> dem&aacute;s</strong> <strong> conductores</strong> <strong>perciban </strong>las <strong>se&ntilde;ales especiales</strong> de un veh&iacute;culo que circula realizando un <strong>servicio de urgencia</strong> (prioritario o no prioritario), <strong>deber&aacute;n </strong>adoptar las medidas necesarias seg&uacute;n las circunstancias del momento y lugar para <strong> facilitarles el paso</strong>, <strong>apart&aacute;ndose </strong>normalmente a su <strong>derecha </strong>o deteni&eacute;ndose si fuera preciso, o actuando conforme a lo dispuesto en el apartado 1.2-8. Carriles de emergencia.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un vehículo no prioritario efectúa un servicio de los normalmente reservados a los prioritarios y así lo advierte su conductor con señales acústicas y luminosas, los demás conductores... Respuesta A: le facilitarán el paso, llegando a detenerse si fuera preciso. Respuesta B: no están obligados a facilitarle el paso, al no tratarse de un vehículo prioritario. Respuesta C: se apartaran a la derecha, pero en ningún caso detendrán sus vehículos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 852114242,
+      "pregunta": "¿Qué debe <span title='efectuar, realizar.'>hacer</span> un <span title='el que conduce el vehículo.'>conductor</span> si observa que por <span title='posterior, trasera.'>detrás</span> de su <span title='automóvil, turismo, camión...'>vehículo</span> se acerca un <span title='automóvil, turismo, camión...'>vehículo</span> que circula en servicio de urgencia?",
+      "foto": 1193406,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "14",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.3 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Apartarse o, si fuera preciso, detenerse para <span title='ayudar, simplificar.'>facilitar</span> el paso.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Seguir circulando con normalidad, sin <span title='tomar.'>adoptar</span> ninguna medida.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Acelerar para <span title='circular, caminar, desplazarse.'>ir</span> abriendo <span title='cruce.'>paso</span> al <span title='automóvil, turismo, camión...'>vehículo</span> en servicio de urgencia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando los <strong> dem&aacute;s</strong> <strong> conductores</strong> <strong>perciban </strong>las <strong>se&ntilde;ales especiales</strong> de un veh&iacute;culo que circula realizando un <strong>servicio de urgencia</strong> (prioritario o no prioritario), <strong>deber&aacute;n </strong>adoptar las medidas necesarias seg&uacute;n las circunstancias del momento y lugar para <strong> facilitarles el paso</strong>, <strong>apart&aacute;ndose </strong>normalmente a su <strong>derecha </strong>o deteni&eacute;ndose si fuera preciso, o actuando conforme a lo dispuesto en el apartado 1.2-8. Carriles de emergencia.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué debe hacer un conductor si observa que por detrás de su vehículo se acerca un vehículo que circula en servicio de urgencia? Respuesta A: Apartarse o, si fuera preciso, detenerse para facilitar el paso. Respuesta B: Seguir circulando con normalidad, sin adoptar ninguna medida. Respuesta C: Acelerar para ir abriendo paso al vehículo en servicio de urgencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 836060,
+      "pregunta": "Si el <span title='el que conduce el vehículo.'>conductor</span> de un <span title='coche.'>turismo</span> circula tocando el <span title='bocina, pito.'>claxon</span> de <span title='figura, imagen.'>forma</span> <span title='alternativo.'>intermitente</span> y con la <span title='iluminación.'>luz</span> de <span title='urgencia, peligro.'>emergencia</span> encendida, ¿debe cederle el paso?",
+      "foto": 18849,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "14",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.3 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, pero respetando las normas de circulación.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, <span title='ahora.'>ya</span> que no se trata de un <span title='automóvil, turismo, camión...'>vehículo</span> prioritario.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si uno de sus ocupantes va agitando un pañuelo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando los <strong> dem&aacute;s</strong> <strong> conductores</strong> <strong>perciban </strong>las <strong>se&ntilde;ales especiales</strong> de un veh&iacute;culo que circula realizando un <strong>servicio de urgencia</strong> (prioritario o no prioritario), <strong>deber&aacute;n </strong>adoptar las medidas necesarias seg&uacute;n las circunstancias del momento y lugar para <strong> facilitarles el paso</strong>, <strong>apart&aacute;ndose </strong>normalmente a su <strong>derecha </strong>o deteni&eacute;ndose si fuera preciso, o actuando conforme a lo dispuesto en el apartado 1.2-8. Carriles de emergencia.</p>",
+      "style": "",
+      "readable": "Pregunta: Si el conductor de un turismo circula tocando el claxon de forma intermitente y con la luz de emergencia encendida, ¿debe cederle el paso? Respuesta A: Sí, pero respetando las normas de circulación. Respuesta B: No, ya que no se trata de un vehículo prioritario. Respuesta C: Sólo si uno de sus ocupantes va agitando un pañuelo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 824725,
+      "pregunta": "En una <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> en la que tiene prioridad, ¿debe ceder el <span title='cruce.'>paso</span> a un <span title='automóvil, turismo, camión...'>vehículo</span> prioritario que circule en servicio de urgencia?",
+      "foto": 1192940,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "14",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.3 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "TNTP0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, <span title='ahora.'>ya</span> que circula por una <span title='zona por donde circulan los vehículos.'>calzada</span> con prioridad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si el <span title='automóvil, turismo, camión...'>vehículo</span> prioritario utiliza conjuntamente las luces y las señales ópticas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando los <strong> dem&aacute;s</strong> <strong> conductores</strong> <strong>perciban </strong>las <strong>se&ntilde;ales especiales</strong> de un veh&iacute;culo que circula realizando un <strong>servicio de urgencia</strong> (prioritario o no prioritario), <strong>deber&aacute;n </strong>adoptar las medidas necesarias seg&uacute;n las circunstancias del momento y lugar para <strong> facilitarles el paso</strong>, <strong>apart&aacute;ndose </strong>normalmente a su <strong>derecha </strong>o deteni&eacute;ndose si fuera preciso, o actuando conforme a lo dispuesto en el apartado 1.2-8. Carriles de emergencia.</p>",
+      "style": "",
+      "readable": "Pregunta: En una intersección en la que tiene prioridad, ¿debe ceder el paso a un vehículo prioritario que circule en servicio de urgencia? Respuesta A: Sí. Respuesta B: No, ya que circula por una calzada con prioridad. Respuesta C: Solo si el vehículo prioritario utiliza conjuntamente las luces y las señales ópticas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90007597,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> prioritario circula haciendo uso únicamente de las señales luminosas especiales, ¿es obligatorio facilitarle el paso?",
+      "foto": 18097,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "14",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.3 (1-5.3)",
+      "refLibroRed": "1-5.3",
+      "video_Preg": "tntp0507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, si no usa <span title='además.'>también</span> las señales acústicas especiales.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, porque circula en servicio urgente.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando los <strong> dem&aacute;s</strong> <strong> conductores</strong> <strong>perciban </strong>las <strong>se&ntilde;ales especiales</strong> de un veh&iacute;culo que circula realizando un <strong>servicio de urgencia</strong> (prioritario o no prioritario), <strong>deber&aacute;n </strong>adoptar las medidas necesarias seg&uacute;n las circunstancias del momento y lugar para <strong> facilitarles el paso</strong>, <strong>apart&aacute;ndose </strong>normalmente a su <strong>derecha </strong>o deteni&eacute;ndose si fuera preciso, o actuando conforme a lo dispuesto en el apartado 1.2-8. Carriles de emergencia.</p>",
+      "style": "",
+      "readable": "Pregunta: Un vehículo prioritario circula haciendo uso únicamente de las señales luminosas especiales, ¿es obligatorio facilitarle el paso? Respuesta A: No, si no usa también las señales acústicas especiales. Respuesta B: No, en ningún caso. Respuesta C: Sí, porque circula en servicio urgente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 100056610,
+      "pregunta": "En un <span title='angostura.'>estrechamiento</span> sin <span title='hacer señales.'>señalizar</span> donde no es <span title='realizable, alcanzable.'>posible</span> el <span title='intersección.'>cruce</span> simultáneo, coinciden dos vehículos, ¿quién pasará primero como <span title='ley.'>norma</span> general, si el <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> es llano?",
+      "foto": 1195850,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='automóvil, turismo, camión...'>vehículo</span> que hubiese entrado primero en el estrechamiento.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='automóvil, turismo, camión...'>vehículo</span> con <span title='más grande.'>mayor</span> <span title='cantidad de materia (peso).'>masa</span> máxima autorizada (MMA).",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='automóvil, turismo, camión...'>vehículo</span> con mayores dificultades de maniobra.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>Donde <strong> no </strong> exista <strong> se&ntilde;alizaci&oacute;n</strong>, tendr&aacute; <strong>preferencia</strong> de paso el que hubiese <strong> entrado primero</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En un estrechamiento sin señalizar donde no es posible el cruce simultáneo, coinciden dos vehículos, ¿quién pasará primero como norma general, si el tramo es llano? Respuesta A: El vehículo que hubiese entrado primero en el estrechamiento. Respuesta B: El vehículo con mayor masa máxima autorizada (MMA). Respuesta C: El vehículo con mayores dificultades de maniobra.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90007891,
+      "pregunta": "En los tramos de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> en los que, por su estrechez, no se puedan cruzar dos vehículos, tiene <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de <span title='cruce.'>paso</span> el <span title='automóvil, turismo, camión...'>vehículo</span> que...",
+      "foto": 1192454,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "tenga menores dificultades de maniobra. ",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "circule por una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> descendente. ",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "entre primero en el <span title='cruce.'>paso</span> estrecho. ",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>Donde <strong> no </strong> exista <strong> se&ntilde;alizaci&oacute;n</strong>, tendr&aacute; <strong>preferencia</strong> de paso el que hubiese <strong> entrado primero</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En los tramos de vía en los que, por su estrechez, no se puedan cruzar dos vehículos, tiene preferencia de paso el vehículo que... Respuesta A: tenga menores dificultades de maniobra.  Respuesta B: circule por una vía descendente.  Respuesta C: entre primero en el paso estrecho. ",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 852113746,
+      "pregunta": "En un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> muy estrecho en el que no está señalizada la <span title='preferencia.'>prioridad</span> de paso, se encuentran un <span title='vehículo para el transporte de mercancías.'>camión</span> y un turismo. ¿Qué <span title='automóvil, turismo, camión...'>vehículo</span> pasará primero?",
+      "foto": 1194171,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "TNTP0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El turismo, porque tiene menor dificultad de maniobra.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El camión, si no se sabe qué <span title='automóvil, turismo, camión...'>vehículo</span> entró primero.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El que tenga que <span title='entregar'>dar</span> marcha <span title='detrás posterior.'>atrás</span> menor distancia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>Donde <strong> no </strong> exista <strong> se&ntilde;alizaci&oacute;n</strong>, tendr&aacute; <strong>preferencia</strong> de paso el que hubiese <strong> entrado primero</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En un tramo de vía muy estrecho en el que no está señalizada la prioridad de paso, se encuentran un camión y un turismo. ¿Qué vehículo pasará primero? Respuesta A: El turismo, porque tiene menor dificultad de maniobra. Respuesta B: El camión, si no se sabe qué vehículo entró primero. Respuesta C: El que tenga que dar marcha atrás menor distancia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 852114864,
+      "pregunta": "En un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> muy estrecho sin señalizar, en el que sea <span title='irrealizable.'>imposible</span> el <span title='cruce.'>paso</span> simultáneo, tendrá preferencia, como <span title='ley.'>norma</span> general, el <span title='automóvil, turismo, camión...'>vehículo</span> que...",
+      "foto": 1194989,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "tenga mayores dificultades de maniobra.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "haya entrado primero en el estrechamiento.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "tenga que <span title='regresar ir hacia atrás.'>retroceder</span> <span title='más grande.'>mayor</span> distancia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>Donde <strong> no </strong> exista <strong> se&ntilde;alizaci&oacute;n</strong>, tendr&aacute; <strong>preferencia</strong> de paso el que hubiese <strong> entrado primero</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En un tramo de la vía muy estrecho sin señalizar, en el que sea imposible el paso simultáneo, tendrá preferencia, como norma general, el vehículo que... Respuesta A: tenga mayores dificultades de maniobra. Respuesta B: haya entrado primero en el estrechamiento. Respuesta C: tenga que retroceder mayor distancia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 100058170,
+      "pregunta": "Un ciclomotor y un <span title='coche.'>turismo</span> llegan al mismo <span title='estado del clima.'>tiempo</span> a un <span title='angostura.'>estrechamiento</span> en el que no está señalizada la <span title='preferencia.'>prioridad</span> de paso. ¿Qué <span title='automóvil, turismo, camión...'>vehículo</span> pasará primero?",
+      "foto": 1193399,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El ciclomotor.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El que tenga una menor <span title='cantidad de materia (peso).'>masa</span> máxima autorizada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El turismo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>En caso de <strong> duda </strong> sobre qui&eacute;n hubiera entrado primero, tendr&aacute; <strong> preferencia </strong> de paso el veh&iacute;culo que tenga <strong> mayor dificultad de maniobra</strong>, seg&uacute;n el orden de preferencia indicado.</p>",
+      "style": "",
+      "readable": "Pregunta: Un ciclomotor y un turismo llegan al mismo tiempo a un estrechamiento en el que no está señalizada la prioridad de paso. ¿Qué vehículo pasará primero? Respuesta A: El ciclomotor. Respuesta B: El que tenga una menor masa máxima autorizada. Respuesta C: El turismo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 85208060,
+      "pregunta": "Si en un <span title='angostura.'>estrechamiento</span> sin <span title='hacer señales.'>señalizar</span> llegan a la vez un <span title='coche.'>turismo</span> y un <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='tirar de algo.'>tracción</span> animal; ¿cuál de los dos vehículos tendrá <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de paso?",
+      "foto": 1195029,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El que tenga que <span title='entregar'>dar</span> marcha <span title='detrás posterior.'>atrás</span> una <span title='más grande.'>mayor</span> distancia.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='tirar de algo.'>tracción</span> animal.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El turismo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>En caso de <strong> duda </strong> sobre qui&eacute;n hubiera entrado primero, tendr&aacute; <strong> preferencia </strong> de paso el veh&iacute;culo que tenga <strong> mayor dificultad de maniobra</strong>, seg&uacute;n el orden de preferencia indicado.</p>",
+      "style": "",
+      "readable": "Pregunta: Si en un estrechamiento sin señalizar llegan a la vez un turismo y un vehículo de tracción animal; ¿cuál de los dos vehículos tendrá preferencia de paso? Respuesta A: El que tenga que dar marcha atrás una mayor distancia. Respuesta B: El vehículo de tracción animal. Respuesta C: El turismo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 85209301,
+      "pregunta": "En un <span title='angostura.'>estrechamiento</span> sin señales de <span title='preferencia.'>prioridad</span> se encuentran un <span title='coche.'>turismo</span> que arrastra un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> y un autobús, sin que se sepa cual entró primero, ¿qué <span title='automóvil, turismo, camión...'>vehículo</span> tiene preferencia?",
+      "foto": 1192454,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El autobús.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='coche.'>turismo</span> que arrastra el remolque.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El que tenga que <span title='entregar'>dar</span> marcha <span title='detrás posterior.'>atrás</span> más distancia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>En caso de <strong> duda </strong> sobre qui&eacute;n hubiera entrado primero, tendr&aacute; <strong> preferencia </strong> de paso el veh&iacute;culo que tenga <strong> mayor dificultad de maniobra</strong>, seg&uacute;n el orden de preferencia indicado.</p>",
+      "style": "",
+      "readable": "Pregunta: En un estrechamiento sin señales de prioridad se encuentran un turismo que arrastra un remolque y un autobús, sin que se sepa cual entró primero, ¿qué vehículo tiene preferencia? Respuesta A: El autobús. Respuesta B: El turismo que arrastra el remolque. Respuesta C: El que tenga que dar marcha atrás más distancia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 6745,
+      "pregunta": "En un <span title='cruce.'>paso</span> estrecho sin <span title='hacer señales.'>señalizar</span> se encuentran un <span title='coche.'>turismo</span> y una autocaravana; si no se sabe cuál de ellos entró primero, ¿quién tendrá que <span title='entregar'>dar</span> <span title='velocidad, la, 2a, 3a'>marcha</span> atrás?",
+      "foto": 1195940,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='el que conduce el vehículo.'>conductor</span> del turismo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> que tenga que <span title='entregar'>dar</span> marcha <span title='detrás posterior.'>atrás</span> menor distancia.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='el que conduce el vehículo.'>conductor</span> de la autocaravana.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>En caso de <strong> duda </strong> sobre qui&eacute;n hubiera entrado primero, tendr&aacute; <strong> preferencia </strong> de paso el veh&iacute;culo que tenga <strong> mayor dificultad de maniobra</strong>, seg&uacute;n el orden de preferencia indicado.</p>",
+      "style": "",
+      "readable": "Pregunta: En un paso estrecho sin señalizar se encuentran un turismo y una autocaravana; si no se sabe cuál de ellos entró primero, ¿quién tendrá que dar marcha atrás? Respuesta A: El conductor del turismo. Respuesta B: El conductor del vehículo que tenga que dar marcha atrás menor distancia. Respuesta C: El conductor de la autocaravana.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 33728,
+      "pregunta": "Un <span title='coche.'>turismo</span> y un <span title='vehículo para el transporte de mercancías.'>camión</span> entran al mismo <span title='estado del clima.'>tiempo</span> en un <span title='cruce.'>paso</span> estrecho sin señales de prioridad. ¿Qué debe <span title='efectuar, realizar.'>hacer</span> el <span title='el que conduce el vehículo.'>conductor</span> del <span title='coche.'>turismo</span>?",
+      "foto": 1193601,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Pasar, porque tiene prioridad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Dar <span title='velocidad, la, 2a, 3a'>marcha</span> <span title='detrás posterior.'>atrás</span> para <span title='abandonar, desistir.'>dejar</span> <span title='entrar.'>pasar</span> al camión, que tiene preferencia.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerse <span title='indica límite o tope.'>hasta</span> que el <span title='vehículo para el transporte de mercancías.'>camión</span> ceda el paso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>En caso de <strong> duda </strong> sobre qui&eacute;n hubiera entrado primero, tendr&aacute; <strong> preferencia </strong> de paso el veh&iacute;culo que tenga <strong> mayor dificultad de maniobra</strong>, seg&uacute;n el orden de preferencia indicado.</p>",
+      "style": "",
+      "readable": "Pregunta: Un turismo y un camión entran al mismo tiempo en un paso estrecho sin señales de prioridad. ¿Qué debe hacer el conductor del turismo? Respuesta A: Pasar, porque tiene prioridad. Respuesta B: Dar marcha atrás para dejar pasar al camión, que tiene preferencia. Respuesta C: Detenerse hasta que el camión ceda el paso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 8509587,
+      "pregunta": "En un <span title='angostura.'>estrechamiento</span> sin señales de <span title='preferencia.'>prioridad</span> se encuentran un <span title='coche.'>turismo</span> que arrastra un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> y un autobús, sin que se sepa cual entró primero. ¿Qué <span title='automóvil, turismo, camión...'>vehículo</span> tiene preferencia?",
+      "foto": 1194881,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='coche.'>turismo</span> que arrastra un remolque.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El autobús.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El que tenga que <span title='entregar'>dar</span> marcha <span title='detrás posterior.'>atrás</span> <span title='más grande.'>mayor</span> distancia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>En caso de <strong> duda </strong> sobre qui&eacute;n hubiera entrado primero, tendr&aacute; <strong> preferencia </strong> de paso el veh&iacute;culo que tenga <strong> mayor dificultad de maniobra</strong>, seg&uacute;n el orden de preferencia indicado.</p>",
+      "style": "",
+      "readable": "Pregunta: En un estrechamiento sin señales de prioridad se encuentran un turismo que arrastra un remolque y un autobús, sin que se sepa cual entró primero. ¿Qué vehículo tiene preferencia? Respuesta A: El turismo que arrastra un remolque. Respuesta B: El autobús. Respuesta C: El que tenga que dar marcha atrás mayor distancia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 320680,
+      "pregunta": "Un <span title='autocar, vehículo para transporte colectivo.'>autobús</span> y un <span title='vehículo para el transporte de mercancías.'>camión</span> llegan a la vez a un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> muy estrecho de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> sin señalizar, ¿qué <span title='automóvil, turismo, camión...'>vehículo</span> debe retroceder?",
+      "foto": 1193646,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El autobús.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El camión.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='automóvil, turismo, camión...'>vehículo</span> que tenga <span title='más grande.'>mayor</span> <span title='cantidad de materia (peso).'>masa</span> máxima autorizada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>En caso de <strong> duda </strong> sobre qui&eacute;n hubiera entrado primero, tendr&aacute; <strong> preferencia </strong> de paso el veh&iacute;culo que tenga <strong> mayor dificultad de maniobra</strong>, seg&uacute;n el orden de preferencia indicado.</p>",
+      "style": "",
+      "readable": "Pregunta: Un autobús y un camión llegan a la vez a un tramo muy estrecho de la vía sin señalizar, ¿qué vehículo debe retroceder? Respuesta A: El autobús. Respuesta B: El camión. Respuesta C: El vehículo que tenga mayor masa máxima autorizada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90007976,
+      "pregunta": "En un estrechamiento, sin <span title='signo.'>señal</span> de prioridad, se encuentra un <span title='coche.'>turismo</span> con un <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='tirar de algo.'>tracción</span> animal. Ante la duda de quién llegó primero, ¿quién tiene preferencia?",
+      "foto": 1192454,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5-4)",
+      "refLibroRed": "1-5-4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='tirar de algo.'>tracción</span> animal.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El turismo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El que tenga que <span title='entregar'>dar</span> marcha <span title='detrás posterior.'>atrás</span> más distancia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>En caso de <strong> duda </strong> sobre qui&eacute;n hubiera entrado primero, tendr&aacute; <strong> preferencia </strong> de paso el veh&iacute;culo que tenga <strong> mayor dificultad de maniobra</strong>, seg&uacute;n el orden de preferencia indicado.</p>",
+      "style": "",
+      "readable": "Pregunta: En un estrechamiento, sin señal de prioridad, se encuentra un turismo con un vehículo de tracción animal. Ante la duda de quién llegó primero, ¿quién tiene preferencia? Respuesta A: El vehículo de tracción animal. Respuesta B: El turismo. Respuesta C: El que tenga que dar marcha atrás más distancia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 8510141,
+      "pregunta": "Dos vehículos del mismo <span title='clase, modelo.'>tipo</span> se encuentran en un <span title='angostura.'>estrechamiento</span> y no se sabe cuál tiene preferencia, ¿cuál de ellos tiene prioridad?",
+      "foto": 1193646,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.2 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='automóvil, turismo, camión...'>vehículo</span> que tenga <span title='más grande.'>mayor</span> <span title='grosor, amplitud.'>anchura</span> o longitud.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='automóvil, turismo, camión...'>vehículo</span> que tenga que <span title='entregar'>dar</span> marcha <span title='detrás posterior.'>atrás</span> una menor distancia.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='automóvil, turismo, camión...'>vehículo</span> que tenga que <span title='entregar'>dar</span> marcha <span title='detrás posterior.'>atrás</span> <span title='más grande.'>mayor</span> distancia.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>Cuando se trate de <strong> veh&iacute;culos</strong> <strong> del mismo tipo</strong> o de casos no enumerados, la&nbsp;<strong>preferencia</strong> de paso se decidir&aacute; a favor del que tuviera que <strong> dar marcha atr&aacute;s mayor distancia</strong>.<br>&nbsp;</p>\r\n<p><strong>En</strong> caso de <strong> igualdad</strong>, tendr&aacute; prioridad el que tenga <strong> mayor anchura, longitud o MMA. </strong></p>",
+      "style": "",
+      "readable": "Pregunta: Dos vehículos del mismo tipo se encuentran en un estrechamiento y no se sabe cuál tiene preferencia, ¿cuál de ellos tiene prioridad? Respuesta A: El vehículo que tenga mayor anchura o longitud. Respuesta B: El vehículo que tenga que dar marcha atrás una menor distancia. Respuesta C: El vehículo que tenga que dar marcha atrás mayor distancia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90006529,
+      "pregunta": "En un <span title='obra de paso en la vía.'>puente</span> que disponga de un <span title='transversal.'>ancho</span> de <span title='zona por donde circulan los vehículos.'>calzada</span> <span title='menor, bajo.'>inferior</span> a 6 metros, ¿qué vehículos tienen prohibido cruzarse?",
+      "foto": 1193145,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.3 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Los vehículos articulados.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Los vehículos <span title='que tienen prioridad o preferencia sobre los demás.'>prioritarios</span> en servicio urgente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los vehículos que necesitan una autorización <span title='excepcional, no común, diferente.'>especial</span> para circular.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>El orden de <strong>preferencia de paso</strong><strong> </strong>por puentes u obras de paso cuya anchura no permita el cruce de veh&iacute;culos, se realizar&aacute; conforme a la <strong>se&ntilde;alizaci&oacute;n</strong><strong> </strong>que lo regule. En el caso de que en uno de los extremos del estrechamiento estuviera colocada la se&ntilde;al de prioridad en sentido contrario o la de ceda el paso, el que llegue por ese extremo <strong>tendr&aacute; que retroceder</strong><strong> </strong>para dejar pasar al otro <strong>en el caso de que no puedan cruzarse. </strong><br><br>En ausencia de se&ntilde;alizaci&oacute;n, el <strong>orden de preferencia de paso</strong><strong> </strong>entre los distintos veh&iacute;culos se realizar&aacute; de acuerdo con el orden establecido para los <strong>estrechamientos</strong>.<br><br>Los <strong> veh&iacute;culos</strong> que <strong> necesitan autorizaci&oacute;n especial </strong> para circular, <strong> no</strong> podr&aacute;n <strong> cruzarse</strong> en los <strong> puentes si el ancho de la calzada es inferior a 6 metros,</strong> de suerte que para cada veh&iacute;culo pueda contarse con un ancho de v&iacute;a no inferior a 3 metros. En caso de encuentro o cruce entre dichos veh&iacute;culos el orden de preferencia se establecer&aacute; de acuerdo con lo indicado anteriormente.</p>",
+      "style": "",
+      "readable": "Pregunta: En un puente que disponga de un ancho de calzada inferior a 6 metros, ¿qué vehículos tienen prohibido cruzarse? Respuesta A: Los vehículos articulados. Respuesta B: Los vehículos prioritarios en servicio urgente. Respuesta C: Los vehículos que necesitan una autorización especial para circular.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 100010608,
+      "pregunta": "En un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de <span title='grande.'>gran</span> pendiente, ¿qué <span title='automóvil, turismo, camión...'>vehículo</span> pasará primero en un <span title='angostura.'>estrechamiento</span> en el que no está señalizada la prioridad, como <span title='ley.'>norma</span> general?",
+      "foto": 1194815,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "20",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.4 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El que circula en <span title='orientación dentro de una dirección.'>sentido</span> ascendente.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El que tenga <span title='más grande.'>mayor</span> dificultad de maniobra.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El que circula en <span title='orientación dentro de una dirección.'>sentido</span> descendente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>Se entiende por&nbsp;<strong>tramos </strong> de gran <strong> pendiente</strong> los que tienen una <strong> inclinaci&oacute;n m&iacute;nima del 7%</strong>.</p>\r\n\r\n<p>En los estrechamientos situados en tramos de gran pendiente, tendr&aacute; <strong> preferencia de paso&nbsp;</strong>el veh&iacute;culo que <strong> circule en sentido ascendente</strong>, <strong>salvo que</strong>&nbsp;este pudiera llegar antes a un apartadero establecido al efecto.</p>\r\n\r\n<p>En caso de duda sobre la inclinaci&oacute;n de la pendiente o la distancia al apartadero, se aplicar&aacute;n las normas indicadas para los estrechamientos de la calzada.</p>",
+      "style": "",
+      "readable": "Pregunta: En un tramo de gran pendiente, ¿qué vehículo pasará primero en un estrechamiento en el que no está señalizada la prioridad, como norma general? Respuesta A: El que circula en sentido ascendente. Respuesta B: El que tenga mayor dificultad de maniobra. Respuesta C: El que circula en sentido descendente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90007298,
+      "pregunta": "En los estrechamientos en tramos de <span title='grande.'>gran</span> pendiente, si no <span title='existe.'>hay</span> <span title='conjunto de señales.'>señalización</span> expresa al efecto, tendrá la <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de <span title='cruce.'>paso</span> el <span title='automóvil, turismo, camión...'>vehículo</span> que circule en sentido...",
+      "foto": 1191547,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "20",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-5.4 (1-5.4)",
+      "refLibroRed": "1-5.4",
+      "video_Preg": "tntp0509",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985203",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "descendente, salvo si pudiera <span title='acercarse, entrar.'>llegar</span> <span title='delante.'>antes</span> a un apartadero. ",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "ascendente, salvo si pudiera <span title='acercarse, entrar.'>llegar</span> <span title='delante.'>antes</span> a un apartadero. ",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "ascendente, en todo caso. ",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": false,
+      "texts": "<p>Se entiende por&nbsp;<strong>tramos </strong> de gran <strong> pendiente</strong> los que tienen una <strong> inclinaci&oacute;n m&iacute;nima del 7%</strong>.</p>\r\n\r\n<p>En los estrechamientos situados en tramos de gran pendiente, tendr&aacute; <strong> preferencia de paso&nbsp;</strong>el veh&iacute;culo que <strong> circule en sentido ascendente</strong>, <strong>salvo que</strong>&nbsp;este pudiera llegar antes a un apartadero establecido al efecto.</p>\r\n\r\n<p>En caso de duda sobre la inclinaci&oacute;n de la pendiente o la distancia al apartadero, se aplicar&aacute;n las normas indicadas para los estrechamientos de la calzada.</p>",
+      "style": "",
+      "readable": "Pregunta: En los estrechamientos en tramos de gran pendiente, si no hay señalización expresa al efecto, tendrá la preferencia de paso el vehículo que circule en sentido... Respuesta A: descendente, salvo si pudiera llegar antes a un apartadero.  Respuesta B: ascendente, salvo si pudiera llegar antes a un apartadero.  Respuesta C: ascendente, en todo caso. ",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    }
+  ],
+  "next_tests": [
+    20101,
+    20102,
+    20103
+  ],
+  "numTest": "10503"
+}

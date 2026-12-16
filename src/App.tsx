@@ -3,10 +3,19 @@ import { Dashboard } from './components/Dashboard';
 import { Header } from './components/Header';
 import { TestLaunchModal } from './components/TestLaunchModal';
 import { TestRunner } from './components/TestRunner';
-import type { Question, TestAttempt, TestItem, TestMode, TestsDataset, UserProgress } from './types';
-import { clearProgress, loadProgress, saveProgress } from './utils/storage';
+import type {
+  FamilySummary,
+  Question,
+  TestAttempt,
+  TestItem,
+  TestMode,
+  TestsDataset,
+  UserProgress,
+} from './types';
+import { attemptKey, clearProgress, loadProgress, saveProgress } from './utils/storage';
 
 interface ActiveTestSession {
+  familyId: number;
   testId: number | null;
   title: string;
   mode: TestMode;
@@ -25,21 +34,38 @@ function shuffleArray<T>(items: T[]): T[] {
 }
 
 export function App() {
-  const [dataset, setDataset] = useState<TestsDataset | null>(null);
+  const [families, setFamilies] = useState<FamilySummary[]>([]);
+  const [activeFamilyId, setActiveFamilyId] = useState<number>(134);
+  const [datasetsCache, setDatasetsCache] = useState<Record<number, TestsDataset>>({});
   const [loadError, setLoadError] = useState<string | null>(null);
   const [progress, setProgress] = useState<UserProgress>(() => loadProgress());
   const [selectedTestForModal, setSelectedTestForModal] = useState<TestItem | null>(null);
   const [activeSession, setActiveSession] = useState<ActiveTestSession | null>(null);
 
   useEffect(() => {
-    fetch('/data/tests134.json')
+    fetch('/data/families.json')
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();
       })
-      .then((data: TestsDataset) => setDataset(data))
+      .then((data: FamilySummary[]) => setFamilies(data))
       .catch((err) => setLoadError(err.message));
   }, []);
+
+  useEffect(() => {
+    if (datasetsCache[activeFamilyId]) return;
+    fetch(`/data/family_${activeFamilyId}.json`)
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((data: TestsDataset) => {
+        setDatasetsCache((prev) => ({ ...prev, [activeFamilyId]: data }));
+      })
+      .catch((err) => setLoadError(err.message));
+  }, [activeFamilyId, datasetsCache]);
+
+  const dataset = datasetsCache[activeFamilyId] || null;
 
   const allQuestionsMap = useMemo(() => {
     const map = new Map<number, Question>();
@@ -55,10 +81,10 @@ export function App() {
   const approvedCount = useMemo(() => {
     if (!dataset) return 0;
     return dataset.tests.filter((t) => {
-      const atts = progress.attemptsByTest[t.id];
+      const atts = progress.attemptsByTest[attemptKey(activeFamilyId, t.id)];
       return atts && atts.length > 0 && atts[atts.length - 1].errors <= 3;
     }).length;
-  }, [dataset, progress.attemptsByTest]);
+  }, [dataset, progress.attemptsByTest, activeFamilyId]);
 
   const updateProgress = useCallback((updater: (prev: UserProgress) => UserProgress) => {
     setProgress((prev) => {
@@ -74,7 +100,7 @@ export function App() {
       let questions = test.questions;
 
       if (mode === 'repaso') {
-        const atts = progress.attemptsByTest[test.id] || [];
+        const atts = progress.attemptsByTest[attemptKey(activeFamilyId, test.id)] || [];
         const last = atts[atts.length - 1];
         if (last && last.wrongQuestionIds.length > 0) {
           const wrongSet = new Set(last.wrongQuestionIds);
@@ -84,13 +110,14 @@ export function App() {
       }
 
       setActiveSession({
+        familyId: activeFamilyId,
         testId: test.id,
         title: `Test ${test.id}`,
         mode,
         questions,
       });
     },
-    [progress.attemptsByTest]
+    [progress.attemptsByTest, activeFamilyId]
   );
 
   const handleStartSpecial = useCallback(
@@ -100,6 +127,7 @@ export function App() {
 
       if (mode === 'aleatorio') {
         setActiveSession({
+          familyId: activeFamilyId,
           testId: null,
           title: 'Test Aleatorio',
           mode: 'aleatorio',
@@ -107,6 +135,7 @@ export function App() {
         });
       } else if (mode === 'reto') {
         setActiveSession({
+          familyId: activeFamilyId,
           testId: null,
           title: 'Modo Reto',
           mode: 'reto',
@@ -120,8 +149,12 @@ export function App() {
         const qs = sortedIds
           .map((id) => allQuestionsMap.get(id))
           .filter((q): q is Question => Boolean(q));
-        const selected = mode === 'errores' ? shuffleArray(qs).slice(0, 30) : qs.slice(0, 30);
+        const fallbackAll =
+          qs.length > 0 ? qs : allQuestions.filter((q) => (progress.questionErrors[q.id] || 0) > 0);
+        const selected =
+          mode === 'errores' ? shuffleArray(fallbackAll).slice(0, 30) : fallbackAll.slice(0, 30);
         setActiveSession({
+          familyId: activeFamilyId,
           testId: null,
           title: mode === 'errores' ? 'Test de Errores' : 'Más Fallados',
           mode,
@@ -129,7 +162,7 @@ export function App() {
         });
       }
     },
-    [dataset, allQuestionsMap, progress.questionErrors]
+    [dataset, activeFamilyId, allQuestionsMap, progress.questionErrors]
   );
 
   const handleStartFlagged = useCallback(() => {
@@ -138,21 +171,26 @@ export function App() {
       .filter((q): q is Question => Boolean(q));
     if (qs.length === 0) return;
     setActiveSession({
+      familyId: activeFamilyId,
       testId: null,
       title: 'Preguntas Marcadas',
       mode: 'repaso',
       questions: qs,
     });
-  }, [progress.flaggedQuestions, allQuestionsMap]);
+  }, [progress.flaggedQuestions, allQuestionsMap, activeFamilyId]);
 
   const handleResumeSession = useCallback(() => {
     const s = progress.lastSession;
     if (!s) return;
+    if (s.familyId && s.familyId !== activeFamilyId) {
+      setActiveFamilyId(s.familyId);
+    }
     const qs = s.questionIds
       .map((id) => allQuestionsMap.get(id))
       .filter((q): q is Question => Boolean(q));
     if (qs.length === 0) return;
     setActiveSession({
+      familyId: s.familyId || activeFamilyId,
       testId: s.testId,
       title: s.title,
       mode: s.mode,
@@ -160,7 +198,7 @@ export function App() {
       initialIndex: s.currentIndex,
       initialAnswers: s.answers,
     });
-  }, [progress.lastSession, allQuestionsMap]);
+  }, [progress.lastSession, activeFamilyId, allQuestionsMap]);
 
   const handleToggleFlag = useCallback(
     (questionId: number) => {
@@ -183,6 +221,7 @@ export function App() {
       updateProgress((prev) => ({
         ...prev,
         lastSession: {
+          familyId: activeSession.familyId,
           testId: activeSession.testId,
           title: activeSession.title,
           mode: activeSession.mode,
@@ -205,8 +244,9 @@ export function App() {
         }
         const nextAttempts = { ...prev.attemptsByTest };
         if (activeSession?.testId !== null && activeSession?.testId !== undefined) {
-          const existing = nextAttempts[activeSession.testId] || [];
-          nextAttempts[activeSession.testId] = [...existing, attempt];
+          const key = attemptKey(activeSession.familyId, activeSession.testId);
+          const existing = nextAttempts[key] || [];
+          nextAttempts[key] = [...existing, attempt];
         }
         return {
           ...prev,
@@ -236,18 +276,27 @@ export function App() {
     );
   }
 
-  if (!dataset) {
+  if (!dataset || families.length === 0) {
     return (
       <div className="min-h-dvh flex flex-col items-center justify-center gap-3">
         <div className="w-10 h-10 rounded-full border-4 border-sky-500 border-t-transparent animate-spin" />
-        <p className="text-sm font-medium text-slate-500">Cargando 87 tests del Permiso B...</p>
+        <p className="text-sm font-medium text-slate-500">Cargando tests del Permiso B...</p>
       </div>
     );
   }
 
+  const nextTestInOrder = (() => {
+    if (!activeSession || activeSession.testId === null) return undefined;
+    const idx = dataset.tests.findIndex((t) => t.id === activeSession.testId);
+    if (idx === -1 || idx >= dataset.tests.length - 1) return undefined;
+    return dataset.tests[idx + 1];
+  })();
+
   return (
     <div className="min-h-dvh flex flex-col">
       <Header
+        familyId={dataset.familyId}
+        familyName={dataset.familyName}
         approvedCount={approvedCount}
         totalTests={dataset.tests.length}
         bestStreak={progress.bestRetoStreak}
@@ -257,7 +306,7 @@ export function App() {
 
       {activeSession ? (
         <TestRunner
-          key={`${activeSession.testId ?? activeSession.title}-${activeSession.mode}`}
+          key={`${activeSession.familyId}-${activeSession.testId ?? activeSession.title}-${activeSession.mode}`}
           testId={activeSession.testId}
           title={activeSession.title}
           mode={activeSession.mode}
@@ -269,29 +318,26 @@ export function App() {
           onSaveSession={handleSaveSession}
           onFinishTest={handleFinishTest}
           onExit={() => setActiveSession(null)}
-          nextTestTitle={
-            activeSession.testId !== null && activeSession.testId < dataset.tests.length
-              ? `Test ${activeSession.testId + 1}`
-              : undefined
-          }
+          nextTestTitle={nextTestInOrder ? `Test ${nextTestInOrder.id}` : undefined}
           onNextTest={
-            activeSession.testId !== null && activeSession.testId < dataset.tests.length
-              ? () => {
-                  const nextTest = dataset.tests.find((t) => t.id === activeSession.testId! + 1);
-                  if (nextTest) {
-                    handleStartTest(
-                      nextTest,
-                      activeSession.mode === 'repaso' ? 'estudio' : activeSession.mode
-                    );
-                  }
-                }
+            nextTestInOrder
+              ? () =>
+                  handleStartTest(
+                    nextTestInOrder,
+                    activeSession.mode === 'repaso' ? 'estudio' : activeSession.mode
+                  )
               : undefined
           }
         />
       ) : (
         <Dashboard
+          families={families}
+          activeFamilyId={activeFamilyId}
+          familyName={dataset.familyName}
+          isThematic={Boolean(dataset.isThematic)}
           tests={dataset.tests}
           progress={progress}
+          onSelectFamily={(id) => setActiveFamilyId(id)}
           onSelectTest={(t) => setSelectedTestForModal(t)}
           onStartSpecial={handleStartSpecial}
           onStartFlagged={handleStartFlagged}
@@ -301,9 +347,13 @@ export function App() {
       )}
 
       <TestLaunchModal
+        familyId={dataset.familyId}
+        familyName={dataset.familyName}
         test={selectedTestForModal}
         attempts={
-          selectedTestForModal ? progress.attemptsByTest[selectedTestForModal.id] || [] : []
+          selectedTestForModal
+            ? progress.attemptsByTest[attemptKey(activeFamilyId, selectedTestForModal.id)] || []
+            : []
         }
         onClose={() => setSelectedTestForModal(null)}
         onStart={handleStartTest}

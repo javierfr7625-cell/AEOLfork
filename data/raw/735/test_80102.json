@@ -1,0 +1,1283 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "90101"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 852116991,
+      "pregunta": "Cuando avise de un accidente, ¿qué información, entre otras, es <span title='provechoso, utilizable.'>útil</span> que aporte a los servicios de emergencia?",
+      "foto": 1193189,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "04",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.2 (8-2.2)",
+      "refLibroRed": "8-2.2",
+      "video_Preg": "tntp2207",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568537",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "El <span title='sitio, espacio, paraje.'>lugar</span> del accidente, el <span title='dígito.'>número</span> de víctimas y su identificación como <span title='conductor, peatón, viajero.'>persona</span> de contacto.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Como ocurrió el <span title='siniestro, golpe.'>accidente</span> y los datos del <span title='contrato con aseguradora.'>seguro</span> de los vehículos accidentados.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='sitio, espacio, paraje.'>lugar</span> del <span title='siniestro, golpe.'>accidente</span> y el <span title='dígito.'>número</span> de <span title='placa de identificación.'>matrícula</span> de los vehículos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568537/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5fbd4641b839c60f9307b43231ef011bcd9686036b6b23aa58af40805f0fa341",
+      "daily_Preg": "k2d7GHOdaUuT20DZ9Ic",
+      "bunny_Preg": "2666aa93-7bf7-42b5-b4bd-566a08eda08a",
+      "texts": "<p><strong>&iquest;Qu&eacute; informaci&oacute;n debe dar cuando llama al 112?</strong></p>\r\n\r\n<ul>\r\n<li>Localizaci&oacute;n del <strong>lugar del accidente</strong> (v&iacute;a, n&uacute;mero, punto kilom&eacute;trico, localidad, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>N&uacute;mero y estado de los heridos, veh&iacute;culos</strong> implicados y toda la informaci&oacute;n que se pueda dar sobre ellos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Caracter&iacute;sticas del accidente</strong> (personas atrapadas, peligro de ca&iacute;da, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Su identidad</strong>;&nbsp;nombre, tel&eacute;fono, DNI, para que puedan verificar los datos y pedir m&aacute;s informaci&oacute;n si fuera necesario (no cuelgue hasta que le den la conformidad).</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, <strong>deber&aacute;</strong> avisar a la Autoridad o a sus agentes y <strong>permanecer o volver al lugar del accidente</strong> hasta su llegada, a menos que &eacute;stos le autoricen a abandonar el lugar, debiera prestar auxilio a los heridos o ser &eacute;l mismo atendido:</p>\r\n\r\n<ul>\r\n<li>Si <strong>aparentemente hubiera resultado herida o muerta alguna persona</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando sea <strong>necesario para restablecer la seguridad</strong> de la circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Cuando alguna de las personas</strong> implicadas en el accidente <strong>lo solicite</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>No ser&aacute; necesario</strong> avisarles, ni permanecer en el lugar del hecho, <strong>si s&oacute;lo se han producido heridas claramente leves</strong>, la seguridad de la circulaci&oacute;n est&aacute; restablecida <strong>y ninguna de las personas implicadas en el accidente lo solicita</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando avise de un accidente, ¿qué información, entre otras, es útil que aporte a los servicios de emergencia? Respuesta A: El lugar del accidente, el número de víctimas y su identificación como persona de contacto. Respuesta B: Como ocurrió el accidente y los datos del seguro de los vehículos accidentados. Respuesta C: El lugar del accidente y el número de matrícula de los vehículos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 6258,
+      "pregunta": "Como <span title='ley.'>norma</span> general, un <span title='el que conduce el vehículo.'>conductor</span> <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en un <span title='siniestro, golpe.'>accidente</span> de <span title='circulación.'>tráfico</span> con heridos graves, ¿debe permanecer en el <span title='sitio, espacio, paraje.'>lugar</span> del <span title='siniestro, golpe.'>accidente</span>?",
+      "foto": 1195239,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "04",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.2 (8-2.2)",
+      "refLibroRed": "8-2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "No, debe continuar la marcha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo si <span title='además.'>también</span> ha sufrido heridas graves.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='indica límite o tope.'>hasta</span> la llegada de los agentes de la autoridad.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>&iquest;Qu&eacute; informaci&oacute;n debe dar cuando llama al 112?</strong></p>\r\n\r\n<ul>\r\n<li>Localizaci&oacute;n del <strong>lugar del accidente</strong> (v&iacute;a, n&uacute;mero, punto kilom&eacute;trico, localidad, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>N&uacute;mero y estado de los heridos, veh&iacute;culos</strong> implicados y toda la informaci&oacute;n que se pueda dar sobre ellos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Caracter&iacute;sticas del accidente</strong> (personas atrapadas, peligro de ca&iacute;da, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Su identidad</strong>;&nbsp;nombre, tel&eacute;fono, DNI, para que puedan verificar los datos y pedir m&aacute;s informaci&oacute;n si fuera necesario (no cuelgue hasta que le den la conformidad).</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, <strong>deber&aacute;</strong> avisar a la Autoridad o a sus agentes y <strong>permanecer o volver al lugar del accidente</strong> hasta su llegada, a menos que &eacute;stos le autoricen a abandonar el lugar, debiera prestar auxilio a los heridos o ser &eacute;l mismo atendido:</p>\r\n\r\n<ul>\r\n<li>Si <strong>aparentemente hubiera resultado herida o muerta alguna persona</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando sea <strong>necesario para restablecer la seguridad</strong> de la circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Cuando alguna de las personas</strong> implicadas en el accidente <strong>lo solicite</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>No ser&aacute; necesario</strong> avisarles, ni permanecer en el lugar del hecho, <strong>si s&oacute;lo se han producido heridas claramente leves</strong>, la seguridad de la circulaci&oacute;n est&aacute; restablecida <strong>y ninguna de las personas implicadas en el accidente lo solicita</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, un conductor implicado en un accidente de tráfico con heridos graves, ¿debe permanecer en el lugar del accidente? Respuesta A: No, debe continuar la marcha. Respuesta B: Solo si también ha sufrido heridas graves. Respuesta C: Sí, hasta la llegada de los agentes de la autoridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 320391,
+      "pregunta": "¿Debe identificarse a los servicios de <span title='urgencia, peligro.'>emergencia</span> cuando avise de un accidente?",
+      "foto": 1193189,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "04",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.2 (8-2.2)",
+      "refLibroRed": "8-2.2",
+      "video_Preg": "tntp2207",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568537",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "No es necesario.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, con sus datos personales.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, con su <span title='dígito.'>número</span> de matrícula.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568537/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5fbd4641b839c60f9307b43231ef011bcd9686036b6b23aa58af40805f0fa341",
+      "daily_Preg": "k2d7GHOdaUuT20DZ9Ic",
+      "bunny_Preg": "2666aa93-7bf7-42b5-b4bd-566a08eda08a",
+      "texts": "<p><strong>&iquest;Qu&eacute; informaci&oacute;n debe dar cuando llama al 112?</strong></p>\r\n\r\n<ul>\r\n<li>Localizaci&oacute;n del <strong>lugar del accidente</strong> (v&iacute;a, n&uacute;mero, punto kilom&eacute;trico, localidad, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>N&uacute;mero y estado de los heridos, veh&iacute;culos</strong> implicados y toda la informaci&oacute;n que se pueda dar sobre ellos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Caracter&iacute;sticas del accidente</strong> (personas atrapadas, peligro de ca&iacute;da, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Su identidad</strong>;&nbsp;nombre, tel&eacute;fono, DNI, para que puedan verificar los datos y pedir m&aacute;s informaci&oacute;n si fuera necesario (no cuelgue hasta que le den la conformidad).</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, <strong>deber&aacute;</strong> avisar a la Autoridad o a sus agentes y <strong>permanecer o volver al lugar del accidente</strong> hasta su llegada, a menos que &eacute;stos le autoricen a abandonar el lugar, debiera prestar auxilio a los heridos o ser &eacute;l mismo atendido:</p>\r\n\r\n<ul>\r\n<li>Si <strong>aparentemente hubiera resultado herida o muerta alguna persona</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando sea <strong>necesario para restablecer la seguridad</strong> de la circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Cuando alguna de las personas</strong> implicadas en el accidente <strong>lo solicite</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>No ser&aacute; necesario</strong> avisarles, ni permanecer en el lugar del hecho, <strong>si s&oacute;lo se han producido heridas claramente leves</strong>, la seguridad de la circulaci&oacute;n est&aacute; restablecida <strong>y ninguna de las personas implicadas en el accidente lo solicita</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Debe identificarse a los servicios de emergencia cuando avise de un accidente? Respuesta A: No es necesario. Respuesta B: Sí, con sus datos personales. Respuesta C: Sí, con su número de matrícula.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100057919,
+      "pregunta": "Si <span title='existencia, estancia.'>presencia</span> un <span title='siniestro, golpe.'>accidente</span> de <span title='movimiento.'>circulación</span>, ¿tiene <span title='deber.'>obligación</span> de <span title='indicar, advertir.'>avisar</span> a la Autoridad o a sus agentes si solo <span title='existe.'>hay</span> heridos leves y la <span title='control, protección.'>seguridad</span> de la <span title='movimiento.'>circulación</span> está restablecida?",
+      "foto": 1193811,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "04",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.2 (8-2.2)",
+      "refLibroRed": "8-2.2",
+      "video_Preg": "tntp2207",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568537",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Solo si alguna de las personas implicadas en el <span title='siniestro, golpe.'>accidente</span> lo solicita.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, siempre.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568537/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5fbd4641b839c60f9307b43231ef011bcd9686036b6b23aa58af40805f0fa341",
+      "daily_Preg": "k2d7GHOdaUuT20DZ9Ic",
+      "bunny_Preg": "2666aa93-7bf7-42b5-b4bd-566a08eda08a",
+      "texts": "<p><strong>&iquest;Qu&eacute; informaci&oacute;n debe dar cuando llama al 112?</strong></p>\r\n\r\n<ul>\r\n<li>Localizaci&oacute;n del <strong>lugar del accidente</strong> (v&iacute;a, n&uacute;mero, punto kilom&eacute;trico, localidad, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>N&uacute;mero y estado de los heridos, veh&iacute;culos</strong> implicados y toda la informaci&oacute;n que se pueda dar sobre ellos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Caracter&iacute;sticas del accidente</strong> (personas atrapadas, peligro de ca&iacute;da, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Su identidad</strong>;&nbsp;nombre, tel&eacute;fono, DNI, para que puedan verificar los datos y pedir m&aacute;s informaci&oacute;n si fuera necesario (no cuelgue hasta que le den la conformidad).</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, <strong>deber&aacute;</strong> avisar a la Autoridad o a sus agentes y <strong>permanecer o volver al lugar del accidente</strong> hasta su llegada, a menos que &eacute;stos le autoricen a abandonar el lugar, debiera prestar auxilio a los heridos o ser &eacute;l mismo atendido:</p>\r\n\r\n<ul>\r\n<li>Si <strong>aparentemente hubiera resultado herida o muerta alguna persona</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando sea <strong>necesario para restablecer la seguridad</strong> de la circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Cuando alguna de las personas</strong> implicadas en el accidente <strong>lo solicite</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>No ser&aacute; necesario</strong> avisarles, ni permanecer en el lugar del hecho, <strong>si s&oacute;lo se han producido heridas claramente leves</strong>, la seguridad de la circulaci&oacute;n est&aacute; restablecida <strong>y ninguna de las personas implicadas en el accidente lo solicita</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si presencia un accidente de circulación, ¿tiene obligación de avisar a la Autoridad o a sus agentes si solo hay heridos leves y la seguridad de la circulación está restablecida? Respuesta A: Solo si alguna de las personas implicadas en el accidente lo solicita. Respuesta B: Sí, siempre. Respuesta C: No, en ningún caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100023283,
+      "pregunta": "Si <span title='existencia, estancia.'>presencia</span> un <span title='siniestro, golpe.'>accidente</span> de <span title='movimiento.'>circulación</span>, ¿tiene <span title='deber.'>obligación</span> de <span title='indicar, advertir.'>avisar</span> a la Autoridad o a sus agentes si solo <span title='existe.'>hay</span> heridos leves y la <span title='control, protección.'>seguridad</span> de la <span title='movimiento.'>circulación</span> está restablecida?",
+      "foto": 1195028,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "04",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.2 (8-2.2)",
+      "refLibroRed": "8-2.2",
+      "video_Preg": "tntp2207",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568537",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "No, salvo que alguna de las personas implicadas en el <span title='siniestro, golpe.'>accidente</span> lo solicite.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, siempre.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568537/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5fbd4641b839c60f9307b43231ef011bcd9686036b6b23aa58af40805f0fa341",
+      "daily_Preg": "k2d7GHOdaUuT20DZ9Ic",
+      "bunny_Preg": "2666aa93-7bf7-42b5-b4bd-566a08eda08a",
+      "texts": "<p><strong>&iquest;Qu&eacute; informaci&oacute;n debe dar cuando llama al 112?</strong></p>\r\n\r\n<ul>\r\n<li>Localizaci&oacute;n del <strong>lugar del accidente</strong> (v&iacute;a, n&uacute;mero, punto kilom&eacute;trico, localidad, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>N&uacute;mero y estado de los heridos, veh&iacute;culos</strong> implicados y toda la informaci&oacute;n que se pueda dar sobre ellos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Caracter&iacute;sticas del accidente</strong> (personas atrapadas, peligro de ca&iacute;da, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Su identidad</strong>;&nbsp;nombre, tel&eacute;fono, DNI, para que puedan verificar los datos y pedir m&aacute;s informaci&oacute;n si fuera necesario (no cuelgue hasta que le den la conformidad).</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, <strong>deber&aacute;</strong> avisar a la Autoridad o a sus agentes y <strong>permanecer o volver al lugar del accidente</strong> hasta su llegada, a menos que &eacute;stos le autoricen a abandonar el lugar, debiera prestar auxilio a los heridos o ser &eacute;l mismo atendido:</p>\r\n\r\n<ul>\r\n<li>Si <strong>aparentemente hubiera resultado herida o muerta alguna persona</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando sea <strong>necesario para restablecer la seguridad</strong> de la circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Cuando alguna de las personas</strong> implicadas en el accidente <strong>lo solicite</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>No ser&aacute; necesario</strong> avisarles, ni permanecer en el lugar del hecho, <strong>si s&oacute;lo se han producido heridas claramente leves</strong>, la seguridad de la circulaci&oacute;n est&aacute; restablecida <strong>y ninguna de las personas implicadas en el accidente lo solicita</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si presencia un accidente de circulación, ¿tiene obligación de avisar a la Autoridad o a sus agentes si solo hay heridos leves y la seguridad de la circulación está restablecida? Respuesta A: No, salvo que alguna de las personas implicadas en el accidente lo solicite. Respuesta B: Sí, siempre. Respuesta C: No, en ningún caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 852117465,
+      "pregunta": "Al <span title='ayudar, socorrer.'>auxiliar</span> a las víctimas de un <span title='siniestro, golpe.'>accidente</span> de tráfico, ¿debe darles alimentos o bebidas?",
+      "foto": 1195071,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "05",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.3 (8-2.3)",
+      "refLibroRed": "8-2.3",
+      "video_Preg": "tntp2209",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568495",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que lo pidan.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Alimentos no, pero si es recomendable darles de beber.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568495/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c12052996c56e7d5985d6d3409ddfd0c037167143ff2cc9a65cf8f9665c697ae",
+      "daily_Preg": "k6ruLTR3sWIeizDZ9Is",
+      "bunny_Preg": "fab765b3-37a3-4dd5-922d-5e9870ad4913",
+      "texts": "<p>El tercer paso, socorrer, es sin duda esencial. Puede parecer un error atender a los heridos en &ldquo;&uacute;ltimo lugar&rdquo;, pero hay que pensar que si se act&uacute;a directamente, la asistencia se retrasar&aacute; y se estar&aacute; expuesto a peligros innecesarios.</p>\r\n\r\n<p>La persona que auxilia tiene la misi&oacute;n de mantener en las mejores condiciones posibles al herido hasta que llegue la ayuda sanitaria.</p>\r\n<p>Como norma general, el comportamiento adecuado ser&aacute;:</p>\r\n\r\n<ul>\r\n<li>Actuar <strong>con rapidez pero sin precipitaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Establecer un <strong>ambiente de seguridad</strong>, tranquilizar a las v&iacute;ctimas y buscar la colaboraci&oacute;n de otras personas, procurando que act&uacute;en s&oacute;lo las necesarias para no estorbarse en la atenci&oacute;n a los accidentados.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Prestar a los heridos el auxilio que resulte m&aacute;s adecuado seg&uacute;n las circunstancias. El auxilio debe ser extremadamente cuidadoso con el fin de no agravar su estado. <strong>Si tiene dudas, debe abstenerse de actuar</strong> sobre los heridos y dedicarse a proteger, pedir auxilio y prestar apoyo emocional.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe <strong>atender en primer lugar a las v&iacute;ctimas inconscientes, con dificultades respiratorias graves o con hemorragias masivas</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Aflojar las prendas</strong> que puedan oprimir el cuello y las v&iacute;as respiratorias del herido (si es necesario cortarlas o rasgarlas para no moverle).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tapar a los heridos</strong> ligeramente <strong>incluso en verano</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No dar medicamentos, alcohol, pomadas, cremas, etc.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No dar de beber a los heridos como norma general, y menos bebidas alcoh&oacute;licas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Evitar que los heridos anden o hacerlos andar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Al auxiliar a las víctimas de un accidente de tráfico, ¿debe darles alimentos o bebidas? Respuesta A: No. Respuesta B: Sí, siempre que lo pidan. Respuesta C: Alimentos no, pero si es recomendable darles de beber.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85208894,
+      "pregunta": "¿Quién debe <span title='ejecutar, hacer.'>realizar</span> las actuaciones de soporte vital básico a las víctimas de un accidente?",
+      "foto": 1191087,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "05",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.3 (8-2.3)",
+      "refLibroRed": "8-2.3",
+      "video_Preg": "tntp2209",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568495",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "El <span title='particular, individual.'>personal</span> especializado, siempre.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Estas actuaciones <span title='en todos los casos o situaciones.'>siempre</span> deben realizarse en un hospital.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='particular, individual.'>personal</span> especializado, salvo que la <span title='conductor, peatón, viajero.'>persona</span> que le auxilie esté totalmente <span title='contrato con aseguradora.'>seguro</span> de conocerlas y <span title='capacidad de hacer.'>poder</span> realizarlas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568495/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c12052996c56e7d5985d6d3409ddfd0c037167143ff2cc9a65cf8f9665c697ae",
+      "daily_Preg": "k6ruLTR3sWIeizDZ9Is",
+      "bunny_Preg": "fab765b3-37a3-4dd5-922d-5e9870ad4913",
+      "texts": "<p>El tercer paso, socorrer, es sin duda esencial. Puede parecer un error atender a los heridos en &ldquo;&uacute;ltimo lugar&rdquo;, pero hay que pensar que si se act&uacute;a directamente, la asistencia se retrasar&aacute; y se estar&aacute; expuesto a peligros innecesarios.</p>\r\n\r\n<p>La persona que auxilia tiene la misi&oacute;n de mantener en las mejores condiciones posibles al herido hasta que llegue la ayuda sanitaria.</p>\r\n<p>Como norma general, el comportamiento adecuado ser&aacute;:</p>\r\n\r\n<ul>\r\n<li>Actuar <strong>con rapidez pero sin precipitaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Establecer un <strong>ambiente de seguridad</strong>, tranquilizar a las v&iacute;ctimas y buscar la colaboraci&oacute;n de otras personas, procurando que act&uacute;en s&oacute;lo las necesarias para no estorbarse en la atenci&oacute;n a los accidentados.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Prestar a los heridos el auxilio que resulte m&aacute;s adecuado seg&uacute;n las circunstancias. El auxilio debe ser extremadamente cuidadoso con el fin de no agravar su estado. <strong>Si tiene dudas, debe abstenerse de actuar</strong> sobre los heridos y dedicarse a proteger, pedir auxilio y prestar apoyo emocional.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe <strong>atender en primer lugar a las v&iacute;ctimas inconscientes, con dificultades respiratorias graves o con hemorragias masivas</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Aflojar las prendas</strong> que puedan oprimir el cuello y las v&iacute;as respiratorias del herido (si es necesario cortarlas o rasgarlas para no moverle).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tapar a los heridos</strong> ligeramente <strong>incluso en verano</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No dar medicamentos, alcohol, pomadas, cremas, etc.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No dar de beber a los heridos como norma general, y menos bebidas alcoh&oacute;licas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Evitar que los heridos anden o hacerlos andar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Quién debe realizar las actuaciones de soporte vital básico a las víctimas de un accidente? Respuesta A: El personal especializado, siempre. Respuesta B: Estas actuaciones siempre deben realizarse en un hospital. Respuesta C: El personal especializado, salvo que la persona que le auxilie esté totalmente seguro de conocerlas y poder realizarlas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 90008616,
+      "pregunta": "Acompañar a las víctimas de un accidente, ¿es importante?",
+      "foto": 190630,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "05",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.3 (8-2.3)",
+      "refLibroRed": "8-2.3",
+      "video_Preg": "tntp2209",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568495",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Sí, para transmitirles tranquilidad.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, es preferible dejarlas solas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, si su <span title='situación, circunstancia.'>estado</span> no reviste gravedad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568495/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c12052996c56e7d5985d6d3409ddfd0c037167143ff2cc9a65cf8f9665c697ae",
+      "daily_Preg": "k6ruLTR3sWIeizDZ9Is",
+      "bunny_Preg": "fab765b3-37a3-4dd5-922d-5e9870ad4913",
+      "texts": "<p>El tercer paso, socorrer, es sin duda esencial. Puede parecer un error atender a los heridos en &ldquo;&uacute;ltimo lugar&rdquo;, pero hay que pensar que si se act&uacute;a directamente, la asistencia se retrasar&aacute; y se estar&aacute; expuesto a peligros innecesarios.</p>\r\n\r\n<p>La persona que auxilia tiene la misi&oacute;n de mantener en las mejores condiciones posibles al herido hasta que llegue la ayuda sanitaria.</p>\r\n<p>Como norma general, el comportamiento adecuado ser&aacute;:</p>\r\n\r\n<ul>\r\n<li>Actuar <strong>con rapidez pero sin precipitaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Establecer un <strong>ambiente de seguridad</strong>, tranquilizar a las v&iacute;ctimas y buscar la colaboraci&oacute;n de otras personas, procurando que act&uacute;en s&oacute;lo las necesarias para no estorbarse en la atenci&oacute;n a los accidentados.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Prestar a los heridos el auxilio que resulte m&aacute;s adecuado seg&uacute;n las circunstancias. El auxilio debe ser extremadamente cuidadoso con el fin de no agravar su estado. <strong>Si tiene dudas, debe abstenerse de actuar</strong> sobre los heridos y dedicarse a proteger, pedir auxilio y prestar apoyo emocional.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe <strong>atender en primer lugar a las v&iacute;ctimas inconscientes, con dificultades respiratorias graves o con hemorragias masivas</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Aflojar las prendas</strong> que puedan oprimir el cuello y las v&iacute;as respiratorias del herido (si es necesario cortarlas o rasgarlas para no moverle).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tapar a los heridos</strong> ligeramente <strong>incluso en verano</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No dar medicamentos, alcohol, pomadas, cremas, etc.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No dar de beber a los heridos como norma general, y menos bebidas alcoh&oacute;licas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Evitar que los heridos anden o hacerlos andar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Acompañar a las víctimas de un accidente, ¿es importante? Respuesta A: Sí, para transmitirles tranquilidad. Respuesta B: No, es preferible dejarlas solas. Respuesta C: No, si su estado no reviste gravedad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 90007686,
+      "pregunta": "A un <span title='lesionado, accidentado.'>herido</span> en accidente, ¿debe darle <span title='alguno, uno o más.'>algún</span> tranquilizante?",
+      "foto": 190630,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "05",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.3 (8-2.3)",
+      "refLibroRed": "8-2.3",
+      "video_Preg": "tntp2209",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568495",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque <span title='de esta manera.'>así</span> sufre menos y se tranquiliza.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando el <span title='lesionado, accidentado.'>herido</span> me lo pide yo se lo daré.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568495/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c12052996c56e7d5985d6d3409ddfd0c037167143ff2cc9a65cf8f9665c697ae",
+      "daily_Preg": "k6ruLTR3sWIeizDZ9Is",
+      "bunny_Preg": "fab765b3-37a3-4dd5-922d-5e9870ad4913",
+      "texts": "<p>El tercer paso, socorrer, es sin duda esencial. Puede parecer un error atender a los heridos en &ldquo;&uacute;ltimo lugar&rdquo;, pero hay que pensar que si se act&uacute;a directamente, la asistencia se retrasar&aacute; y se estar&aacute; expuesto a peligros innecesarios.</p>\r\n\r\n<p>La persona que auxilia tiene la misi&oacute;n de mantener en las mejores condiciones posibles al herido hasta que llegue la ayuda sanitaria.</p>\r\n<p>Como norma general, el comportamiento adecuado ser&aacute;:</p>\r\n\r\n<ul>\r\n<li>Actuar <strong>con rapidez pero sin precipitaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Establecer un <strong>ambiente de seguridad</strong>, tranquilizar a las v&iacute;ctimas y buscar la colaboraci&oacute;n de otras personas, procurando que act&uacute;en s&oacute;lo las necesarias para no estorbarse en la atenci&oacute;n a los accidentados.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Prestar a los heridos el auxilio que resulte m&aacute;s adecuado seg&uacute;n las circunstancias. El auxilio debe ser extremadamente cuidadoso con el fin de no agravar su estado. <strong>Si tiene dudas, debe abstenerse de actuar</strong> sobre los heridos y dedicarse a proteger, pedir auxilio y prestar apoyo emocional.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe <strong>atender en primer lugar a las v&iacute;ctimas inconscientes, con dificultades respiratorias graves o con hemorragias masivas</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Aflojar las prendas</strong> que puedan oprimir el cuello y las v&iacute;as respiratorias del herido (si es necesario cortarlas o rasgarlas para no moverle).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tapar a los heridos</strong> ligeramente <strong>incluso en verano</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No dar medicamentos, alcohol, pomadas, cremas, etc.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No dar de beber a los heridos como norma general, y menos bebidas alcoh&oacute;licas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Evitar que los heridos anden o hacerlos andar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: A un herido en accidente, ¿debe darle algún tranquilizante? Respuesta A: Sí, porque así sufre menos y se tranquiliza. Respuesta B: No. Respuesta C: Cuando el herido me lo pide yo se lo daré.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100010907,
+      "pregunta": "A un <span title='lesionado, accidentado.'>herido</span> en accidente, ¿debe darle <span title='alguno, uno o más.'>algún</span> medicamento?",
+      "foto": 190630,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "05",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.3 (8-2.3)",
+      "refLibroRed": "8-2.3",
+      "video_Preg": "tntp2209",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568495",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque <span title='de esta manera.'>así</span> sufre menos y se tranquiliza.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando el <span title='lesionado, accidentado.'>herido</span> me lo pida yo se lo daré.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568495/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c12052996c56e7d5985d6d3409ddfd0c037167143ff2cc9a65cf8f9665c697ae",
+      "daily_Preg": "k6ruLTR3sWIeizDZ9Is",
+      "bunny_Preg": "fab765b3-37a3-4dd5-922d-5e9870ad4913",
+      "texts": "<p>El tercer paso, socorrer, es sin duda esencial. Puede parecer un error atender a los heridos en &ldquo;&uacute;ltimo lugar&rdquo;, pero hay que pensar que si se act&uacute;a directamente, la asistencia se retrasar&aacute; y se estar&aacute; expuesto a peligros innecesarios.</p>\r\n\r\n<p>La persona que auxilia tiene la misi&oacute;n de mantener en las mejores condiciones posibles al herido hasta que llegue la ayuda sanitaria.</p>\r\n<p>Como norma general, el comportamiento adecuado ser&aacute;:</p>\r\n\r\n<ul>\r\n<li>Actuar <strong>con rapidez pero sin precipitaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Establecer un <strong>ambiente de seguridad</strong>, tranquilizar a las v&iacute;ctimas y buscar la colaboraci&oacute;n de otras personas, procurando que act&uacute;en s&oacute;lo las necesarias para no estorbarse en la atenci&oacute;n a los accidentados.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Prestar a los heridos el auxilio que resulte m&aacute;s adecuado seg&uacute;n las circunstancias. El auxilio debe ser extremadamente cuidadoso con el fin de no agravar su estado. <strong>Si tiene dudas, debe abstenerse de actuar</strong> sobre los heridos y dedicarse a proteger, pedir auxilio y prestar apoyo emocional.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe <strong>atender en primer lugar a las v&iacute;ctimas inconscientes, con dificultades respiratorias graves o con hemorragias masivas</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Aflojar las prendas</strong> que puedan oprimir el cuello y las v&iacute;as respiratorias del herido (si es necesario cortarlas o rasgarlas para no moverle).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tapar a los heridos</strong> ligeramente <strong>incluso en verano</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No dar medicamentos, alcohol, pomadas, cremas, etc.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No dar de beber a los heridos como norma general, y menos bebidas alcoh&oacute;licas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Evitar que los heridos anden o hacerlos andar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: A un herido en accidente, ¿debe darle algún medicamento? Respuesta A: Sí, porque así sufre menos y se tranquiliza. Respuesta B: No. Respuesta C: Cuando el herido me lo pida yo se lo daré.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 320364,
+      "pregunta": "Con un <span title='lesionado, accidentado.'>herido</span> en accidente. ¿Qué debe <span title='efectuar, realizar.'>hacer</span> primero?",
+      "foto": 17403,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.1 (8-3.1)",
+      "refLibroRed": "8-3.1",
+      "video_Preg": "tntp2211",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568490",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Comprobar la respiración, el <span title='latido.'>pulso</span> y si está consciente.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Llevarlo al <span title='centro sanatorio.'>hospital</span> en mi <span title='automóvil, turismo, camión...'>vehículo</span> para que lo vean.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Darle alguna bebida.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568490/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=65c74d6658d58057e7ac1f72eddd57ee0a073fb2b534004d84b09bd22b774954",
+      "daily_Preg": "k5NvPWXmuYMKdTDZ9Ia",
+      "bunny_Preg": "1e7695bf-eb0a-4481-992b-e54319fbf9d7",
+      "texts": "<p>Antes de socorrer a un herido debe valorar su estado. En el caso de que exista m&aacute;s de uno, debe valorar el estado de todos antes de comenzar a socorrer a ninguno.</p>\r\n\r\n<p>Lo primero que se debe valorar de un herido son sus funciones vitales: <strong>consciencia, respiraci&oacute;n y circulaci&oacute;n</strong>, ya que si alguna de ellas falla su vida corre peligro.</p>\r\n\r\n<p>Esta valoraci&oacute;n ha de ser ordenada y breve, menos de 15 segundos.</p>",
+      "style": "",
+      "readable": "Pregunta: Con un herido en accidente. ¿Qué debe hacer primero? Respuesta A: Comprobar la respiración, el pulso y si está consciente. Respuesta B: Llevarlo al hospital en mi vehículo para que lo vean. Respuesta C: Darle alguna bebida.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85208815,
+      "pregunta": "Para <span title='ayudar, socorrer.'>auxiliar</span> a un <span title='lesionado, accidentado.'>herido</span> en <span title='siniestro, golpe.'>accidente</span> de circulación. ¿Qué debe hacer?",
+      "foto": 1194781,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.1 (8-3.1)",
+      "refLibroRed": "8-3.1",
+      "video_Preg": "tntp2207",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568537",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Pedir <span title='colaboración.'>ayuda</span> y controlar su respiración.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Pedir <span title='colaboración.'>ayuda</span> cuando sea necesaria y sentar al herido.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Pedir <span title='colaboración.'>ayuda</span> y <span title='entregar'>dar</span> al <span title='lesionado, accidentado.'>herido</span> una bebida para animarle.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568537/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5fbd4641b839c60f9307b43231ef011bcd9686036b6b23aa58af40805f0fa341",
+      "daily_Preg": "k2d7GHOdaUuT20DZ9Ic",
+      "bunny_Preg": "2666aa93-7bf7-42b5-b4bd-566a08eda08a",
+      "texts": "<p>Antes de socorrer a un herido debe valorar su estado. En el caso de que exista m&aacute;s de uno, debe valorar el estado de todos antes de comenzar a socorrer a ninguno.</p>\r\n\r\n<p>Lo primero que se debe valorar de un herido son sus funciones vitales: <strong>consciencia, respiraci&oacute;n y circulaci&oacute;n</strong>, ya que si alguna de ellas falla su vida corre peligro.</p>\r\n\r\n<p>Esta valoraci&oacute;n ha de ser ordenada y breve, menos de 15 segundos.</p>",
+      "style": "",
+      "readable": "Pregunta: Para auxiliar a un herido en accidente de circulación. ¿Qué debe hacer? Respuesta A: Pedir ayuda y controlar su respiración. Respuesta B: Pedir ayuda cuando sea necesaria y sentar al herido. Respuesta C: Pedir ayuda y dar al herido una bebida para animarle.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85208056,
+      "pregunta": "¿Es <span title='hace falta.'>necesario</span> <span title='ver, mirar con atención.'>comprobar</span> si un <span title='lesionado, accidentado.'>herido</span> en un <span title='siniestro, golpe.'>accidente</span> está <span title='con capacidad de comprender y responder a estímulos.'>consciente</span> o respira?",
+      "foto": 1192379,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.1 (8-3.1)",
+      "refLibroRed": "8-3.1",
+      "video_Preg": "tntp2211",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568490",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "No es necesario, como <span title='ley.'>norma</span> general.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, para valorar la gravedad de su estado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, eso es <span title='obligación.'>responsabilidad</span> de los servicios de urgencia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568490/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=65c74d6658d58057e7ac1f72eddd57ee0a073fb2b534004d84b09bd22b774954",
+      "daily_Preg": "k5NvPWXmuYMKdTDZ9Ia",
+      "bunny_Preg": "1e7695bf-eb0a-4481-992b-e54319fbf9d7",
+      "texts": "<p>Antes de socorrer a un herido debe valorar su estado. En el caso de que exista m&aacute;s de uno, debe valorar el estado de todos antes de comenzar a socorrer a ninguno.</p>\r\n\r\n<p>Lo primero que se debe valorar de un herido son sus funciones vitales: <strong>consciencia, respiraci&oacute;n y circulaci&oacute;n</strong>, ya que si alguna de ellas falla su vida corre peligro.</p>\r\n\r\n<p>Esta valoraci&oacute;n ha de ser ordenada y breve, menos de 15 segundos.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Es necesario comprobar si un herido en un accidente está consciente o respira? Respuesta A: No es necesario, como norma general. Respuesta B: Sí, para valorar la gravedad de su estado. Respuesta C: No, eso es responsabilidad de los servicios de urgencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85208806,
+      "pregunta": "Cuando un <span title='automóvil, turismo, camión...'>vehículo</span> accidentado comienza a arder, ¿qué se debe <span title='efectuar, realizar.'>hacer</span> primero?",
+      "foto": 1192332,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.2.1 (8-3.2)",
+      "refLibroRed": "8-3.2",
+      "video_Preg": "tntp2213",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568503",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Sacar rápidamente a los heridos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Apagar el fuego.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Ir a <span title='investigar, examinar.'>buscar</span> ayuda.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568503/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=0a766c2a8d8f8146e7a710575ea03c1e554fa3a5a4880885cf84f027ff5e965b",
+      "daily_Preg": "k7lsAqmkDdFp4iDZ9Ik",
+      "bunny_Preg": "2ac3e15d-b0bc-4222-8e05-298af9501756",
+      "texts": "<p>Como norma general, <strong>a los heridos no se les debe mover</strong> salvo que sea imprescindible. Siempre es preferible esperar la ayuda especializada, ya que ellos podr&aacute;n sacarlos del veh&iacute;culo sin dificultad cuando corten la chapa, retiren las puertas, etc. Adem&aacute;s, tanto la evaluaci&oacute;n primaria de la v&iacute;ctima como la mayor&iacute;a de las actuaciones importantes, a menudo pueden realizarse con el herido en el veh&iacute;culo.</p>\r\n\r\n<p>No obstante, en c<strong>asos excepcionales</strong> en los que la vida de los heridos est&eacute; en peligro, <strong>se considera indispensable sacarlos</strong> del veh&iacute;culo.</p>\r\n<p>Algunos de estos casos son:</p>\r\n\r\n<ul>\r\n<li>Cuando exista un <strong>alto riesgo de incendio</strong> o de sufrir un nuevo accidente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando <strong>sea necesario realizar la reanimaci&oacute;n cardio-pulmonar</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando <strong>sea necesario colocarlo en posici&oacute;n lateral</strong> de seguridad.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos <strong>se deber&aacute; tratar al herido con sumo cuidado</strong> para no provocarle m&aacute;s lesiones; los pasos a seguir son:</p>\r\n\r\n<ul>\r\n<li>Observar que <strong>el cuerpo est&eacute; libre</strong> (que los pies no est&aacute;n enganchados en los pedales, quitarle el cintur&oacute;n, etc.). Si est&aacute; atrapado busque ayuda especializada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar al herido</strong>, especialmente cuando se sospeche que tiene lesi&oacute;n vertebral o medular (el herido dice que no puede mover o sentir alguna parte del cuerpo o cuando haya traumatismo por encima de los hombros y consciencia alterada).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Colocarse detr&aacute;s de la v&iacute;ctima</strong>, para poder sujetarla correctamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una vez sujeto, y siempre <strong>manteniendo el eje cabeza-cuello-tronco alineado (como un bloque r&iacute;gido)</strong>, se le sacar&aacute; evitando que su cuello se mueva.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Cuando un vehículo accidentado comienza a arder, ¿qué se debe hacer primero? Respuesta A: Sacar rápidamente a los heridos. Respuesta B: Apagar el fuego. Respuesta C: Ir a buscar ayuda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 90007612,
+      "pregunta": "En un <span title='siniestro, golpe.'>accidente</span> de <span title='circulación.'>tráfico</span> en el que esté implicado...",
+      "foto": 1193185,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.2.1 (8-3.2)",
+      "refLibroRed": "8-3.2",
+      "video_Preg": "tntp2213",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568503",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "deberá sacar a los heridos rápidamente de los vehículos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "si <span title='alguno, uno o más.'>algún</span> <span title='lesionado, accidentado.'>herido</span> está <span title='desmayado, sin conocimiento.'>inconsciente</span> deberá hacerle un <span title='presión sobre los músculos.'>masaje</span> cardíaco, aun <span title='adentro, en el interior.'>dentro</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "no intentará sacar al <span title='lesionado, accidentado.'>herido</span> <span title='indica límite o tope.'>hasta</span> que no llegue la <span title='colaboración.'>ayuda</span> especializada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568503/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=0a766c2a8d8f8146e7a710575ea03c1e554fa3a5a4880885cf84f027ff5e965b",
+      "daily_Preg": "k7lsAqmkDdFp4iDZ9Ik",
+      "bunny_Preg": "2ac3e15d-b0bc-4222-8e05-298af9501756",
+      "texts": "<p>Como norma general, <strong>a los heridos no se les debe mover</strong> salvo que sea imprescindible. Siempre es preferible esperar la ayuda especializada, ya que ellos podr&aacute;n sacarlos del veh&iacute;culo sin dificultad cuando corten la chapa, retiren las puertas, etc. Adem&aacute;s, tanto la evaluaci&oacute;n primaria de la v&iacute;ctima como la mayor&iacute;a de las actuaciones importantes, a menudo pueden realizarse con el herido en el veh&iacute;culo.</p>\r\n\r\n<p>No obstante, en c<strong>asos excepcionales</strong> en los que la vida de los heridos est&eacute; en peligro, <strong>se considera indispensable sacarlos</strong> del veh&iacute;culo.</p>\r\n<p>Algunos de estos casos son:</p>\r\n\r\n<ul>\r\n<li>Cuando exista un <strong>alto riesgo de incendio</strong> o de sufrir un nuevo accidente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando <strong>sea necesario realizar la reanimaci&oacute;n cardio-pulmonar</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando <strong>sea necesario colocarlo en posici&oacute;n lateral</strong> de seguridad.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos <strong>se deber&aacute; tratar al herido con sumo cuidado</strong> para no provocarle m&aacute;s lesiones; los pasos a seguir son:</p>\r\n\r\n<ul>\r\n<li>Observar que <strong>el cuerpo est&eacute; libre</strong> (que los pies no est&aacute;n enganchados en los pedales, quitarle el cintur&oacute;n, etc.). Si est&aacute; atrapado busque ayuda especializada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar al herido</strong>, especialmente cuando se sospeche que tiene lesi&oacute;n vertebral o medular (el herido dice que no puede mover o sentir alguna parte del cuerpo o cuando haya traumatismo por encima de los hombros y consciencia alterada).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Colocarse detr&aacute;s de la v&iacute;ctima</strong>, para poder sujetarla correctamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una vez sujeto, y siempre <strong>manteniendo el eje cabeza-cuello-tronco alineado (como un bloque r&iacute;gido)</strong>, se le sacar&aacute; evitando que su cuello se mueva.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En un accidente de tráfico en el que esté implicado... Respuesta A: deberá sacar a los heridos rápidamente de los vehículos. Respuesta B: si algún herido está inconsciente deberá hacerle un masaje cardíaco, aun dentro del vehículo. Respuesta C: no intentará sacar al herido hasta que no llegue la ayuda especializada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 6173,
+      "pregunta": "En ciertos casos, ¿por qué es aconsejable <span title='colocar.'>poner</span> a los heridos en <span title='situación, ubicación.'>posición</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> de <span title='control, protección.'>seguridad</span> o de defensa?",
+      "foto": 190641,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "11",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.2.2 (8-3.2)",
+      "refLibroRed": "8-3.2",
+      "video_Preg": "tntp2213",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568503",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Para que recuperen el conocimiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Para <span title='impedir, eludir.'>evitar</span> que se asfixie.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Para mejorar la <span title='movimiento.'>circulación</span> de la sangre.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568503/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=0a766c2a8d8f8146e7a710575ea03c1e554fa3a5a4880885cf84f027ff5e965b",
+      "daily_Preg": "k7lsAqmkDdFp4iDZ9Ik",
+      "bunny_Preg": "2ac3e15d-b0bc-4222-8e05-298af9501756",
+      "texts": "<p><strong>La Posici&oacute;n Lateral de Seguridad (PLS) consiste en colocar al herido de lado con la boca m&aacute;s baja</strong>, ya que as&iacute; la lengua no caer&aacute; hacia atr&aacute;s, sino a un lado de la boca y se favorece la salida de v&oacute;mitos y sangre.</p>\r\n\r\n<p><strong>Se colocar&aacute;</strong> en esta posici&oacute;n <strong>a las personas que est&aacute;n inconscientes que respiran</strong>, cuando:</p>\r\n\r\n<ul>\r\n<li>Comienzan a vomitar o a sangrar por la boca, ya que pueden atragantarse.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sangran por el o&iacute;do (sobre el o&iacute;do que sangra).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Est&eacute; solo y tenga que abandonarlo temporalmente para pedir auxilio.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En ciertos casos, ¿por qué es aconsejable poner a los heridos en posición lateral de seguridad o de defensa? Respuesta A: Para que recuperen el conocimiento. Respuesta B: Para evitar que se asfixie. Respuesta C: Para mejorar la circulación de la sangre.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 320598,
+      "pregunta": "Como <span title='ley.'>norma</span> general, si un <span title='lesionado, accidentado.'>herido</span> en <span title='siniestro, golpe.'>accidente</span> ha perdido el conocimiento, ¿cómo se le debe colocar?",
+      "foto": 1191655,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "11",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.2.2 (8-3.2)",
+      "refLibroRed": "8-3.2",
+      "video_Preg": "TNTP2213",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568503",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Acostado boca abajo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Acostado boca arriba.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Acostado de <span title='costado.'>lado</span> en <span title='situación, ubicación.'>posición</span> de defensa.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568503/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=0a766c2a8d8f8146e7a710575ea03c1e554fa3a5a4880885cf84f027ff5e965b",
+      "daily_Preg": "k7lsAqmkDdFp4iDZ9Ik",
+      "bunny_Preg": "2ac3e15d-b0bc-4222-8e05-298af9501756",
+      "texts": "<p><strong>La Posici&oacute;n Lateral de Seguridad (PLS) consiste en colocar al herido de lado con la boca m&aacute;s baja</strong>, ya que as&iacute; la lengua no caer&aacute; hacia atr&aacute;s, sino a un lado de la boca y se favorece la salida de v&oacute;mitos y sangre.</p>\r\n\r\n<p><strong>Se colocar&aacute;</strong> en esta posici&oacute;n <strong>a las personas que est&aacute;n inconscientes que respiran</strong>, cuando:</p>\r\n\r\n<ul>\r\n<li>Comienzan a vomitar o a sangrar por la boca, ya que pueden atragantarse.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sangran por el o&iacute;do (sobre el o&iacute;do que sangra).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Est&eacute; solo y tenga que abandonarlo temporalmente para pedir auxilio.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, si un herido en accidente ha perdido el conocimiento, ¿cómo se le debe colocar? Respuesta A: Acostado boca abajo. Respuesta B: Acostado boca arriba. Respuesta C: Acostado de lado en posición de defensa.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 90008260,
+      "pregunta": "La reanimación de un accidentado, ¿cuánto <span title='estado del clima.'>tiempo</span> debe durar?",
+      "foto": 190652,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.2.3 (8-3.2)",
+      "refLibroRed": "8-3.2",
+      "video_Preg": "tntp2213",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568503",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "5 minutos como máximo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Si <span title='detrás, más tarde.'>después</span> de 2 minutos no ha recuperado es mejor dejarlo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Hasta que se recupere o llegue la <span title='colaboración.'>ayuda</span> médica.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568503/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=0a766c2a8d8f8146e7a710575ea03c1e554fa3a5a4880885cf84f027ff5e965b",
+      "daily_Preg": "k7lsAqmkDdFp4iDZ9Ik",
+      "bunny_Preg": "2ac3e15d-b0bc-4222-8e05-298af9501756",
+      "texts": "<p>Si comprueba que <strong>un herido no respira</strong>, se le debe <strong>realizar</strong> inmediatamente la t&eacute;cnica de <strong>Resucitaci&oacute;n Cardiopulmonar (RCP)</strong>, ya que est&aacute; en parada cardiorrespiratoria.</p>\r\n\r\n<p>El objetivo de la RCP es aportar flujo sangu&iacute;neo y ox&iacute;geno al coraz&oacute;n y al cerebro, mediante maniobras como la respiraci&oacute;n boca a boca y el masaje cardiaco. Estas maniobras aplicadas en los primeros minutos pueden evitar la muerte y minimizar las secuelas del herido.</p>\r\n<p>Los pasos a seguir son:</p>\r\n\r\n<p><strong>1- Realizar las compresiones tor&aacute;cicas</strong>. Para ello se debe:</p>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Colocar al herido sobre un <strong>plano duro y boca arriba</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Arrodillarse a su lado a la altura del pecho.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Colocar <strong>el tal&oacute;n de la mano en el centro del pecho y el tal&oacute;n de su otra mano sobre la primera</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li><strong>Entrelazar los dedos</strong> y asegurarse de que <strong>no aplica la presi&oacute;n</strong> sobre las costillas, abdomen o el final del estern&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Colocar los <strong>brazos rectos</strong> (perpendicular al pecho) y <strong>dejar caer el peso del cuerpo para presionar el pecho 4-5 cm</strong> (sin doblar los brazos).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Dejar de presionar sin perder contacto con el herido y repetir la compresi&oacute;n hasta alcanzar un total de <strong>30 compresiones</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>El tiempo empleado en la compresi&oacute;n y descompresi&oacute;n debe ser igual.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>2- Despu&eacute;s de las 30 compresiones debe realizar 2 insuflaciones boca a boca</strong>.</p>\r\n<p>Para ello se debe:</p>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li><strong>Mantener abierta la v&iacute;a a&eacute;rea</strong> con la maniobra frente-ment&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li><strong>Pinzar</strong> la parte blanda de <strong>la nariz</strong> con los dedos &iacute;ndice y pulgar de la mano que tiene colocada en la frente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Inspirar aire normalmente y colocar los labios alrededor de la boca abierta de la v&iacute;ctima asegurando que sellan correctamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li><strong>Expirar el aire en la boca del herido mientras observa que el pecho se eleva</strong> con una duraci&oacute;n aproximada de un segundo; en caso contrario, debe comprobar que la maniobra frente-ment&oacute;n se ha realizado correctamente y que la boca no est&aacute; obstruida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Mantener la maniobra frente-ment&oacute;n, retirar su boca y observar como desciende el pecho al salir el aire.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Si la primera insuflaci&oacute;n ha sido eficaz, se debe realizar una 2&ordf; insuflaci&oacute;n de la misma forma.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Si no entra aire, repetir las 30 compresiones e intentar de nuevo las ventilaciones.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>3- A continuaci&oacute;n colocar de nuevo las manos en el centro del pecho y continuar realizando compresiones y ventilaciones a un ritmo de 30/2.</strong></p>\r\n\r\n<p><strong>Si</strong> por alg&uacute;n motivo <strong>no se pudieran realizar insuflaciones</strong>, <strong>realizar</strong> &uacute;nicamente <strong>compresiones</strong> tor&aacute;cicas <strong>a una frecuencia</strong> continua <strong>de 100 por minuto</strong> (algo menos de 2 por segundo).</p>\r\n\r\n<p>Si hay m&aacute;s de un reanimador, deben alternarse cada 1-2 minutos para prevenir la fatiga, procurando tardar lo m&iacute;nimo posible en el cambio.</p>",
+      "style": "",
+      "readable": "Pregunta: La reanimación de un accidentado, ¿cuánto tiempo debe durar? Respuesta A: 5 minutos como máximo. Respuesta B: Si después de 2 minutos no ha recuperado es mejor dejarlo. Respuesta C: Hasta que se recupere o llegue la ayuda médica.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 320685,
+      "pregunta": "Con un <span title='lesionado, accidentado.'>herido</span> con <span title='inmovilización.'>parada</span> respiratoria, ¿qué debe hacer?",
+      "foto": 190636,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.2.3 (8-3.2)",
+      "refLibroRed": "8-3.2",
+      "video_Preg": "TNTP2213",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568503",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Darle masaje.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Hacerle la <span title='inspiración y espiración.'>respiración</span> artificial.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Colocarle en <span title='situación, ubicación.'>posición</span> de defensa.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568503/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=0a766c2a8d8f8146e7a710575ea03c1e554fa3a5a4880885cf84f027ff5e965b",
+      "daily_Preg": "k7lsAqmkDdFp4iDZ9Ik",
+      "bunny_Preg": "2ac3e15d-b0bc-4222-8e05-298af9501756",
+      "texts": "<p>Si comprueba que <strong>un herido no respira</strong>, se le debe <strong>realizar</strong> inmediatamente la t&eacute;cnica de <strong>Resucitaci&oacute;n Cardiopulmonar (RCP)</strong>, ya que est&aacute; en parada cardiorrespiratoria.</p>\r\n\r\n<p>El objetivo de la RCP es aportar flujo sangu&iacute;neo y ox&iacute;geno al coraz&oacute;n y al cerebro, mediante maniobras como la respiraci&oacute;n boca a boca y el masaje cardiaco. Estas maniobras aplicadas en los primeros minutos pueden evitar la muerte y minimizar las secuelas del herido.</p>\r\n<p>Los pasos a seguir son:</p>\r\n\r\n<p><strong>1- Realizar las compresiones tor&aacute;cicas</strong>. Para ello se debe:</p>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Colocar al herido sobre un <strong>plano duro y boca arriba</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Arrodillarse a su lado a la altura del pecho.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Colocar <strong>el tal&oacute;n de la mano en el centro del pecho y el tal&oacute;n de su otra mano sobre la primera</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li><strong>Entrelazar los dedos</strong> y asegurarse de que <strong>no aplica la presi&oacute;n</strong> sobre las costillas, abdomen o el final del estern&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Colocar los <strong>brazos rectos</strong> (perpendicular al pecho) y <strong>dejar caer el peso del cuerpo para presionar el pecho 4-5 cm</strong> (sin doblar los brazos).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Dejar de presionar sin perder contacto con el herido y repetir la compresi&oacute;n hasta alcanzar un total de <strong>30 compresiones</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>El tiempo empleado en la compresi&oacute;n y descompresi&oacute;n debe ser igual.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>2- Despu&eacute;s de las 30 compresiones debe realizar 2 insuflaciones boca a boca</strong>.</p>\r\n<p>Para ello se debe:</p>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li><strong>Mantener abierta la v&iacute;a a&eacute;rea</strong> con la maniobra frente-ment&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li><strong>Pinzar</strong> la parte blanda de <strong>la nariz</strong> con los dedos &iacute;ndice y pulgar de la mano que tiene colocada en la frente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Inspirar aire normalmente y colocar los labios alrededor de la boca abierta de la v&iacute;ctima asegurando que sellan correctamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li><strong>Expirar el aire en la boca del herido mientras observa que el pecho se eleva</strong> con una duraci&oacute;n aproximada de un segundo; en caso contrario, debe comprobar que la maniobra frente-ment&oacute;n se ha realizado correctamente y que la boca no est&aacute; obstruida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Mantener la maniobra frente-ment&oacute;n, retirar su boca y observar como desciende el pecho al salir el aire.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Si la primera insuflaci&oacute;n ha sido eficaz, se debe realizar una 2&ordf; insuflaci&oacute;n de la misma forma.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Si no entra aire, repetir las 30 compresiones e intentar de nuevo las ventilaciones.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>3- A continuaci&oacute;n colocar de nuevo las manos en el centro del pecho y continuar realizando compresiones y ventilaciones a un ritmo de 30/2.</strong></p>\r\n\r\n<p><strong>Si</strong> por alg&uacute;n motivo <strong>no se pudieran realizar insuflaciones</strong>, <strong>realizar</strong> &uacute;nicamente <strong>compresiones</strong> tor&aacute;cicas <strong>a una frecuencia</strong> continua <strong>de 100 por minuto</strong> (algo menos de 2 por segundo).</p>\r\n\r\n<p>Si hay m&aacute;s de un reanimador, deben alternarse cada 1-2 minutos para prevenir la fatiga, procurando tardar lo m&iacute;nimo posible en el cambio.</p>",
+      "style": "",
+      "readable": "Pregunta: Con un herido con parada respiratoria, ¿qué debe hacer? Respuesta A: Darle masaje. Respuesta B: Hacerle la respiración artificial. Respuesta C: Colocarle en posición de defensa.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100010669,
+      "pregunta": "Si un <span title='lesionado, accidentado.'>herido</span> tiene una <span title='sangrante, sangre que fluye.'>hemorragia</span> en el brazo, ¿qué debe hacer?",
+      "foto": 190630,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "13",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.2.4 (8-3.2)",
+      "refLibroRed": "8-3.2",
+      "video_Preg": "tntp2215",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568508",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Darle pomada en la herida.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Taponar la herida y levantarle el brazo.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Hacer un torniquete, como <span title='ley.'>norma</span> general.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568508/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9d0aa0df42bb5ce044e11f299475c661ff0d06e29cb56273a75a8efba3ff3e3f",
+      "daily_Preg": "k77Uj8tCKtLC2wDZ9Jm",
+      "bunny_Preg": "759d9eaf-5909-42cb-a3d4-358d45485044",
+      "texts": "<p><strong>1.</strong></p>\r\n<p>Realizar <strong>presi&oacute;n directamente sobre el punto sangrante</strong>. Se debe poner alguna gasa, venda o trapo limpio, sin levantarlo <strong>ni cambiarlo</strong> aunque se manche para evitar que vuelva a sangrar. Recomendable usar guantes.</p>\r\n\r\n<p><strong>2.</strong></p>\r\n<p>Si con la presi&oacute;n sobre la herida no es suficiente, hay que <strong>elevar el miembro afectado</strong> manteniendo la presi&oacute;n. As&iacute; se dificulta la salida de la sangre por la herida.</p>\r\n\r\n<p><strong>3.</strong></p>\r\n<p>Si la presi&oacute;n junto con la elevaci&oacute;n del miembro no es suficiente, ser&aacute; necesario adem&aacute;s, <strong>presionar la arteria correspondiente en su tramo anterior a la herida</strong>.</p>\r\n\r\n<p><strong>4.</strong></p>\r\n<p>Como <strong>&uacute;ltimo recurso</strong> se puede realizar un <strong>torniquete</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un herido tiene una hemorragia en el brazo, ¿qué debe hacer? Respuesta A: Darle pomada en la herida. Respuesta B: Taponar la herida y levantarle el brazo. Respuesta C: Hacer un torniquete, como norma general.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 90002092,
+      "pregunta": "Ante un <span title='el que conduce la motocicleta.'>motorista</span> accidentado con una <span title='sangrante, sangre que fluye.'>hemorragia</span> por la nariz, la actuación correcta es...",
+      "foto": 17404,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "14",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.2.5 (8-3.2)",
+      "refLibroRed": "8-3.2",
+      "video_Preg": "tntp2215",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568508",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "no realizarle <span title='jamás.'>nunca</span> taponamientos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "retirarle el <span title='protector de la cabeza.'>casco</span> para realizarle un taponamiento.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "colocarle boca <span title='encima, en la parte alta.'>arriba</span> para que deje de sangrar.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568508/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9d0aa0df42bb5ce044e11f299475c661ff0d06e29cb56273a75a8efba3ff3e3f",
+      "daily_Preg": "k77Uj8tCKtLC2wDZ9Jm",
+      "bunny_Preg": "759d9eaf-5909-42cb-a3d4-358d45485044",
+      "texts": "<p>Este tipo de hemorragias <strong>son especialmente peligrosas</strong>, ya que al derramarse la sangre internamente, no se aprecia su p&eacute;rdida y puede da&ntilde;ar alg&uacute;n &oacute;rgano del cuerpo. Existe la posibilidad de que la sangre derramada internamente salga al exterior por los orificios naturales del cuerpo (hemorragia exteriorizada).<strong> </strong></p>\r\n\r\n\r\n\r\n<p>Si la sangre sale <strong>por el o&iacute;do</strong>, <strong>puede</strong> ser debido a una <strong>fractura de la base del cr&aacute;neo</strong>. En este caso <strong>se debe colocar al herido en la posici&oacute;n de defensa</strong> o PLS <strong>sobre el o&iacute;do que sangra</strong> y cubrir el o&iacute;do con una gasa est&eacute;ril (<strong>nunca taponar</strong>).</p>\r\n\r\n\r\n\r\n<p>Si la sangre sale <strong>por la nariz</strong>, <strong>puede</strong> ser debido a una <strong>fractura del cr&aacute;neo</strong>. En este caso <strong>si el herido est&aacute; inconsciente se le colocar&aacute; en posici&oacute;n de seguridad</strong>.</p>\r\n\r\n\r\n\r\n<p>Si sangra <strong>por la boca</strong>, puede ser debido a:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Una lesi&oacute;n de pulm&oacute;n (sangra con golpes de tos). Colocarlo en posici&oacute;n semisentado.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Una lesi&oacute;n de est&oacute;mago (v&oacute;mitos de sangre). Colocarlo en posici&oacute;n de defensa o PLS.</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p><em><strong>Estas hemorragias presentan una situaci&oacute;n de extrema gravedad. Nunca deben taponarse.</strong></em></p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Ante un motorista accidentado con una hemorragia por la nariz, la actuación correcta es... Respuesta A: no realizarle nunca taponamientos. Respuesta B: retirarle el casco para realizarle un taponamiento. Respuesta C: colocarle boca arriba para que deje de sangrar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85208820,
+      "pregunta": "Un <span title='lesionado, accidentado.'>herido</span> tiene quemaduras. ¿Qué debe hacer?",
+      "foto": 1191038,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "20",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.3.3 (8-3.3)",
+      "refLibroRed": "8-3.3",
+      "video_Preg": "tntp2215",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568508",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Limpiar la herida.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Quitarle la <span title='prenda, vestido.'>ropa</span> pegada a la quemadura.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Tapar la <span title='abrasión por calor.'>quemadura</span> con gasas húmedas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568508/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9d0aa0df42bb5ce044e11f299475c661ff0d06e29cb56273a75a8efba3ff3e3f",
+      "daily_Preg": "k77Uj8tCKtLC2wDZ9Jm",
+      "bunny_Preg": "759d9eaf-5909-42cb-a3d4-358d45485044",
+      "texts": "<p>El comportamiento correcto ante un herido con quemaduras es...</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>No tocar</strong> la zona quemada, <strong>ni retirar la ropa</strong> que quede adherida a la piel.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>No pinchar ni cortar las ampollas</strong> que puedan aparecer por la quemadura.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>No aplicar nunca pomada o ung&uuml;ento</strong> alguno en la zona quemada.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Aplicar agua fr&iacute;a</strong>. Si es posible introducir la zona quemada en agua.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Cubrir la herida con ap&oacute;sitos limpios y humedecidos en agua</strong>. Si la zona quemada es extensa, se pueden utilizar telas que est&eacute;n a mano (por ejemplo s&aacute;banas o toallas limpias). De esta forma disminuye en parte la p&eacute;rdida de l&iacute;quido por las mismas.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Fijar los ap&oacute;sitos con un vendaje, una vez colocados y siempre que sea posible.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>En caso de tener que vendar dos superficies quemadas <strong>no vendarlas nunca juntas</strong>, <strong>siempre</strong> hacerlo por <strong>separado</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Si es posible, <strong>mantener elevada la zona quemada</strong> para disminuir el edema, el dolor y la hinchaz&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Vigilar al herido, sobre todo la posible aparici&oacute;n de shock (colapso) y, en caso de quemaduras en la regi&oacute;n de la cara, la aparici&oacute;n de dificultades respiratorias.</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: Un herido tiene quemaduras. ¿Qué debe hacer? Respuesta A: Limpiar la herida. Respuesta B: Quitarle la ropa pegada a la quemadura. Respuesta C: Tapar la quemadura con gasas húmedas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100056992,
+      "pregunta": "En la <span title='dimensión.'>medida</span> de lo posible, todo <span title='el que utiliza o usa una cosa.'>usuario</span> de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en un <span title='siniestro, golpe.'>accidente</span> de <span title='movimiento.'>circulación</span> deberá...",
+      "foto": 1194732,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "22",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-5 (8-5)",
+      "refLibroRed": "8-5",
+      "video_Preg": "tntp2207",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568537",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "trasladar a los heridos en su <span title='automóvil, turismo, camión...'>vehículo</span> <span title='delante.'>antes</span> de la llegada de la <span title='colaboración.'>ayuda</span> sanitaria.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "cambiar de sitio los objetos que ayuden a <span title='definir, concretar, precisar, delimitar, aclarar.'>determinar</span> la responsabilidad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "comunicar su identidad a las personas implicadas en el <span title='siniestro, golpe.'>accidente</span> que se lo pidan.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568537/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5fbd4641b839c60f9307b43231ef011bcd9686036b6b23aa58af40805f0fa341",
+      "daily_Preg": "k2d7GHOdaUuT20DZ9Ic",
+      "bunny_Preg": "2666aa93-7bf7-42b5-b4bd-566a08eda08a",
+      "texts": "<p>Las <strong> personas obligadas</strong> a <strong> prestar su ayuda</strong>, deben <strong> comunicar su identidad</strong> y la del <strong> veh&iacute;culo </strong> (matr&iacute;cula, seguro, etc) a las <strong> personas implicadas que lo pidan</strong>.</p>\r\n\r\n<p>Si s&oacute;lo se causan peque&ntilde;os da&ntilde;os materiales, lo m&aacute;s acertado es llegar a un acuerdo entre implicados y comunicarlo a las compa&ntilde;&iacute;as aseguradoras en el plazo m&aacute;s breve posible.</p>\r\n\r\n<p>Cuando s&oacute;lo se hubieran ocasionado da&ntilde;os materiales y alguna parte afectada no estuviera presente, el causante debe tomar medidas adecuadas para proporcionarle cuanto antes, su nombre y direcci&oacute;n, bien directamente o en su defecto, por medio de los Agentes de la Autoridad.</p>",
+      "style": "",
+      "readable": "Pregunta: En la medida de lo posible, todo usuario de la vía implicado en un accidente de circulación deberá... Respuesta A: trasladar a los heridos en su vehículo antes de la llegada de la ayuda sanitaria. Respuesta B: cambiar de sitio los objetos que ayuden a determinar la responsabilidad. Respuesta C: comunicar su identidad a las personas implicadas en el accidente que se lo pidan.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85208824,
+      "pregunta": "Cuando sea <span title='hace falta.'>necesario</span> <span title='trasladar.'>mover</span> a un <span title='lesionado, accidentado.'>herido</span> en accidente, ¿qué se debe hacer?",
+      "foto": 1193756,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "23",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-6 (8-6)",
+      "refLibroRed": "8-6",
+      "video_Preg": "tntp2217",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568515",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Administrarle lo más <span title='veloz.'>rápido</span> <span title='realizable, alcanzable.'>posible</span> un calmante.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Mantener el <span title='pieza sobre la que gira la rueda.'>eje</span> cabeza-cuello-tronco <span title='totalmente.'>completamente</span> recto.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Hacer que se mueva para <span title='ver, mirar con atención.'>comprobar</span> si tiene alguna herida.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568515/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=09ef1e669b49d68722041a01489b5179ffce45e16f34f8f31daf39c09ab6c372",
+      "daily_Preg": "k2Fjqy6FZ4NkY4DZ9JA",
+      "bunny_Preg": "6ab0135a-b49c-423b-8e32-1df656e383b3",
+      "texts": "<p>En el caso de necesitar mover a un herido, hay que hacerlo <strong> como si fuera un bloque r&iacute;gido.</strong> Para ello, como m&iacute;nimo son <strong>necesarias 3 personas</strong>, los cuales se colocar&aacute;n de rodillas a los lados del herido e intercalar&aacute;n sus manos para poder elevarlo <strong> manteniendo inmovilizado el eje cabeza cuello tronco.</strong></p>\r\n\r\n<p>La Unidad de Accidentes de Tr&aacute;fico hospitalaria es, un servicio de atenci&oacute;n a las&nbsp;v&iacute;ctimas con lesiones, f&iacute;sicas o emocionales, derivadas de un siniestro vial, as&iacute; como de gesti&oacute;n&nbsp; de los tr&aacute;mites administrativos con la compa&ntilde;&iacute;a de seguros. A ellas pueden acudir todas las personas involucradas, tanto los conductores como los acompa&ntilde;antes, adem&aacute;s de los peatones y los motoristas. Es gratuito, ya que son las aseguradoras las que asumen estos gastos, siempre que el lesionado no sea el culpable del accidente, no se encuentre bajo los efectos del alcohol o las drogas o el veh&iacute;culo carezca de seguro.</p>\r\n\r\n<p>El traslado de heridos por accidente debe hacerse en veh&iacute;culos destinados para tal fin y por personal sanitario.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando sea necesario mover a un herido en accidente, ¿qué se debe hacer? Respuesta A: Administrarle lo más rápido posible un calmante. Respuesta B: Mantener el eje cabeza-cuello-tronco completamente recto. Respuesta C: Hacer que se mueva para comprobar si tiene alguna herida.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 8510381,
+      "pregunta": "El traslado de un accidentado de <span title='circulación.'>tráfico</span> a un <span title='centro sanatorio.'>hospital</span> debe realizarse...",
+      "foto": 1194141,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "23",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-6 (8-6)",
+      "refLibroRed": "8-6",
+      "video_Preg": "tntp2217",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568515",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "en vehículos particulares, porque lo importante es que el <span title='lesionado, accidentado.'>herido</span> llegue al hospital.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "por <span title='particular, individual.'>personal</span> especializado, para que el traslado se realice con los medíos adecuados.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "en el <span title='automóvil, turismo, camión...'>vehículo</span> que pueda <span title='redondo.'>circular</span> más rápido.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568515/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=09ef1e669b49d68722041a01489b5179ffce45e16f34f8f31daf39c09ab6c372",
+      "daily_Preg": "k2Fjqy6FZ4NkY4DZ9JA",
+      "bunny_Preg": "6ab0135a-b49c-423b-8e32-1df656e383b3",
+      "texts": "<p>En el caso de necesitar mover a un herido, hay que hacerlo <strong> como si fuera un bloque r&iacute;gido.</strong> Para ello, como m&iacute;nimo son <strong>necesarias 3 personas</strong>, los cuales se colocar&aacute;n de rodillas a los lados del herido e intercalar&aacute;n sus manos para poder elevarlo <strong> manteniendo inmovilizado el eje cabeza cuello tronco.</strong></p>\r\n\r\n<p>La Unidad de Accidentes de Tr&aacute;fico hospitalaria es, un servicio de atenci&oacute;n a las&nbsp;v&iacute;ctimas con lesiones, f&iacute;sicas o emocionales, derivadas de un siniestro vial, as&iacute; como de gesti&oacute;n&nbsp; de los tr&aacute;mites administrativos con la compa&ntilde;&iacute;a de seguros. A ellas pueden acudir todas las personas involucradas, tanto los conductores como los acompa&ntilde;antes, adem&aacute;s de los peatones y los motoristas. Es gratuito, ya que son las aseguradoras las que asumen estos gastos, siempre que el lesionado no sea el culpable del accidente, no se encuentre bajo los efectos del alcohol o las drogas o el veh&iacute;culo carezca de seguro.</p>\r\n\r\n<p>El traslado de heridos por accidente debe hacerse en veh&iacute;culos destinados para tal fin y por personal sanitario.</p>",
+      "style": "",
+      "readable": "Pregunta: El traslado de un accidentado de tráfico a un hospital debe realizarse... Respuesta A: en vehículos particulares, porque lo importante es que el herido llegue al hospital. Respuesta B: por personal especializado, para que el traslado se realice con los medíos adecuados. Respuesta C: en el vehículo que pueda circular más rápido.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 321345,
+      "pregunta": "En circunstancias especialmente graves, ¿se puede <span title='transportar.'>trasladar</span> a enfermos en un turismo?",
+      "foto": 190531,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "23",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-6 (8-6)",
+      "refLibroRed": "8-6",
+      "video_Preg": "tntp2217",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568515",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Sí, pero <span title='jamás.'>nunca</span> una <span title='espacio, separación.'>distancia</span> <span title='más grande.'>mayor</span> de 50 Km.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que no haya <span title='distinto.'>otro</span> medio.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568515/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=09ef1e669b49d68722041a01489b5179ffce45e16f34f8f31daf39c09ab6c372",
+      "daily_Preg": "k2Fjqy6FZ4NkY4DZ9JA",
+      "bunny_Preg": "6ab0135a-b49c-423b-8e32-1df656e383b3",
+      "texts": "<p>Sin embargo, se dan casos en que es necesario trasladar al herido urgentemente, pudiendo utilizar un veh&iacute;culo particular.</p>\r\n\r\n<p><strong>Excepciones</strong></p>\r\n\r\n<p><strong>1.</strong> Cuando <strong>no haya sido posible solicitar ayuda</strong> sanitaria por ning&uacute;n medio.</p>\r\n\r\n<p><strong>2.</strong> En el caso que <strong>empeore gravemente</strong> su estado <strong>y la ayuda</strong> sanitaria <strong>no llegue</strong>.</p>\r\n\r\n<p><strong>3.</strong> Si <strong>han pasado m&aacute;s de 30 minutos</strong> desde que se solicit&oacute; la ayuda y el herido tiene:</p>\r\n\r\n<ul>\r\n<li>Una hemorragia externa imposible de contener o signos de shock en aumento.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un torniquete.</li>\r\n</ul>\r\n\r\n\r\n<p>No hay que olvidar que tanto <strong>para mover al herido como para su traslado</strong>, antes <strong>es preciso</strong> asegurarse de que se va a realizar con unos <strong>REQUISITOS M&Iacute;NIMOS</strong>:</p>\r\n\r\n<p><strong>1.</strong> Manteniendo <strong>alineado el eje cabeza-cuello-tronco</strong>.</p>\r\n\r\n<p><strong>2.</strong> En la posici&oacute;n m&aacute;s adecuada para el estado del herido.</p>\r\n\r\n<p><strong>3.</strong> Con un <strong>veh&iacute;culo que permita cumplir</strong> estas condiciones (cami&oacute;n, furg&oacute;n, etc.).</p>\r\n\r\n\r\n<p><strong>El trayecto a recorrer hasta el centro hospitalario debe hacerse...</strong></p>\r\n\r\n<ul>\r\n<li>Circulando a una velocidad moderada y con la m&aacute;xima suavidad posible.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Con alguien que acompa&ntilde;e al herido para intentar tranquilizarle y ayudarle.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En circunstancias especialmente graves, ¿se puede trasladar a enfermos en un turismo? Respuesta A: Sí, pero nunca una distancia mayor de 50 Km. Respuesta B: No, en ningún caso. Respuesta C: Sí, siempre que no haya otro medio.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85208774,
+      "pregunta": "Un <span title='maletín con utensilios para curar.'>botiquín</span> de primeros auxilios, ¿se encuentra entre la dotación obligatoria de los vehículos de <span title='indica límite o tope.'>hasta</span> nueve plazas?",
+      "foto": 1193651,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "24",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-7 (8-7)",
+      "refLibroRed": "8-7",
+      "video_Preg": "tntp2217",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568515",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Es obligatorio dependiendo del <span title='dígito.'>número</span> de pasajeros transportados.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, un <span title='maletín con utensilios para curar.'>botiquín</span> es solamente recomendable.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, es obligatorio.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568515/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=09ef1e669b49d68722041a01489b5179ffce45e16f34f8f31daf39c09ab6c372",
+      "daily_Preg": "k2Fjqy6FZ4NkY4DZ9JA",
+      "bunny_Preg": "6ab0135a-b49c-423b-8e32-1df656e383b3",
+      "texts": "<p>Aunque no es obligatorio, s&iacute; es <strong> recomendable</strong> <strong> llevar</strong> un <strong> botiqu&iacute;n</strong> en buenas condiciones con&nbsp;guantes, compresas est&eacute;riles, vendas, gasas y ap&oacute;sitos est&eacute;riles, un pa&ntilde;uelo grande, esparadrapo, tijeras, pinzas, imperdibles y alguna soluci&oacute;n desinfectante.</p>",
+      "style": "",
+      "readable": "Pregunta: Un botiquín de primeros auxilios, ¿se encuentra entre la dotación obligatoria de los vehículos de hasta nueve plazas? Respuesta A: Es obligatorio dependiendo del número de pasajeros transportados. Respuesta B: No, un botiquín es solamente recomendable. Respuesta C: Sí, es obligatorio.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    }
+  ],
+  "next_tests": [
+    90101,
+    90102,
+    100101
+  ],
+  "numTest": "80102"
+}

@@ -1,0 +1,1368 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "90102"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 90008645,
+      "pregunta": "Los vehículos con <span title='el que genera la fuerza del vehículo.'>motor</span> eléctrico, durante su funcionamiento, ¿emiten gases que puedan <span title='hacer daño.'>perjudicar</span> al <span title='el espacio que nos rodea.'>medio</span> ambiente?",
+      "foto": 1194686,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-1 (9-1)",
+      "refLibroRed": "9-1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "No; no emiten a la atmósfera ni gases contaminantes ni de <span title='consecuencia.'>efecto</span> invernadero.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, y <span title='también.'>además</span> las baterías que usan son residuos muy contaminantes al <span title='último.'>final</span> de su vida útil.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, pero consumen <span title='más grande.'>mayor</span> <span title='medida de algo.'>cantidad</span> de energía en las deceleraciones y frenadas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>El motor es una m&aacute;quina que <strong> transforma</strong> una <strong> energ&iacute;a</strong> cualquiera <strong> en</strong> energ&iacute;a mec&aacute;nica o <strong> trabajo</strong> <strong> para</strong> conseguir el <strong> desplazamiento</strong> del veh&iacute;culo.</p>\r\n\r\n<p>Se puede comparar con el manejo de una bicicleta, en la que la persona que la conduce utiliza su energ&iacute;a para que la bicicleta la transforme en energ&iacute;a mec&aacute;nica o trabajo para su desplazamiento.</p>\r\n\r\n<p>En la actualidad, aunque existen energ&iacute;as menos contaminantes, la mayor&iacute;a de veh&iacute;culos utilizan motores que aprovechan la energ&iacute;a que contiene el carburante (gasolina o gas&oacute;leo). No obstante, muchos fabricantes est&aacute;n incorporando nuevas tecnolog&iacute;as en sus motores con el fin de reducir la cantidad de emisiones contaminantes que generan.</p>\r\n\r\n<p>M&aacute;s contaminantes, motor t&eacute;rmico: Di&eacute;sel, gasolina.</p>\r\n\r\n<p>Menos contaminantes;&nbsp;h&iacute;brido, utiliza&nbsp;combustibles f&oacute;siles y energ&iacute;a el&eacute;ctrica; el&eacute;ctrico, solo utiliza&nbsp;energ&iacute;a el&eacute;ctrica.</p>",
+      "style": "",
+      "readable": "Pregunta: Los vehículos con motor eléctrico, durante su funcionamiento, ¿emiten gases que puedan perjudicar al medio ambiente? Respuesta A: No; no emiten a la atmósfera ni gases contaminantes ni de efecto invernadero. Respuesta B: Sí, y además las baterías que usan son residuos muy contaminantes al final de su vida útil. Respuesta C: No, pero consumen mayor cantidad de energía en las deceleraciones y frenadas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 90006553,
+      "pregunta": "El <span title='colador.'>filtro</span> del aire, ¿para qué sirve?",
+      "foto": 1192475,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-2.1.1 (9-2.1)",
+      "refLibroRed": "9-2.1",
+      "video_Preg": "tntp2301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306646",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Para <span title='quitar las manchas.'>limpiar</span> el aire de la calefacción.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Para <span title='quitar las manchas.'>limpiar</span> el aire que se mezcla con el combustible.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Para <span title='quitar las manchas.'>limpiar</span> el aire que enfría el motor.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306646/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b429fad883003c4800f9f91666eb74cf2aaf53e1a5d33cfd873223a765adaa5d",
+      "daily_Preg": "k4OpuJ3bljU5F2DZ9IU",
+      "bunny_Preg": "82e42541-3c44-43ac-a668-e8904690d023",
+      "texts": "<p>Su elemento principal es el <strong>filtro de aire</strong>, el cual tiene la misi&oacute;n de limpiar el aire de las posibles part&iacute;culas de suciedad que contenga (polvo, insectos, etc.) para que no da&ntilde;en al motor.</p>\r\n\r\n<p><strong>Esta suciedad</strong> queda acumulada en el filtro, <strong>impidiendo</strong> que pase el aire necesario para <strong>el correcto funcionamiento</strong> del motor, <strong>aumentando</strong> con ello <strong>el consumo</strong> de combustible y la contaminaci&oacute;n.</p>\r\n\r\n<p>Por ello, debe revisarse peri&oacute;dicamente, teniendo en cuenta que se ensucia m&aacute;s en verano que en invierno, y sustituirlo siguiendo las recomendaciones del fabricante.</p>",
+      "style": "",
+      "readable": "Pregunta: El filtro del aire, ¿para qué sirve? Respuesta A: Para limpiar el aire de la calefacción. Respuesta B: Para limpiar el aire que se mezcla con el combustible. Respuesta C: Para limpiar el aire que enfría el motor.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 892265,
+      "pregunta": "¿Cómo se denomina el <span title='colador.'>filtro</span> que tiene la función de <span title='quitar las manchas.'>limpiar</span> las impurezas del aire que se mezcla con el carburante?",
+      "foto": 1194032,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-2.1.1 (9-2.1)",
+      "refLibroRed": "9-2.1",
+      "video_Preg": "tntp2301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306646",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Filtro de aire.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Filtro de combustible.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Filtro de partículas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306646/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b429fad883003c4800f9f91666eb74cf2aaf53e1a5d33cfd873223a765adaa5d",
+      "daily_Preg": "k4OpuJ3bljU5F2DZ9IU",
+      "bunny_Preg": "82e42541-3c44-43ac-a668-e8904690d023",
+      "texts": "<p>Su elemento principal es el <strong>filtro de aire</strong>, el cual tiene la misi&oacute;n de limpiar el aire de las posibles part&iacute;culas de suciedad que contenga (polvo, insectos, etc.) para que no da&ntilde;en al motor.</p>\r\n\r\n<p><strong>Esta suciedad</strong> queda acumulada en el filtro, <strong>impidiendo</strong> que pase el aire necesario para <strong>el correcto funcionamiento</strong> del motor, <strong>aumentando</strong> con ello <strong>el consumo</strong> de combustible y la contaminaci&oacute;n.</p>\r\n\r\n<p>Por ello, debe revisarse peri&oacute;dicamente, teniendo en cuenta que se ensucia m&aacute;s en verano que en invierno, y sustituirlo siguiendo las recomendaciones del fabricante.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cómo se denomina el filtro que tiene la función de limpiar las impurezas del aire que se mezcla con el carburante? Respuesta A: Filtro de aire. Respuesta B: Filtro de combustible. Respuesta C: Filtro de partículas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 321374,
+      "pregunta": "El silenciador...",
+      "foto": 1192431,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "04",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-2.2 (9-2.2)",
+      "refLibroRed": "9-2.2",
+      "video_Preg": "tntp2409",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568579",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "no es una parte del <span title='mecanismo.'>sistema</span> de <span title='salida, fuga.'>escape</span> de los motores.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "disminuye o silencia las explosiones producidas en el <span title='interno.'>interior</span> del motor.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "no tiene influencia en la contaminación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568579/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b4738207c97c63fbd4729f43c2df39fe6b33208727c17b091f52a252ff0840bc",
+      "daily_Preg": "k7qMehryCahQH8DZ9J6",
+      "bunny_Preg": "c36040ec-e5a1-4785-9cdc-143f2b78581d",
+      "texts": "<p>Est&aacute; formado por unos tubos met&aacute;licos que recogen los gases que se producen en el interior del motor, cuando se quema la mezcla de aire y carburante, y los lleva hacia la parte trasera del veh&iacute;culo para que salgan al exterior.</p>\r\n\r\n\r\n\r\n<p>Adem&aacute;s, para reducir los da&ntilde;os que estos gases producen en las personas y en el medio ambiente, el sistema est&aacute; dotado con...</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Los <strong>silenciadores </strong>disminuyen el ruido o silencian las explosiones producidas en el interior del motor y evitan que los gases salgan con una temperatura muy elevada.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>El <strong>catalizador </strong>que&nbsp;reduce la cantidad de gases t&oacute;xicos que salen al exterior (en un funcionamiento &oacute;ptimo, reduce un 95%).</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: El silenciador... Respuesta A: no es una parte del sistema de escape de los motores. Respuesta B: disminuye o silencia las explosiones producidas en el interior del motor. Respuesta C: no tiene influencia en la contaminación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 6409,
+      "pregunta": "¿Es <span title='correcto, apropiado, adecuado.'>conveniente</span> <span title='aplicar, usar.'>utilizar</span> un <span title='lubricante.'>aceite</span> lubricante con un índice de viscosidad tan bajo que, al <span title='tener mucha temperatura el motor.'>calentarse</span> el motor, se vuelva excesivamente líquido?",
+      "foto": 1194882,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "05",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-2.3 (9-2.3)",
+      "refLibroRed": "9-2.3",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "No, <span title='ahora.'>ya</span> que el <span title='lubricante.'>aceite</span> no llega a engrasar <span title='correcto.'>bien</span> las piezas del motor.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí; cuanto más líquido, mejor engrasa y <span title='también.'>además</span> arrastra los residuos depositados en el motor.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si el <span title='el que genera la fuerza del vehículo.'>motor</span> se calienta en exceso, <span title='ahora.'>ya</span> que engrasa mejor y <span title='colaboración.'>ayuda</span> a <span title='apearse, descender.'>bajar</span> su temperatura.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Tiene la misi&oacute;n de intercalar una pel&iacute;cula de aceite entre las piezas met&aacute;licas del motor, con el fin de reducir su fricci&oacute;n (rozamiento) y evitar su desgaste prematuro.</p>\r\n\r\n<p>El aceite que utiliza se almacena en un <strong>dep&oacute;sito</strong> situado <strong>en la parte inferior del motor (el c&aacute;rter)</strong>. Para que pueda llegar correctamente a todos los puntos que necesitan lubricaci&oacute;n, el sistema tiene una bomba que aspira el aceite del c&aacute;rter y lo manda a presi&oacute;n al filtro de aceite (para recoger las impurezas que pueda tener) y posteriormente a dichos puntos.</p>\r\n\r\n<p>Es importante utilizar el aceite indicado por el fabricante del veh&iacute;culo, ya que si tiene un &iacute;ndice de viscosidad demasiado alto o demasiado bajo, puede que no llegue a engrasar bien las piezas del motor.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Es conveniente utilizar un aceite lubricante con un índice de viscosidad tan bajo que, al calentarse el motor, se vuelva excesivamente líquido? Respuesta A: No, ya que el aceite no llega a engrasar bien las piezas del motor. Respuesta B: Sí; cuanto más líquido, mejor engrasa y además arrastra los residuos depositados en el motor. Respuesta C: Sólo si el motor se calienta en exceso, ya que engrasa mejor y ayuda a bajar su temperatura.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 85208778,
+      "pregunta": "La <span title='baqueta.'>varilla</span> del <span title='lubricante.'>aceite</span> del motor, ¿para qué sirve?",
+      "foto": 1192473,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "05",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-2.3 (9-2.3 )",
+      "refLibroRed": "9-2.3 ",
+      "video_Preg": "tntp2303",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306642",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Para <span title='ver, mirar con atención.'>comprobar</span> el <span title='altura, cantidad.'>nivel</span> del aceite.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Para <span title='ver, mirar con atención.'>comprobar</span> la <span title='fuerza de empuje.'>presión</span> del aceite.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Para <span title='ver, mirar con atención.'>comprobar</span> la <span title='calor.'>temperatura</span> del aceite.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306642/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=fdc83410bf980be02c8c24cc81349a4b9064aedf91008966b864c9bbfc8340c8",
+      "daily_Preg": "k5dTkiFiEmq1VyDZ9J8",
+      "bunny_Preg": "29d56d61-088a-48e5-870b-78e1e415df74",
+      "texts": "<p>Este sistema tambi&eacute;n tiene unos elementos destinados a informar al conductor de las posibles aver&iacute;as, ya que si falla por cualquier motivo, las piezas que est&aacute;n en movimiento pueden fundirse unas con otras (griparse).</p>\r\n\r\n\r\n\r\n<p>Estos elementos son:</p>\r\n\r\n\r\n\r\n<p><strong>La varilla indicadora del nivel de aceite</strong></p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Permite controlar la cantidad de aceite que hay en el c&aacute;rter.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Est&aacute; en un lateral del motor. El extremo que sobresale normalmente es amarillo.</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p><strong>Indicadores de presi&oacute;n de aceite</strong></p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Testigo que se enciende cuando no hay suficiente presi&oacute;n, (apagado OK).</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Algunos veh&iacute;culos llevan un reloj que indica la presi&oacute;n que existe en el sistema en cada momento.</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: La varilla del aceite del motor, ¿para qué sirve? Respuesta A: Para comprobar el nivel del aceite. Respuesta B: Para comprobar la presión del aceite. Respuesta C: Para comprobar la temperatura del aceite.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 85208769,
+      "pregunta": "El <span title='altura, cantidad.'>nivel</span> de <span title='lubricante.'>aceite</span> del motor, ¿cómo se debe comprobar?",
+      "foto": 1192471,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "06",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-2.3.1 (9-2.3)",
+      "refLibroRed": "9-2.3",
+      "video_Preg": "tntp2303",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306642",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Con el <span title='el que genera la fuerza del vehículo.'>motor</span> caliente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Con el <span title='el que genera la fuerza del vehículo.'>motor</span> arrancado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Con el <span title='el que genera la fuerza del vehículo.'>motor</span> apagado y frío.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306642/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=fdc83410bf980be02c8c24cc81349a4b9064aedf91008966b864c9bbfc8340c8",
+      "daily_Preg": "k5dTkiFiEmq1VyDZ9J8",
+      "bunny_Preg": "29d56d61-088a-48e5-870b-78e1e415df74",
+      "texts": "<p><strong>Comprobar el nivel de aceite que hay en el c&aacute;rter</strong></p>\r\n\r\n<p><strong>1.-&nbsp;</strong>Sacar la varilla indicadora y limpiar el aceite que tenga.</p>\r\n\r\n<p><strong>2.-</strong>&nbsp;Volver a introducirla en su orificio.</p>\r\n\r\n<p><strong>3.-</strong>&nbsp;Sacarla y comprobar que la mancha de aceite est&aacute; entre las marcas de m&aacute;ximo y m&iacute;nimo.</p>\r\n\r\n\r\n<p>Esta operaci&oacute;n se debe realizar peri&oacute;dicamente y <strong>el veh&iacute;culo debe estar en posici&oacute;n horizontal, con el motor parado y fr&iacute;o</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: El nivel de aceite del motor, ¿cómo se debe comprobar? Respuesta A: Con el motor caliente. Respuesta B: Con el motor arrancado. Respuesta C: Con el motor apagado y frío.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 321289,
+      "pregunta": "¿Qué se debe <span title='efectuar, realizar.'>hacer</span> con el <span title='lubricante.'>aceite</span> usado del vehículo?",
+      "foto": 1192471,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "06",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-2.3.1 (9-2.3)",
+      "refLibroRed": "9-2.3",
+      "video_Preg": "tntp2303",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306642",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Entregarlo en un contenedor de recuperación de aceite.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Tirarlo en tierra.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Tirarlo en una alcantarilla o desagüe.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306642/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=fdc83410bf980be02c8c24cc81349a4b9064aedf91008966b864c9bbfc8340c8",
+      "daily_Preg": "k5dTkiFiEmq1VyDZ9J8",
+      "bunny_Preg": "29d56d61-088a-48e5-870b-78e1e415df74",
+      "texts": "<p><strong>Cambiar el filtro de aceite</strong></p>\r\n\r\n<ul>\r\n<li>La frecuencia con la que se debe cambiar, la indica el fabricante en el libro de mantenimiento del veh&iacute;culo.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Comprobar si hay fugas</strong></p>\r\n\r\n<ul>\r\n<li>El aceite es altamente contaminante, por lo que si se cambia, no debe caer al suelo ni ser vertido en la alcantarilla.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Debe ir a un centro de recogida.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué se debe hacer con el aceite usado del vehículo? Respuesta A: Entregarlo en un contenedor de recuperación de aceite. Respuesta B: Tirarlo en tierra. Respuesta C: Tirarlo en una alcantarilla o desagüe.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 835683,
+      "pregunta": "¿Por qué es aconsejable cambiar periódicamente el <span title='lubricante.'>aceite</span> lubricante?",
+      "foto": 1191089,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "06",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-2.3.1 (9-2.3)",
+      "refLibroRed": "9-2.3",
+      "video_Preg": "tntp2303",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306642",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Porque, estando en buenas condiciones, mantiene el buen <span title='situación, circunstancia.'>estado</span> del <span title='el que genera la fuerza del vehículo.'>motor</span> más <span title='estado del clima.'>tiempo</span> y el <span title='gastado.'>desgaste</span> de las piezas es menor.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Porque el <span title='lubricante.'>aceite</span> con el <span title='estado del clima.'>tiempo</span> se vuelve más viscoso y no fluye correctamente entre las piezas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Porque el <span title='lubricante.'>aceite</span> con el uso y pasado un <span title='estado del clima.'>tiempo</span> pierde excesiva <span title='medida de algo.'>cantidad</span> de <span title='espacio ocupado, tamaño, dimensión, capacidad.'>volumen</span> y <span title='existe.'>hay</span> que reponerlo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306642/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=fdc83410bf980be02c8c24cc81349a4b9064aedf91008966b864c9bbfc8340c8",
+      "daily_Preg": "k5dTkiFiEmq1VyDZ9J8",
+      "bunny_Preg": "29d56d61-088a-48e5-870b-78e1e415df74",
+      "texts": "<p><strong>Cambiar el filtro de aceite</strong></p>\r\n\r\n<ul>\r\n<li>La frecuencia con la que se debe cambiar, la indica el fabricante en el libro de mantenimiento del veh&iacute;culo.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Comprobar si hay fugas</strong></p>\r\n\r\n<ul>\r\n<li>El aceite es altamente contaminante, por lo que si se cambia, no debe caer al suelo ni ser vertido en la alcantarilla.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Debe ir a un centro de recogida.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Por qué es aconsejable cambiar periódicamente el aceite lubricante? Respuesta A: Porque, estando en buenas condiciones, mantiene el buen estado del motor más tiempo y el desgaste de las piezas es menor. Respuesta B: Porque el aceite con el tiempo se vuelve más viscoso y no fluye correctamente entre las piezas. Respuesta C: Porque el aceite con el uso y pasado un tiempo pierde excesiva cantidad de volumen y hay que reponerlo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 847508,
+      "pregunta": "¿Cuándo <span title='existe.'>hay</span> que cambiar el <span title='colador.'>filtro</span> de <span title='lubricante.'>aceite</span> de un vehículo?",
+      "foto": 17238,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "06",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-2.3.1 (9-2.3)",
+      "refLibroRed": "9-2.3",
+      "video_Preg": "tntp2303",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306642",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Cada seis meses o cada cinco mil kilómetros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cuando lo aconseje el <span title='el que fabrica el vehículo.'>fabricante</span> del vehículo.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cada vez que se rellene el <span title='altura, cantidad.'>nivel</span> de <span title='lubricante.'>aceite</span> motor.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306642/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=fdc83410bf980be02c8c24cc81349a4b9064aedf91008966b864c9bbfc8340c8",
+      "daily_Preg": "k5dTkiFiEmq1VyDZ9J8",
+      "bunny_Preg": "29d56d61-088a-48e5-870b-78e1e415df74",
+      "texts": "<p><strong>Cambiar el filtro de aceite</strong></p>\r\n\r\n<ul>\r\n<li>La frecuencia con la que se debe cambiar, la indica el fabricante en el libro de mantenimiento del veh&iacute;culo.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Comprobar si hay fugas</strong></p>\r\n\r\n<ul>\r\n<li>El aceite es altamente contaminante, por lo que si se cambia, no debe caer al suelo ni ser vertido en la alcantarilla.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Debe ir a un centro de recogida.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuándo hay que cambiar el filtro de aceite de un vehículo? Respuesta A: Cada seis meses o cada cinco mil kilómetros. Respuesta B: Cuando lo aconseje el fabricante del vehículo. Respuesta C: Cada vez que se rellene el nivel de aceite motor.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 100111557,
+      "pregunta": "¿Cuál es la misión <span title='más importante.'>principal</span> del <span title='fluido.'>líquido</span> refrigerante?",
+      "foto": 1193486,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-2.4 (9-2.4)",
+      "refLibroRed": "9-2.4",
+      "video_Preg": "tntp2305",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306628",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Proporcionar <span title='sistema para calentar el aire.'>calefacción</span> al vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Proporcionar aire acondicionado al vehículo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Enfriar el <span title='el que genera la fuerza del vehículo.'>motor</span> del vehículo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306628/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=25c2ddc26f19337e6b96d53e849ad7b6dd3ce5389b4bccd62dd8b9e0603a55c7",
+      "daily_Preg": "k4sgqrpETz16I6DZ9J4",
+      "bunny_Preg": "a8d35bf2-68ef-4e03-9ec9-941c096b9f31",
+      "texts": "<p>El sistema de refrigeraci&oacute;n tiene la <strong>misi&oacute;n de evacuar una parte del calor</strong> que se produce durante el funcionamiento del motor.</p>\r\n\r\n<p>Para ello, el motor tiene unos huecos en su interior por los que circula el l&iacute;quido refrigerante. Este l&iacute;quido est&aacute; <strong>compuesto por una mezcla de agua destilada y una serie de aditivos</strong>, siendo <strong>uno</strong> de los m&aacute;s importantes el <strong>anticongelante</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuál es la misión principal del líquido refrigerante? Respuesta A: Proporcionar calefacción al vehículo. Respuesta B: Proporcionar aire acondicionado al vehículo. Respuesta C: Enfriar el motor del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 90001047,
+      "pregunta": "En determinados elementos del <span title='el que genera la fuerza del vehículo.'>motor</span> de su vehículo, como en la <span title='máquina para mover líquidos.'>bomba</span> de <span title='liquido, H2O.'>agua</span> o en las juntas de los manguitos, aparece óxido y corrosión; entre otras causas, ¿a qué puede <span title='formar parte de.'>ser</span> debido?",
+      "foto": 190265,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-2.4.1 (9-2.4)",
+      "refLibroRed": "9-2.4",
+      "video_Preg": "TNTP2305",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306628",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "A la <span title='disminución.'>pérdida</span> de aceite.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A la <span title='disminución.'>pérdida</span> de <span title='fluido.'>líquido</span> refrigerante.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A la <span title='disminución.'>pérdida</span> de carburante.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306628/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=25c2ddc26f19337e6b96d53e849ad7b6dd3ce5389b4bccd62dd8b9e0603a55c7",
+      "daily_Preg": "k4sgqrpETz16I6DZ9J4",
+      "bunny_Preg": "a8d35bf2-68ef-4e03-9ec9-941c096b9f31",
+      "texts": "<p>El principal mantenimiento que el conductor debe realizar sobre el sistema de refrigeraci&oacute;n es:</p>\r\n\r\n<ul>\r\n<li><strong>Comprobar el nivel de l&iacute;quido</strong> refrigerante que hay en el <strong>vaso de expansi&oacute;n</strong> (el dep&oacute;sito del sistema). Esta comprobaci&oacute;n debe hacerse cuando <strong>el motor</strong> est&aacute; <strong>fr&iacute;o</strong>. El nivel debe estar entre las marcas de m&aacute;ximo y m&iacute;nimo, debiendo a&ntilde;adir l&iacute;quido refrigerante si el nivel no es el adecuado (no se debe utilizar agua normal ya que la cal da&ntilde;a al sistema).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Comprobar peri&oacute;dicamente si existen fugas en el circuito. <strong>Si se produce &oacute;xido en los manguitos</strong> del sistema de refrigeraci&oacute;n, puede ser debido a una <strong>p&eacute;rdida de l&iacute;quido refrigerante</strong>. Si durante la circulaci&oacute;n se observa que sale vapor de agua o l&iacute;quido del hueco del motor, no se debe abrir el cap&oacute; hasta que deje de salir.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cambiar el l&iacute;quido refrigerante siguiendo las recomendaciones indicadas por el fabricante (normalmente mantiene sus propiedades protectoras durante 2 a&ntilde;os).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>A&ntilde;adir aditivo anticongelante al l&iacute;quido refrigerante si tiene que circular por zonas en las que la temperatura es muy baja.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En determinados elementos del motor de su vehículo, como en la bomba de agua o en las juntas de los manguitos, aparece óxido y corrosión; entre otras causas, ¿a qué puede ser debido? Respuesta A: A la pérdida de aceite. Respuesta B: A la pérdida de líquido refrigerante. Respuesta C: A la pérdida de carburante.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 847504,
+      "pregunta": "¿Qué <span title='fluido.'>líquido</span> se debe <span title='aplicar, usar.'>utilizar</span> para rellenar los vasos o celdas de una batería?",
+      "foto": 18251,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "09",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-3.1.1 (9-3.1)",
+      "refLibroRed": "9-3.1",
+      "video_Preg": "tntp2307",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306632",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Agua y anticongelante.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Agua y aceite.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Agua destilada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306632/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b4bc3580abdd97f10bad96fecf01bc60fa6419ff070482cad7c8895fbdd5ff97",
+      "daily_Preg": "k1RkiGvuMWNTWSDZ9Iy",
+      "bunny_Preg": "0042126d-5aa6-4273-bc99-2e2c5c52e6a0",
+      "texts": "<p><strong>1.- Comprobar el nivel de electrolito</strong></p>\r\n\r\n<ul>\r\n<li>El <strong>l&iacute;quido debe cubrir las placas</strong> que hay dentro de los vasos. En caso contrario, <strong>a&ntilde;adir SOLO agua destilada</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>2- Limpiar los bornes de las posibles sulfataciones</strong></p>\r\n\r\n<ul>\r\n<li>Una vez <strong>limpios, cubrirlos con vaselina o grasa blanda</strong> para evitar que se vuelva a formar.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>3.- Mantener limpios los orificios de los tapones</strong></p>\r\n\r\n<ul>\r\n<li>Estos orificios <strong>dan salida a los gases</strong> que se producen en el interior de la bater&iacute;a en los procesos de carga y descarga.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Nota:</strong> Evite colocar herramientas sobre la bater&iacute;a, ya que si los bornes se conectan entre s&iacute; o con las partes met&aacute;licas del veh&iacute;culo, pueden producir un cortocircuito.</p>\r\n\r\n<p>En la actualidad, existen bater&iacute;as de <strong>bajo mantenimiento</strong> (debe revisar el l&iacute;quido cada seis meses) y bater&iacute;as <strong>sin mantenimiento</strong> (no se mira el nivel).</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué líquido se debe utilizar para rellenar los vasos o celdas de una batería? Respuesta A: Agua y anticongelante. Respuesta B: Agua y aceite. Respuesta C: Agua destilada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 90003056,
+      "pregunta": "Los bornes de la batería, ¿deben mantenerse limpios?",
+      "foto": 18251,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "09",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-3.1.1 (9-3.1)",
+      "refLibroRed": "9-3.1",
+      "video_Preg": "tntp2307",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306632",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Sí, solo en las baterías sin mantenimiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, solo en las baterías con mantenimiento.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, en todas las baterías.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306632/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b4bc3580abdd97f10bad96fecf01bc60fa6419ff070482cad7c8895fbdd5ff97",
+      "daily_Preg": "k1RkiGvuMWNTWSDZ9Iy",
+      "bunny_Preg": "0042126d-5aa6-4273-bc99-2e2c5c52e6a0",
+      "texts": "<p><strong>1.- Comprobar el nivel de electrolito</strong></p>\r\n\r\n<ul>\r\n<li>El <strong>l&iacute;quido debe cubrir las placas</strong> que hay dentro de los vasos. En caso contrario, <strong>a&ntilde;adir SOLO agua destilada</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>2- Limpiar los bornes de las posibles sulfataciones</strong></p>\r\n\r\n<ul>\r\n<li>Una vez <strong>limpios, cubrirlos con vaselina o grasa blanda</strong> para evitar que se vuelva a formar.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>3.- Mantener limpios los orificios de los tapones</strong></p>\r\n\r\n<ul>\r\n<li>Estos orificios <strong>dan salida a los gases</strong> que se producen en el interior de la bater&iacute;a en los procesos de carga y descarga.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Nota:</strong> Evite colocar herramientas sobre la bater&iacute;a, ya que si los bornes se conectan entre s&iacute; o con las partes met&aacute;licas del veh&iacute;culo, pueden producir un cortocircuito.</p>\r\n\r\n<p>En la actualidad, existen bater&iacute;as de <strong>bajo mantenimiento</strong> (debe revisar el l&iacute;quido cada seis meses) y bater&iacute;as <strong>sin mantenimiento</strong> (no se mira el nivel).</p>",
+      "style": "",
+      "readable": "Pregunta: Los bornes de la batería, ¿deben mantenerse limpios? Respuesta A: Sí, solo en las baterías sin mantenimiento. Respuesta B: Sí, solo en las baterías con mantenimiento. Respuesta C: Sí, en todas las baterías.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 320441,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> consume <span title='muy.'>mucho</span> carburante. ¿Qué se debe revisar?",
+      "foto": 1193452,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-3.4.1 (9-3.4)",
+      "refLibroRed": "9-3.4",
+      "video_Preg": "tntp2307",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306632",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "El <span title='sistema mecánico con circulación interna.'>circuito</span> de escape.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='sistema mecánico con circulación interna.'>circuito</span> de encendido y el de alimentación.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='sistema mecánico con circulación interna.'>circuito</span> de <span title='enfriamiento.'>refrigeración</span> y el de lubricación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306632/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b4bc3580abdd97f10bad96fecf01bc60fa6419ff070482cad7c8895fbdd5ff97",
+      "daily_Preg": "k1RkiGvuMWNTWSDZ9Iy",
+      "bunny_Preg": "0042126d-5aa6-4273-bc99-2e2c5c52e6a0",
+      "texts": "<p>Actualmente, el mantenimiento de este sistema consiste en <strong>revisar las buj&iacute;as y sustituirlas</strong> cuando lo indique el fabricante.</p>\r\n\r\n<p>Este mantenimiento es de vital importancia para el correcto funcionamiento del motor, ya que si la chispa de las buj&iacute;as no es la adecuada, no se quemar&aacute; toda la mezcla de aire y gasolina, <strong>aumentado </strong>con ello <strong>el consumo</strong> de carburante y produciendo <strong>gases </strong>de escape <strong>m&aacute;s t&oacute;xicos </strong>y <strong>contaminantes</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Un vehículo consume mucho carburante. ¿Qué se debe revisar? Respuesta A: El circuito de escape. Respuesta B: El circuito de encendido y el de alimentación. Respuesta C: El circuito de refrigeración y el de lubricación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 100041182,
+      "pregunta": "Si se observa un incremento en el <span title='gasto.'>consumo</span> de <span title='combustible (gasolina, gasoil, alcohol).'>carburante</span> de un vehículo, ¿qué se debe revisar?",
+      "foto": 1193924,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-3.4.1 (9-3.4)",
+      "refLibroRed": "9-3.4",
+      "video_Preg": "tntp2307",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306632",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "El <span title='sistema mecánico con circulación interna.'>circuito</span> de escape.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='sistema mecánico con circulación interna.'>circuito</span> de <span title='enfriamiento.'>refrigeración</span> y el de lubricación.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='sistema mecánico con circulación interna.'>circuito</span> de encendido y el de alimentación.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306632/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b4bc3580abdd97f10bad96fecf01bc60fa6419ff070482cad7c8895fbdd5ff97",
+      "daily_Preg": "k1RkiGvuMWNTWSDZ9Iy",
+      "bunny_Preg": "0042126d-5aa6-4273-bc99-2e2c5c52e6a0",
+      "texts": "<p>Actualmente, el mantenimiento de este sistema consiste en <strong>revisar las buj&iacute;as y sustituirlas</strong> cuando lo indique el fabricante.</p>\r\n\r\n<p>Este mantenimiento es de vital importancia para el correcto funcionamiento del motor, ya que si la chispa de las buj&iacute;as no es la adecuada, no se quemar&aacute; toda la mezcla de aire y gasolina, <strong>aumentado </strong>con ello <strong>el consumo</strong> de carburante y produciendo <strong>gases </strong>de escape <strong>m&aacute;s t&oacute;xicos </strong>y <strong>contaminantes</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si se observa un incremento en el consumo de carburante de un vehículo, ¿qué se debe revisar? Respuesta A: El circuito de escape. Respuesta B: El circuito de refrigeración y el de lubricación. Respuesta C: El circuito de encendido y el de alimentación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 825406,
+      "pregunta": "Tras la exposición prolongada de un <span title='automóvil, turismo, camión...'>vehículo</span> a altas temperaturas y al calor, ¿es <span title='correcto, apropiado, adecuado.'>conveniente</span> <span title='examinar.'>revisar</span> si sus faros y pilotos han sufrido <span title='alguno, uno o más.'>algún</span> deterioro?",
+      "foto": 1191007,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "13",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-3.5 (9-3.5)",
+      "refLibroRed": "9-3.5",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Sí, para <span title='ver, mirar con atención.'>comprobar</span> de <span title='figura, imagen.'>forma</span> <span title='de la vista.'>visual</span> su <span title='situación, circunstancia.'>estado</span> y <span title='conjunto de cualidades, aptitud, destreza.'>capacidad</span> de iluminación.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, <span title='ahora.'>ya</span> que el acabado de los faros está <span title='acontecimiento, acto.'>hecho</span> de un <span title='sustancia de la que están hechas las cosas.'>material</span> que soporta todo <span title='clase, modelo.'>tipo</span> de factores sin deteriorarse.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, salvo en los vehículos de poca antigüedad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En cuanto al <strong>mantenimiento</strong> de este sistema, el conductor debe:</p>\r\n\r\n<ul>\r\n<li>Comprobar peri&oacute;dicamente que funcionan todas las luces y que no existe ninguna grieta, rotura o deterioro en los faros y pilotos, especialmente tras una exposici&oacute;n prolongada del veh&iacute;culo a altas temperaturas.&nbsp;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el caso de que alguna luz no funcione, se deben comprobar los <strong>fusibles</strong> seg&uacute;n indica el libro de mantenimiento del veh&iacute;culo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Comprobar el <strong>reglaje</strong> del sistema de alumbrado peri&oacute;dicamente, especialmente despu&eacute;s de cargar o descargar <strong>el veh&iacute;culo</strong>, ya que si est&aacute; <strong>muy cargado, el haz luminoso puede quedar demasiado alto</strong> y, adem&aacute;s de iluminar peor la v&iacute;a, <strong>puede deslumbrar</strong> a los dem&aacute;s usuarios; si dicho <strong>haz est&aacute; demasiado bajo, tardar&aacute; m&aacute;s tiempo en percibir los obst&aacute;culos</strong> que se encuentre en la calzada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Para facilitar el reglaje de los faros, algunos veh&iacute;culos tienen en su interior un interruptor con varias posiciones que permite regular la altura del haz luminoso.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Tras la exposición prolongada de un vehículo a altas temperaturas y al calor, ¿es conveniente revisar si sus faros y pilotos han sufrido algún deterioro? Respuesta A: Sí, para comprobar de forma visual su estado y capacidad de iluminación. Respuesta B: No, ya que el acabado de los faros está hecho de un material que soporta todo tipo de factores sin deteriorarse. Respuesta C: Sí, salvo en los vehículos de poca antigüedad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 90007365,
+      "pregunta": "Las ruedas motrices, ¿cuáles son?",
+      "foto": 1193072,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "14",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-4 (9-4)",
+      "refLibroRed": "9-4",
+      "video_Preg": "tntp2309",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157306634",
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Las ruedas traseras.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Las ruedas delanteras.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Pueden <span title='formar parte de.'>ser</span> las ruedas delanteras o las ruedas traseras <span title='conforme a, como.'>según</span> el <span title='clase, modelo.'>tipo</span> de vehículo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157306634/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=3711ecc7a0bcf5462efffbc1a93fb37251865c8b648f7ac24e72a9fa8ab89413",
+      "daily_Preg": "k7EvVEn4bJkXmyDZ9Iw",
+      "bunny_Preg": "d96d4cce-402b-414f-b253-aba0e5d9d43e",
+      "texts": "<p>Su misi&oacute;n es transmitir la <strong> fuerza del motor a las ruedas motrices</strong> (las que reciben la fuerza del motor), pudiendo ser...</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Las <strong> delanteras,</strong>&nbsp;son veh&iacute;culos de <strong> tracci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Las <strong> traseras,</strong>&nbsp;son veh&iacute;culos de<strong> propulsi&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Todas, s</strong>on veh&iacute;culos de <strong> tracci&oacute;n total</strong> (4x4).</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: Las ruedas motrices, ¿cuáles son? Respuesta A: Las ruedas traseras. Respuesta B: Las ruedas delanteras. Respuesta C: Pueden ser las ruedas delanteras o las ruedas traseras según el tipo de vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 884401,
+      "pregunta": "¿Por qué no se debe <span title='pasar por encima de algo.'>pisar</span> el <span title='palanca de pie.'>pedal</span> de <span title='sistema de conexión y desconexión del movimiento.'>embrague</span> durante más <span title='estado del clima.'>tiempo</span> que el <span title='hace falta.'>necesario</span> para <span title='ejecutar, hacer.'>realizar</span> los cambios de marcha?",
+      "foto": 18885,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "14",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-4.1 (9-4)",
+      "refLibroRed": "9-4",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Porque se aumenta el <span title='gastado.'>desgaste</span> del mecanismo del embrague.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Porque se disminuye la <span title='agarre.'>adherencia</span> de los neumáticos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Porque se aumenta el <span title='gastado.'>desgaste</span> de la caja de velocidades.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Recomendaciones m&aacute;s importantes para mantener en perfecto estado este sistema</strong></p>\r\n\r\n<ul>\r\n<li><strong>Accionar</strong> el <strong> embrague</strong> evitando que el motor est&eacute; revolucionado. Siguiendo esta recomendaci&oacute;n, se aumenta la vida &uacute;til de embrague.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Quitar</strong> el <strong> pie</strong> del <strong> pedal</strong> cuando no se tenga que accionar. Siguiendo esta recomendaci&oacute;n, se aumenta la vida &uacute;til de embrague.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Pisar</strong> a fondo el <strong> pedal</strong> cuando tenga que <strong> cambiar de marcha</strong>. As&iacute; se evitan deterioros de la caja de cambios.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Por qué no se debe pisar el pedal de embrague durante más tiempo que el necesario para realizar los cambios de marcha? Respuesta A: Porque se aumenta el desgaste del mecanismo del embrague. Respuesta B: Porque se disminuye la adherencia de los neumáticos. Respuesta C: Porque se aumenta el desgaste de la caja de velocidades.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 100056859,
+      "pregunta": "Si un <span title='automóvil, turismo, camión...'>vehículo</span> lleva <span title='llanta más neumático.'>rueda</span> de <span title='pieza nueva para sustituir a otra.'>repuesto</span> y no dispone de <span title='mecanismo.'>sistema</span> <span title='sustitutivo, en lugar de.'>alternativo</span> al cambio de las ruedas, es obligatorio...",
+      "foto": 1193053,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "que la rueda de <span title='pieza nueva para sustituir a otra.'>repuesto</span> tenga un neumático resistente a los pinchazos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "llevar las herramientas necesarias para el cambio de ruedas.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "que la <span title='llanta más neumático.'>rueda</span> de <span title='pieza nueva para sustituir a otra.'>repuesto</span> sea de uso temporal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los veh&iacute;culos a&nbsp;motor y los conjuntos de veh&iacute;culos en circulaci&oacute;n deben llevar los siguientes accesorios, repuestos y herramientas</strong></p>\r\n\r\n<p>Los <strong> turismos</strong>, veh&iacute;culos <strong> mixtos y</strong> los <strong> autom&oacute;viles</strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA no superior a 3.500 kg</strong>, excepto los veh&iacute;culos de tres ruedas y cuatriciclos, llevar&aacute;n la siguiente dotaci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>El dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.&nbsp;</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Un chaleco reflectante</strong> de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una <strong> rueda</strong> completa <strong> de repuesto</strong> o una rueda de uso temporal, <strong> con</strong> las <strong> herramientas necesarias</strong> para el cambio de ruedas, <strong> o</strong> un <strong> sistema alternativo</strong> al cambio de las mismas que ofrezca suficientes garant&iacute;as para la movilidad del veh&iacute;culo. En estos casos se circular&aacute; respetando las limitaciones propias de cada alternativa (generalmente las ruedas de emergencia tienen limitada la velocidad a 80 km/h y la distancia entre 50 y 200 km).</li>\r\n</ul>\r\n\r\n<p>Las <strong>motocicletas </strong>deber&aacute;n llevar un <strong>chaleco reflectante de alta visibilidad </strong>que re&uacute;na los requisitos de los equipos de protecci&oacute;n individual.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un vehículo lleva rueda de repuesto y no dispone de sistema alternativo al cambio de las ruedas, es obligatorio... Respuesta A: que la rueda de repuesto tenga un neumático resistente a los pinchazos. Respuesta B: llevar las herramientas necesarias para el cambio de ruedas. Respuesta C: que la rueda de repuesto sea de uso temporal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 90007939,
+      "pregunta": "Un <span title='vehículo para el transporte de mercancías.'>camión</span> de 3.500 <span title='mil gamos.'>kilogramos</span> de MMA, ¿puede <span title='trasladar, transportar.'>llevar</span> como <span title='pieza nueva para sustituir a otra.'>repuesto</span> una <span title='llanta más neumático.'>rueda</span> de uso temporal?",
+      "foto": 1193845,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "No, es obligatorio que lleve una <span title='llanta más neumático.'>rueda</span> completa.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque únicamente los turismos pueden <span title='trasladar, transportar.'>llevar</span> como <span title='pieza nueva para sustituir a otra.'>repuesto</span> este <span title='clase, modelo.'>tipo</span> de ruedas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los veh&iacute;culos a&nbsp;motor y los conjuntos de veh&iacute;culos en circulaci&oacute;n deben llevar los siguientes accesorios, repuestos y herramientas</strong></p>\r\n\r\n<p>Los <strong> turismos</strong>, veh&iacute;culos <strong> mixtos y</strong> los <strong> autom&oacute;viles</strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA no superior a 3.500 kg</strong>, excepto los veh&iacute;culos de tres ruedas y cuatriciclos, llevar&aacute;n la siguiente dotaci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>El dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.&nbsp;</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Un chaleco reflectante</strong> de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una <strong> rueda</strong> completa <strong> de repuesto</strong> o una rueda de uso temporal, <strong> con</strong> las <strong> herramientas necesarias</strong> para el cambio de ruedas, <strong> o</strong> un <strong> sistema alternativo</strong> al cambio de las mismas que ofrezca suficientes garant&iacute;as para la movilidad del veh&iacute;culo. En estos casos se circular&aacute; respetando las limitaciones propias de cada alternativa (generalmente las ruedas de emergencia tienen limitada la velocidad a 80 km/h y la distancia entre 50 y 200 km).</li>\r\n</ul>\r\n\r\n<p>Las <strong>motocicletas </strong>deber&aacute;n llevar un <strong>chaleco reflectante de alta visibilidad </strong>que re&uacute;na los requisitos de los equipos de protecci&oacute;n individual.</p>",
+      "style": "",
+      "readable": "Pregunta: Un camión de 3.500 kilogramos de MMA, ¿puede llevar como repuesto una rueda de uso temporal? Respuesta A: No, es obligatorio que lleve una rueda completa. Respuesta B: No, porque únicamente los turismos pueden llevar como repuesto este tipo de ruedas. Respuesta C: Sí.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 85209294,
+      "pregunta": "En un turismo, ¿es obligatorio <span title='trasladar, transportar.'>llevar</span> dos chalecos reflectantes, uno para el <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> y <span title='distinto.'>otro</span> para su acompañante?",
+      "foto": 18417,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Solo es obligatorio en motocicletas, pero no en turismos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, se debe <span title='trasladar, transportar.'>llevar</span> un chaleco por cada <span title='asiento.'>plaza</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los veh&iacute;culos a&nbsp;motor y los conjuntos de veh&iacute;culos en circulaci&oacute;n deben llevar los siguientes accesorios, repuestos y herramientas</strong></p>\r\n\r\n<p>Los <strong> turismos</strong>, veh&iacute;culos <strong> mixtos y</strong> los <strong> autom&oacute;viles</strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA no superior a 3.500 kg</strong>, excepto los veh&iacute;culos de tres ruedas y cuatriciclos, llevar&aacute;n la siguiente dotaci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>El dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.&nbsp;</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Un chaleco reflectante</strong> de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una <strong> rueda</strong> completa <strong> de repuesto</strong> o una rueda de uso temporal, <strong> con</strong> las <strong> herramientas necesarias</strong> para el cambio de ruedas, <strong> o</strong> un <strong> sistema alternativo</strong> al cambio de las mismas que ofrezca suficientes garant&iacute;as para la movilidad del veh&iacute;culo. En estos casos se circular&aacute; respetando las limitaciones propias de cada alternativa (generalmente las ruedas de emergencia tienen limitada la velocidad a 80 km/h y la distancia entre 50 y 200 km).</li>\r\n</ul>\r\n\r\n<p>Las <strong>motocicletas </strong>deber&aacute;n llevar un <strong>chaleco reflectante de alta visibilidad </strong>que re&uacute;na los requisitos de los equipos de protecci&oacute;n individual.</p>",
+      "style": "",
+      "readable": "Pregunta: En un turismo, ¿es obligatorio llevar dos chalecos reflectantes, uno para el conductor del vehículo y otro para su acompañante? Respuesta A: Solo es obligatorio en motocicletas, pero no en turismos. Respuesta B: Sí, se debe llevar un chaleco por cada plaza del vehículo. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 321011,
+      "pregunta": "Si debido a un <span title='punzamiento.'>pinchazo</span> usted se ve obligado a <span title='redondo.'>circular</span> con una <span title='llanta más neumático.'>rueda</span> de uso temporal, ¿qué deberá <span title='poseer.'>tener</span> en cuenta?",
+      "foto": 1192476,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Que no se debe <span title='redondo.'>circular</span> a más de 50 <span title='mil metros.'>kilómetros</span> por hora.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que no se debe <span title='redondo.'>circular</span> más de 80 <span title='mil metros.'>kilómetros</span> con ella.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que se aconseja no <span title='redondo.'>circular</span> a más de 80 <span title='mil metros.'>kilómetros</span> por hora.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los veh&iacute;culos a&nbsp;motor y los conjuntos de veh&iacute;culos en circulaci&oacute;n deben llevar los siguientes accesorios, repuestos y herramientas</strong></p>\r\n\r\n<p>Los <strong> turismos</strong>, veh&iacute;culos <strong> mixtos y</strong> los <strong> autom&oacute;viles</strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA no superior a 3.500 kg</strong>, excepto los veh&iacute;culos de tres ruedas y cuatriciclos, llevar&aacute;n la siguiente dotaci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>El dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.&nbsp;</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Un chaleco reflectante</strong> de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una <strong> rueda</strong> completa <strong> de repuesto</strong> o una rueda de uso temporal, <strong> con</strong> las <strong> herramientas necesarias</strong> para el cambio de ruedas, <strong> o</strong> un <strong> sistema alternativo</strong> al cambio de las mismas que ofrezca suficientes garant&iacute;as para la movilidad del veh&iacute;culo. En estos casos se circular&aacute; respetando las limitaciones propias de cada alternativa (generalmente las ruedas de emergencia tienen limitada la velocidad a 80 km/h y la distancia entre 50 y 200 km).</li>\r\n</ul>\r\n\r\n<p>Las <strong>motocicletas </strong>deber&aacute;n llevar un <strong>chaleco reflectante de alta visibilidad </strong>que re&uacute;na los requisitos de los equipos de protecci&oacute;n individual.</p>",
+      "style": "",
+      "readable": "Pregunta: Si debido a un pinchazo usted se ve obligado a circular con una rueda de uso temporal, ¿qué deberá tener en cuenta? Respuesta A: Que no se debe circular a más de 50 kilómetros por hora. Respuesta B: Que no se debe circular más de 80 kilómetros con ella. Respuesta C: Que se aconseja no circular a más de 80 kilómetros por hora.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 884927,
+      "pregunta": "Si se ve obligado a <span title='redondo.'>circular</span> con una <span title='llanta más neumático.'>rueda</span> de <span title='pieza nueva para sustituir a otra.'>repuesto</span> de uso <span title='por un tiempo, transitoria.'>temporal</span> o de emergencia, ¿qué debe <span title='poseer.'>tener</span> en cuenta?",
+      "foto": 1193018,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Las indicaciones de los fabricantes de este <span title='clase, modelo.'>tipo</span> de repuestos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que si está homologada su duración es la misma que la de una <span title='llanta más neumático.'>rueda</span> normal.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que su <span title='fuerza de empuje.'>presión</span> debe <span title='formar parte de.'>ser</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a la de las otras tres ruedas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los veh&iacute;culos a&nbsp;motor y los conjuntos de veh&iacute;culos en circulaci&oacute;n deben llevar los siguientes accesorios, repuestos y herramientas</strong></p>\r\n\r\n<p>Los <strong> turismos</strong>, veh&iacute;culos <strong> mixtos y</strong> los <strong> autom&oacute;viles</strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA no superior a 3.500 kg</strong>, excepto los veh&iacute;culos de tres ruedas y cuatriciclos, llevar&aacute;n la siguiente dotaci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>El dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.&nbsp;</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Un chaleco reflectante</strong> de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una <strong> rueda</strong> completa <strong> de repuesto</strong> o una rueda de uso temporal, <strong> con</strong> las <strong> herramientas necesarias</strong> para el cambio de ruedas, <strong> o</strong> un <strong> sistema alternativo</strong> al cambio de las mismas que ofrezca suficientes garant&iacute;as para la movilidad del veh&iacute;culo. En estos casos se circular&aacute; respetando las limitaciones propias de cada alternativa (generalmente las ruedas de emergencia tienen limitada la velocidad a 80 km/h y la distancia entre 50 y 200 km).</li>\r\n</ul>\r\n\r\n<p>Las <strong>motocicletas </strong>deber&aacute;n llevar un <strong>chaleco reflectante de alta visibilidad </strong>que re&uacute;na los requisitos de los equipos de protecci&oacute;n individual.</p>",
+      "style": "",
+      "readable": "Pregunta: Si se ve obligado a circular con una rueda de repuesto de uso temporal o de emergencia, ¿qué debe tener en cuenta? Respuesta A: Las indicaciones de los fabricantes de este tipo de repuestos. Respuesta B: Que si está homologada su duración es la misma que la de una rueda normal. Respuesta C: Que su presión debe ser superior a la de las otras tres ruedas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 852116972,
+      "pregunta": "En un turismo, ¿cuántos chalecos reflectantes es obligatorio llevar?",
+      "foto": 1192472,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Uno.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Uno para el <span title='el que conduce el vehículo.'>conductor</span> y <span title='distinto.'>otro</span> para el acompañante.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Uno para cada <span title='asiento.'>plaza</span> autorizada que disponga el vehículo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los veh&iacute;culos a&nbsp;motor y los conjuntos de veh&iacute;culos en circulaci&oacute;n deben llevar los siguientes accesorios, repuestos y herramientas</strong></p>\r\n\r\n<p>Los <strong> turismos</strong>, veh&iacute;culos <strong> mixtos y</strong> los <strong> autom&oacute;viles</strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA no superior a 3.500 kg</strong>, excepto los veh&iacute;culos de tres ruedas y cuatriciclos, llevar&aacute;n la siguiente dotaci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>El dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.&nbsp;</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Un chaleco reflectante</strong> de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una <strong> rueda</strong> completa <strong> de repuesto</strong> o una rueda de uso temporal, <strong> con</strong> las <strong> herramientas necesarias</strong> para el cambio de ruedas, <strong> o</strong> un <strong> sistema alternativo</strong> al cambio de las mismas que ofrezca suficientes garant&iacute;as para la movilidad del veh&iacute;culo. En estos casos se circular&aacute; respetando las limitaciones propias de cada alternativa (generalmente las ruedas de emergencia tienen limitada la velocidad a 80 km/h y la distancia entre 50 y 200 km).</li>\r\n</ul>\r\n\r\n<p>Las <strong>motocicletas </strong>deber&aacute;n llevar un <strong>chaleco reflectante de alta visibilidad </strong>que re&uacute;na los requisitos de los equipos de protecci&oacute;n individual.</p>",
+      "style": "",
+      "readable": "Pregunta: En un turismo, ¿cuántos chalecos reflectantes es obligatorio llevar? Respuesta A: Uno. Respuesta B: Uno para el conductor y otro para el acompañante. Respuesta C: Uno para cada plaza autorizada que disponga el vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 892148,
+      "pregunta": "Los conductores de turismos, ¿están obligados a <span title='trasladar, transportar.'>llevar</span> en su <span title='automóvil, turismo, camión...'>vehículo</span> una <span title='llanta más neumático.'>rueda</span> de uso <span title='por un tiempo, transitoria.'>temporal</span> y las herramientas indispensables para su cambio?",
+      "foto": 1193405,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "No, <span title='ahora.'>ya</span> que puede sustituirse por un <span title='mecanismo.'>sistema</span> <span title='sustitutivo, en lugar de.'>alternativo</span> que permita la movilidad.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Es obligatorio <span title='trasladar, transportar.'>llevar</span> una <span title='llanta más neumático.'>rueda</span> de uso temporal, pero no las herramientas para su cambio.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, es un <span title='pieza nueva para sustituir a otra.'>repuesto</span> obligatorio e insustituible que deben <span title='trasladar, transportar.'>llevar</span> todos los turismos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los veh&iacute;culos a&nbsp;motor y los conjuntos de veh&iacute;culos en circulaci&oacute;n deben llevar los siguientes accesorios, repuestos y herramientas</strong></p>\r\n\r\n<p>Los <strong> turismos</strong>, veh&iacute;culos <strong> mixtos y</strong> los <strong> autom&oacute;viles</strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA no superior a 3.500 kg</strong>, excepto los veh&iacute;culos de tres ruedas y cuatriciclos, llevar&aacute;n la siguiente dotaci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>El dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.&nbsp;</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Un chaleco reflectante</strong> de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una <strong> rueda</strong> completa <strong> de repuesto</strong> o una rueda de uso temporal, <strong> con</strong> las <strong> herramientas necesarias</strong> para el cambio de ruedas, <strong> o</strong> un <strong> sistema alternativo</strong> al cambio de las mismas que ofrezca suficientes garant&iacute;as para la movilidad del veh&iacute;culo. En estos casos se circular&aacute; respetando las limitaciones propias de cada alternativa (generalmente las ruedas de emergencia tienen limitada la velocidad a 80 km/h y la distancia entre 50 y 200 km).</li>\r\n</ul>\r\n\r\n<p>Las <strong>motocicletas </strong>deber&aacute;n llevar un <strong>chaleco reflectante de alta visibilidad </strong>que re&uacute;na los requisitos de los equipos de protecci&oacute;n individual.</p>",
+      "style": "",
+      "readable": "Pregunta: Los conductores de turismos, ¿están obligados a llevar en su vehículo una rueda de uso temporal y las herramientas indispensables para su cambio? Respuesta A: No, ya que puede sustituirse por un sistema alternativo que permita la movilidad. Respuesta B: Es obligatorio llevar una rueda de uso temporal, pero no las herramientas para su cambio. Respuesta C: Sí, es un repuesto obligatorio e insustituible que deben llevar todos los turismos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 100058646,
+      "pregunta": "En un turismo, ¿es obligatorio <span title='trasladar, transportar.'>llevar</span> <span title='alguno, uno o más.'>algún</span> chaleco <span title='que refleja la luz (como un espejo).'>reflectante</span> de alta visibilidad?",
+      "foto": 18088,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Sí, es obligatorio <span title='trasladar, transportar.'>llevar</span> dos chalecos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, es obligatorio <span title='trasladar, transportar.'>llevar</span> un chaleco.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, es equipamiento opcional en un turismo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los veh&iacute;culos a&nbsp;motor y los conjuntos de veh&iacute;culos en circulaci&oacute;n deben llevar los siguientes accesorios, repuestos y herramientas</strong></p>\r\n\r\n<p>Los <strong> turismos</strong>, veh&iacute;culos <strong> mixtos y</strong> los <strong> autom&oacute;viles</strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA no superior a 3.500 kg</strong>, excepto los veh&iacute;culos de tres ruedas y cuatriciclos, llevar&aacute;n la siguiente dotaci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>El dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.&nbsp;</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Un chaleco reflectante</strong> de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una <strong> rueda</strong> completa <strong> de repuesto</strong> o una rueda de uso temporal, <strong> con</strong> las <strong> herramientas necesarias</strong> para el cambio de ruedas, <strong> o</strong> un <strong> sistema alternativo</strong> al cambio de las mismas que ofrezca suficientes garant&iacute;as para la movilidad del veh&iacute;culo. En estos casos se circular&aacute; respetando las limitaciones propias de cada alternativa (generalmente las ruedas de emergencia tienen limitada la velocidad a 80 km/h y la distancia entre 50 y 200 km).</li>\r\n</ul>\r\n\r\n<p>Las <strong>motocicletas </strong>deber&aacute;n llevar un <strong>chaleco reflectante de alta visibilidad </strong>que re&uacute;na los requisitos de los equipos de protecci&oacute;n individual.</p>",
+      "style": "",
+      "readable": "Pregunta: En un turismo, ¿es obligatorio llevar algún chaleco reflectante de alta visibilidad? Respuesta A: Sí, es obligatorio llevar dos chalecos. Respuesta B: Sí, es obligatorio llevar un chaleco. Respuesta C: No, es equipamiento opcional en un turismo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 100058238,
+      "pregunta": "En un turismo, ¿cuál de los siguientes accesorios es obligatorio llevar?",
+      "foto": 1193405,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Un chaleco <span title='que refleja la luz (como un espejo).'>reflectante</span> de alta <span title='claridad.'>visibilidad</span> homologado.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Una caja con lámparas de repuesto.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Un <span title='maletín con utensilios para curar.'>botiquín</span> de primeros auxilios.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los veh&iacute;culos a&nbsp;motor y los conjuntos de veh&iacute;culos en circulaci&oacute;n deben llevar los siguientes accesorios, repuestos y herramientas</strong></p>\r\n\r\n<p>Los <strong> turismos</strong>, veh&iacute;culos <strong> mixtos y</strong> los <strong> autom&oacute;viles</strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA no superior a 3.500 kg</strong>, excepto los veh&iacute;culos de tres ruedas y cuatriciclos, llevar&aacute;n la siguiente dotaci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>El dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.&nbsp;</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Un chaleco reflectante</strong> de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una <strong> rueda</strong> completa <strong> de repuesto</strong> o una rueda de uso temporal, <strong> con</strong> las <strong> herramientas necesarias</strong> para el cambio de ruedas, <strong> o</strong> un <strong> sistema alternativo</strong> al cambio de las mismas que ofrezca suficientes garant&iacute;as para la movilidad del veh&iacute;culo. En estos casos se circular&aacute; respetando las limitaciones propias de cada alternativa (generalmente las ruedas de emergencia tienen limitada la velocidad a 80 km/h y la distancia entre 50 y 200 km).</li>\r\n</ul>\r\n\r\n<p>Las <strong>motocicletas </strong>deber&aacute;n llevar un <strong>chaleco reflectante de alta visibilidad </strong>que re&uacute;na los requisitos de los equipos de protecci&oacute;n individual.</p>",
+      "style": "",
+      "readable": "Pregunta: En un turismo, ¿cuál de los siguientes accesorios es obligatorio llevar? Respuesta A: Un chaleco reflectante de alta visibilidad homologado. Respuesta B: Una caja con lámparas de repuesto. Respuesta C: Un botiquín de primeros auxilios.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 852113646,
+      "pregunta": "¿Es aconsejable <span title='ejecutar, hacer.'>realizar</span> largos desplazamientos utilizando una <span title='llanta más neumático.'>rueda</span> de <span title='pieza nueva para sustituir a otra.'>repuesto</span> de uso temporal?",
+      "foto": 1193018,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que se lleve con una <span title='fuerza de empuje.'>presión</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a la de las <span title='otros.'>demás</span> ruedas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, debido a las limitaciones en <span title='rapidez, celeridad.'>velocidad</span> y kilometraje que presentan.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si se circula por autopistas y en condiciones climatológicas favorables.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los veh&iacute;culos a&nbsp;motor y los conjuntos de veh&iacute;culos en circulaci&oacute;n deben llevar los siguientes accesorios, repuestos y herramientas</strong></p>\r\n\r\n<p>Los <strong> turismos</strong>, veh&iacute;culos <strong> mixtos y</strong> los <strong> autom&oacute;viles</strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA no superior a 3.500 kg</strong>, excepto los veh&iacute;culos de tres ruedas y cuatriciclos, llevar&aacute;n la siguiente dotaci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>El dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.&nbsp;</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Un chaleco reflectante</strong> de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una <strong> rueda</strong> completa <strong> de repuesto</strong> o una rueda de uso temporal, <strong> con</strong> las <strong> herramientas necesarias</strong> para el cambio de ruedas, <strong> o</strong> un <strong> sistema alternativo</strong> al cambio de las mismas que ofrezca suficientes garant&iacute;as para la movilidad del veh&iacute;culo. En estos casos se circular&aacute; respetando las limitaciones propias de cada alternativa (generalmente las ruedas de emergencia tienen limitada la velocidad a 80 km/h y la distancia entre 50 y 200 km).</li>\r\n</ul>\r\n\r\n<p>Las <strong>motocicletas </strong>deber&aacute;n llevar un <strong>chaleco reflectante de alta visibilidad </strong>que re&uacute;na los requisitos de los equipos de protecci&oacute;n individual.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Es aconsejable realizar largos desplazamientos utilizando una rueda de repuesto de uso temporal? Respuesta A: Sí, siempre que se lleve con una presión superior a la de las demás ruedas. Respuesta B: No, debido a las limitaciones en velocidad y kilometraje que presentan. Respuesta C: Sólo si se circula por autopistas y en condiciones climatológicas favorables.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 100057302,
+      "pregunta": "¿Es obligatorio <span title='trasladar, transportar.'>llevar</span> un <span title='para apagar el fuego.'>extintor</span> de incendios en condiciones de uso, en un <span title='coche.'>turismo</span> destinado a uso privado?",
+      "foto": 1192479,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo cuando el <span title='coche.'>turismo</span> tenga más de 5 plazas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong> autobuses</strong>, as&iacute; como los veh&iacute;culos <strong> mixtos y</strong><strong> </strong> los <strong> autom&oacute;viles</strong><strong> </strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA superior a 3.500</strong><strong> kg</strong>, <strong> y </strong> los <strong> conjuntos de veh&iacute;culos no especiales</strong>, deber&aacute;n llevar la siguiente dotaci&oacute;n...</p>\r\n\r\n<ul>\r\n<li><strong>El&nbsp;dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un chaleco reflectante de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un <strong> equipo homologado de extinci&oacute;n de incendios</strong>, adecuado y en condiciones de uso.</li>\r\n</ul>\r\n\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para <strong> transporte de personas</strong>:\r\n<ul>\r\n<li>Hasta 9 plazas, incluido el conductor, <strong>no es obligatorio excepto TAXI</strong> que llevar&aacute;n uno de clase 5A/21B seg&uacute;n ordenanzas reguladoras del taxi.</li>\r\n<li>M&aacute;s de 9 hasta 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 8A/34B.</li>\r\n<li>M&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>Transporte escolar de m&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>dos</strong><strong> </strong> de clase 21A/113B.<br>&nbsp;</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor y conjuntos de veh&iacute;culos para el <strong> transporte de mercanc&iacute;as</strong><strong> </strong> y cosas:\r\n<ul>\r\n<li>M&aacute;s de 3.500 kg hasta 7.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>M&aacute;s de 7.000 kg hasta 20.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 34A/144B.</li>\r\n<li>M&aacute;s de 20.000 kg de MMA;&nbsp;<strong>dos</strong><strong> </strong> de clase 34A/144B.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Es obligatorio llevar un extintor de incendios en condiciones de uso, en un turismo destinado a uso privado? Respuesta A: Sí. Respuesta B: No. Respuesta C: Solo cuando el turismo tenga más de 5 plazas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    }
+  ],
+  "next_tests": [
+    90102,
+    100101,
+    100102
+  ],
+  "numTest": "90101"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": 134,
+    "name": "Examen permiso B",
+    "description": "Tests oficiales de examen del permiso B",
+    "isThematic": false,
+    "testsCount": 87,
+    "questionsCount": 2610,
+    "missingImages": 0,
+    "missingCorrect": 0
+  },
+  {
+    "id": 41,
+    "name": "Examen permiso B avanzado",
+    "description": "Tests avanzados de mayor dificultad",
+    "isThematic": false,
+    "testsCount": 40,
+    "questionsCount": 1200,
+    "missingImages": 0,
+    "missingCorrect": 0
+  },
+  {
+    "id": 501,
+    "name": "Test ADAS",
+    "description": "Sistemas avanzados de asistencia a la conducción",
+    "isThematic": false,
+    "testsCount": 1,
+    "questionsCount": 30,
+    "missingImages": 0,
+    "missingCorrect": 0
+  },
+  {
+    "id": 502,
+    "name": "Test señales nuevas",
+    "description": "Nuevas señales de tráfico de la DGT",
+    "isThematic": false,
+    "testsCount": 6,
+    "questionsCount": 161,
+    "missingImages": 0,
+    "missingCorrect": 0
+  },
+  {
+    "id": 735,
+    "name": "Examen permiso B por temas",
+    "description": "Tests organizados por temas y apartados del manual",
+    "isThematic": true,
+    "testsCount": 102,
+    "questionsCount": 2606,
+    "missingImages": 0,
+    "missingCorrect": 0
+  }
+]

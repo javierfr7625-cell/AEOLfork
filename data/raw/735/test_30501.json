@@ -1,0 +1,1338 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "30502"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 825687,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica que...",
+      "foto": 16163,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "en la próxima <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> tienen <span title='preferencia.'>prioridad</span> los vehículos que circulen por la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> transversal.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "existe <span title='preferencia.'>prioridad</span> de <span title='cruce.'>paso</span> en todas las intersecciones de esta vía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "en la próxima <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> tiene prioridad.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-1</p>\r\n<p><strong>INTERSECCI&Oacute;N CON PRIORIDAD </strong><br><br>Peligro por la proximidad de una intersecci&oacute;n con una v&iacute;a, cuyos usuarios deben ceder el paso.<br><br>Tienen prioridad los que encuentran la se&ntilde;al de frente.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica que... Respuesta A: en la próxima intersección tienen prioridad los vehículos que circulen por la vía transversal. Respuesta B: existe prioridad de paso en todas las intersecciones de esta vía. Respuesta C: en la próxima intersección tiene prioridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 852117408,
+      "pregunta": "En la próxima intersección, ¿es obligatorio ceder el <span title='cruce.'>paso</span> a los que entran por la izquierda?",
+      "foto": 1193648,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sólo cuando no circulen vehículos en <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-1 b<br><strong>INTERSECCI&Oacute;N CON PRIORIDAD SOBRE V&Iacute;A A LA IZQUIERDA </strong><br><br>Peligro por la proximidad de una intersecci&oacute;n con una v&iacute;a a la izquierda, cuyos usuarios deben ceder el paso.<br><br>Tienen prioridad los que encuentran la se&ntilde;al de frente.</p>",
+      "style": "",
+      "readable": "Pregunta: En la próxima intersección, ¿es obligatorio ceder el paso a los que entran por la izquierda? Respuesta A: Sólo cuando no circulen vehículos en sentido contrario. Respuesta B: No. Respuesta C: Sí.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 320331,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica...",
+      "foto": 16164,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la existencia a la <span title='lado izquierdo.'>izquierda</span> de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> sin salida.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "prohibido <span title='virar, torcer.'>girar</span> a la izquierda, debiendo continuar de frente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "peligro por la <span title='cercanía.'>proximidad</span> de una <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> con <span title='preferencia.'>prioridad</span> <span title='encima.'>sobre</span> la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> a la izquierda.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-1 b<br><strong>INTERSECCI&Oacute;N CON PRIORIDAD SOBRE V&Iacute;A A LA IZQUIERDA </strong><br><br>Peligro por la proximidad de una intersecci&oacute;n con una v&iacute;a a la izquierda, cuyos usuarios deben ceder el paso.<br><br>Tienen prioridad los que encuentran la se&ntilde;al de frente.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica... Respuesta A: la existencia a la izquierda de una vía sin salida. Respuesta B: prohibido girar a la izquierda, debiendo continuar de frente. Respuesta C: peligro por la proximidad de una intersección con prioridad sobre la vía a la izquierda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 321386,
+      "pregunta": "Esta señal, ¿qué indica?",
+      "foto": 15436,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cruce con <span title='preferencia.'>prioridad</span> de la derecha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Intersección con <span title='preferencia.'>prioridad</span> sobre <span title='entrada en la vía, empezar a circular, entrar.'>incorporación</span> por la derecha.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Intersección donde se debe ceder el paso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-1 c<br><strong>INTERSECCI&Oacute;N CON PRIORIDAD SOBRE LA INCORPORACI&Oacute;N DE LA DERECHA </strong><br><br>Peligro por la proximidad de una incorporaci&oacute;n por la derecha de una v&iacute;a, cuyos usuarios deben ceder el paso.</p>\r\n\r\n<p>No obstante, los que encuentren la se&ntilde;al de frente <strong> deben facilitar la incorporaci&oacute;n</strong> en la medida de lo posible.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal, ¿qué indica? Respuesta A: Cruce con prioridad de la derecha. Respuesta B: Intersección con prioridad sobre incorporación por la derecha. Respuesta C: Intersección donde se debe ceder el paso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 8520718,
+      "pregunta": "A la <span title='visión.'>vista</span> de esta señal, ¿debe <span title='ayudar, simplificar.'>facilitar</span> la <span title='entrada en la vía, empezar a circular, entrar.'>incorporación</span> de los vehículos que se incorporen por la derecha?",
+      "foto": 1192328,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, en la <span title='dimensión.'>medida</span> de lo posible.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, nunca, <span title='ahora.'>ya</span> que le otorga la prioridad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si se trata de vehículos de <span title='traslado.'>transporte</span> colectivo de viajeros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-1 c<br><strong>INTERSECCI&Oacute;N CON PRIORIDAD SOBRE LA INCORPORACI&Oacute;N DE LA DERECHA </strong><br><br>Peligro por la proximidad de una incorporaci&oacute;n por la derecha de una v&iacute;a, cuyos usuarios deben ceder el paso.</p>\r\n\r\n<p>No obstante, los que encuentren la se&ntilde;al de frente <strong> deben facilitar la incorporaci&oacute;n</strong> en la medida de lo posible.</p>",
+      "style": "",
+      "readable": "Pregunta: A la vista de esta señal, ¿debe facilitar la incorporación de los vehículos que se incorporen por la derecha? Respuesta A: Sí, en la medida de lo posible. Respuesta B: No, nunca, ya que le otorga la prioridad. Respuesta C: Sólo si se trata de vehículos de transporte colectivo de viajeros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 8509564,
+      "pregunta": "Si un <span title='el que conduce el vehículo.'>conductor</span> se encuentra esta señal, debe <span title='conocer.'>saber</span> que en la próxima intersección...",
+      "foto": 16166,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "tiene <span title='preferencia.'>prioridad</span> <span title='encima.'>sobre</span> los vehículos que se acerquen tanto por la <span title='diestra.'>derecha</span> como por la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "se aplica la <span title='norma.'>regla</span> <span title='común, regular.'>general</span> de <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "debe ceder el <span title='cruce.'>paso</span> a los vehículos que se acerquen tanto por la <span title='diestra.'>derecha</span> como por la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-2<br><strong>INTERSECCI&Oacute;N CON PRIORIDAD DE LA DERECHA </strong><br><br>Peligro por la proximidad de una intersecci&oacute;n en la que rige la regla general de prioridad de paso.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un conductor se encuentra esta señal, debe saber que en la próxima intersección... Respuesta A: tiene prioridad sobre los vehículos que se acerquen tanto por la derecha como por la izquierda. Respuesta B: se aplica la regla general de prioridad de paso. Respuesta C: debe ceder el paso a los vehículos que se acerquen tanto por la derecha como por la izquierda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 320410,
+      "pregunta": "En una <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> regulada por esta señal, ¿a quién debe ceder el paso?",
+      "foto": 16166,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A los vehículos que se aproximen por mi derecha.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sólo a los vehículos que tengan mayores dificultades de maniobra.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A ningún vehículo, porque esta <span title='signo.'>señal</span> me indica que circulo por la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> con prioridad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-2<br><strong>INTERSECCI&Oacute;N CON PRIORIDAD DE LA DERECHA </strong><br><br>Peligro por la proximidad de una intersecci&oacute;n en la que rige la regla general de prioridad de paso.</p>",
+      "style": "",
+      "readable": "Pregunta: En una intersección regulada por esta señal, ¿a quién debe ceder el paso? Respuesta A: A los vehículos que se aproximen por mi derecha. Respuesta B: Sólo a los vehículos que tengan mayores dificultades de maniobra. Respuesta C: A ningún vehículo, porque esta señal me indica que circulo por la vía con prioridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 321015,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 16371,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de una <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> <span title='sola, independiente, separada.'>aislada</span> o un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> con la <span title='movimiento.'>circulación</span> regulada por semáforos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de una <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> que no está regulada por semáforos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de un <span title='señal luminosa.'>semáforo</span> en rojo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-3 <br><span class=\"tcolor1\"><strong> SEM&Aacute;FOROS </strong></span><strong><br><br></strong> Peligro por la proximidad de una intersecci&oacute;n aislada o tramo, con la circulaci&oacute;n regulada por sem&aacute;foros. <br>�</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Peligro por la proximidad de una intersección aislada o un tramo con la circulación regulada por semáforos. Respuesta B: Peligro por la proximidad de una intersección que no está regulada por semáforos. Respuesta C: Peligro por la proximidad de un semáforo en rojo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 36876,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 16184,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de un <span title='parte de la calzada.'>carril</span> <span title='acotado, guardado, dedicado.'>reservado</span> para autobuses y tranvías.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de un <span title='intersección.'>cruce</span> con una <span title='raya, trazo.'>línea</span> de tranvía.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de un <span title='sitio, espacio, paraje.'>lugar</span> <span title='acotado, guardado, dedicado.'>reservado</span> para <span title='inmovilización.'>parada</span> de tranvías.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-6<br />\r\n<strong>CRUCE DE TRANV&Iacute;A </strong><br />\r\n<br />\r\nPeligro por la proximidad de cruce con una l&iacute;nea de tranv&iacute;a, que <strong> tiene prioridad de paso</strong>.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Peligro por la proximidad de un carril reservado para autobuses y tranvías. Respuesta B: Peligro por la proximidad de un cruce con una línea de tranvía. Respuesta C: Peligro por la proximidad de un lugar reservado para parada de tranvías.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 7508619,
+      "pregunta": "¿Qué significado tiene esta señal?",
+      "foto": 16170,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "11",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de un <span title='intersección.'>cruce</span> con una <span title='raya, trazo.'>línea</span> de tranvía.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de un <span title='cruce.'>paso</span> a <span title='altura, cantidad.'>nivel</span> sin barreras de más de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> férrea.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de un <span title='cruce.'>paso</span> a <span title='altura, cantidad.'>nivel</span> provisto de barreras o semibarreras.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-7<br><strong>PASO A NIVEL CON BARRERAS </strong><br><br>Peligro por la proximidad de un paso a nivel <strong> provisto</strong> de barreras o semibarreras.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué significado tiene esta señal? Respuesta A: Peligro por la proximidad de un cruce con una línea de tranvía. Respuesta B: Peligro por la proximidad de un paso a nivel sin barreras de más de una vía férrea. Respuesta C: Peligro por la proximidad de un paso a nivel provisto de barreras o semibarreras.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 8520700,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica <span title='riesgo.'>peligro</span> <span title='delante de.'>ante</span> la proximidad...",
+      "foto": 16183,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "de un muelle.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "de un <span title='obra de paso en la vía.'>puente</span> móvil.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "de un <span title='cuando algo sobresale del suelo, saliente.'>resalto</span> o <span title='zanja, cauce, rebaje.'>badén</span> en el pavimento.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-5<br><strong>PUENTE M&Oacute;VIL </strong><br><br>Peligro ante la proximidad de un puente que puede ser levantado o girado, interrumpi&eacute;ndose as&iacute; temporalmente la circulaci&oacute;n.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica peligro ante la proximidad... Respuesta A: de un muelle. Respuesta B: de un puente móvil. Respuesta C: de un resalto o badén en el pavimento.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 885766,
+      "pregunta": "Esta <span title='signo.'>señal</span> de <span title='riesgo.'>peligro</span> indica...",
+      "foto": 16183,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "un <span title='obra de paso en la vía.'>puente</span> <span title='en movimiento, que se puede mover.'>móvil</span> que está cerrado de <span title='forma, modo.'>manera</span> <span title='constante.'>permanente</span> a la circulación.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "un <span title='obra de paso en la vía.'>puente</span> <span title='en movimiento, que se puede mover.'>móvil</span> que puede <span title='formar parte de.'>ser</span> levantado o girado, interrumpiéndose <span title='por un tiempo.'>temporalmente</span> la circulación.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de <span title='zona por donde circulan los vehículos.'>calzada</span> que puede <span title='hallarse.'>estar</span> afectado por aguas torrenciales.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-5<br><strong>PUENTE M&Oacute;VIL </strong><br><br>Peligro ante la proximidad de un puente que puede ser levantado o girado, interrumpi&eacute;ndose as&iacute; temporalmente la circulaci&oacute;n.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal de peligro indica... Respuesta A: un puente móvil que está cerrado de manera permanente a la circulación. Respuesta B: un puente móvil que puede ser levantado o girado, interrumpiéndose temporalmente la circulación. Respuesta C: un tramo de calzada que puede estar afectado por aguas torrenciales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 100058045,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 16167,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "14",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Peligro debido a que la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> desemboca en un muelle o en una corriente de agua.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Peligro por desbordamiento de un rio.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de un <span title='obra de paso en la vía.'>puente</span> móvil.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-27<br><strong>MUELLE </strong><br><br>Peligro debido a que la v&iacute;a desemboca en un muelle o en una corriente de agua.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Peligro debido a que la vía desemboca en un muelle o en una corriente de agua. Respuesta B: Peligro por desbordamiento de un rio. Respuesta C: Peligro por la proximidad de un puente móvil.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 6737,
+      "pregunta": "A <span title='salir, marchar.'>partir</span> de la señal, ¿a qué <span title='espacio, separación.'>distancia</span> se encuentra el próximo <span title='cruce.'>paso</span> a nivel, <span title='obra de paso en la vía.'>puente</span> <span title='en movimiento, que se puede mover.'>móvil</span> o muelle?",
+      "foto": 1195318,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "15",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A 100 metros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A 200 metros.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A 300 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-10 a / P-9 a</p>\r\n<p class=\"MsoNormal\"><strong>APROXIMACI&Oacute;N A UN PASO A NIVEL, PUENTE M&Oacute;VIL O MUELLE (200 M, LADO IZQUIERDO Y DERECHO)</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Indica la existencia de un paso a nivel, un puente m&oacute;vil o un muelle a una distancia de 200 m. Estas balizas se sit&uacute;an en el lado izquierdo y derecho de la calzada, respectivamente, y van siempre acompa&ntilde;adas de la se&ntilde;al P‐5, P‐7, P‐8 o P‐27.</p>\r\n<p><br>&nbsp;</p>",
+      "style": "",
+      "readable": "Pregunta: A partir de la señal, ¿a qué distancia se encuentra el próximo paso a nivel, puente móvil o muelle? Respuesta A: A 100 metros. Respuesta B: A 200 metros. Respuesta C: A 300 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 320838,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 15625,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "18",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Paso a <span title='altura, cantidad.'>nivel</span> sin barreras.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> cortada al tráfico.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Paso a <span title='altura, cantidad.'>nivel</span> con barreras.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-11<br />\r\n<strong>SITUACI&Oacute;N DE UN PASO A NIVEL SIN BARRERAS </strong><br />\r\n<br />\r\nPeligro por la presencia inmediata de un paso a nivel sin barreras.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Paso a nivel sin barreras. Respuesta B: Una vía cortada al tráfico. Respuesta C: Paso a nivel con barreras.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 90006543,
+      "pregunta": "Esta <span title='signo.'>señal</span> de peligro, ¿qué indica?",
+      "foto": 18148,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Paso a <span title='altura, cantidad.'>nivel</span> con barreras con más de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> férrea.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Paso a <span title='altura, cantidad.'>nivel</span> con barreras de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> férrea.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Paso a <span title='altura, cantidad.'>nivel</span> sin barreras con más de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> férrea. ",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-11 a <br><span class=\"tcolor1\"><strong> SITUACI&Oacute;N DE UN PASO A NIVEL SIN BARRERAS DE M&Aacute;S DE UNA V&Iacute;A F&Eacute;RREA </strong></span><strong><br><br></strong> Peligro por la presencia inmediata de un paso a nivel sin barreras con m&aacute;s de una v&iacute;a f&eacute;rrea. <br>�</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal de peligro, ¿qué indica? Respuesta A: Paso a nivel con barreras con más de una vía férrea. Respuesta B: Paso a nivel con barreras de una vía férrea. Respuesta C: Paso a nivel sin barreras con más de una vía férrea. ",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 90006636,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica <span title='riesgo.'>peligro</span> por la <span title='cercanía.'>proximidad</span> de...",
+      "foto": 1193882,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "20",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "una <span title='recodo.'>curva</span> peligrosa hacia la derecha.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> con fuerte <span title='inclinación, cuesta, rampa.'>pendiente</span> descendente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "una <span title='espacio, lugar.'>zona</span> de <span title='angostura.'>estrechamiento</span> de calzada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-13 a <br><span class=\"tcolor1\"><strong> CURVA PELIGROSA HACIA LA DERECHA </strong></span><strong><br><br></strong> Peligro por la proximidad de una curva peligrosa hacia la derecha. <br>�</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica peligro por la proximidad de... Respuesta A: una curva peligrosa hacia la derecha. Respuesta B: un tramo de vía con fuerte pendiente descendente. Respuesta C: una zona de estrechamiento de calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 85209395,
+      "pregunta": "Estas señales indican <span title='riesgo.'>peligro</span> por la <span title='cercanía.'>proximidad</span> de...",
+      "foto": 15438,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "21",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "un estrechamiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "curva a la izquierda.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "curvas y la prohibición de adelantar.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-13 b <br><span class=\"tcolor1\"><strong> CURVA PELIGROSA HACIA LA IZQUIERDA </strong></span><strong><br><br></strong> Peligro por la proximidad de una curva peligrosa hacia la izquierda. <br>�</p>",
+      "style": "",
+      "readable": "Pregunta: Estas señales indican peligro por la proximidad de... Respuesta A: un estrechamiento. Respuesta B: curva a la izquierda. Respuesta C: curvas y la prohibición de adelantar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 6732,
+      "pregunta": "¿De qué <span title='riesgo.'>peligro</span> próximo advierte esta señal?",
+      "foto": 1191479,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "22",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "De dos curvas peligrosas próximas entre sí, la <span title='la de delante.'>primera</span> a la <span title='lado izquierdo.'>izquierda</span> y la segunda a la derecha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "De una <span title='serie, hilera, continuación.'>sucesión</span> de curvas peligrosas próximas entre sí, la <span title='la de delante.'>primera</span> de ellas hacia la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "De una <span title='serie, hilera, continuación.'>sucesión</span> de curvas peligrosas próximas entre sí, la <span title='la de delante.'>primera</span> de ellas hacia la derecha.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-14 a<br><strong>CURVAS PELIGROSAS HACIA LA DERECHA </strong><br><br>Peligro por la proximidad de una sucesi&oacute;n de curvas peligrosas pr&oacute;ximas entre s&iacute;, siendo la primera de ellas hacia la derecha.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿De qué peligro próximo advierte esta señal? Respuesta A: De dos curvas peligrosas próximas entre sí, la primera a la izquierda y la segunda a la derecha. Respuesta B: De una sucesión de curvas peligrosas próximas entre sí, la primera de ellas hacia la izquierda. Respuesta C: De una sucesión de curvas peligrosas próximas entre sí, la primera de ellas hacia la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 321401,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 16607,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "23",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La <span title='orientación, destino.'>dirección</span> que debo de <span title='continuar.'>seguir</span> en el próximo cruce.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Peligro por la existencia de curvas peligrosas, la <span title='la de delante.'>primera</span> hacia la izquierda.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que termina una <span title='conjunto ordenado.'>serie</span> de curvas peligrosas al <span title='costado.'>lado</span> derecho.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-14 b<br><strong>CURVAS PELIGROSAS HACIA LA IZQUIERDA </strong><br><br>Peligro por la proximidad de una sucesi&oacute;n de curvas peligrosas pr&oacute;ximas entre s&iacute;, siendo la primera de ellas hacia la izquierda.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: La dirección que debo de seguir en el próximo cruce. Respuesta B: Peligro por la existencia de curvas peligrosas, la primera hacia la izquierda. Respuesta C: Que termina una serie de curvas peligrosas al lado derecho.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 320671,
+      "pregunta": "Esta <span title='signo.'>señal</span> advierte de la <span title='cercanía.'>proximidad</span> de...",
+      "foto": 16181,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "26",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "TNTP1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "un <span title='cruce.'>paso</span> para peatones elevado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "una <span title='zona por donde circulan los vehículos.'>calzada</span> con <span title='suelo, piso, asfalto, empedrado, firme.'>pavimento</span> en <span title='incorrecto.'>mal</span> estado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "un cambio de rasante.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-15<br><strong>PERFIL IRREGULAR </strong><br><br>Peligro por la proximidad de un resalte o bad&eacute;n en la v&iacute;a o pavimento en mal estado.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal advierte de la proximidad de... Respuesta A: un paso para peatones elevado. Respuesta B: una calzada con pavimento en mal estado. Respuesta C: un cambio de rasante.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 85209380,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1192590,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "26",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Arcén con resalto.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Calzada con <span title='suelo, piso, asfalto, empedrado, firme.'>pavimento</span> irregular.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Calzada con obras.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-15<br><strong>PERFIL IRREGULAR </strong><br><br>Peligro por la proximidad de un resalte o bad&eacute;n en la v&iacute;a o pavimento en mal estado.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Arcén con resalto. Respuesta B: Calzada con pavimento irregular. Respuesta C: Calzada con obras.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 7508536,
+      "pregunta": "La <span title='signo.'>señal</span> de la foto indica...",
+      "foto": 1193186,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "29",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "estrechamiento por la derecha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "estrechamiento por la izquierda.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "estrechamiento por la <span title='diestra.'>derecha</span> y por la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-17 b <br><span class=\"tcolor1\"><strong> ESTRECHAMIENTO DE LA CALZADA POR LA IZQUIERDA </strong></span><strong><br></strong> <br>Peligro por la proximidad de una zona de la v&iacute;a en la que la calzada se estrecha por el lado de la izquierda. Tambi&eacute;n puede ser utilizada cuando se reduzca la anchura del arc&eacute;n izquierdo de la calzada cuando esta sea de un solo sentido de circulaci&oacute;n. No se utilizar&aacute; cuando, tras una reducci&oacute;n del n&uacute;mero de carriles de la calzada por la izquierda, la anchura de los carriles restantes y de los arcenes no haya variado.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: La señal de la foto indica... Respuesta A: estrechamiento por la derecha. Respuesta B: estrechamiento por la izquierda. Respuesta C: estrechamiento por la derecha y por la izquierda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 100058370,
+      "pregunta": "¿Qué indica la <span title='signo.'>señal</span> de peligro?",
+      "foto": 16161,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "31",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Estrechamiento por el <span title='costado.'>lado</span> derecho de la calzada.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Estrechamiento por el <span title='costado.'>lado</span> derecho y por el <span title='costado.'>lado</span> izquierdo de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Estrechamiento por el <span title='costado.'>lado</span> izquierdo de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-17 a <br><span class=\"tcolor1\"><strong> ESTRECHAMIENTO DE LA CALZADA POR LA DERECHA </strong></span><strong><br></strong> <br>Peligro por la proximidad de una zona de la v&iacute;a en la que la calzada se estrecha por el lado de la derecha. Tambi&eacute;n puede ser utilizada cuando se reduzca la anchura del arc&eacute;n derecho de la calzada. No se utilizar&aacute; cuando, tras una reducci&oacute;n del n&uacute;mero de carriles de la calzada por la derecha, la anchura de los carriles restantes y de los arcenes no haya variado.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal de peligro? Respuesta A: Estrechamiento por el lado derecho de la calzada. Respuesta B: Estrechamiento por el lado derecho y por el lado izquierdo de la calzada. Respuesta C: Estrechamiento por el lado izquierdo de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 827309,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 16168,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "32",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> en obras.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> a una <span title='espacio, lugar.'>zona</span> con desprendimientos frecuentes.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de una <span title='espacio, lugar.'>zona</span> en la que se realizan tareas agrícolas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "P-18\r\n</span><br> </span><span class=\"tcolor1\"><b> OBRAS\r\n</span><br> </span></span></span></b> \r\n</span><br> Peligro por la proximidad de un tramo de v&iacute;a en obras.     \r\n</span><br> \r\n\u0000</b></i></span>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Peligro por la proximidad de un tramo de vía en obras. Respuesta B: Peligro por la proximidad a una zona con desprendimientos frecuentes. Respuesta C: Peligro por la proximidad de una zona en la que se realizan tareas agrícolas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 7508511,
+      "pregunta": "Debe <span title='conocer.'>saber</span> que a <span title='salir, marchar.'>partir</span> de la <span title='signo.'>señal</span> <span title='existe.'>hay</span> <span title='riesgo.'>peligro</span> por la <span title='cercanía.'>proximidad</span> de...",
+      "foto": 15898,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "33",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "grandes charcos de <span title='liquido, H2O.'>agua</span> que obligan a <span title='disminuir.'>reducir</span> la velocidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> donde existe el <span title='peligro.'>riesgo</span> de que se proyecte la <span title='piedras pequeñas.'>gravilla</span> al <span title='entrar.'>pasar</span> los vehículos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "una <span title='espacio, lugar.'>zona</span> con desprendimientos frecuentes.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-28<br><strong>PROYECCI&Oacute;N DE GRAVILLA </strong><br><br>Peligro por la proximidad de un tramo de v&iacute;a donde existe el riesgo de que se proyecte gravilla al pasar los veh&iacute;culos.</p>",
+      "style": "",
+      "readable": "Pregunta: Debe saber que a partir de la señal hay peligro por la proximidad de... Respuesta A: grandes charcos de agua que obligan a reducir la velocidad. Respuesta B: un tramo de vía donde existe el riesgo de que se proyecte la gravilla al pasar los vehículos. Respuesta C: una zona con desprendimientos frecuentes.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 6881,
+      "pregunta": "¿De qué advierte esta <span title='signo.'>señal</span> de peligro?",
+      "foto": 16173,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "37",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "De que podemos <span title='hallar, descubrir.'>encontrar</span> en la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> animales domésticos o ganado.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "De que vamos a <span title='cruzar.'>atravesar</span> una <span title='camino o vía para animales, paso para animales.'>cañada</span> donde los animales tienen preferencia.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "De que podemos <span title='hallar, descubrir.'>encontrar</span> en la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> animales salvajes en libertad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-23<br><strong>PASO DE ANIMALES DOM&Eacute;STICOS O GANADO</strong><br><br>Peligro por la proximidad de un lugar donde frecuentemente la v&iacute;a puede ser atravesada por animales dom&eacute;sticos o ganado.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿De qué advierte esta señal de peligro? Respuesta A: De que podemos encontrar en la vía animales domésticos o ganado. Respuesta B: De que vamos a atravesar una cañada donde los animales tienen preferencia. Respuesta C: De que podemos encontrar en la vía animales salvajes en libertad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 745339,
+      "pregunta": "A la <span title='visión.'>vista</span> de la señal, ¿tienen <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> de <span title='cruce.'>paso</span> los animales domésticos cuando crucen la calzada?",
+      "foto": 1194730,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "37",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, cuando vayan en grupo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, cuando vayan acompañados por un <span title='el que conduce el vehículo.'>conductor</span> de ganado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-23<br><strong>PASO DE ANIMALES DOM&Eacute;STICOS O GANADO</strong><br><br>Peligro por la proximidad de un lugar donde frecuentemente la v&iacute;a puede ser atravesada por animales dom&eacute;sticos o ganado.</p>",
+      "style": "",
+      "readable": "Pregunta: A la vista de la señal, ¿tienen preferencia de paso los animales domésticos cuando crucen la calzada? Respuesta A: No. Respuesta B: Sí, cuando vayan en grupo. Respuesta C: Sí, cuando vayan acompañados por un conductor de ganado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 6551,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 16173,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "37",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Advierte de <span title='riesgo.'>peligro</span> por <span title='cercanía.'>proximidad</span> de una <span title='espacio, lugar.'>zona</span> de <span title='cruce.'>paso</span> <span title='a menudo, cada poco tiempo.'>frecuente</span> de animales domésticos o ganado.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Da <span title='preferencia.'>prioridad</span> de <span title='cruce.'>paso</span> a los animales domésticos y al ganado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Prohíbe el <span title='cruce.'>paso</span> a los animales domésticos y al ganado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-23<br><strong>PASO DE ANIMALES DOM&Eacute;STICOS O GANADO</strong><br><br>Peligro por la proximidad de un lugar donde frecuentemente la v&iacute;a puede ser atravesada por animales dom&eacute;sticos o ganado.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Advierte de peligro por proximidad de una zona de paso frecuente de animales domésticos o ganado. Respuesta B: Da prioridad de paso a los animales domésticos y al ganado. Respuesta C: Prohíbe el paso a los animales domésticos y al ganado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 85209419,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 16172,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "38",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Parque nacional.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Peligro, coto de caza.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Peligro, <span title='cruce.'>paso</span> frecuentado por animales en libertad.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-24<br />\r\n<strong>PASO DE ANIMALES EN LIBERTAD </strong><br />\r\n<br />\r\nPeligro por la proximidad de un lugar donde frecuentemente la v&iacute;a puede ser atravesada por animales en libertad.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Parque nacional. Respuesta B: Peligro, coto de caza. Respuesta C: Peligro, paso frecuentado por animales en libertad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    }
+  ],
+  "next_tests": [
+    30502,
+    30601,
+    30602
+  ],
+  "numTest": "30501"
+}

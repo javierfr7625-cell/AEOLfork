@@ -1,0 +1,450 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "30401"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 320614,
+      "pregunta": "¿Qué le indica la señal?",
+      "foto": 1193916,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "03",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 3,
+      "refLibro": "TC 3.3-2.1 (3-3)",
+      "refLibroRed": "3-3",
+      "video_Preg": "tntp1009",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557027",
+      "refLibroPubli": "tc-3-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que, por obras, está cortado un carril.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que la <span title='zona por donde circulan los vehículos.'>calzada</span> está totalmente <span title='clausurada.'>cerrada</span> al tráfico.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que está prohibido <span title='aparcar.'>estacionar</span> en la zona.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557027/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=194531b882d75ba4ee0d11a3fb90e3cd4ebd324fbd5dc27140e272a127c4c2fb",
+      "daily_Preg": "k1yLoM0rOYr96qDZ9NW",
+      "bunny_Preg": "a566e50f-d356-49fd-87a0-cd6918b1b14a",
+      "texts": "<p><strong>Luz roja fija</strong></p>\r\n\r\n<p>Indica que la calzada est&aacute; totalmente cerrada al tr&aacute;nsito.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué le indica la señal? Respuesta A: Que, por obras, está cortado un carril. Respuesta B: Que la calzada está totalmente cerrada al tráfico. Respuesta C: Que está prohibido estacionar en la zona.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-3/?v=5_1788346422"
+    },
+    {
+      "preguntaCodigo": 85210415,
+      "pregunta": "Una <span title='signo.'>señal</span> de <span title='objetos que sirven para delimitar un camino.'>balizamiento</span> consistente en una <span title='iluminación.'>luz</span> roja fija, indica que...",
+      "foto": 1192693,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "03",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 3,
+      "refLibro": "TC 3.3-2.1 (3-3)",
+      "refLibroRed": "3-3",
+      "video_Preg": "tntp1009",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557027",
+      "refLibroPubli": "tc-3-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "a <span title='salir, marchar.'>partir</span> de ella, <span title='existe.'>hay</span> que <span title='disminuir.'>reducir</span> la velocidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='zona por donde circulan los vehículos.'>calzada</span> está totalmente <span title='clausurada.'>cerrada</span> al tráfico.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "hay que detenerse <span title='indica límite o tope.'>hasta</span> que se encienda la <span title='iluminación.'>luz</span> verde.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557027/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=194531b882d75ba4ee0d11a3fb90e3cd4ebd324fbd5dc27140e272a127c4c2fb",
+      "daily_Preg": "k1yLoM0rOYr96qDZ9NW",
+      "bunny_Preg": "a566e50f-d356-49fd-87a0-cd6918b1b14a",
+      "texts": "<p><strong>Luz roja fija</strong></p>\r\n\r\n<p>Indica que la calzada est&aacute; totalmente cerrada al tr&aacute;nsito.</p>",
+      "style": "",
+      "readable": "Pregunta: Una señal de balizamiento consistente en una luz roja fija, indica que... Respuesta A: a partir de ella, hay que reducir la velocidad. Respuesta B: la calzada está totalmente cerrada al tráfico. Respuesta C: hay que detenerse hasta que se encienda la luz verde.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-3/?v=5_1788346422"
+    },
+    {
+      "preguntaCodigo": 321033,
+      "pregunta": "Estas señales de <span title='objetos que sirven para delimitar un camino.'>balizamiento</span> indican que...",
+      "foto": 191235,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "03",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 3,
+      "refLibro": "TC 3.3-2.1 (3-3)",
+      "refLibroRed": "3-3",
+      "video_Preg": "tntp1009",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557027",
+      "refLibroPubli": "tc-3-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "hay que <span title='coger.'>tomar</span> obligatoriamente la salida <span title='próxima, muy cerca de, al lado de.'>inmediata</span> que está a la derecha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "solamente es utilizable el <span title='parte de la calzada.'>carril</span> derecho.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la próxima <span title='recodo.'>curva</span> es especialmente peligrosa.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557027/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=194531b882d75ba4ee0d11a3fb90e3cd4ebd324fbd5dc27140e272a127c4c2fb",
+      "daily_Preg": "k1yLoM0rOYr96qDZ9NW",
+      "bunny_Preg": "a566e50f-d356-49fd-87a0-cd6918b1b14a",
+      "texts": "<p><strong><span class=\"tcolor1\">Panel direccional provisional</span></strong></p>\r\n\r\n<p><span class=\"tcolor1\">Proh&iacute;be</span> el <span class=\"tcolor1\"> paso</span> e <span class=\"tcolor1\"> informa</span> sobre el <span class=\"tcolor1\"> sentido</span> de circulaci&oacute;n.</p>",
+      "style": "",
+      "readable": "Pregunta: Estas señales de balizamiento indican que... Respuesta A: hay que tomar obligatoriamente la salida inmediata que está a la derecha. Respuesta B: solamente es utilizable el carril derecho. Respuesta C: la próxima curva es especialmente peligrosa.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-3/?v=5_1788346422"
+    },
+    {
+      "preguntaCodigo": 90002056,
+      "pregunta": "En una <span title='espacio, lugar.'>zona</span> de <span title='trabajos.'>obras</span> se encuentra un <span title='cartel, soporte plano.'>panel</span> <span title='que indica una dirección, o un camino para ir a un lugar.'>direccional</span> provisional, ¿qué indica?",
+      "foto": 17688,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "03",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 3,
+      "refLibro": "TC 3.3-2.1 (3-3)",
+      "refLibroRed": "3-3",
+      "video_Preg": "tntp1009",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557027",
+      "refLibroPubli": "tc-3-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Advierte del <span title='riesgo.'>peligro</span> por obras.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='existencia, estancia.'>presencia</span> de una <span title='recodo.'>curva</span> y su dirección.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Prohíbe el <span title='cruce.'>paso</span> e informa <span title='encima.'>sobre</span> el <span title='orientación dentro de una dirección.'>sentido</span> de la circulación.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557027/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=194531b882d75ba4ee0d11a3fb90e3cd4ebd324fbd5dc27140e272a127c4c2fb",
+      "daily_Preg": "k1yLoM0rOYr96qDZ9NW",
+      "bunny_Preg": "a566e50f-d356-49fd-87a0-cd6918b1b14a",
+      "texts": "<p><strong><span class=\"tcolor1\">Panel direccional provisional</span></strong></p>\r\n\r\n<p><span class=\"tcolor1\">Proh&iacute;be</span> el <span class=\"tcolor1\"> paso</span> e <span class=\"tcolor1\"> informa</span> sobre el <span class=\"tcolor1\"> sentido</span> de circulaci&oacute;n.</p>",
+      "style": "",
+      "readable": "Pregunta: En una zona de obras se encuentra un panel direccional provisional, ¿qué indica? Respuesta A: Advierte del peligro por obras. Respuesta B: La presencia de una curva y su dirección. Respuesta C: Prohíbe el paso e informa sobre el sentido de la circulación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-3/?v=5_1788346422"
+    },
+    {
+      "preguntaCodigo": 823829,
+      "pregunta": "Los paneles direccionales provisionales, ¿qué indican?",
+      "foto": 16594,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "03",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 3,
+      "refLibro": "TC 3.3-2.1 (3-3)",
+      "refLibroRed": "3-3",
+      "video_Preg": "tntp1009",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557027",
+      "refLibroPubli": "tc-3-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que la <span title='zona por donde circulan los vehículos.'>calzada</span> está <span title='clausurada.'>cerrada</span> al <span title='circulación.'>tráfico</span> permanentemente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que es un <span title='parte de la calzada.'>carril</span> reversible.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Prohíben el <span title='cruce.'>paso</span> e informan del <span title='orientación dentro de una dirección.'>sentido</span> de la circulación.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557027/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=194531b882d75ba4ee0d11a3fb90e3cd4ebd324fbd5dc27140e272a127c4c2fb",
+      "daily_Preg": "k1yLoM0rOYr96qDZ9NW",
+      "bunny_Preg": "a566e50f-d356-49fd-87a0-cd6918b1b14a",
+      "texts": "<p><strong><span class=\"tcolor1\">Panel direccional provisional</span></strong></p>\r\n\r\n<p><span class=\"tcolor1\">Proh&iacute;be</span> el <span class=\"tcolor1\"> paso</span> e <span class=\"tcolor1\"> informa</span> sobre el <span class=\"tcolor1\"> sentido</span> de circulaci&oacute;n.</p>",
+      "style": "",
+      "readable": "Pregunta: Los paneles direccionales provisionales, ¿qué indican? Respuesta A: Que la calzada está cerrada al tráfico permanentemente. Respuesta B: Que es un carril reversible. Respuesta C: Prohíben el paso e informan del sentido de la circulación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-3/?v=5_1788346422"
+    },
+    {
+      "preguntaCodigo": 7454869,
+      "pregunta": "Respecto a la <span title='conjunto de señales.'>señalización</span> <span title='algo que no está siempre, en determinada situación.'>circunstancial</span> y de balizamiento, ¿cuál de los siguientes son dispositivos de <span title='valla.'>barrera</span> y por tanto, prohíben el <span title='cruce.'>paso</span> a <span title='atravesar.'>través</span> de la <span title='raya, trazo.'>línea</span> real o <span title='supuesta.'>imaginaria</span> que los une?",
+      "foto": 1195128,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "03",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 3,
+      "refLibro": "TC 3.3-2.1 (3-3)",
+      "refLibroRed": "3-3",
+      "video_Preg": "tntp1009",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557027",
+      "refLibroPubli": "tc-3-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Los conos",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Los captafaros horizontales.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los hitos de vértice.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557027/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=194531b882d75ba4ee0d11a3fb90e3cd4ebd324fbd5dc27140e272a127c4c2fb",
+      "daily_Preg": "k1yLoM0rOYr96qDZ9NW",
+      "bunny_Preg": "a566e50f-d356-49fd-87a0-cd6918b1b14a",
+      "texts": "<p><strong>Conos o dispositivos an&aacute;logos - Balizas de borde provisionales - Luces amarillas fijas o intermitentes</strong></p>\r\n\r\n<p>Proh&iacute;ben el paso a trav&eacute;s de la l&iacute;nea real o imaginaria que los une.</p>",
+      "style": "",
+      "readable": "Pregunta: Respecto a la señalización circunstancial y de balizamiento, ¿cuál de los siguientes son dispositivos de barrera y por tanto, prohíben el paso a través de la línea real o imaginaria que los une? Respuesta A: Los conos Respuesta B: Los captafaros horizontales. Respuesta C: Los hitos de vértice.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-3/?v=5_1788346422"
+    },
+    {
+      "preguntaCodigo": 884490,
+      "pregunta": "¿Qué indican esta <span title='conjunto ordenado.'>serie</span> de luces amarillas intermitentes?",
+      "foto": 190686,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "03",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 3,
+      "refLibro": "TC 3.3-2.1 (3-3)",
+      "refLibroRed": "3-3",
+      "video_Preg": "tntp1009",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557027",
+      "refLibroPubli": "tc-3-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Prohíben el <span title='cruce.'>paso</span> a <span title='atravesar.'>través</span> de la <span title='raya, trazo.'>línea</span> <span title='supuesta.'>imaginaria</span> que las une.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Permiten <span title='entrar.'>pasar</span> con <span title='cuidado.'>precaución</span> a <span title='atravesar.'>través</span> de la <span title='raya, trazo.'>línea</span> <span title='supuesta.'>imaginaria</span> que las une.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Indican que la <span title='zona por donde circulan los vehículos.'>calzada</span> está totalmente <span title='clausurada.'>cerrada</span> al tráfico.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557027/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=194531b882d75ba4ee0d11a3fb90e3cd4ebd324fbd5dc27140e272a127c4c2fb",
+      "daily_Preg": "k1yLoM0rOYr96qDZ9NW",
+      "bunny_Preg": "a566e50f-d356-49fd-87a0-cd6918b1b14a",
+      "texts": "<p><strong>Conos o dispositivos an&aacute;logos - Balizas de borde provisionales - Luces amarillas fijas o intermitentes</strong></p>\r\n\r\n<p>Proh&iacute;ben el paso a trav&eacute;s de la l&iacute;nea real o imaginaria que los une.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indican esta serie de luces amarillas intermitentes? Respuesta A: Prohíben el paso a través de la línea imaginaria que las une. Respuesta B: Permiten pasar con precaución a través de la línea imaginaria que las une. Respuesta C: Indican que la calzada está totalmente cerrada al tráfico.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-3/?v=5_1788346422"
+    },
+    {
+      "preguntaCodigo": 85209402,
+      "pregunta": "Los conos colocados en la calzada, ¿qué indican?",
+      "foto": 16631,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "03",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 3,
+      "refLibro": "TC 3.3-2.1 (3-3)",
+      "refLibroRed": "3-3",
+      "video_Preg": "tntp1009",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557027",
+      "refLibroPubli": "tc-3-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='orientación dentro de una dirección.'>sentido</span> de la circulación.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Prohíben <span title='cruzar.'>atravesar</span> la <span title='raya, trazo.'>línea</span> real o <span title='supuesta.'>imaginaria</span> que los une.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Permiten <span title='cruzar.'>atravesar</span> la <span title='raya, trazo.'>línea</span> real o <span title='supuesta.'>imaginaria</span> que los une, pero con precaución.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557027/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=194531b882d75ba4ee0d11a3fb90e3cd4ebd324fbd5dc27140e272a127c4c2fb",
+      "daily_Preg": "k1yLoM0rOYr96qDZ9NW",
+      "bunny_Preg": "a566e50f-d356-49fd-87a0-cd6918b1b14a",
+      "texts": "<p><strong>Conos o dispositivos an&aacute;logos - Balizas de borde provisionales - Luces amarillas fijas o intermitentes</strong></p>\r\n\r\n<p>Proh&iacute;ben el paso a trav&eacute;s de la l&iacute;nea real o imaginaria que los une.</p>",
+      "style": "",
+      "readable": "Pregunta: Los conos colocados en la calzada, ¿qué indican? Respuesta A: El sentido de la circulación. Respuesta B: Prohíben atravesar la línea real o imaginaria que los une. Respuesta C: Permiten atravesar la línea real o imaginaria que los une, pero con precaución.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-3/?v=5_1788346422"
+    },
+    {
+      "preguntaCodigo": 885127,
+      "pregunta": "¿Qué indican estos paneles?",
+      "foto": 16127,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "03",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 3,
+      "refLibro": "TC 3.3-2.2 (3-3)",
+      "refLibroRed": "3-3",
+      "video_Preg": "tntp1009",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557027",
+      "refLibroPubli": "tc-3-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La <span title='existencia, estancia.'>presencia</span> de una <span title='recodo.'>curva</span> y su sentido.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Prohíben el <span title='cruce.'>paso</span> a la <span title='espacio, lugar.'>zona</span> que delimitan.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La <span title='existencia, estancia.'>presencia</span> de una <span title='recodo.'>curva</span> en la que se están realizando obras.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557027/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=194531b882d75ba4ee0d11a3fb90e3cd4ebd324fbd5dc27140e272a127c4c2fb",
+      "daily_Preg": "k1yLoM0rOYr96qDZ9NW",
+      "bunny_Preg": "a566e50f-d356-49fd-87a0-cd6918b1b14a",
+      "texts": "<p><strong>Panel direccional permanente</strong></p>\r\n\r\n<p>Marca el trazado de una curva en relaci&oacute;n con la reducci&oacute;n de velocidad a realizar para circular por ella con mayor seguridad, adem&aacute;s de indicar el sentido de circulaci&oacute;n, facilitando al conductor su percepci&oacute;n.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indican estos paneles? Respuesta A: La presencia de una curva y su sentido. Respuesta B: Prohíben el paso a la zona que delimitan. Respuesta C: La presencia de una curva en la que se están realizando obras.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-3/?v=5_1788346422"
+    }
+  ],
+  "next_tests": [
+    30401,
+    30402,
+    30501
+  ],
+  "numTest": "30301"
+}

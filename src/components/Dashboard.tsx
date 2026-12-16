@@ -3,8 +3,11 @@ import {
   AlertTriangle,
   Bookmark,
   CheckCircle2,
+  ChevronDown,
+  ChevronRight,
   Flame,
   History,
+  Layers,
   Play,
   RotateCcw,
   Search,
@@ -13,12 +16,18 @@ import {
   Trash2,
   XCircle,
 } from 'lucide-react';
-import type { TestItem, TestMode, UserProgress } from '../types';
+import type { FamilySummary, TestItem, TestMode, UserProgress } from '../types';
+import { attemptKey } from '../utils/storage';
 import { ModalDialog } from './ModalDialog';
 
 interface DashboardProps {
+  families: FamilySummary[];
+  activeFamilyId: number;
+  familyName: string;
+  isThematic: boolean;
   tests: TestItem[];
   progress: UserProgress;
+  onSelectFamily: (familyId: number) => void;
   onSelectTest: (test: TestItem) => void;
   onStartSpecial: (mode: Extract<TestMode, 'aleatorio' | 'errores' | 'mas_fallados' | 'reto'>) => void;
   onStartFlagged: () => void;
@@ -29,8 +38,13 @@ interface DashboardProps {
 type FilterTab = 'all' | 'pending' | 'failed' | 'passed';
 
 export function Dashboard({
+  families,
+  activeFamilyId,
+  familyName,
+  isThematic,
   tests,
   progress,
+  onSelectFamily,
   onSelectTest,
   onStartSpecial,
   onStartFlagged,
@@ -40,13 +54,16 @@ export function Dashboard({
   const [filter, setFilter] = useState<FilterTab>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [resetConfirmOpen, setResetConfirmOpen] = useState(false);
+  const [expandedTemas, setExpandedTemas] = useState<Record<string, boolean>>({});
 
   const stats = useMemo(() => {
     let passed = 0;
     let failed = 0;
     let pending = 0;
+    let totalQuestions = 0;
     for (const t of tests) {
-      const attempts = progress.attemptsByTest[t.id] || [];
+      totalQuestions += t.questions.length;
+      const attempts = progress.attemptsByTest[attemptKey(activeFamilyId, t.id)] || [];
       if (attempts.length === 0) {
         pending++;
       } else {
@@ -60,17 +77,19 @@ export function Dashboard({
       passed,
       failed,
       pending,
+      totalQuestions,
       pct: tests.length > 0 ? Math.round((passed / tests.length) * 100) : 0,
       totalErrorQuestions,
     };
-  }, [tests, progress]);
+  }, [tests, progress, activeFamilyId]);
 
   const filteredTests = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return tests.filter((t) => {
-      const attempts = progress.attemptsByTest[t.id] || [];
+      const attempts = progress.attemptsByTest[attemptKey(activeFamilyId, t.id)] || [];
       const last = attempts.length > 0 ? attempts[attempts.length - 1] : null;
       const inProgress =
+        progress.lastSession?.familyId === activeFamilyId &&
         progress.lastSession?.testId === t.id &&
         Object.keys(progress.lastSession.answers).length > 0;
 
@@ -80,6 +99,7 @@ export function Dashboard({
 
       if (!q) return true;
       if (String(t.id).includes(q) || `test ${t.id}`.includes(q)) return true;
+      if (t.tema?.toLowerCase().includes(q) || t.subtema?.toLowerCase().includes(q)) return true;
       return t.questions.some(
         (qu) =>
           qu.questionHtml.toLowerCase().includes(q) ||
@@ -87,29 +107,154 @@ export function Dashboard({
           qu.refLibro.toLowerCase().includes(q)
       );
     });
-  }, [tests, progress, filter, searchQuery]);
+  }, [tests, progress, activeFamilyId, filter, searchQuery]);
+
+  // Group tests by Tema -> Subtema for thematic families (735)
+  const thematicGroups = useMemo(() => {
+    if (!isThematic) return [];
+    const temaMap = new Map<string, Map<string, TestItem[]>>();
+    for (const t of filteredTests) {
+      const tema = t.tema || 'Otros';
+      const subtema = t.subtema || 'General';
+      if (!temaMap.has(tema)) temaMap.set(tema, new Map());
+      const subMap = temaMap.get(tema)!;
+      if (!subMap.has(subtema)) subMap.set(subtema, []);
+      subMap.get(subtema)!.push(t);
+    }
+    return Array.from(temaMap.entries()).map(([tema, subMap]) => ({
+      tema,
+      subtemas: Array.from(subMap.entries()).map(([subtema, items]) => ({
+        subtema,
+        tests: items,
+      })),
+    }));
+  }, [isThematic, filteredTests]);
+
+  const allExpanded =
+    thematicGroups.length > 0 && thematicGroups.every((g) => expandedTemas[g.tema] === true);
+
+  const toggleAllTemas = () => {
+    const nextVal = !allExpanded;
+    const next: Record<string, boolean> = {};
+    for (const g of thematicGroups) {
+      next[g.tema] = nextVal;
+    }
+    setExpandedTemas(next);
+  };
+
+  const renderTestCard = (test: TestItem) => {
+    const attempts = progress.attemptsByTest[attemptKey(activeFamilyId, test.id)] || [];
+    const last = attempts.length > 0 ? attempts[attempts.length - 1] : null;
+    const isInProgress =
+      progress.lastSession?.familyId === activeFamilyId &&
+      progress.lastSession?.testId === test.id;
+
+    let cardStyle =
+      'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-sky-400 dark:hover:border-sky-500 text-slate-800 dark:text-slate-100';
+    let badge = null;
+
+    if (last && last.errors <= 3) {
+      cardStyle =
+        'bg-emerald-50/90 dark:bg-emerald-950/40 border-emerald-300 dark:border-emerald-800 hover:border-emerald-500 text-emerald-900 dark:text-emerald-100';
+      badge = (
+        <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-emerald-700 dark:text-emerald-300">
+          <CheckCircle2 className="w-3 h-3" /> {last.errors}
+        </span>
+      );
+    } else if (last && last.errors > 3) {
+      cardStyle =
+        'bg-rose-50/90 dark:bg-rose-950/40 border-rose-300 dark:border-rose-800 hover:border-rose-500 text-rose-900 dark:text-rose-100';
+      badge = (
+        <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-rose-700 dark:text-rose-300">
+          <XCircle className="w-3 h-3" /> {last.errors}
+        </span>
+      );
+    } else if (isInProgress) {
+      cardStyle =
+        'bg-amber-50/90 dark:bg-amber-950/40 border-amber-300 dark:border-amber-700 hover:border-amber-500 text-amber-900 dark:text-amber-100';
+      badge = (
+        <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-amber-700 dark:text-amber-300">
+          <History className="w-3 h-3" /> En curso
+        </span>
+      );
+    }
+
+    return (
+      <button
+        key={test.id}
+        type="button"
+        onClick={() => onSelectTest(test)}
+        className={`group relative flex flex-col items-center justify-center py-3 px-2 rounded-xl border transition-all hover:-translate-y-0.5 hover:shadow-md ${cardStyle}`}
+      >
+        <span className="text-base sm:text-lg font-extrabold leading-none">{test.id}</span>
+        <div className="mt-1.5 h-3.5 flex items-center justify-center">
+          {badge ?? (
+            <span className="text-[10px] text-slate-400 dark:text-slate-500 font-medium">
+              {test.questions.length} preg.
+            </span>
+          )}
+        </div>
+      </button>
+    );
+  };
 
   return (
     <main className="max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+      {/* Family Switcher */}
+      <section className="flex flex-wrap items-center gap-2">
+        <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mr-1">
+          <Layers className="w-3.5 h-3.5" /> Categoría:
+        </span>
+        {families.map((fam) => {
+          const active = fam.id === activeFamilyId;
+          return (
+            <button
+              key={fam.id}
+              type="button"
+              onClick={() => {
+                setFilter('all');
+                setSearchQuery('');
+                onSelectFamily(fam.id);
+              }}
+              className={`px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all flex items-center gap-2 ${
+                active
+                  ? 'bg-sky-600 text-white border-sky-600 shadow-sm shadow-sky-500/25'
+                  : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-sky-400 dark:hover:border-sky-500'
+              }`}
+            >
+              <span>{fam.name}</span>
+              <span
+                className={`px-1.5 py-0.5 rounded-md text-[10px] font-bold ${
+                  active
+                    ? 'bg-white/20 text-white'
+                    : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400'
+                }`}
+              >
+                {fam.testsCount}
+              </span>
+            </button>
+          );
+        })}
+      </section>
+
       {/* Hero / Progress Card */}
       <section className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="space-y-1.5">
             <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 text-xs font-semibold">
               <Sparkles className="w-3.5 h-3.5" />
-              Familia 134 · Permiso B
+              Familia {activeFamilyId} · Permiso B
             </div>
-            <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
-              Examen Permiso B
-            </h1>
+            <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">{familyName}</h1>
             <p className="text-sm text-slate-500 dark:text-slate-400">
-              {tests.length} tests oficiales ordenados · 2.610 preguntas con imágenes y explicaciones del manual.
+              {tests.length} {tests.length === 1 ? 'test disponible' : 'tests disponibles'} ·{' '}
+              {stats.totalQuestions.toLocaleString('es-ES')} preguntas con imágenes y explicaciones del manual.
             </p>
           </div>
 
           <div className="w-full lg:w-80 space-y-2">
             <div className="flex items-center justify-between text-xs font-semibold">
-              <span className="text-slate-600 dark:text-slate-300">Progreso global</span>
+              <span className="text-slate-600 dark:text-slate-300">Progreso en esta categoría</span>
               <span className="text-sky-600 dark:text-sky-400">
                 {stats.passed}/{tests.length} aprobados ({stats.pct}%)
               </span>
@@ -242,28 +387,40 @@ export function Dashboard({
 
       {/* Filter & Search */}
       <section className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-1.5 bg-white dark:bg-slate-900 p-1 rounded-xl border border-slate-200 dark:border-slate-800 w-fit">
-          {(
-            [
-              ['all', `Todos (${tests.length})`],
-              ['pending', `Pendientes (${stats.pending})`],
-              ['failed', `Suspendidos (${stats.failed})`],
-              ['passed', `Aprobados (${stats.passed})`],
-            ] as const
-          ).map(([key, label]) => (
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="flex flex-wrap items-center gap-1.5 bg-white dark:bg-slate-900 p-1 rounded-xl border border-slate-200 dark:border-slate-800 w-fit">
+            {(
+              [
+                ['all', `Todos (${tests.length})`],
+                ['pending', `Pendientes (${stats.pending})`],
+                ['failed', `Suspendidos (${stats.failed})`],
+                ['passed', `Aprobados (${stats.passed})`],
+              ] as const
+            ).map(([key, label]) => (
+              <button
+                key={key}
+                type="button"
+                onClick={() => setFilter(key)}
+                className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors ${
+                  filter === key
+                    ? 'bg-slate-900 text-white dark:bg-sky-600'
+                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100'
+                }`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+
+          {isThematic && thematicGroups.length > 0 && (
             <button
-              key={key}
               type="button"
-              onClick={() => setFilter(key)}
-              className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors ${
-                filter === key
-                  ? 'bg-slate-900 text-white dark:bg-sky-600'
-                  : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100'
-              }`}
+              onClick={toggleAllTemas}
+              className="px-3 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-400 transition-colors"
             >
-              {label}
+              {allExpanded ? 'Colapsar todo' : 'Mostrar todo'}
             </button>
-          ))}
+          )}
         </div>
 
         <div className="relative w-full sm:w-72">
@@ -272,68 +429,78 @@ export function Dashboard({
             type="search"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Buscar test nº o palabra clave..."
+            placeholder="Buscar test, tema o palabra..."
             className="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500"
           />
         </div>
       </section>
 
-      {/* 87-Test Grid */}
-      <section className="grid grid-cols-3 sm:grid-cols-6 md:grid-cols-9 lg:grid-cols-11 gap-2.5">
-        {filteredTests.map((test) => {
-          const attempts = progress.attemptsByTest[test.id] || [];
-          const last = attempts.length > 0 ? attempts[attempts.length - 1] : null;
-          const isInProgress = progress.lastSession?.testId === test.id;
-
-          let cardStyle =
-            'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-sky-400 dark:hover:border-sky-500 text-slate-800 dark:text-slate-100';
-          let badge = null;
-
-          if (last && last.errors <= 3) {
-            cardStyle =
-              'bg-emerald-50/90 dark:bg-emerald-950/40 border-emerald-300 dark:border-emerald-800 hover:border-emerald-500 text-emerald-900 dark:text-emerald-100';
-            badge = (
-              <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-emerald-700 dark:text-emerald-300">
-                <CheckCircle2 className="w-3 h-3" /> {last.errors}
-              </span>
+      {/* Tests Grid OR Thematic Accordions */}
+      {!isThematic ? (
+        <section className="grid grid-cols-3 sm:grid-cols-6 md:grid-cols-9 lg:grid-cols-11 gap-2.5">
+          {filteredTests.map(renderTestCard)}
+        </section>
+      ) : (
+        <section className="space-y-3">
+          {thematicGroups.map((group) => {
+            const isOpen = Boolean(searchQuery.trim()) || (expandedTemas[group.tema] ?? false);
+            const totalInTema = group.subtemas.reduce((acc, s) => acc + s.tests.length, 0);
+            const passedInTema = group.subtemas.reduce(
+              (acc, s) =>
+                acc +
+                s.tests.filter((t) => {
+                  const atts = progress.attemptsByTest[attemptKey(activeFamilyId, t.id)] || [];
+                  return atts.length > 0 && atts[atts.length - 1].errors <= 3;
+                }).length,
+              0
             );
-          } else if (last && last.errors > 3) {
-            cardStyle =
-              'bg-rose-50/90 dark:bg-rose-950/40 border-rose-300 dark:border-rose-800 hover:border-rose-500 text-rose-900 dark:text-rose-100';
-            badge = (
-              <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-rose-700 dark:text-rose-300">
-                <XCircle className="w-3 h-3" /> {last.errors}
-              </span>
-            );
-          } else if (isInProgress) {
-            cardStyle =
-              'bg-amber-50/90 dark:bg-amber-950/40 border-amber-300 dark:border-amber-700 hover:border-amber-500 text-amber-900 dark:text-amber-100';
-            badge = (
-              <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-amber-700 dark:text-amber-300">
-                <History className="w-3 h-3" /> En curso
-              </span>
-            );
-          }
 
-          return (
-            <button
-              key={test.id}
-              type="button"
-              onClick={() => onSelectTest(test)}
-              className={`group relative flex flex-col items-center justify-center py-3 px-2 rounded-xl border transition-all hover:-translate-y-0.5 hover:shadow-md ${cardStyle}`}
-            >
-              <span className="text-lg font-extrabold leading-none">{test.id}</span>
-              <div className="mt-1.5 h-3.5 flex items-center justify-center">
-                {badge ?? (
-                  <span className="text-[10px] text-slate-400 dark:text-slate-500 font-medium">
-                    30 preg.
-                  </span>
+            return (
+              <div
+                key={group.tema}
+                className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm"
+              >
+                <button
+                  type="button"
+                  onClick={() =>
+                    setExpandedTemas((prev) => ({ ...prev, [group.tema]: !isOpen }))
+                  }
+                  className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors"
+                >
+                  <div className="flex items-center gap-3">
+                    {isOpen ? (
+                      <ChevronDown className="w-5 h-5 text-sky-500 shrink-0" />
+                    ) : (
+                      <ChevronRight className="w-5 h-5 text-slate-400 shrink-0" />
+                    )}
+                    <span className="font-bold text-sm sm:text-base">{group.tema}</span>
+                  </div>
+                  <div className="flex items-center gap-2 shrink-0">
+                    <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                      {passedInTema}/{totalInTema} aptos
+                    </span>
+                  </div>
+                </button>
+
+                {isOpen && (
+                  <div className="px-5 pb-5 pt-2 border-t border-slate-100 dark:border-slate-800 space-y-4">
+                    {group.subtemas.map((sub) => (
+                      <div key={sub.subtema} className="space-y-2.5">
+                        <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                          {sub.subtema}
+                        </h3>
+                        <div className="grid grid-cols-3 sm:grid-cols-6 md:grid-cols-8 lg:grid-cols-10 gap-2.5">
+                          {sub.tests.map(renderTestCard)}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
                 )}
               </div>
-            </button>
-          );
-        })}
-      </section>
+            );
+          })}
+        </section>
+      )}
 
       {filteredTests.length === 0 && (
         <div className="text-center py-12 text-slate-500 dark:text-slate-400 text-sm">

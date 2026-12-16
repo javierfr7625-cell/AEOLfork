@@ -1,0 +1,202 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "30801"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 8015,
+      "pregunta": "¿Qué indica este <span title='cartel, soporte plano.'>panel</span> cuando está situado <span title='abajo.'>debajo</span> de una <span title='signo.'>señal</span> vertical?",
+      "foto": 1195263,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "06",
+      "mm_subPunto": "10",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-5 (3-5.3.5)",
+      "refLibroRed": "3-5.3.5",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que la <span title='dejar de tener validez, vencimiento, caducidad, finalizar.'>prescripción</span> indicada en la <span title='signo.'>señal</span> <span title='en pié, derecho, erguido.'>vertical</span> se aplica solo en <span title='ocasión, situación, circunstancia.'>caso</span> de niebla.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que la <span title='dejar de tener validez, vencimiento, caducidad, finalizar.'>prescripción</span> indicada en la <span title='signo.'>señal</span> <span title='en pié, derecho, erguido.'>vertical</span> se aplica solo a <span title='salir, marchar.'>partir</span> del túnel.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que la <span title='dejar de tener validez, vencimiento, caducidad, finalizar.'>prescripción</span> indicada en la <span title='signo.'>señal</span> <span title='en pié, derecho, erguido.'>vertical</span> se aplica en <span title='ocasión, situación, circunstancia.'>caso</span> de nieve, <span title='nubes bajas.'>niebla</span> o lluvia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>S-890a</strong><br><strong>APLICACI&Oacute;N DE LA SE&Ntilde;ALIZACI&Oacute;N A CIRCUNSTANCIAS DE NIEVE</strong></p>\r\n<p>Indica, bajo la se&ntilde;al vertical correspondiente, que esta se aplica &uacute;nicamente cuando se den circunstancias de nieve.</p>\r\n<p><br><strong>S-890b</strong><br><strong>APLICACI&Oacute;N DE LA SE&Ntilde;ALIZACI&Oacute;N A CIRCUNSTANCIAS DE LLUVIA</strong></p>\r\n<p>Indica, bajo la se&ntilde;al vertical correspondiente, que esta se aplica &uacute;nicamente cuando se den circunstancias de lluvia.</p>\r\n<p><br><strong>S-890c</strong><br><strong>APLICACI&Oacute;N DE LA SE&Ntilde;ALIZACI&Oacute;N A CIRCUNSTANCIAS DE NIEBLA</strong></p>\r\n<p>Indica, bajo la se&ntilde;al vertical correspondiente, que esta se aplica &uacute;nicamente cuando se den circunstancias de niebla.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica este panel cuando está situado debajo de una señal vertical? Respuesta A: Que la prescripción indicada en la señal vertical se aplica solo en caso de niebla. Respuesta B: Que la prescripción indicada en la señal vertical se aplica solo a partir del túnel. Respuesta C: Que la prescripción indicada en la señal vertical se aplica en caso de nieve, niebla o lluvia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 6795,
+      "pregunta": "¿Qué indica la señalización?",
+      "foto": 1195945,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "06",
+      "mm_subPunto": "10",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-5 (3-5.3.5)",
+      "refLibroRed": "3-5.3.5",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Proximidad de un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> con niebla.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de niebla, está prohibido <span title='sobrepasar.'>superar</span> la <span title='rapidez, celeridad.'>velocidad</span> indicada en la señal.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Prohibido <span title='sobrepasar.'>superar</span> la <span title='rapidez, celeridad.'>velocidad</span> indicada en la <span title='signo.'>señal</span> en el <span title='interno.'>interior</span> de un túnel.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p><strong>S-890a</strong><br><strong>APLICACI&Oacute;N DE LA SE&Ntilde;ALIZACI&Oacute;N A CIRCUNSTANCIAS DE NIEVE</strong></p>\r\n<p>Indica, bajo la se&ntilde;al vertical correspondiente, que esta se aplica &uacute;nicamente cuando se den circunstancias de nieve.</p>\r\n<p><br><strong>S-890b</strong><br><strong>APLICACI&Oacute;N DE LA SE&Ntilde;ALIZACI&Oacute;N A CIRCUNSTANCIAS DE LLUVIA</strong></p>\r\n<p>Indica, bajo la se&ntilde;al vertical correspondiente, que esta se aplica &uacute;nicamente cuando se den circunstancias de lluvia.</p>\r\n<p><br><strong>S-890c</strong><br><strong>APLICACI&Oacute;N DE LA SE&Ntilde;ALIZACI&Oacute;N A CIRCUNSTANCIAS DE NIEBLA</strong></p>\r\n<p>Indica, bajo la se&ntilde;al vertical correspondiente, que esta se aplica &uacute;nicamente cuando se den circunstancias de niebla.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señalización? Respuesta A: Proximidad de un tramo con niebla. Respuesta B: En caso de niebla, está prohibido superar la velocidad indicada en la señal. Respuesta C: Prohibido superar la velocidad indicada en la señal en el interior de un túnel.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100087220,
+      "pregunta": "Situado en una señal, ¿qué indica este pictograma?",
+      "foto": 1194963,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "06",
+      "mm_subPunto": "11",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-5 (3-5.3.5)",
+      "refLibroRed": "3-5.3.5",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que el <span title='choque por detrás.'>alcance</span> de la <span title='conjunto de señales.'>señalización</span> se refiere a vehículos híbridos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que el <span title='choque por detrás.'>alcance</span> de la <span title='conjunto de señales.'>señalización</span> se refiere a vehículos eléctricos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que el <span title='choque por detrás.'>alcance</span> de la <span title='conjunto de señales.'>señalización</span> se refiere a vehículos Diésel.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Junto a otra se&ntilde;al indica que el alcance de esta se refiere a veh&iacute;culos el&eacute;ctricos.</p>",
+      "style": "",
+      "readable": "Pregunta: Situado en una señal, ¿qué indica este pictograma? Respuesta A: Que el alcance de la señalización se refiere a vehículos híbridos. Respuesta B: Que el alcance de la señalización se refiere a vehículos eléctricos. Respuesta C: Que el alcance de la señalización se refiere a vehículos Diésel.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 85209438,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica la <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de...",
+      "foto": 1192578,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "07",
+      "mm_subPunto": "06",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-6 (3-5.3.6)",
+      "refLibroRed": "3-5.3.6",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "un <span title='para apagar el fuego.'>extintor</span> de incendios y un teléfono de <span title='urgencia, peligro.'>emergencia</span> en un apartadero.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "una salida de emergencia.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "un puesto de socorro.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-970 <br><strong>TEL&Eacute;FONO DE EMERGENCIA Y EXTINTOR DE INCENDIOS<br><br></strong>Indica la situaci&oacute;n de un extintor de incendios y tel&eacute;fono de&nbsp;emergencia.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica la situación de... Respuesta A: un extintor de incendios y un teléfono de emergencia en un apartadero. Respuesta B: una salida de emergencia. Respuesta C: un puesto de socorro.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    }
+  ],
+  "next_tests": [
+    30801,
+    30802,
+    30803
+  ],
+  "numTest": "30703"
+}

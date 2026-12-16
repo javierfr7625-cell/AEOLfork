@@ -1,0 +1,211 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "40101"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 6527,
+      "pregunta": "¿De qué <span title='colorido.'>color</span> son las marcas viales que delimitan las zonas donde el <span title='aparcamiento.'>estacionamiento</span> está <span title='que se pueda hacer, autorizado.'>permitido</span> al <span title='estado del clima.'>tiempo</span> que indican que, en ciertos periodos del día, su duración está limitada?",
+      "foto": 0,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "09",
+      "mm_punto": "28",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 8,
+      "refLibro": "TC 3.8-2.2 (3-6.5)",
+      "refLibroRed": "3-6.5",
+      "video_Preg": "tntp1401",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600074",
+      "refLibroPubli": "tc-3-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Azules.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Amarillas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Blancas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "foto64": "0",
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600074/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b765706a4aa199919bcd29f7e4d9473bbee2e6ffc6c83d9de22f331d3d2d1a60",
+      "daily_Preg": "k5lOTc0n8F4XTSDZ9BW",
+      "bunny_Preg": "fc5021d7-4847-4653-ae59-17d7e8b2d8f0",
+      "texts": "<p>Cuando las marcas que delimitan los lugares en los que est&aacute; permitido estacionar son de otro color (generalmente azul o verde) en lugar de color blanco, indica ciertas limitaciones temporales, o que, en ciertos per&iacute;odos del d&iacute;a, la duraci&oacute;n del estacionamiento autorizado est&aacute; limitada.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿De qué color son las marcas viales que delimitan las zonas donde el estacionamiento está permitido al tiempo que indican que, en ciertos periodos del día, su duración está limitada? Respuesta A: Azules. Respuesta B: Amarillas. Respuesta C: Blancas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-8/?v=5_1788346704"
+    },
+    {
+      "preguntaCodigo": 321682,
+      "pregunta": "En esta <span title='espacio, lugar.'>zona</span> de la <span title='zona por donde circulan los vehículos.'>calzada</span> con marcas azules...",
+      "foto": 1193382,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "09",
+      "mm_punto": "28",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 8,
+      "refLibro": "TC 3.8-2.2 (3-6.5)",
+      "refLibroRed": "3-6.5",
+      "video_Preg": "tntp1401",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600074",
+      "refLibroPubli": "tc-3-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "está prohibido el estacionamiento, pero no la parada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "está <span title='que se pueda hacer, autorizado.'>permitido</span> el estacionamiento, pero por <span title='estado del clima.'>tiempo</span> limitado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "está prohibido tanto la <span title='inmovilización.'>parada</span> como el estacionamiento.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600074/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b765706a4aa199919bcd29f7e4d9473bbee2e6ffc6c83d9de22f331d3d2d1a60",
+      "daily_Preg": "k5lOTc0n8F4XTSDZ9BW",
+      "bunny_Preg": "fc5021d7-4847-4653-ae59-17d7e8b2d8f0",
+      "texts": "<p>Cuando las marcas que delimitan los lugares en los que est&aacute; permitido estacionar son de otro color (generalmente azul o verde) en lugar de color blanco, indica ciertas limitaciones temporales, o que, en ciertos per&iacute;odos del d&iacute;a, la duraci&oacute;n del estacionamiento autorizado est&aacute; limitada.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta zona de la calzada con marcas azules... Respuesta A: está prohibido el estacionamiento, pero no la parada. Respuesta B: está permitido el estacionamiento, pero por tiempo limitado. Respuesta C: está prohibido tanto la parada como el estacionamiento.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-8/?v=5_1788346704"
+    },
+    {
+      "preguntaCodigo": 90006522,
+      "pregunta": "Una cuadrícula de marcas <span title='de color blanco.'>blancas</span> y rojas prohíbe...",
+      "foto": 1193819,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "09",
+      "mm_punto": "29",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 8,
+      "refLibro": "TC 3.8-2.3 (3-6.5)",
+      "refLibroRed": "3-6.5",
+      "video_Preg": "tntp1401",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600074",
+      "refLibroPubli": "tc-3-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "solamente la parada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "solamente el estacionamiento.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la parada, el <span title='aparcamiento.'>estacionamiento</span> o la <span title='aplicación.'>utilización</span> con otros fines.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600074/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b765706a4aa199919bcd29f7e4d9473bbee2e6ffc6c83d9de22f331d3d2d1a60",
+      "daily_Preg": "k5lOTc0n8F4XTSDZ9BW",
+      "bunny_Preg": "fc5021d7-4847-4653-ae59-17d7e8b2d8f0",
+      "texts": "<p><strong>Marca de acceso a un lecho de frenado</strong></p>\r\n\r\n<p>Un damero formado por cuadrados de colores blanco y rojo indica el lugar donde empieza una zona de frenado de emergencia, prohibiendo la parada, el estacionamiento o la utilizaci&oacute;n de esta superficie con otros fines.</p>",
+      "style": "",
+      "readable": "Pregunta: Una cuadrícula de marcas blancas y rojas prohíbe... Respuesta A: solamente la parada. Respuesta B: solamente el estacionamiento. Respuesta C: la parada, el estacionamiento o la utilización con otros fines.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-8/?v=5_1788346704"
+    },
+    {
+      "preguntaCodigo": 320313,
+      "pregunta": "Marcas <span title='de color blanco.'>blancas</span> y rojas de la calzada, ¿qué indican?",
+      "foto": 1193819,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "09",
+      "mm_punto": "29",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 8,
+      "refLibro": "TC 3.8-2.3 (3-6.5)",
+      "refLibroRed": "3-6.5",
+      "video_Preg": "tntp1401",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600074",
+      "refLibroPubli": "tc-3-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Una <span title='espacio, lugar.'>zona</span> reservada para el <span title='aparcamiento.'>estacionamiento</span> de camiones.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Una <span title='espacio, lugar.'>zona</span> reservada para la salida de competiciones de coches.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Una <span title='espacio, lugar.'>zona</span> reservada para frenado de emergencia, donde no puedo parar ni estacionar.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600074/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b765706a4aa199919bcd29f7e4d9473bbee2e6ffc6c83d9de22f331d3d2d1a60",
+      "daily_Preg": "k5lOTc0n8F4XTSDZ9BW",
+      "bunny_Preg": "fc5021d7-4847-4653-ae59-17d7e8b2d8f0",
+      "texts": "<p><strong>Marca de acceso a un lecho de frenado</strong></p>\r\n\r\n<p>Un damero formado por cuadrados de colores blanco y rojo indica el lugar donde empieza una zona de frenado de emergencia, prohibiendo la parada, el estacionamiento o la utilizaci&oacute;n de esta superficie con otros fines.</p>",
+      "style": "",
+      "readable": "Pregunta: Marcas blancas y rojas de la calzada, ¿qué indican? Respuesta A: Una zona reservada para el estacionamiento de camiones. Respuesta B: Una zona reservada para la salida de competiciones de coches. Respuesta C: Una zona reservada para frenado de emergencia, donde no puedo parar ni estacionar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-8/?v=5_1788346704"
+    }
+  ],
+  "next_tests": [
+    40101,
+    40102,
+    40103
+  ],
+  "numTest": "30803"
+}

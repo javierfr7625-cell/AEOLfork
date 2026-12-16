@@ -1,0 +1,1458 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "70402"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100057615,
+      "pregunta": "Si conduciendo una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> no puede <span title='impedir, eludir.'>evitar</span> un bache que se encuentra en la calzada, ¿cuál de los siguientes comportamientos es el más idóneo?",
+      "foto": 16817,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "01",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-1 (7-4.1)",
+      "refLibroRed": "7-4.1",
+      "video_Preg": "tntp2101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568461",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Reducir la <span title='rapidez, celeridad.'>velocidad</span> y <span title='conservar, sostener.'>mantener</span> <span title='en pié, derecho, erguido.'>vertical</span> la <span title='vehículo de motor de dos ruedas.'>motocicleta</span> al <span title='entrar.'>pasar</span> <span title='encima.'>sobre</span> el bache.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Ponerse de pie <span title='encima.'>sobre</span> los <span title='donde se apoya el pie en las motocicletas.'>reposapiés</span> laterales y <span title='acrecentar, ir a más.'>aumentar</span> la velocidad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Aumentar la <span title='rapidez, celeridad.'>velocidad</span> y <span title='acoplar, conectar.'>desembragar</span> al <span title='entrar.'>pasar</span> <span title='encima.'>sobre</span> el bache.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568461/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=af6c678fefea1807a8f2c391c2358e492caa575fc5d37271c83ff8df5373cc73",
+      "daily_Preg": "k2OQVIZqQckq6qDZ9IC",
+      "bunny_Preg": "6703f0c9-a6bf-48b6-bd19-a9c3fc54537e",
+      "texts": "<p>Para que la conducci&oacute;n no se vuelva una tarea peligrosa, el conductor debe tener presente la adherencia que proporciona el pavimento de la v&iacute;a, su trazado y las condiciones meteorol&oacute;gicas.</p>\r\n\r\n<p>Son muchos los <strong> factores que intervienen en la adherencia</strong> del veh&iacute;culo a la v&iacute;a.</p>\r\n\r\n<p>Los m&aacute;s significativos est&aacute;n <strong> relacionados con el veh&iacute;culo</strong>&nbsp;<strong>y con el tipo y estado del pavimento</strong> de la v&iacute;a (firme).</p>\r\n\r\n<p>Por ejemplo, si circulamos con una motocicleta y nos encontramos con un bache, lo esquivaremos pero en caso de no poder evitarlo, aminoraremos la velocidad y pasaremos sobre el bache manteniendo la motocicleta en vertical.</p>",
+      "style": "",
+      "readable": "Pregunta: Si conduciendo una motocicleta no puede evitar un bache que se encuentra en la calzada, ¿cuál de los siguientes comportamientos es el más idóneo? Respuesta A: Reducir la velocidad y mantener vertical la motocicleta al pasar sobre el bache. Respuesta B: Ponerse de pie sobre los reposapiés laterales y aumentar la velocidad. Respuesta C: Aumentar la velocidad y desembragar al pasar sobre el bache.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 85209653,
+      "pregunta": "Si entra en una <span title='recodo.'>curva</span> a la <span title='lado izquierdo.'>izquierda</span> a <span title='rapidez, celeridad.'>velocidad</span> excesiva, la <span title='potencia, energía.'>fuerza</span> centrífuga, ¿puede <span title='repercutir, influir.'>afectar</span> a la <span title='recorrido, itinerario, ruta, desplazamiento.'>trayectoria</span> del vehículo?",
+      "foto": 17541,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-2 (7-4.2)",
+      "refLibroRed": "7-4.2",
+      "video_Preg": "tntp2103",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568473",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, se desplazará hacia la <span title='lado izquierdo.'>izquierda</span> de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, se desplazará hacia la <span title='diestra.'>derecha</span> de calzada.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, la <span title='potencia, energía.'>fuerza</span> <span title='fuerza que empuja del centro, hacia fuera.'>centrífuga</span> no afecta a la <span title='recorrido, itinerario, ruta, desplazamiento.'>trayectoria</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568473/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=00dad7749ae8f1d6a2ad34761d92142961cb4aae944cda79dbe0f765f8ee546d",
+      "daily_Preg": "k5QMcEWPE0yAcADZ9Io",
+      "bunny_Preg": "fea0a309-1823-45f5-8484-e681482876cd",
+      "texts": "<p>En las curvas el veh&iacute;culo est&aacute; sometido a unas fuerzas que pueden sacarlo de su carril; &eacute;stas son...</p>\r\n\r\n<ul>\r\n<li>Fuerza <strong> centr&iacute;peta</strong> (producida por la acci&oacute;n del conductor sobre el volante, acelerador, etc).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Fuerza <strong> centr&iacute;fuga</strong> (<strong>m&aacute;s peligrosa</strong>, ya que <strong> empuja</strong> al veh&iacute;culo <strong> hacia el exterior</strong> de la curva). Esta fuerza <strong> aumenta</strong>:\r\n<ul>\r\n<li><strong>Cuanto m&aacute;s cerrada sea la curva</strong> (menor radio).</li>\r\n<li>Cuanto <strong> mayor sea la velocidad</strong> del veh&iacute;culo.</li>\r\n<li>Cuanto <strong> mayor sea el peso</strong> del veh&iacute;culo y de su carga.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>La fuerza centr&iacute;fuga hace que la carrocer&iacute;a se incline hacia el exterior de la curva. Adem&aacute;s, si frena o suelta bruscamente el acelerador la carrocer&iacute;a se inclina hacia delante.</p>\r\n<p>Estas dos inclinaciones pueden provocar:</p>\r\n\r\n<ul>\r\n<li>Que la parte delantera del veh&iacute;culo pierda adherencia y derrape hacia el exterior (gira menos, subvira).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Que la parte delantera aguante el esfuerzo, haciendo que el veh&iacute;culo pivote sobre la rueda delantera exterior y provoque un derrape violento de la parte trasera hacia el exterior (gira m&aacute;s, sobrevira).</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si entra en una curva a la izquierda a velocidad excesiva, la fuerza centrífuga, ¿puede afectar a la trayectoria del vehículo? Respuesta A: Sí, se desplazará hacia la izquierda de la calzada. Respuesta B: Sí, se desplazará hacia la derecha de calzada. Respuesta C: No, la fuerza centrífuga no afecta a la trayectoria del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 7454857,
+      "pregunta": "En una curva, ¿qué debe <span title='efectuar, realizar.'>hacer</span> el <span title='el que conduce el vehículo.'>conductor</span> para contrarrestar la tendencia del <span title='automóvil, turismo, camión...'>vehículo</span> a salirse de la <span title='zona por donde circulan los vehículos.'>calzada</span> debido a la <span title='potencia, energía.'>fuerza</span> centrífuga?",
+      "foto": 1194759,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-2 (7-4.2)",
+      "refLibroRed": "7-4.2",
+      "video_Preg": "tntp2103",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568473",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Reducir la <span title='rapidez, celeridad.'>velocidad</span> <span title='delante.'>antes</span> de la <span title='recodo.'>curva</span> y <span title='aumentar la velocidad, ir más rápido.'>acelerar</span> suavemente al salir.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Pisar el freno mientras toma la curva.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Acelerar a la <span title='acceso.'>entrada</span> de la curva.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568473/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=00dad7749ae8f1d6a2ad34761d92142961cb4aae944cda79dbe0f765f8ee546d",
+      "daily_Preg": "k5QMcEWPE0yAcADZ9Io",
+      "bunny_Preg": "fea0a309-1823-45f5-8484-e681482876cd",
+      "texts": "<p>Antes de entrar en una curva se debe <strong>analizar</strong>:</p>\r\n\r\n<ul>\r\n<li>El estado del <strong>pavimento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>radio</strong> de la curva (lo cerrada o abierta que sea).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>peralte</strong> (inclinaci&oacute;n de la v&iacute;a).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El grado de <strong>peligrosidad</strong> (paneles).</li>\r\n</ul>\r\n\r\n\r\n<p>Durante su desarrollo se debe mantener el <strong>veh&iacute;culo</strong> lo m&aacute;s <strong>horizontal</strong> posible.</p>\r\n<p>Para ello se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Frenar antes de entrar y colocar la marcha adecuada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Girar</strong> el <strong>volante</strong> con precisi&oacute;n (<strong>seg&uacute;n velocidad</strong>).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Controlada la trayectoria, <strong>acelere suavemente y de forma sostenida</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Siga acelerando a la salida de la curva.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Con una motocicleta haciendo un giro muy cerrado a velocidad lenta, no se debe frenar con el freno delantero, ya que la rueda podr&iacute;a bloquearse y producirse una ca&iacute;da.</li>\r\n</ul>\r\n\r\n\r\n<p>No obstante, si los neum&aacute;ticos delanteros pierden adherencia y notamos que el veh&iacute;culo no gira lo que deber&iacute;a, se debe soltar el acelerador y no pisar el freno.</p>",
+      "style": "",
+      "readable": "Pregunta: En una curva, ¿qué debe hacer el conductor para contrarrestar la tendencia del vehículo a salirse de la calzada debido a la fuerza centrífuga? Respuesta A: Reducir la velocidad antes de la curva y acelerar suavemente al salir. Respuesta B: Pisar el freno mientras toma la curva. Respuesta C: Acelerar a la entrada de la curva.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 90003037,
+      "pregunta": "Si realiza con su <span title='vehículo de motor de dos ruedas.'>motocicleta</span> un giro muy cerrado a una <span title='rapidez, celeridad.'>velocidad</span> lenta, ¿qué <span title='cuidado.'>precaución</span> debe tener?",
+      "foto": 1191218,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-2 (7-4.2)",
+      "refLibroRed": "7-4.2",
+      "video_Preg": "tntp2103",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568473",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No <span title='reducir la velocidad.'>frenar</span> con el freno delantero porque la <span title='llanta más neumático.'>rueda</span> puede bloquearse y producirse una caída.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A esa <span title='rapidez, celeridad.'>velocidad</span> tan lenta no es <span title='hace falta.'>necesario</span> <span title='coger.'>tomar</span> ninguna precaución.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Debe compensar el <span title='consecuencia.'>efecto</span> giroscópico con el <span title='masa, kilos.'>peso</span> del cuerpo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568473/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=00dad7749ae8f1d6a2ad34761d92142961cb4aae944cda79dbe0f765f8ee546d",
+      "daily_Preg": "k5QMcEWPE0yAcADZ9Io",
+      "bunny_Preg": "fea0a309-1823-45f5-8484-e681482876cd",
+      "texts": "<p>Antes de entrar en una curva se debe <strong>analizar</strong>:</p>\r\n\r\n<ul>\r\n<li>El estado del <strong>pavimento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>radio</strong> de la curva (lo cerrada o abierta que sea).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>peralte</strong> (inclinaci&oacute;n de la v&iacute;a).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El grado de <strong>peligrosidad</strong> (paneles).</li>\r\n</ul>\r\n\r\n\r\n<p>Durante su desarrollo se debe mantener el <strong>veh&iacute;culo</strong> lo m&aacute;s <strong>horizontal</strong> posible.</p>\r\n<p>Para ello se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Frenar antes de entrar y colocar la marcha adecuada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Girar</strong> el <strong>volante</strong> con precisi&oacute;n (<strong>seg&uacute;n velocidad</strong>).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Controlada la trayectoria, <strong>acelere suavemente y de forma sostenida</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Siga acelerando a la salida de la curva.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Con una motocicleta haciendo un giro muy cerrado a velocidad lenta, no se debe frenar con el freno delantero, ya que la rueda podr&iacute;a bloquearse y producirse una ca&iacute;da.</li>\r\n</ul>\r\n\r\n\r\n<p>No obstante, si los neum&aacute;ticos delanteros pierden adherencia y notamos que el veh&iacute;culo no gira lo que deber&iacute;a, se debe soltar el acelerador y no pisar el freno.</p>",
+      "style": "",
+      "readable": "Pregunta: Si realiza con su motocicleta un giro muy cerrado a una velocidad lenta, ¿qué precaución debe tener? Respuesta A: No frenar con el freno delantero porque la rueda puede bloquearse y producirse una caída. Respuesta B: A esa velocidad tan lenta no es necesario tomar ninguna precaución. Respuesta C: Debe compensar el efecto giroscópico con el peso del cuerpo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 100024880,
+      "pregunta": "Al <span title='coger.'>tomar</span> una curva, <span title='aviso.'>nota</span> que su <span title='automóvil, turismo, camión...'>vehículo</span> no gira tanto como debería porque los neumáticos delanteros han perdido cierta adherencia, ¿qué es lo primero que debe hacer?",
+      "foto": 18574,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-2 (7-4.2)",
+      "refLibroRed": "7-4.2",
+      "video_Preg": "tntp2103",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568473",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Aumentar el ángulo de viraje para conseguir un <span title='más grande.'>mayor</span> agarre.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Soltar el <span title='palanca de pie.'>pedal</span> del acelerador, y no <span title='contactar.'>tocar</span> el <span title='palanca de pie.'>pedal</span> del freno, para conseguir más <span title='agarre.'>adherencia</span> y <span title='coger.'>tomar</span> la curva.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Pisar el <span title='palanca de pie.'>pedal</span> de freno con <span title='potencia, energía.'>fuerza</span> y corregir la trayectoria.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568473/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=00dad7749ae8f1d6a2ad34761d92142961cb4aae944cda79dbe0f765f8ee546d",
+      "daily_Preg": "k5QMcEWPE0yAcADZ9Io",
+      "bunny_Preg": "fea0a309-1823-45f5-8484-e681482876cd",
+      "texts": "<p>Antes de entrar en una curva se debe <strong>analizar</strong>:</p>\r\n\r\n<ul>\r\n<li>El estado del <strong>pavimento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>radio</strong> de la curva (lo cerrada o abierta que sea).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>peralte</strong> (inclinaci&oacute;n de la v&iacute;a).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El grado de <strong>peligrosidad</strong> (paneles).</li>\r\n</ul>\r\n\r\n\r\n<p>Durante su desarrollo se debe mantener el <strong>veh&iacute;culo</strong> lo m&aacute;s <strong>horizontal</strong> posible.</p>\r\n<p>Para ello se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Frenar antes de entrar y colocar la marcha adecuada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Girar</strong> el <strong>volante</strong> con precisi&oacute;n (<strong>seg&uacute;n velocidad</strong>).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Controlada la trayectoria, <strong>acelere suavemente y de forma sostenida</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Siga acelerando a la salida de la curva.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Con una motocicleta haciendo un giro muy cerrado a velocidad lenta, no se debe frenar con el freno delantero, ya que la rueda podr&iacute;a bloquearse y producirse una ca&iacute;da.</li>\r\n</ul>\r\n\r\n\r\n<p>No obstante, si los neum&aacute;ticos delanteros pierden adherencia y notamos que el veh&iacute;culo no gira lo que deber&iacute;a, se debe soltar el acelerador y no pisar el freno.</p>",
+      "style": "",
+      "readable": "Pregunta: Al tomar una curva, nota que su vehículo no gira tanto como debería porque los neumáticos delanteros han perdido cierta adherencia, ¿qué es lo primero que debe hacer? Respuesta A: Aumentar el ángulo de viraje para conseguir un mayor agarre. Respuesta B: Soltar el pedal del acelerador, y no tocar el pedal del freno, para conseguir más adherencia y tomar la curva. Respuesta C: Pisar el pedal de freno con fuerza y corregir la trayectoria.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 321026,
+      "pregunta": "En esta curva, ¿cómo debe circular?",
+      "foto": 190225,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-2 (7-4.2)",
+      "refLibroRed": "7-4.2",
+      "video_Preg": "tntp2103",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568473",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Entro en la <span title='recodo.'>curva</span> y <span title='detrás, más tarde.'>después</span> reduzco la velocidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Adapto la <span title='rapidez, celeridad.'>velocidad</span> <span title='delante.'>antes</span> de <span title='ingresar, acceder, penetrar.'>entrar</span> en la curva.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Aumento la <span title='rapidez, celeridad.'>velocidad</span> <span title='delante.'>antes</span> de <span title='ingresar, acceder, penetrar.'>entrar</span> en la curva.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568473/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=00dad7749ae8f1d6a2ad34761d92142961cb4aae944cda79dbe0f765f8ee546d",
+      "daily_Preg": "k5QMcEWPE0yAcADZ9Io",
+      "bunny_Preg": "fea0a309-1823-45f5-8484-e681482876cd",
+      "texts": "<p>Antes de entrar en una curva se debe <strong>analizar</strong>:</p>\r\n\r\n<ul>\r\n<li>El estado del <strong>pavimento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>radio</strong> de la curva (lo cerrada o abierta que sea).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>peralte</strong> (inclinaci&oacute;n de la v&iacute;a).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El grado de <strong>peligrosidad</strong> (paneles).</li>\r\n</ul>\r\n\r\n\r\n<p>Durante su desarrollo se debe mantener el <strong>veh&iacute;culo</strong> lo m&aacute;s <strong>horizontal</strong> posible.</p>\r\n<p>Para ello se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Frenar antes de entrar y colocar la marcha adecuada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Girar</strong> el <strong>volante</strong> con precisi&oacute;n (<strong>seg&uacute;n velocidad</strong>).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Controlada la trayectoria, <strong>acelere suavemente y de forma sostenida</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Siga acelerando a la salida de la curva.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Con una motocicleta haciendo un giro muy cerrado a velocidad lenta, no se debe frenar con el freno delantero, ya que la rueda podr&iacute;a bloquearse y producirse una ca&iacute;da.</li>\r\n</ul>\r\n\r\n\r\n<p>No obstante, si los neum&aacute;ticos delanteros pierden adherencia y notamos que el veh&iacute;culo no gira lo que deber&iacute;a, se debe soltar el acelerador y no pisar el freno.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta curva, ¿cómo debe circular? Respuesta A: Entro en la curva y después reduzco la velocidad. Respuesta B: Adapto la velocidad antes de entrar en la curva. Respuesta C: Aumento la velocidad antes de entrar en la curva.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 90007672,
+      "pregunta": "En esta <span title='recodo.'>curva</span> pisa el freno muy fuerte. ¿Hay peligro?",
+      "foto": 190695,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-3 (7-4.3)",
+      "refLibroRed": "7-4.3",
+      "video_Preg": "tntp2105",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568397",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque el <span title='automóvil, turismo, camión...'>vehículo</span> puede derrapar.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque el <span title='automóvil, turismo, camión...'>vehículo</span> frena mejor.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, porque puede reventar alguna rueda.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568397/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=388f5bca2d12ad2a6faf622aa1b00d60495455d8ce64fda9de9e5e1e75f89554",
+      "daily_Preg": "k1EnVtAZJIYLEcDZ9NQ",
+      "bunny_Preg": "cefdef12-3c10-4488-bc5a-95b5421203aa",
+      "texts": "<p>Los derrapes o patinazos se producen cuando las <strong> ruedas pierden la adherencia</strong>.</p>\r\n\r\n<p>Las <strong>causas m&aacute;s frecuentes</strong> son:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>El <strong> uso brusco o inadecuado de los mandos</strong> del veh&iacute;culo (volante, embrague, freno y acelerador). El <strong> conductor</strong> es el <strong> principal culpable</strong> de que se produzca un derrape.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>La <strong> velocidad excesiva o inadecuada</strong> con...\r\n\r\n\t<ul>\r\n\t\t<li><strong>Neum&aacute;ticos desgastados</strong> <strong> o con poca presi&oacute;n</strong>.</li>\r\n\t\t<li><strong>Suspensi&oacute;n</strong> <strong>en mal estado</strong> (amortiguadores).</li>\r\n\t\t<li><strong>Pavimentos en mal estado,</strong> brillantes, con gravilla, grasa, agua, barro, nieve, hielo, hojas, etc.</li>\r\n\t</ul>\r\n\t</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: En esta curva pisa el freno muy fuerte. ¿Hay peligro? Respuesta A: Sí, porque el vehículo puede derrapar. Respuesta B: No, porque el vehículo frena mejor. Respuesta C: Sí, porque puede reventar alguna rueda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 320175,
+      "pregunta": "¿Cómo se debe <span title='hacer.'>actuar</span> cuando las ruedas traseras derrapen?",
+      "foto": 1193603,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-3 (7-4.3)",
+      "refLibroRed": "7-4.3",
+      "video_Preg": "tntp2105",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568397",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Girar el <span title='mando de la dirección.'>volante</span> hacia el <span title='costado.'>lado</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Agarrar el <span title='mando de la dirección.'>volante</span> fuerte y no girarlo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Girar el <span title='mando de la dirección.'>volante</span> hacia el mismo lado.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568397/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=388f5bca2d12ad2a6faf622aa1b00d60495455d8ce64fda9de9e5e1e75f89554",
+      "daily_Preg": "k1EnVtAZJIYLEcDZ9NQ",
+      "bunny_Preg": "cefdef12-3c10-4488-bc5a-95b5421203aa",
+      "texts": "<p>Sea cual sea el motivo que lo produzca, el comportamiento siempre es el mismo:</p>\r\n\r\n<ul>\r\n<li><strong>Acelerar suavemente</strong> (no frenar ni dejar de acelerar).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Girar</strong> ligeramente el <strong> volante</strong> <strong> hacia el lado que derrapa la parte trasera</strong> (contravolante). Cuidado con el giro del volante, ya que en exceso puede producir otro derrape aun m&aacute;s violento.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Cómo se debe actuar cuando las ruedas traseras derrapen? Respuesta A: Girar el volante hacia el lado contrario. Respuesta B: Agarrar el volante fuerte y no girarlo. Respuesta C: Girar el volante hacia el mismo lado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 100086816,
+      "pregunta": "Respecto a los factores que explican la accidentalidad, ¿cómo se puede <span title='menguar, reducir, aminorar.'>disminuir</span> la influencia del <span title='peligro.'>riesgo</span> asociado a la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> y su entorno?",
+      "foto": 17831,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-3 (7-4.3)",
+      "refLibroRed": "7-4.3",
+      "video_Preg": "tntp0415",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157406146",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Circulando de noche, porque con menos <span title='circulación.'>tráfico</span> es <span title='escaso.'>poco</span> probable que aparezca la fatiga.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Circulando por carreteras convencionales, <span title='ahora.'>ya</span> que son más seguras que las autovías.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Adecuando la <span title='rapidez, celeridad.'>velocidad</span> a las condiciones de la vía.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157406146/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=afe7e112adf549fdda5e8619764de766e63acdf6f089d18adffac1d85a7f4fb3",
+      "daily_Preg": "k2tQaXHtm65NRYDZ9Iu",
+      "bunny_Preg": "5d9d0d67-2256-4886-9db3-c1287c8add6b",
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Respecto a los factores que explican la accidentalidad, ¿cómo se puede disminuir la influencia del riesgo asociado a la vía y su entorno? Respuesta A: Circulando de noche, porque con menos tráfico es poco probable que aparezca la fatiga. Respuesta B: Circulando por carreteras convencionales, ya que son más seguras que las autovías. Respuesta C: Adecuando la velocidad a las condiciones de la vía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 826344,
+      "pregunta": "Si va a <span title='ejecutar, hacer.'>realizar</span> un viaje, ¿es importante <span title='escoger.'>elegir</span> la <span title='sesenta minutos.'>hora</span> de salida?",
+      "foto": 5185,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.1 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2107",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568433",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, no es necesario.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, entre otras razones para <span title='impedir, eludir.'>evitar</span> que el sol deslumbre.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, con el <span title='terminación, final.'>fin</span> de realizar el <span title='trayecto, desplazamiento.'>viaje</span> sin <span title='poseer.'>tener</span> que hacer descansos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568433/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=cb21d137f763bd3f99e9a4680cb57ee0ca5a5e281a36ea2d650fdc4cba349eac",
+      "daily_Preg": "k6fc6bmFxq2OV4DZ9N6",
+      "bunny_Preg": "d6ce2012-b665-47c1-9b55-ccda677f49b8",
+      "texts": "<p>Influye negativamente en la conducci&oacute;n y requieren una atenci&oacute;n permanente por parte del conductor.</p>\r\n\r\n<p>El sol puede <strong> deslumbrar</strong> en las <strong> horas crepusculares</strong> (salida y puesta), y cuando <strong> refleja</strong> sobre <strong> superficies brillantes (agua, nieve)</strong>. Para evitarlo conviene mantener los <strong> cristales limpios</strong>, orientar el <strong> parasol</strong> y utilizar <strong> gafas</strong> de sol.</p>\r\n\r\n<p>Otro problema, es el tiempo que tardan los ojos en <strong> adaptarse a las diferentes intensidades de luz</strong> (al entrar o salir de un t&uacute;nel).</p>",
+      "style": "",
+      "readable": "Pregunta: Si va a realizar un viaje, ¿es importante elegir la hora de salida? Respuesta A: No, no es necesario. Respuesta B: Sí, entre otras razones para evitar que el sol deslumbre. Respuesta C: Sí, con el fin de realizar el viaje sin tener que hacer descansos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 100007624,
+      "pregunta": "Sopla <span title='corriente de aire.'>viento</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> con mucha fuerza, ¿qué debe <span title='efectuar, realizar.'>hacer</span> para vencer su resistencia?",
+      "foto": 190841,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.2 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2107",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568433",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Aumentar la <span title='rapidez, celeridad.'>velocidad</span> y <span title='arrojar.'>tirar</span> del <span title='mando de la dirección.'>volante</span> a favor del viento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Adaptar la <span title='rapidez, celeridad.'>velocidad</span> y seleccionar una <span title='velocidad, la, 2a, 3a'>marcha</span> adecuada.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Abrir las ventanillas para mejorar la <span title='equilibrio.'>estabilidad</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568433/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=cb21d137f763bd3f99e9a4680cb57ee0ca5a5e281a36ea2d650fdc4cba349eac",
+      "daily_Preg": "k6fc6bmFxq2OV4DZ9N6",
+      "bunny_Preg": "d6ce2012-b665-47c1-9b55-ccda677f49b8",
+      "texts": "<p>El viento supone un <strong> peligro cuando sopla de costado</strong> al veh&iacute;culo, ya que <strong> puede variar su trayectoria e incluso volcarlo. </strong>Es especialmente peligroso para las <strong>motocicletas, ciclomotores</strong>, bicicletas, veh&iacute;culos que arrastren remolque y veh&iacute;culos voluminosos, como <strong>camiones y furgonetas</strong>, ya que tienen una mayor superficie lateral expuesta al viento y un centro de gravedad m&aacute;s alto que el de los turismos, por lo que son m&aacute;s inestables.</p>\r\n\r\n<p>Puede detectarlo fij&aacute;ndose en los &aacute;rboles de la v&iacute;a. No obstante, los lugares en los que sopla frecuentemente se se&ntilde;alizan con la se&ntilde;al de peligro (P-29), e incluso con una <strong> manga</strong> que <strong> indica el lado de donde sopla el viento</strong> <strong> y la intensidad</strong> con la que lo hace.</p>\r\n\r\n<p><strong>Para reducir los efectos del viento lateral</strong> se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Reducir la velocidad</strong> y circular con marchas cortas para que las desviaciones sean menos violentas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Sujetar el volante con firmeza</strong><strong> </strong> pero sin rigidez<strong>, y tirar de &eacute;l contra el viento</strong> para corregir las desviaciones y mantener la trayectoria.</li>\r\n</ul>\r\n\r\n<p><em><strong>En los d&iacute;as de mucho viento, es recomendable llevar las ventanillas cerradas para evitar que entre polvo o alg&uacute;n objeto inesperado.</strong></em></p>\r\n\r\n<p>El <strong> peligro aumenta</strong> cuando el viento sopla de forma <strong> racheada o a r&aacute;fagas</strong>. Tambi&eacute;n aumenta <strong> cuando</strong> el veh&iacute;culo <strong> pasa por</strong> alg&uacute;n <strong> obst&aacute;culo que hace de pantalla</strong> al viento (edificios, veh&iacute;culos voluminosos, monta&ntilde;as, barrancos, t&uacute;neles, etc), ya que <strong> puede variar su trayectoria repentinamente</strong> debido a que <strong> el conductor ven&iacute;a girando el volante</strong> para contrarrestar la acci&oacute;n del viento.</p>",
+      "style": "",
+      "readable": "Pregunta: Sopla viento lateral con mucha fuerza, ¿qué debe hacer para vencer su resistencia? Respuesta A: Aumentar la velocidad y tirar del volante a favor del viento. Respuesta B: Adaptar la velocidad y seleccionar una marcha adecuada. Respuesta C: Abrir las ventanillas para mejorar la estabilidad del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 85208975,
+      "pregunta": "Cuando el <span title='corriente de aire.'>viento</span> sopla con <span title='potencia, energía.'>fuerza</span> por el <span title='costado.'>lado</span> derecho, ¿qué debe <span title='poseer.'>tener</span> en cuenta el <span title='el que conduce el vehículo.'>conductor</span> al <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a un <span title='vehículo para el transporte de mercancías.'>camión</span> de grandes dimensiones?",
+      "foto": 15415,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.2 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2107",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568433",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que el <span title='corriente de aire.'>viento</span> frenará su <span title='automóvil, turismo, camión...'>vehículo</span> y no podrá finalizar la maniobra.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que su <span title='automóvil, turismo, camión...'>vehículo</span> se verá impulsado hacia el <span title='vehículo para el transporte de mercancías.'>camión</span> al <span title='acercarse, entrar.'>llegar</span> a su altura.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que al <span title='acercarse, entrar.'>llegar</span> a la <span title='longitud a lo alto, tamaño.'>altura</span> del <span title='vehículo para el transporte de mercancías.'>camión</span> debe <span title='virar, torcer.'>girar</span> la <span title='orientación, destino.'>dirección</span> hacia la derecha.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568433/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=cb21d137f763bd3f99e9a4680cb57ee0ca5a5e281a36ea2d650fdc4cba349eac",
+      "daily_Preg": "k6fc6bmFxq2OV4DZ9N6",
+      "bunny_Preg": "d6ce2012-b665-47c1-9b55-ccda677f49b8",
+      "texts": "<p>El viento supone un <strong> peligro cuando sopla de costado</strong> al veh&iacute;culo, ya que <strong> puede variar su trayectoria e incluso volcarlo. </strong>Es especialmente peligroso para las <strong>motocicletas, ciclomotores</strong>, bicicletas, veh&iacute;culos que arrastren remolque y veh&iacute;culos voluminosos, como <strong>camiones y furgonetas</strong>, ya que tienen una mayor superficie lateral expuesta al viento y un centro de gravedad m&aacute;s alto que el de los turismos, por lo que son m&aacute;s inestables.</p>\r\n\r\n<p>Puede detectarlo fij&aacute;ndose en los &aacute;rboles de la v&iacute;a. No obstante, los lugares en los que sopla frecuentemente se se&ntilde;alizan con la se&ntilde;al de peligro (P-29), e incluso con una <strong> manga</strong> que <strong> indica el lado de donde sopla el viento</strong> <strong> y la intensidad</strong> con la que lo hace.</p>\r\n\r\n<p><strong>Para reducir los efectos del viento lateral</strong> se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Reducir la velocidad</strong> y circular con marchas cortas para que las desviaciones sean menos violentas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Sujetar el volante con firmeza</strong><strong> </strong> pero sin rigidez<strong>, y tirar de &eacute;l contra el viento</strong> para corregir las desviaciones y mantener la trayectoria.</li>\r\n</ul>\r\n\r\n<p><em><strong>En los d&iacute;as de mucho viento, es recomendable llevar las ventanillas cerradas para evitar que entre polvo o alg&uacute;n objeto inesperado.</strong></em></p>\r\n\r\n<p>El <strong> peligro aumenta</strong> cuando el viento sopla de forma <strong> racheada o a r&aacute;fagas</strong>. Tambi&eacute;n aumenta <strong> cuando</strong> el veh&iacute;culo <strong> pasa por</strong> alg&uacute;n <strong> obst&aacute;culo que hace de pantalla</strong> al viento (edificios, veh&iacute;culos voluminosos, monta&ntilde;as, barrancos, t&uacute;neles, etc), ya que <strong> puede variar su trayectoria repentinamente</strong> debido a que <strong> el conductor ven&iacute;a girando el volante</strong> para contrarrestar la acci&oacute;n del viento.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando el viento sopla con fuerza por el lado derecho, ¿qué debe tener en cuenta el conductor al adelantar a un camión de grandes dimensiones? Respuesta A: Que el viento frenará su vehículo y no podrá finalizar la maniobra. Respuesta B: Que su vehículo se verá impulsado hacia el camión al llegar a su altura. Respuesta C: Que al llegar a la altura del camión debe girar la dirección hacia la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 100007976,
+      "pregunta": "El <span title='corriente de aire.'>viento</span> por la <span title='diestra.'>derecha</span> en los adelantamientos a vehículos grandes, ¿por qué es peligroso?",
+      "foto": 1193575,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.2 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2107",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568433",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Porque no me deja <span title='mirar, descubrir, observar, percibir.'>ver</span> la calzada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Porque frena mi <span title='automóvil, turismo, camión...'>vehículo</span> y no me deja adelantar.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Porque puedo <span title='extraviar.'>perder</span> el <span title='vigilancia, inspección.'>control</span> del <span title='automóvil, turismo, camión...'>vehículo</span> y salirme de la calzada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568433/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=cb21d137f763bd3f99e9a4680cb57ee0ca5a5e281a36ea2d650fdc4cba349eac",
+      "daily_Preg": "k6fc6bmFxq2OV4DZ9N6",
+      "bunny_Preg": "d6ce2012-b665-47c1-9b55-ccda677f49b8",
+      "texts": "<p>El viento supone un <strong> peligro cuando sopla de costado</strong> al veh&iacute;culo, ya que <strong> puede variar su trayectoria e incluso volcarlo. </strong>Es especialmente peligroso para las <strong>motocicletas, ciclomotores</strong>, bicicletas, veh&iacute;culos que arrastren remolque y veh&iacute;culos voluminosos, como <strong>camiones y furgonetas</strong>, ya que tienen una mayor superficie lateral expuesta al viento y un centro de gravedad m&aacute;s alto que el de los turismos, por lo que son m&aacute;s inestables.</p>\r\n\r\n<p>Puede detectarlo fij&aacute;ndose en los &aacute;rboles de la v&iacute;a. No obstante, los lugares en los que sopla frecuentemente se se&ntilde;alizan con la se&ntilde;al de peligro (P-29), e incluso con una <strong> manga</strong> que <strong> indica el lado de donde sopla el viento</strong> <strong> y la intensidad</strong> con la que lo hace.</p>\r\n\r\n<p><strong>Para reducir los efectos del viento lateral</strong> se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Reducir la velocidad</strong> y circular con marchas cortas para que las desviaciones sean menos violentas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Sujetar el volante con firmeza</strong><strong> </strong> pero sin rigidez<strong>, y tirar de &eacute;l contra el viento</strong> para corregir las desviaciones y mantener la trayectoria.</li>\r\n</ul>\r\n\r\n<p><em><strong>En los d&iacute;as de mucho viento, es recomendable llevar las ventanillas cerradas para evitar que entre polvo o alg&uacute;n objeto inesperado.</strong></em></p>\r\n\r\n<p>El <strong> peligro aumenta</strong> cuando el viento sopla de forma <strong> racheada o a r&aacute;fagas</strong>. Tambi&eacute;n aumenta <strong> cuando</strong> el veh&iacute;culo <strong> pasa por</strong> alg&uacute;n <strong> obst&aacute;culo que hace de pantalla</strong> al viento (edificios, veh&iacute;culos voluminosos, monta&ntilde;as, barrancos, t&uacute;neles, etc), ya que <strong> puede variar su trayectoria repentinamente</strong> debido a que <strong> el conductor ven&iacute;a girando el volante</strong> para contrarrestar la acci&oacute;n del viento.</p>",
+      "style": "",
+      "readable": "Pregunta: El viento por la derecha en los adelantamientos a vehículos grandes, ¿por qué es peligroso? Respuesta A: Porque no me deja ver la calzada. Respuesta B: Porque frena mi vehículo y no me deja adelantar. Respuesta C: Porque puedo perder el control del vehículo y salirme de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 113541,
+      "pregunta": "Si sopla fuerte <span title='corriente de aire.'>viento</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> de la izquierda, para corregir desviaciones del <span title='automóvil, turismo, camión...'>vehículo</span> y <span title='conservar, sostener.'>mantener</span> su trayectoria, el <span title='el que conduce el vehículo.'>conductor</span> de un <span title='coche.'>turismo</span> deberá...",
+      "foto": 1191180,
+      "explicacion": "CIRCULACION CON VIENTO LATERAR O RACHEADO:\r\nModerar la velocidad.\r\nSujetando el volante con firmeza y tirando del volante hacia el lado de donde sopla el viento.\r\nTiraremos del volante lo necesario en CONTRA DEL VIENTO.",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.2 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2107",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568433",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "sujetar el <span title='mando de la dirección.'>volante</span> con suavidad y <span title='redondo.'>circular</span> a <span title='rapidez, celeridad.'>velocidad</span> reducida por el arcén.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "sujetar el volante, con firmeza pero sin rigidez, y <span title='arrojar.'>tirar</span> de él hacia la derecha.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "sujetar el volante, con firmeza pero sin rigidez, y <span title='arrojar.'>tirar</span> de él hacia la izquierda.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568433/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=cb21d137f763bd3f99e9a4680cb57ee0ca5a5e281a36ea2d650fdc4cba349eac",
+      "daily_Preg": "k6fc6bmFxq2OV4DZ9N6",
+      "bunny_Preg": "d6ce2012-b665-47c1-9b55-ccda677f49b8",
+      "texts": "<p>El viento supone un <strong> peligro cuando sopla de costado</strong> al veh&iacute;culo, ya que <strong> puede variar su trayectoria e incluso volcarlo. </strong>Es especialmente peligroso para las <strong>motocicletas, ciclomotores</strong>, bicicletas, veh&iacute;culos que arrastren remolque y veh&iacute;culos voluminosos, como <strong>camiones y furgonetas</strong>, ya que tienen una mayor superficie lateral expuesta al viento y un centro de gravedad m&aacute;s alto que el de los turismos, por lo que son m&aacute;s inestables.</p>\r\n\r\n<p>Puede detectarlo fij&aacute;ndose en los &aacute;rboles de la v&iacute;a. No obstante, los lugares en los que sopla frecuentemente se se&ntilde;alizan con la se&ntilde;al de peligro (P-29), e incluso con una <strong> manga</strong> que <strong> indica el lado de donde sopla el viento</strong> <strong> y la intensidad</strong> con la que lo hace.</p>\r\n\r\n<p><strong>Para reducir los efectos del viento lateral</strong> se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Reducir la velocidad</strong> y circular con marchas cortas para que las desviaciones sean menos violentas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Sujetar el volante con firmeza</strong><strong> </strong> pero sin rigidez<strong>, y tirar de &eacute;l contra el viento</strong> para corregir las desviaciones y mantener la trayectoria.</li>\r\n</ul>\r\n\r\n<p><em><strong>En los d&iacute;as de mucho viento, es recomendable llevar las ventanillas cerradas para evitar que entre polvo o alg&uacute;n objeto inesperado.</strong></em></p>\r\n\r\n<p>El <strong> peligro aumenta</strong> cuando el viento sopla de forma <strong> racheada o a r&aacute;fagas</strong>. Tambi&eacute;n aumenta <strong> cuando</strong> el veh&iacute;culo <strong> pasa por</strong> alg&uacute;n <strong> obst&aacute;culo que hace de pantalla</strong> al viento (edificios, veh&iacute;culos voluminosos, monta&ntilde;as, barrancos, t&uacute;neles, etc), ya que <strong> puede variar su trayectoria repentinamente</strong> debido a que <strong> el conductor ven&iacute;a girando el volante</strong> para contrarrestar la acci&oacute;n del viento.</p>",
+      "style": "",
+      "readable": "Pregunta: Si sopla fuerte viento lateral de la izquierda, para corregir desviaciones del vehículo y mantener su trayectoria, el conductor de un turismo deberá... Respuesta A: sujetar el volante con suavidad y circular a velocidad reducida por el arcén. Respuesta B: sujetar el volante, con firmeza pero sin rigidez, y tirar de él hacia la derecha. Respuesta C: sujetar el volante, con firmeza pero sin rigidez, y tirar de él hacia la izquierda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 320585,
+      "pregunta": "¿En qué <span title='lugar o sitio donde está una cosa, posición.'>situación</span> el <span title='corriente de aire.'>viento</span> implica <span title='más grande.'>mayor</span> <span title='riesgo.'>peligro</span> para la conducción de una motocicleta?",
+      "foto": 16016,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.2 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2107",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568433",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando sopla de frente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cuando sopla de <span title='lateral.'>costado</span> y a ráfagas.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando sopla por detrás.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568433/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=cb21d137f763bd3f99e9a4680cb57ee0ca5a5e281a36ea2d650fdc4cba349eac",
+      "daily_Preg": "k6fc6bmFxq2OV4DZ9N6",
+      "bunny_Preg": "d6ce2012-b665-47c1-9b55-ccda677f49b8",
+      "texts": "<p>El viento supone un <strong> peligro cuando sopla de costado</strong> al veh&iacute;culo, ya que <strong> puede variar su trayectoria e incluso volcarlo. </strong>Es especialmente peligroso para las <strong>motocicletas, ciclomotores</strong>, bicicletas, veh&iacute;culos que arrastren remolque y veh&iacute;culos voluminosos, como <strong>camiones y furgonetas</strong>, ya que tienen una mayor superficie lateral expuesta al viento y un centro de gravedad m&aacute;s alto que el de los turismos, por lo que son m&aacute;s inestables.</p>\r\n\r\n<p>Puede detectarlo fij&aacute;ndose en los &aacute;rboles de la v&iacute;a. No obstante, los lugares en los que sopla frecuentemente se se&ntilde;alizan con la se&ntilde;al de peligro (P-29), e incluso con una <strong> manga</strong> que <strong> indica el lado de donde sopla el viento</strong> <strong> y la intensidad</strong> con la que lo hace.</p>\r\n\r\n<p><strong>Para reducir los efectos del viento lateral</strong> se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Reducir la velocidad</strong> y circular con marchas cortas para que las desviaciones sean menos violentas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Sujetar el volante con firmeza</strong><strong> </strong> pero sin rigidez<strong>, y tirar de &eacute;l contra el viento</strong> para corregir las desviaciones y mantener la trayectoria.</li>\r\n</ul>\r\n\r\n<p><em><strong>En los d&iacute;as de mucho viento, es recomendable llevar las ventanillas cerradas para evitar que entre polvo o alg&uacute;n objeto inesperado.</strong></em></p>\r\n\r\n<p>El <strong> peligro aumenta</strong> cuando el viento sopla de forma <strong> racheada o a r&aacute;fagas</strong>. Tambi&eacute;n aumenta <strong> cuando</strong> el veh&iacute;culo <strong> pasa por</strong> alg&uacute;n <strong> obst&aacute;culo que hace de pantalla</strong> al viento (edificios, veh&iacute;culos voluminosos, monta&ntilde;as, barrancos, t&uacute;neles, etc), ya que <strong> puede variar su trayectoria repentinamente</strong> debido a que <strong> el conductor ven&iacute;a girando el volante</strong> para contrarrestar la acci&oacute;n del viento.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿En qué situación el viento implica mayor peligro para la conducción de una motocicleta? Respuesta A: Cuando sopla de frente. Respuesta B: Cuando sopla de costado y a ráfagas. Respuesta C: Cuando sopla por detrás.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 6227,
+      "pregunta": "Si circula con una furgoneta por una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> en la que sopla <span title='corriente de aire.'>viento</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> fuerte, ¿debe <span title='poseer.'>tener</span> mayores precauciones que si circula con un turismo?",
+      "foto": 1195153,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.2 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2107",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568433",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sólo durante los adelantamientos a vehículos de grandes dimensiones.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No; una furgoneta tiene la misma <span title='equilibrio.'>estabilidad</span> que un turismo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, porque es más inestable al <span title='hallarse.'>estar</span> su <span title='medio.'>centro</span> de gravedad más alto.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568433/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=cb21d137f763bd3f99e9a4680cb57ee0ca5a5e281a36ea2d650fdc4cba349eac",
+      "daily_Preg": "k6fc6bmFxq2OV4DZ9N6",
+      "bunny_Preg": "d6ce2012-b665-47c1-9b55-ccda677f49b8",
+      "texts": "<p>El viento supone un <strong> peligro cuando sopla de costado</strong> al veh&iacute;culo, ya que <strong> puede variar su trayectoria e incluso volcarlo. </strong>Es especialmente peligroso para las <strong>motocicletas, ciclomotores</strong>, bicicletas, veh&iacute;culos que arrastren remolque y veh&iacute;culos voluminosos, como <strong>camiones y furgonetas</strong>, ya que tienen una mayor superficie lateral expuesta al viento y un centro de gravedad m&aacute;s alto que el de los turismos, por lo que son m&aacute;s inestables.</p>\r\n\r\n<p>Puede detectarlo fij&aacute;ndose en los &aacute;rboles de la v&iacute;a. No obstante, los lugares en los que sopla frecuentemente se se&ntilde;alizan con la se&ntilde;al de peligro (P-29), e incluso con una <strong> manga</strong> que <strong> indica el lado de donde sopla el viento</strong> <strong> y la intensidad</strong> con la que lo hace.</p>\r\n\r\n<p><strong>Para reducir los efectos del viento lateral</strong> se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Reducir la velocidad</strong> y circular con marchas cortas para que las desviaciones sean menos violentas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Sujetar el volante con firmeza</strong><strong> </strong> pero sin rigidez<strong>, y tirar de &eacute;l contra el viento</strong> para corregir las desviaciones y mantener la trayectoria.</li>\r\n</ul>\r\n\r\n<p><em><strong>En los d&iacute;as de mucho viento, es recomendable llevar las ventanillas cerradas para evitar que entre polvo o alg&uacute;n objeto inesperado.</strong></em></p>\r\n\r\n<p>El <strong> peligro aumenta</strong> cuando el viento sopla de forma <strong> racheada o a r&aacute;fagas</strong>. Tambi&eacute;n aumenta <strong> cuando</strong> el veh&iacute;culo <strong> pasa por</strong> alg&uacute;n <strong> obst&aacute;culo que hace de pantalla</strong> al viento (edificios, veh&iacute;culos voluminosos, monta&ntilde;as, barrancos, t&uacute;neles, etc), ya que <strong> puede variar su trayectoria repentinamente</strong> debido a que <strong> el conductor ven&iacute;a girando el volante</strong> para contrarrestar la acci&oacute;n del viento.</p>",
+      "style": "",
+      "readable": "Pregunta: Si circula con una furgoneta por una vía en la que sopla viento lateral fuerte, ¿debe tener mayores precauciones que si circula con un turismo? Respuesta A: Sólo durante los adelantamientos a vehículos de grandes dimensiones. Respuesta B: No; una furgoneta tiene la misma estabilidad que un turismo. Respuesta C: Sí, porque es más inestable al estar su centro de gravedad más alto.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 115326,
+      "pregunta": "En los días de <span title='muy.'>mucho</span> viento, ¿cómo es recomendable <span title='trasladar, transportar.'>llevar</span> las ventanillas del vehículo?",
+      "foto": 1194888,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.2 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2107",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568433",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cerradas, para <span title='impedir, eludir.'>evitar</span> que entre <span title='arena fina.'>polvo</span> o <span title='alguno, uno o más.'>algún</span> <span title='finalidad, propósito.'>objeto</span> inesperado.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A <span title='el espacio que nos rodea.'>medio</span> abrir, para mejorar la aerodinámica.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Abiertas, para <span title='airear.'>ventilar</span> mejor el <span title='Interior del vehículo, cabina.'>habitáculo</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568433/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=cb21d137f763bd3f99e9a4680cb57ee0ca5a5e281a36ea2d650fdc4cba349eac",
+      "daily_Preg": "k6fc6bmFxq2OV4DZ9N6",
+      "bunny_Preg": "d6ce2012-b665-47c1-9b55-ccda677f49b8",
+      "texts": "<p>El viento supone un <strong> peligro cuando sopla de costado</strong> al veh&iacute;culo, ya que <strong> puede variar su trayectoria e incluso volcarlo. </strong>Es especialmente peligroso para las <strong>motocicletas, ciclomotores</strong>, bicicletas, veh&iacute;culos que arrastren remolque y veh&iacute;culos voluminosos, como <strong>camiones y furgonetas</strong>, ya que tienen una mayor superficie lateral expuesta al viento y un centro de gravedad m&aacute;s alto que el de los turismos, por lo que son m&aacute;s inestables.</p>\r\n\r\n<p>Puede detectarlo fij&aacute;ndose en los &aacute;rboles de la v&iacute;a. No obstante, los lugares en los que sopla frecuentemente se se&ntilde;alizan con la se&ntilde;al de peligro (P-29), e incluso con una <strong> manga</strong> que <strong> indica el lado de donde sopla el viento</strong> <strong> y la intensidad</strong> con la que lo hace.</p>\r\n\r\n<p><strong>Para reducir los efectos del viento lateral</strong> se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Reducir la velocidad</strong> y circular con marchas cortas para que las desviaciones sean menos violentas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Sujetar el volante con firmeza</strong><strong> </strong> pero sin rigidez<strong>, y tirar de &eacute;l contra el viento</strong> para corregir las desviaciones y mantener la trayectoria.</li>\r\n</ul>\r\n\r\n<p><em><strong>En los d&iacute;as de mucho viento, es recomendable llevar las ventanillas cerradas para evitar que entre polvo o alg&uacute;n objeto inesperado.</strong></em></p>\r\n\r\n<p>El <strong> peligro aumenta</strong> cuando el viento sopla de forma <strong> racheada o a r&aacute;fagas</strong>. Tambi&eacute;n aumenta <strong> cuando</strong> el veh&iacute;culo <strong> pasa por</strong> alg&uacute;n <strong> obst&aacute;culo que hace de pantalla</strong> al viento (edificios, veh&iacute;culos voluminosos, monta&ntilde;as, barrancos, t&uacute;neles, etc), ya que <strong> puede variar su trayectoria repentinamente</strong> debido a que <strong> el conductor ven&iacute;a girando el volante</strong> para contrarrestar la acci&oacute;n del viento.</p>",
+      "style": "",
+      "readable": "Pregunta: En los días de mucho viento, ¿cómo es recomendable llevar las ventanillas del vehículo? Respuesta A: Cerradas, para evitar que entre polvo o algún objeto inesperado. Respuesta B: A medio abrir, para mejorar la aerodinámica. Respuesta C: Abiertas, para ventilar mejor el habitáculo del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 320206,
+      "pregunta": "La conducción de la <span title='vehículo de motor de dos ruedas.'>motocicleta</span> es más peligrosa cuando el <span title='corriente de aire.'>viento</span> sopla...",
+      "foto": 1195165,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.2 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2107",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568433",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "a ráfagas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "de frente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "por detrás.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568433/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=cb21d137f763bd3f99e9a4680cb57ee0ca5a5e281a36ea2d650fdc4cba349eac",
+      "daily_Preg": "k6fc6bmFxq2OV4DZ9N6",
+      "bunny_Preg": "d6ce2012-b665-47c1-9b55-ccda677f49b8",
+      "texts": "<p>El viento supone un <strong> peligro cuando sopla de costado</strong> al veh&iacute;culo, ya que <strong> puede variar su trayectoria e incluso volcarlo. </strong>Es especialmente peligroso para las <strong>motocicletas, ciclomotores</strong>, bicicletas, veh&iacute;culos que arrastren remolque y veh&iacute;culos voluminosos, como <strong>camiones y furgonetas</strong>, ya que tienen una mayor superficie lateral expuesta al viento y un centro de gravedad m&aacute;s alto que el de los turismos, por lo que son m&aacute;s inestables.</p>\r\n\r\n<p>Puede detectarlo fij&aacute;ndose en los &aacute;rboles de la v&iacute;a. No obstante, los lugares en los que sopla frecuentemente se se&ntilde;alizan con la se&ntilde;al de peligro (P-29), e incluso con una <strong> manga</strong> que <strong> indica el lado de donde sopla el viento</strong> <strong> y la intensidad</strong> con la que lo hace.</p>\r\n\r\n<p><strong>Para reducir los efectos del viento lateral</strong> se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Reducir la velocidad</strong> y circular con marchas cortas para que las desviaciones sean menos violentas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Sujetar el volante con firmeza</strong><strong> </strong> pero sin rigidez<strong>, y tirar de &eacute;l contra el viento</strong> para corregir las desviaciones y mantener la trayectoria.</li>\r\n</ul>\r\n\r\n<p><em><strong>En los d&iacute;as de mucho viento, es recomendable llevar las ventanillas cerradas para evitar que entre polvo o alg&uacute;n objeto inesperado.</strong></em></p>\r\n\r\n<p>El <strong> peligro aumenta</strong> cuando el viento sopla de forma <strong> racheada o a r&aacute;fagas</strong>. Tambi&eacute;n aumenta <strong> cuando</strong> el veh&iacute;culo <strong> pasa por</strong> alg&uacute;n <strong> obst&aacute;culo que hace de pantalla</strong> al viento (edificios, veh&iacute;culos voluminosos, monta&ntilde;as, barrancos, t&uacute;neles, etc), ya que <strong> puede variar su trayectoria repentinamente</strong> debido a que <strong> el conductor ven&iacute;a girando el volante</strong> para contrarrestar la acci&oacute;n del viento.</p>",
+      "style": "",
+      "readable": "Pregunta: La conducción de la motocicleta es más peligrosa cuando el viento sopla... Respuesta A: a ráfagas. Respuesta B: de frente. Respuesta C: por detrás.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 100057019,
+      "pregunta": "Cuando se aprecia fuerte <span title='corriente de aire.'>viento</span> lateral...",
+      "foto": 1194729,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.2 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2107",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568433",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "se deberá <span title='disminuir.'>reducir</span> la <span title='rapidez, celeridad.'>velocidad</span> y corregir las ligeras desviaciones de la dirección.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "se deberá <span title='acrecentar, ir a más.'>aumentar</span> la <span title='rapidez, celeridad.'>velocidad</span> para compensar la <span title='potencia, energía.'>fuerza</span> del viento.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "disminuye el riesgo, <span title='ahora.'>ya</span> que el <span title='corriente de aire.'>viento</span> evita que el <span title='automóvil, turismo, camión...'>vehículo</span>  se desvíe de su trayectoria.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568433/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=cb21d137f763bd3f99e9a4680cb57ee0ca5a5e281a36ea2d650fdc4cba349eac",
+      "daily_Preg": "k6fc6bmFxq2OV4DZ9N6",
+      "bunny_Preg": "d6ce2012-b665-47c1-9b55-ccda677f49b8",
+      "texts": "<p>El viento supone un <strong> peligro cuando sopla de costado</strong> al veh&iacute;culo, ya que <strong> puede variar su trayectoria e incluso volcarlo. </strong>Es especialmente peligroso para las <strong>motocicletas, ciclomotores</strong>, bicicletas, veh&iacute;culos que arrastren remolque y veh&iacute;culos voluminosos, como <strong>camiones y furgonetas</strong>, ya que tienen una mayor superficie lateral expuesta al viento y un centro de gravedad m&aacute;s alto que el de los turismos, por lo que son m&aacute;s inestables.</p>\r\n\r\n<p>Puede detectarlo fij&aacute;ndose en los &aacute;rboles de la v&iacute;a. No obstante, los lugares en los que sopla frecuentemente se se&ntilde;alizan con la se&ntilde;al de peligro (P-29), e incluso con una <strong> manga</strong> que <strong> indica el lado de donde sopla el viento</strong> <strong> y la intensidad</strong> con la que lo hace.</p>\r\n\r\n<p><strong>Para reducir los efectos del viento lateral</strong> se debe:</p>\r\n\r\n<ul>\r\n<li><strong>Reducir la velocidad</strong> y circular con marchas cortas para que las desviaciones sean menos violentas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Sujetar el volante con firmeza</strong><strong> </strong> pero sin rigidez<strong>, y tirar de &eacute;l contra el viento</strong> para corregir las desviaciones y mantener la trayectoria.</li>\r\n</ul>\r\n\r\n<p><em><strong>En los d&iacute;as de mucho viento, es recomendable llevar las ventanillas cerradas para evitar que entre polvo o alg&uacute;n objeto inesperado.</strong></em></p>\r\n\r\n<p>El <strong> peligro aumenta</strong> cuando el viento sopla de forma <strong> racheada o a r&aacute;fagas</strong>. Tambi&eacute;n aumenta <strong> cuando</strong> el veh&iacute;culo <strong> pasa por</strong> alg&uacute;n <strong> obst&aacute;culo que hace de pantalla</strong> al viento (edificios, veh&iacute;culos voluminosos, monta&ntilde;as, barrancos, t&uacute;neles, etc), ya que <strong> puede variar su trayectoria repentinamente</strong> debido a que <strong> el conductor ven&iacute;a girando el volante</strong> para contrarrestar la acci&oacute;n del viento.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando se aprecia fuerte viento lateral... Respuesta A: se deberá reducir la velocidad y corregir las ligeras desviaciones de la dirección. Respuesta B: se deberá aumentar la velocidad para compensar la fuerza del viento. Respuesta C: disminuye el riesgo, ya que el viento evita que el vehículo  se desvíe de su trayectoria.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 852116057,
+      "pregunta": "Para <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a este vehículo...",
+      "foto": 16794,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.3 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2109",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568418",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "no deben tomarse precauciones especiales.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "es obligatorio <span title='aguardar.'>esperar</span> a un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> en el que la <span title='zona por donde circulan los vehículos.'>calzada</span> esté seca.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "debe tenerse <span title='excepcional, no común, diferente.'>especial</span> cuidado, pues las salpicaduras pueden <span title='no dejar, tapar.'>impedir</span> la visibilidad.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568418/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=56b8da208087936079223b685791c63c6b1bcbcb143d8dab416af2388ba1d582",
+      "daily_Preg": "k5MuGXZzWuhqHuDZ9Na",
+      "bunny_Preg": "2e1b9aaf-7d61-47af-9e57-d0f9c036d177",
+      "texts": "<p>La lluvia reduce la visibilidad <strong> al depositarse en</strong> los <strong> cristales y espejos</strong>, al <strong> empa&ntilde;arlos</strong> <strong> o</strong>, al depositarse en los <strong> faros</strong> y reducir su eficacia.</p>\r\n\r\n\r\n\r\n<p>Adem&aacute;s, al almacenarse en la calzada <strong> se ven peor las marcas viales</strong> y las <strong> luces</strong> se <strong> reflejan</strong> en el agua.</p>\r\n\r\n\r\n\r\n<p>Para mejorar la visibilidad en estas circunstancias se deber&aacute;:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Encender las <strong> luces</strong> que correspondan para <strong> ver</strong> mejor <strong> y que le vean</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Utilizar el <strong> limpiaparabrisas</strong> - limpialuneta con la <strong> velocidad</strong> m&aacute;s <strong> lenta</strong> posible.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Evitar</strong> que el <strong>vaho</strong> empa&ntilde;e los cristales, se debe mantener ventilado el habit&aacute;culo con el climatizador, aire acondicionado, etc.</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p>En los casos en los que llueva de forma torrencial, lo mejor es estacionar en un lugar seguro y alto, dejando encendida la luz de posici&oacute;n y en su caso las de emergencia.</p>\r\n\r\n\r\n\r\n<p><em><strong>Con previsi&oacute;n de lluvia, se debe revisar el estado de los neum&aacute;ticos y los limpiaparabrisas.</strong></em></p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Para adelantar a este vehículo... Respuesta A: no deben tomarse precauciones especiales. Respuesta B: es obligatorio esperar a un tramo en el que la calzada esté seca. Respuesta C: debe tenerse especial cuidado, pues las salpicaduras pueden impedir la visibilidad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 90006809,
+      "pregunta": "Para <span title='redondo.'>circular</span> con <span title='control, protección.'>seguridad</span> los días de lluvia, es recomendable que los conductores:",
+      "foto": 1191790,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.3 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2109",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568418",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Frenen de <span title='figura, imagen.'>forma</span> brusca para <span title='impedir, eludir.'>evitar</span> que se bloqueen las ruedas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Circulen con las ventanillas bajadas para que no se forme <span title='vapor.'>vaho</span> en el parabrisas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que lleven <span title='correcto.'>bien</span> limpias todas las superficies que permitan <span title='mirar, descubrir, observar, percibir.'>ver</span> y <span title='formar parte de.'>ser</span> vistos.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568418/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=56b8da208087936079223b685791c63c6b1bcbcb143d8dab416af2388ba1d582",
+      "daily_Preg": "k5MuGXZzWuhqHuDZ9Na",
+      "bunny_Preg": "2e1b9aaf-7d61-47af-9e57-d0f9c036d177",
+      "texts": "<p>La lluvia reduce la visibilidad <strong> al depositarse en</strong> los <strong> cristales y espejos</strong>, al <strong> empa&ntilde;arlos</strong> <strong> o</strong>, al depositarse en los <strong> faros</strong> y reducir su eficacia.</p>\r\n\r\n\r\n\r\n<p>Adem&aacute;s, al almacenarse en la calzada <strong> se ven peor las marcas viales</strong> y las <strong> luces</strong> se <strong> reflejan</strong> en el agua.</p>\r\n\r\n\r\n\r\n<p>Para mejorar la visibilidad en estas circunstancias se deber&aacute;:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Encender las <strong> luces</strong> que correspondan para <strong> ver</strong> mejor <strong> y que le vean</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Utilizar el <strong> limpiaparabrisas</strong> - limpialuneta con la <strong> velocidad</strong> m&aacute;s <strong> lenta</strong> posible.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Evitar</strong> que el <strong>vaho</strong> empa&ntilde;e los cristales, se debe mantener ventilado el habit&aacute;culo con el climatizador, aire acondicionado, etc.</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p>En los casos en los que llueva de forma torrencial, lo mejor es estacionar en un lugar seguro y alto, dejando encendida la luz de posici&oacute;n y en su caso las de emergencia.</p>\r\n\r\n\r\n\r\n<p><em><strong>Con previsi&oacute;n de lluvia, se debe revisar el estado de los neum&aacute;ticos y los limpiaparabrisas.</strong></em></p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Para circular con seguridad los días de lluvia, es recomendable que los conductores: Respuesta A: Frenen de forma brusca para evitar que se bloqueen las ruedas. Respuesta B: Circulen con las ventanillas bajadas para que no se forme vaho en el parabrisas. Respuesta C: Que lleven bien limpias todas las superficies que permitan ver y ser vistos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 100024878,
+      "pregunta": "Es importante <span title='conservar, sostener.'>mantener</span> <span title='aseado, transparente.'>limpio</span> el cristal de los faros <span title='ahora.'>ya</span> que la suciedad...",
+      "foto": 1192612,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.3 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2109",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568418",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "modifica la <span title='orientación, destino.'>dirección</span> de los rayos <span title='que tienen luz.'>luminosos</span> provocando deslumbramientos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "provoca la corrosión del cristal disminuyendo la estanqueidad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "elimina la <span title='plano, suelo.'>superficie</span> rugosa que forman los prismas de la <span title='plano, suelo.'>superficie</span> exterior.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568418/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=56b8da208087936079223b685791c63c6b1bcbcb143d8dab416af2388ba1d582",
+      "daily_Preg": "k5MuGXZzWuhqHuDZ9Na",
+      "bunny_Preg": "2e1b9aaf-7d61-47af-9e57-d0f9c036d177",
+      "texts": "<p>La lluvia reduce la visibilidad <strong> al depositarse en</strong> los <strong> cristales y espejos</strong>, al <strong> empa&ntilde;arlos</strong> <strong> o</strong>, al depositarse en los <strong> faros</strong> y reducir su eficacia.</p>\r\n\r\n\r\n\r\n<p>Adem&aacute;s, al almacenarse en la calzada <strong> se ven peor las marcas viales</strong> y las <strong> luces</strong> se <strong> reflejan</strong> en el agua.</p>\r\n\r\n\r\n\r\n<p>Para mejorar la visibilidad en estas circunstancias se deber&aacute;:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Encender las <strong> luces</strong> que correspondan para <strong> ver</strong> mejor <strong> y que le vean</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Utilizar el <strong> limpiaparabrisas</strong> - limpialuneta con la <strong> velocidad</strong> m&aacute;s <strong> lenta</strong> posible.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Evitar</strong> que el <strong>vaho</strong> empa&ntilde;e los cristales, se debe mantener ventilado el habit&aacute;culo con el climatizador, aire acondicionado, etc.</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p>En los casos en los que llueva de forma torrencial, lo mejor es estacionar en un lugar seguro y alto, dejando encendida la luz de posici&oacute;n y en su caso las de emergencia.</p>\r\n\r\n\r\n\r\n<p><em><strong>Con previsi&oacute;n de lluvia, se debe revisar el estado de los neum&aacute;ticos y los limpiaparabrisas.</strong></em></p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Es importante mantener limpio el cristal de los faros ya que la suciedad... Respuesta A: modifica la dirección de los rayos luminosos provocando deslumbramientos. Respuesta B: provoca la corrosión del cristal disminuyendo la estanqueidad. Respuesta C: elimina la superficie rugosa que forman los prismas de la superficie exterior.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 826522,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de <span title='cuando el agua cae de las nubes.'>lluvia</span> se debe <span title='redondo.'>circular</span> con <span title='cuidado.'>precaución</span> porque...",
+      "foto": 191015,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.3 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2109",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568418",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "se reduce la visibilidad.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "se reduce la <span title='espacio, separación.'>distancia</span> de frenado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "aumentará la <span title='agarre.'>adherencia</span> de los neumáticos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568418/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=56b8da208087936079223b685791c63c6b1bcbcb143d8dab416af2388ba1d582",
+      "daily_Preg": "k5MuGXZzWuhqHuDZ9Na",
+      "bunny_Preg": "2e1b9aaf-7d61-47af-9e57-d0f9c036d177",
+      "texts": "<p>La lluvia reduce la visibilidad <strong> al depositarse en</strong> los <strong> cristales y espejos</strong>, al <strong> empa&ntilde;arlos</strong> <strong> o</strong>, al depositarse en los <strong> faros</strong> y reducir su eficacia.</p>\r\n\r\n\r\n\r\n<p>Adem&aacute;s, al almacenarse en la calzada <strong> se ven peor las marcas viales</strong> y las <strong> luces</strong> se <strong> reflejan</strong> en el agua.</p>\r\n\r\n\r\n\r\n<p>Para mejorar la visibilidad en estas circunstancias se deber&aacute;:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Encender las <strong> luces</strong> que correspondan para <strong> ver</strong> mejor <strong> y que le vean</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Utilizar el <strong> limpiaparabrisas</strong> - limpialuneta con la <strong> velocidad</strong> m&aacute;s <strong> lenta</strong> posible.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Evitar</strong> que el <strong>vaho</strong> empa&ntilde;e los cristales, se debe mantener ventilado el habit&aacute;culo con el climatizador, aire acondicionado, etc.</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p>En los casos en los que llueva de forma torrencial, lo mejor es estacionar en un lugar seguro y alto, dejando encendida la luz de posici&oacute;n y en su caso las de emergencia.</p>\r\n\r\n\r\n\r\n<p><em><strong>Con previsi&oacute;n de lluvia, se debe revisar el estado de los neum&aacute;ticos y los limpiaparabrisas.</strong></em></p>\r\n",
+      "style": "",
+      "readable": "Pregunta: En caso de lluvia se debe circular con precaución porque... Respuesta A: se reduce la visibilidad. Respuesta B: se reduce la distancia de frenado. Respuesta C: aumentará la adherencia de los neumáticos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 90006716,
+      "pregunta": "Si conduciendo le sorprende una <span title='cuando el agua cae de las nubes.'>lluvia</span> torrencial...",
+      "foto": 190852,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.3 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2109",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568418",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "debe <span title='aparcar.'>estacionar</span> en un <span title='sitio, espacio, paraje.'>lugar</span> <span title='que se pueda hacer, autorizado.'>permitido</span> y seguro, manteniendo encendidas las luces de posición.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "debe parar en todo caso, aunque sea en la calzada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "debe <span title='aumentar la velocidad, ir más rápido.'>acelerar</span> para <span title='entrar.'>pasar</span> la tormenta.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568418/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=56b8da208087936079223b685791c63c6b1bcbcb143d8dab416af2388ba1d582",
+      "daily_Preg": "k5MuGXZzWuhqHuDZ9Na",
+      "bunny_Preg": "2e1b9aaf-7d61-47af-9e57-d0f9c036d177",
+      "texts": "<p>La lluvia reduce la visibilidad <strong> al depositarse en</strong> los <strong> cristales y espejos</strong>, al <strong> empa&ntilde;arlos</strong> <strong> o</strong>, al depositarse en los <strong> faros</strong> y reducir su eficacia.</p>\r\n\r\n\r\n\r\n<p>Adem&aacute;s, al almacenarse en la calzada <strong> se ven peor las marcas viales</strong> y las <strong> luces</strong> se <strong> reflejan</strong> en el agua.</p>\r\n\r\n\r\n\r\n<p>Para mejorar la visibilidad en estas circunstancias se deber&aacute;:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Encender las <strong> luces</strong> que correspondan para <strong> ver</strong> mejor <strong> y que le vean</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Utilizar el <strong> limpiaparabrisas</strong> - limpialuneta con la <strong> velocidad</strong> m&aacute;s <strong> lenta</strong> posible.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Evitar</strong> que el <strong>vaho</strong> empa&ntilde;e los cristales, se debe mantener ventilado el habit&aacute;culo con el climatizador, aire acondicionado, etc.</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p>En los casos en los que llueva de forma torrencial, lo mejor es estacionar en un lugar seguro y alto, dejando encendida la luz de posici&oacute;n y en su caso las de emergencia.</p>\r\n\r\n\r\n\r\n<p><em><strong>Con previsi&oacute;n de lluvia, se debe revisar el estado de los neum&aacute;ticos y los limpiaparabrisas.</strong></em></p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Si conduciendo le sorprende una lluvia torrencial... Respuesta A: debe estacionar en un lugar permitido y seguro, manteniendo encendidas las luces de posición. Respuesta B: debe parar en todo caso, aunque sea en la calzada. Respuesta C: debe acelerar para pasar la tormenta.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 320027,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de <span title='redondo.'>circular</span> con <span title='cuando el agua cae de las nubes.'>lluvia</span> intensa, ¿qué precauciones se deben tomar?",
+      "foto": 1192502,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.3 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2109",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568418",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Ninguna si no vienen vehículos en <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Mantener la <span title='rapidez, celeridad.'>velocidad</span> y <span title='hallarse.'>estar</span> atento al <span title='obediencia.'>cumplimiento</span> de la <span title='conjunto de señales.'>señalización</span> vertical.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Moderar la <span title='rapidez, celeridad.'>velocidad</span> y si fuera preciso, detener el vehículo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568418/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=56b8da208087936079223b685791c63c6b1bcbcb143d8dab416af2388ba1d582",
+      "daily_Preg": "k5MuGXZzWuhqHuDZ9Na",
+      "bunny_Preg": "2e1b9aaf-7d61-47af-9e57-d0f9c036d177",
+      "texts": "<p>La lluvia reduce la visibilidad <strong> al depositarse en</strong> los <strong> cristales y espejos</strong>, al <strong> empa&ntilde;arlos</strong> <strong> o</strong>, al depositarse en los <strong> faros</strong> y reducir su eficacia.</p>\r\n\r\n\r\n\r\n<p>Adem&aacute;s, al almacenarse en la calzada <strong> se ven peor las marcas viales</strong> y las <strong> luces</strong> se <strong> reflejan</strong> en el agua.</p>\r\n\r\n\r\n\r\n<p>Para mejorar la visibilidad en estas circunstancias se deber&aacute;:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Encender las <strong> luces</strong> que correspondan para <strong> ver</strong> mejor <strong> y que le vean</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Utilizar el <strong> limpiaparabrisas</strong> - limpialuneta con la <strong> velocidad</strong> m&aacute;s <strong> lenta</strong> posible.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Evitar</strong> que el <strong>vaho</strong> empa&ntilde;e los cristales, se debe mantener ventilado el habit&aacute;culo con el climatizador, aire acondicionado, etc.</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p>En los casos en los que llueva de forma torrencial, lo mejor es estacionar en un lugar seguro y alto, dejando encendida la luz de posici&oacute;n y en su caso las de emergencia.</p>\r\n\r\n\r\n\r\n<p><em><strong>Con previsi&oacute;n de lluvia, se debe revisar el estado de los neum&aacute;ticos y los limpiaparabrisas.</strong></em></p>\r\n",
+      "style": "",
+      "readable": "Pregunta: En caso de circular con lluvia intensa, ¿qué precauciones se deben tomar? Respuesta A: Ninguna si no vienen vehículos en sentido contrario. Respuesta B: Mantener la velocidad y estar atento al cumplimiento de la señalización vertical. Respuesta C: Moderar la velocidad y si fuera preciso, detener el vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 100058061,
+      "pregunta": "Si llueve y la <span title='zona por donde circulan los vehículos.'>calzada</span> está húmeda, en los pasos para peatones los conductores de motocicletas procurarán...",
+      "foto": 1190925,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.3 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2109",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568418",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "no <span title='redondo.'>circular</span> por la <span title='espacio, lugar.'>zona</span> pintada, porque puede <span title='formar parte de.'>ser</span> muy deslizante.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "circular por la <span title='espacio, lugar.'>zona</span> pintada, porque tiene <span title='más grande.'>mayor</span> agarre.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "aumentar la velocidad, para <span title='redondo.'>circular</span> con <span title='más grande.'>mayor</span> seguridad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568418/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=56b8da208087936079223b685791c63c6b1bcbcb143d8dab416af2388ba1d582",
+      "daily_Preg": "k5MuGXZzWuhqHuDZ9Na",
+      "bunny_Preg": "2e1b9aaf-7d61-47af-9e57-d0f9c036d177",
+      "texts": "<p>La lluvia reduce la visibilidad <strong> al depositarse en</strong> los <strong> cristales y espejos</strong>, al <strong> empa&ntilde;arlos</strong> <strong> o</strong>, al depositarse en los <strong> faros</strong> y reducir su eficacia.</p>\r\n\r\n\r\n\r\n<p>Adem&aacute;s, al almacenarse en la calzada <strong> se ven peor las marcas viales</strong> y las <strong> luces</strong> se <strong> reflejan</strong> en el agua.</p>\r\n\r\n\r\n\r\n<p>Para mejorar la visibilidad en estas circunstancias se deber&aacute;:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Encender las <strong> luces</strong> que correspondan para <strong> ver</strong> mejor <strong> y que le vean</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Utilizar el <strong> limpiaparabrisas</strong> - limpialuneta con la <strong> velocidad</strong> m&aacute;s <strong> lenta</strong> posible.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Evitar</strong> que el <strong>vaho</strong> empa&ntilde;e los cristales, se debe mantener ventilado el habit&aacute;culo con el climatizador, aire acondicionado, etc.</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p>En los casos en los que llueva de forma torrencial, lo mejor es estacionar en un lugar seguro y alto, dejando encendida la luz de posici&oacute;n y en su caso las de emergencia.</p>\r\n\r\n\r\n\r\n<p><em><strong>Con previsi&oacute;n de lluvia, se debe revisar el estado de los neum&aacute;ticos y los limpiaparabrisas.</strong></em></p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Si llueve y la calzada está húmeda, en los pasos para peatones los conductores de motocicletas procurarán... Respuesta A: no circular por la zona pintada, porque puede ser muy deslizante. Respuesta B: circular por la zona pintada, porque tiene mayor agarre. Respuesta C: aumentar la velocidad, para circular con mayor seguridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 8520461,
+      "pregunta": "Si prevé que puede llover, ¿qué es <span title='correcto, apropiado, adecuado.'>conveniente</span> revisar?",
+      "foto": 191127,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.3 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2109",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568418",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='situación, circunstancia.'>estado</span> de los neumáticos y los limpiaparabrisas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='fluido.'>líquido</span> de frenos y la <span title='fuerza de empuje.'>presión</span> de los neumáticos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Nada, no es <span title='hace falta.'>necesario</span> <span title='ejecutar, hacer.'>realizar</span> ninguna revisión.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568418/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=56b8da208087936079223b685791c63c6b1bcbcb143d8dab416af2388ba1d582",
+      "daily_Preg": "k5MuGXZzWuhqHuDZ9Na",
+      "bunny_Preg": "2e1b9aaf-7d61-47af-9e57-d0f9c036d177",
+      "texts": "<p>La lluvia reduce la visibilidad <strong> al depositarse en</strong> los <strong> cristales y espejos</strong>, al <strong> empa&ntilde;arlos</strong> <strong> o</strong>, al depositarse en los <strong> faros</strong> y reducir su eficacia.</p>\r\n\r\n\r\n\r\n<p>Adem&aacute;s, al almacenarse en la calzada <strong> se ven peor las marcas viales</strong> y las <strong> luces</strong> se <strong> reflejan</strong> en el agua.</p>\r\n\r\n\r\n\r\n<p>Para mejorar la visibilidad en estas circunstancias se deber&aacute;:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Encender las <strong> luces</strong> que correspondan para <strong> ver</strong> mejor <strong> y que le vean</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Utilizar el <strong> limpiaparabrisas</strong> - limpialuneta con la <strong> velocidad</strong> m&aacute;s <strong> lenta</strong> posible.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Evitar</strong> que el <strong>vaho</strong> empa&ntilde;e los cristales, se debe mantener ventilado el habit&aacute;culo con el climatizador, aire acondicionado, etc.</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p>En los casos en los que llueva de forma torrencial, lo mejor es estacionar en un lugar seguro y alto, dejando encendida la luz de posici&oacute;n y en su caso las de emergencia.</p>\r\n\r\n\r\n\r\n<p><em><strong>Con previsi&oacute;n de lluvia, se debe revisar el estado de los neum&aacute;ticos y los limpiaparabrisas.</strong></em></p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Si prevé que puede llover, ¿qué es conveniente revisar? Respuesta A: El estado de los neumáticos y los limpiaparabrisas. Respuesta B: El líquido de frenos y la presión de los neumáticos. Respuesta C: Nada, no es necesario realizar ninguna revisión.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 100058466,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de lluvia, ¿es <span title='correcto, apropiado, adecuado.'>conveniente</span> <span title='acrecentar, ir a más.'>aumentar</span> la <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> que circula delante?",
+      "foto": 18399,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.3 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2109",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568418",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, no es ni <span title='hace falta.'>necesario</span> ni conveniente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque disminuye la adherencia.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo cuando se circula por vías interurbanas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568418/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=56b8da208087936079223b685791c63c6b1bcbcb143d8dab416af2388ba1d582",
+      "daily_Preg": "k5MuGXZzWuhqHuDZ9Na",
+      "bunny_Preg": "2e1b9aaf-7d61-47af-9e57-d0f9c036d177",
+      "texts": "<p>Cuando caen las <strong>primeras gotas</strong>, se forma un barrillo con la suciedad haciendo <strong>la calzada sumamente deslizante</strong>.</p>\r\n\r\n<p>Para <strong>evitar</strong><strong> </strong>sufrir un <strong>accidente</strong><strong> </strong>cuando la calzada est&aacute; mojada, adem&aacute;s de tener los neum&aacute;ticos con la presi&oacute;n y dibujo adecuado, se debe...</p>\r\n\r\n<ul>\r\n<li>Circular a una <strong>velocidad m&aacute;s</strong> <strong>reducida y aumentar la</strong> <strong>distancia </strong>de seguridad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Frenar con <strong>m&aacute;s anticipaci&oacute;n y suavidad</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Tener en cuenta que la <strong>distancia de</strong> <strong>frenado</strong><strong> </strong>puede aumentar hasta <strong>dos veces m&aacute;s</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Circulando en <strong>motocicleta:</strong>\r\n<ul>\r\n<li>Mantenerla de forma <strong>perpendicular</strong><strong> </strong>al suelo (posici&oacute;n vertical).</li>\r\n<li><strong>Disminuir la velocidad </strong>al llegar a la zona deslizante (marcas viales, etc), evitando acelerar o frenar bruscamente.</li>\r\n<li>Al tomar una curva,&nbsp;<strong>no inclinarla</strong><strong> </strong>demasiado y <strong>abrir </strong>el <strong>&aacute;ngulo</strong><strong> </strong>de giro.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En caso de lluvia, ¿es conveniente aumentar la distancia de seguridad con el vehículo que circula delante? Respuesta A: No, no es ni necesario ni conveniente. Respuesta B: Sí, porque disminuye la adherencia. Respuesta C: Solo cuando se circula por vías interurbanas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 835979,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de lluvia, ¿es aconsejable <span title='acrecentar, ir a más.'>aumentar</span> la <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> que circula delante?",
+      "foto": 1193435,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.3 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2109",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568418",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque la <span title='espacio, separación.'>distancia</span> de frenado aumenta.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque la <span title='espacio, separación.'>distancia</span> de frenado disminuye.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo en vías rápidas, pero no en vías urbanas ni en carreteras convencionales.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568418/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=56b8da208087936079223b685791c63c6b1bcbcb143d8dab416af2388ba1d582",
+      "daily_Preg": "k5MuGXZzWuhqHuDZ9Na",
+      "bunny_Preg": "2e1b9aaf-7d61-47af-9e57-d0f9c036d177",
+      "texts": "<p>Cuando caen las <strong>primeras gotas</strong>, se forma un barrillo con la suciedad haciendo <strong>la calzada sumamente deslizante</strong>.</p>\r\n\r\n<p>Para <strong>evitar</strong><strong> </strong>sufrir un <strong>accidente</strong><strong> </strong>cuando la calzada est&aacute; mojada, adem&aacute;s de tener los neum&aacute;ticos con la presi&oacute;n y dibujo adecuado, se debe...</p>\r\n\r\n<ul>\r\n<li>Circular a una <strong>velocidad m&aacute;s</strong> <strong>reducida y aumentar la</strong> <strong>distancia </strong>de seguridad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Frenar con <strong>m&aacute;s anticipaci&oacute;n y suavidad</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Tener en cuenta que la <strong>distancia de</strong> <strong>frenado</strong><strong> </strong>puede aumentar hasta <strong>dos veces m&aacute;s</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Circulando en <strong>motocicleta:</strong>\r\n<ul>\r\n<li>Mantenerla de forma <strong>perpendicular</strong><strong> </strong>al suelo (posici&oacute;n vertical).</li>\r\n<li><strong>Disminuir la velocidad </strong>al llegar a la zona deslizante (marcas viales, etc), evitando acelerar o frenar bruscamente.</li>\r\n<li>Al tomar una curva,&nbsp;<strong>no inclinarla</strong><strong> </strong>demasiado y <strong>abrir </strong>el <strong>&aacute;ngulo</strong><strong> </strong>de giro.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En caso de lluvia, ¿es aconsejable aumentar la distancia de seguridad con el vehículo que circula delante? Respuesta A: Sí, porque la distancia de frenado aumenta. Respuesta B: No, porque la distancia de frenado disminuye. Respuesta C: Solo en vías rápidas, pero no en vías urbanas ni en carreteras convencionales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 100024876,
+      "pregunta": "Circulando en moto, si la <span title='vía interurbana.'>carretera</span> se encuentra mojada, ¿cómo se debe <span title='coger.'>tomar</span> una curva?",
+      "foto": 1193014,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.3 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2109",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568418",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Con un ángulo de giro más cerrado que si estuviera seca, disminuyendo la inclinación.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Con un ángulo de giro más <span title='libre para circular.'>abierto</span> que si estuviera <span title='sin agua.'>seca</span> e inclinándome más.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Tratando de no inclinar demasiado la <span title='vehículo de motor de dos ruedas.'>motocicleta</span> y abriendo el ángulo de giro, si fuera posible.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568418/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=56b8da208087936079223b685791c63c6b1bcbcb143d8dab416af2388ba1d582",
+      "daily_Preg": "k5MuGXZzWuhqHuDZ9Na",
+      "bunny_Preg": "2e1b9aaf-7d61-47af-9e57-d0f9c036d177",
+      "texts": "<p>Cuando caen las <strong>primeras gotas</strong>, se forma un barrillo con la suciedad haciendo <strong>la calzada sumamente deslizante</strong>.</p>\r\n\r\n<p>Para <strong>evitar</strong><strong> </strong>sufrir un <strong>accidente</strong><strong> </strong>cuando la calzada est&aacute; mojada, adem&aacute;s de tener los neum&aacute;ticos con la presi&oacute;n y dibujo adecuado, se debe...</p>\r\n\r\n<ul>\r\n<li>Circular a una <strong>velocidad m&aacute;s</strong> <strong>reducida y aumentar la</strong> <strong>distancia </strong>de seguridad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Frenar con <strong>m&aacute;s anticipaci&oacute;n y suavidad</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Tener en cuenta que la <strong>distancia de</strong> <strong>frenado</strong><strong> </strong>puede aumentar hasta <strong>dos veces m&aacute;s</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Circulando en <strong>motocicleta:</strong>\r\n<ul>\r\n<li>Mantenerla de forma <strong>perpendicular</strong><strong> </strong>al suelo (posici&oacute;n vertical).</li>\r\n<li><strong>Disminuir la velocidad </strong>al llegar a la zona deslizante (marcas viales, etc), evitando acelerar o frenar bruscamente.</li>\r\n<li>Al tomar una curva,&nbsp;<strong>no inclinarla</strong><strong> </strong>demasiado y <strong>abrir </strong>el <strong>&aacute;ngulo</strong><strong> </strong>de giro.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Circulando en moto, si la carretera se encuentra mojada, ¿cómo se debe tomar una curva? Respuesta A: Con un ángulo de giro más cerrado que si estuviera seca, disminuyendo la inclinación. Respuesta B: Con un ángulo de giro más abierto que si estuviera seca e inclinándome más. Respuesta C: Tratando de no inclinar demasiado la motocicleta y abriendo el ángulo de giro, si fuera posible.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    }
+  ],
+  "next_tests": [
+    70402,
+    70403,
+    80101
+  ],
+  "numTest": "70401"
+}

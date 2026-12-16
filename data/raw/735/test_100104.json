@@ -1,0 +1,106 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": 0
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100010682,
+      "pregunta": "¿En qué <span title='categoría.'>clase</span> clasificarías a un <span title='vehículo, turismo.'>coche</span> <span title='funciona con electricidad.'>eléctrico</span> de <span title='pila recargable.'>batería</span> y un híbrido enchufable con una autonomía mínima de 40 km?",
+      "foto": 1194748,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "10",
+      "mm_subMenu": "12",
+      "mm_punto": "02",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 10,
+      "capitulo": 1,
+      "refLibro": "TC 10-3.2 (5-4)",
+      "refLibroRed": "5-4",
+      "video_Preg": "tntp0213",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-10",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "0 emisiones.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "ECO.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En la <span title='categoría.'>clase</span> A.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Veh&iacute;culos 0 emisiones.</strong></p>\r\n\r\n<p>Identifica a los veh&iacute;culos m&aacute;s eficientes. Tendr&aacute;n derecho a esta etiqueta:</p>\r\n\r\n<ul>\r\n<li><strong>el&eacute;ctricos de bater&iacute;a (BEV)</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>el&eacute;ctricos de autonom&iacute;a extendida (REEV)</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>h&iacute;bridos enchufables (PHEV)</strong> con <strong>autonom&iacute;a de 40 km</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>veh&iacute;culos de <strong>pila de combustible</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿En qué clase clasificarías a un coche eléctrico de batería y un híbrido enchufable con una autonomía mínima de 40 km? Respuesta A: 0 emisiones. Respuesta B: ECO. Respuesta C: En la clase A.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-10/?v=5_1788348836"
+    },
+    {
+      "preguntaCodigo": 884375,
+      "pregunta": "¿En qué categorías se clasifican los vehículos en función de su <span title='tope.'>límite</span> de emisiones y <span title='carburante.'>combustible</span> empleado?",
+      "foto": 1194655,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "10",
+      "mm_subMenu": "12",
+      "mm_punto": "02",
+      "mm_subPunto": "02",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 10,
+      "capitulo": 1,
+      "refLibro": "TC 10-3.2 (5-4)",
+      "refLibroRed": "5-4",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-10",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "0 emisiones, ECO, D, C y B, no existiendo <span title='señal, etiqueta.'>distintivo</span> para los de <span title='nivel, importancia.'>categoría</span> B.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "SIN, ECO, C, B, y A, no existiendo <span title='señal, etiqueta.'>distintivo</span> para los de <span title='nivel, importancia.'>categoría</span> SIN.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "0 emisiones, ECO, C, B y A, no existiendo <span title='señal, etiqueta.'>distintivo</span> para los de <span title='nivel, importancia.'>categoría</span> A.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Veh&iacute;culos B</strong></p>\r\n\r\n\r\n\r\n<p>Veh&iacute;culos de <strong>combusti&oacute;n interna que NO cumplen con los &uacute;ltimos valores l&iacute;mite de emisiones EURO</strong>. Tendr&aacute;n derecho a esta etiqueta:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>motocicletas, ciclomotores, triciclos y cuadriciclos </strong>matriculados <strong>desde</strong> <strong>2003</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>turismos y furgonetas</strong> ligeras de <strong>gasolina</strong> matriculados a partir de <strong>enero de 2001</strong> y <strong>di&eacute;sel</strong> a partir de <strong>2006</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>autobuses y camiones </strong><em>(gasolina y di&eacute;sel) </em>matriculados <strong>desde</strong> <strong>2006</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p><strong>Veh&iacute;culos A</strong></p>\r\n\r\n\r\n\r\n<p>El resto de los veh&iacute;culos, el 50% m&aacute;s contaminante, no tiene derecho a ning&uacute;n tipo de distintivo al no cumplir los requisitos para ser etiquetado como veh&iacute;culo limpio.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿En qué categorías se clasifican los vehículos en función de su límite de emisiones y combustible empleado? Respuesta A: 0 emisiones, ECO, D, C y B, no existiendo distintivo para los de categoría B. Respuesta B: SIN, ECO, C, B, y A, no existiendo distintivo para los de categoría SIN. Respuesta C: 0 emisiones, ECO, C, B y A, no existiendo distintivo para los de categoría A.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-10/?v=5_1788348836"
+    }
+  ],
+  "next_tests": [
+    101,
+    10101,
+    10201
+  ],
+  "numTest": "100104"
+}

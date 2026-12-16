@@ -1,0 +1,1458 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "30603"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 90007928,
+      "pregunta": "¿Puede <span title='ingresar, acceder, penetrar.'>entrar</span> en esta calle?",
+      "foto": 5334,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, porque la <span title='signo.'>señal</span> me lo prohíbe.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque circulan vehículos en <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero respetando la <span title='preferencia.'>prioridad</span> de los vehículos que circulan en <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-101<br><strong>ENTRADA PROHIBIDA </strong><br><br>Prohibici&oacute;n de acceso a toda clase de veh&iacute;culos.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Puede entrar en esta calle? Respuesta A: No, porque la señal me lo prohíbe. Respuesta B: No, porque circulan vehículos en sentido contrario. Respuesta C: Sí, pero respetando la prioridad de los vehículos que circulan en sentido contrario.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 6514,
+      "pregunta": "La <span title='signo.'>señal</span> prohíbe la <span title='acceso.'>entrada</span> a todo <span title='clase, modelo.'>tipo</span> de...",
+      "foto": 1195362,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "03",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "vehículos de motor.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "vehículos, con o sin motor.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "turismo y ciclos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-102 <br><span class=\"tcolor1\"><strong> ENTRADA PROHIBIDA A VEH&Iacute;CULOS DE MOTOR </strong></span><strong><br></strong> <br>Prohibici&oacute;n de acceso a veh&iacute;culos de motor. <br>�</p>",
+      "style": "",
+      "readable": "Pregunta: La señal prohíbe la entrada a todo tipo de... Respuesta A: vehículos de motor. Respuesta B: vehículos, con o sin motor. Respuesta C: turismo y ciclos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 8520533,
+      "pregunta": "¿A qué vehículos prohíbe la <span title='acceso.'>entrada</span> esta señal?",
+      "foto": 1195363,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "04",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A los vehículos de motor, excepto motocicletas y vehículos de tres ruedas asimilados a motocicletas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A todos los vehículos, sean de <span title='el que genera la fuerza del vehículo.'>motor</span> o no.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solamente a turismos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-103 <br><span class=\"tcolor1\"><strong>ENTRADA PROHIBIDA A VEH&Iacute;CULOS DE MOTOR, EXCEPTO MOTOCICLETAS DE DOS RUEDAS</strong></span><strong><br></strong> <br>Prohibici&oacute;n de acceso a veh&iacute;culos de motor. No proh&iacute;be el acceso a motocicletas de dos ruedas ni a veh&iacute;culos de tres ruedas asimilados a motocicletas.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿A qué vehículos prohíbe la entrada esta señal? Respuesta A: A los vehículos de motor, excepto motocicletas y vehículos de tres ruedas asimilados a motocicletas. Respuesta B: A todos los vehículos, sean de motor o no. Respuesta C: Solamente a turismos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 852116076,
+      "pregunta": "¿Le está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='redondo.'>circular</span> con un ciclomotor por una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> a cuya <span title='acceso.'>entrada</span> se encuentra esta señal?",
+      "foto": 1195364,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "05",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "TNTP1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, prohíbe el <span title='cruce.'>paso</span> a ciclos y ciclomotores.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, prohíbe el <span title='cruce.'>paso</span> a todos los vehículos de dos ruedas con motor.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-104<br><strong>ENTRADA PROHIBIDA A MOTOCICLETAS </strong><br><br>Prohibici&oacute;n de acceso a motocicletas y a veh&iacute;culos de tres ruedas asimilados a motocicletas.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Le está permitido circular con un ciclomotor por una vía a cuya entrada se encuentra esta señal? Respuesta A: No, prohíbe el paso a ciclos y ciclomotores. Respuesta B: No, prohíbe el paso a todos los vehículos de dos ruedas con motor. Respuesta C: Sí.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 321280,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195364,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "05",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Entrada prohibida a motocicletas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Entrada prohibida a vehículos de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Entrada prohibida a ciclomotores.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-104<br><strong>ENTRADA PROHIBIDA A MOTOCICLETAS </strong><br><br>Prohibici&oacute;n de acceso a motocicletas y a veh&iacute;culos de tres ruedas asimilados a motocicletas.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Entrada prohibida a motocicletas. Respuesta B: Entrada prohibida a vehículos de dos ruedas. Respuesta C: Entrada prohibida a ciclomotores.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 6552,
+      "pregunta": "¿A qué vehículos prohíbe la <span title='acceso.'>entrada</span> esta señal?",
+      "foto": 1195364,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "05",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "TNTP1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A ciclomotores.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A motocicletas y ciclomotores.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A motocicletas y a vehículos de tres ruedas asimilados a las motocicletas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-104<br><strong>ENTRADA PROHIBIDA A MOTOCICLETAS </strong><br><br>Prohibici&oacute;n de acceso a motocicletas y a veh&iacute;culos de tres ruedas asimilados a motocicletas.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿A qué vehículos prohíbe la entrada esta señal? Respuesta A: A ciclomotores. Respuesta B: A motocicletas y ciclomotores. Respuesta C: A motocicletas y a vehículos de tres ruedas asimilados a las motocicletas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121661,
+      "pregunta": "¿A qué vehículos prohíbe la <span title='acceso.'>entrada</span> esta señal?",
+      "foto": 1195258,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "08",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A camiones y autobuses de menos de 3.500 <span title='mil gamos.'>kilogramos</span> de MMA.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A camiones y furgones dedicados al <span title='traslado.'>transporte</span> de mercancías.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A todos los vehículos de más de 3.500 <span title='mil gamos.'>kilogramos</span> de MMA.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-106<br><strong>ENTRADA PROHIBIDA A VEH&Iacute;CULOS DESTINADOS AL TRANSPORTE DE MERCANC&Iacute;AS </strong><br><br>Prohibici&oacute;n de acceso a veh&iacute;culos destinados al transporte de&nbsp;mercanc&iacute;as, entendi&eacute;ndose como tales camiones, tractocamiones&nbsp;y furgones o furgonetas, independientemente de su masa.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿A qué vehículos prohíbe la entrada esta señal? Respuesta A: A camiones y autobuses de menos de 3.500 kilogramos de MMA. Respuesta B: A camiones y furgones dedicados al transporte de mercancías. Respuesta C: A todos los vehículos de más de 3.500 kilogramos de MMA.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121640,
+      "pregunta": "Esta señal:",
+      "foto": 1195286,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "09",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Permite el <span title='entrada, paso, puerta.'>acceso</span> a los vehículos de más de 3,5 toneladas dedicados al <span title='traslado.'>transporte</span> de mercancías, cuando circulan vacíos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Prohíbe el <span title='entrada, paso, puerta.'>acceso</span> a los vehículos destinados al <span title='traslado.'>transporte</span> de <span title='cosas.'>mercancías</span> de más de 3,5 toneladas de MMA.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Prohíbe el <span title='entrada, paso, puerta.'>acceso</span> a todo <span title='clase, modelo.'>tipo</span> de <span title='automóvil, turismo, camión...'>vehículo</span> con más de 3,5 toneladas de MMA.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-107 <br><span class=\"tcolor1\"><strong> ENTRADA PROHIBIDA A VEH&Iacute;CULOS DESTINADOS AL TRANSPORTE DE MERCANC&Iacute;AS CON MAYOR MASA AUTORIZADA QUE LA INDICADA </strong></span><strong><br></strong> <br>Prohibici&oacute;n de acceso a toda clase de veh&iacute;culos destinados al&nbsp;transporte de mercanc&iacute;as si su masa m&aacute;xima autorizada es&nbsp;superior a la indicada en la se&ntilde;al, entendi&eacute;ndose como tales los&nbsp;camiones, tractocamiones y furgones o furgonetas con mayor&nbsp;masa autorizada que la indicada en la se&ntilde;al. Proh&iacute;be el acceso&nbsp;aunque circulen vac&iacute;os.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal: Respuesta A: Permite el acceso a los vehículos de más de 3,5 toneladas dedicados al transporte de mercancías, cuando circulan vacíos. Respuesta B: Prohíbe el acceso a los vehículos destinados al transporte de mercancías de más de 3,5 toneladas de MMA. Respuesta C: Prohíbe el acceso a todo tipo de vehículo con más de 3,5 toneladas de MMA.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 7508606,
+      "pregunta": "Conduce un <span title='coche.'>turismo</span> con un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> de un solo eje, ¿le afecta esta señal?",
+      "foto": 1191888,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "10",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque lleva un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> de un eje.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, salvo que la MMA. del <span title='vehículo sin motor arrastrado por otro.'>remolque</span> supere la <span title='número.'>cifra</span> indicada en la señal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-112<br><strong>ENTRADA PROHIBIDA A VEH&Iacute;CULOS DE MOTOR CON REMOLQUE EXCEPTUANDO LOS DE UN SOLO EJE</strong><br><br>Prohibici&oacute;n de acceso a veh&iacute;culos de motor con remolque&nbsp;exceptuando los de un solo eje. La inscripci&oacute;n de una cifra de&nbsp;tonelaje, sobre la silueta del remolque o en una placa&nbsp;suplementaria, significa que la prohibici&oacute;n de paso solo se aplica&nbsp;cuando la masa m&aacute;xima autorizada del remolque supere dicha&nbsp;cifra.</p>",
+      "style": "",
+      "readable": "Pregunta: Conduce un turismo con un remolque de un solo eje, ¿le afecta esta señal? Respuesta A: No. Respuesta B: Sí, porque lleva un remolque de un eje. Respuesta C: No, salvo que la MMA. del remolque supere la cifra indicada en la señal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 90008012,
+      "pregunta": "Esta señal, ¿prohíbe la <span title='acceso.'>entrada</span> a los camiones?",
+      "foto": 1191888,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "10",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, en cualquier caso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si la <span title='cantidad de materia (peso).'>masa</span> máxima del <span title='vehículo para el transporte de mercancías.'>camión</span> no supera las 2 toneladas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-112<br><strong>ENTRADA PROHIBIDA A VEH&Iacute;CULOS DE MOTOR CON REMOLQUE EXCEPTUANDO LOS DE UN SOLO EJE</strong><br><br>Prohibici&oacute;n de acceso a veh&iacute;culos de motor con remolque&nbsp;exceptuando los de un solo eje. La inscripci&oacute;n de una cifra de&nbsp;tonelaje, sobre la silueta del remolque o en una placa&nbsp;suplementaria, significa que la prohibici&oacute;n de paso solo se aplica&nbsp;cuando la masa m&aacute;xima autorizada del remolque supere dicha&nbsp;cifra.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal, ¿prohíbe la entrada a los camiones? Respuesta A: Sí, en cualquier caso. Respuesta B: No. Respuesta C: Sólo si la masa máxima del camión no supera las 2 toneladas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 90007659,
+      "pregunta": "Circula con un <span title='coche.'>turismo</span> con remolque, ¿puede <span title='ingresar, acceder, penetrar.'>entrar</span> en una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> con esta señal?",
+      "foto": 18433,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "10",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, cuando el <span title='vehículo sin motor arrastrado por otro.'>remolque</span> tenga un solo eje.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, con ningún <span title='automóvil, turismo, camión...'>vehículo</span> que arrastre un remolque.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, con cualquier <span title='grupo.'>conjunto</span> de vehículos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-112<br><strong>ENTRADA PROHIBIDA A VEH&Iacute;CULOS DE MOTOR CON REMOLQUE EXCEPTUANDO LOS DE UN SOLO EJE</strong><br><br>Prohibici&oacute;n de acceso a veh&iacute;culos de motor con remolque&nbsp;exceptuando los de un solo eje. La inscripci&oacute;n de una cifra de&nbsp;tonelaje, sobre la silueta del remolque o en una placa&nbsp;suplementaria, significa que la prohibici&oacute;n de paso solo se aplica&nbsp;cuando la masa m&aacute;xima autorizada del remolque supere dicha&nbsp;cifra.</p>",
+      "style": "",
+      "readable": "Pregunta: Circula con un turismo con remolque, ¿puede entrar en una vía con esta señal? Respuesta A: Sí, cuando el remolque tenga un solo eje. Respuesta B: No, con ningún vehículo que arrastre un remolque. Respuesta C: Sí, con cualquier conjunto de vehículos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100058247,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 16211,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "11",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Permite la <span title='acceso.'>entrada</span> a los vehículos que transporten <span title='cosas.'>mercancías</span> peligrosas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Prohíbe la <span title='acceso.'>entrada</span> a los vehículos que transporten <span title='cosas.'>mercancías</span> peligrosas.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Prohíbe le <span title='acceso.'>entrada</span> a toda clases de camiones cisterna.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-108<br><strong>ENTRADA PROHIBIDA A VEH&Iacute;CULOS QUE TRANSPORTEN MERCANC&Iacute;AS PELIGROSAS </strong><br><br>Prohibici&oacute;n de acceso a toda clase de veh&iacute;culos que transporten&nbsp;mercanc&iacute;as peligrosas y requieran estar se&ntilde;alizados de acuerdo&nbsp;con su normativa espec&iacute;fica.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Permite la entrada a los vehículos que transporten mercancías peligrosas. Respuesta B: Prohíbe la entrada a los vehículos que transporten mercancías peligrosas. Respuesta C: Prohíbe le entrada a toda clases de camiones cisterna.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 320085,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 16212,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "12",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Calzada obligatoria para vehículos que transporten <span title='cosas.'>mercancías</span> explosivas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Entrada prohibida a vehículos que transporten <span title='cosas.'>mercancías</span> explosivas o inflamables.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Entrada prohibida a vehículos que transporten <span title='cosas.'>mercancías</span> peligrosas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-109<br><strong>ENTRADA PROHIBIDA A VEH&Iacute;CULOS QUE TRANSPORTEN MERCANC&Iacute;AS EXPLOSIVAS O INFLAMABLES </strong><br><br>Prohibici&oacute;n de acceso a toda clase de veh&iacute;culos que transporten&nbsp;mercanc&iacute;as explosivas o f&aacute;cilmente inflamables y requieran estar&nbsp;se&ntilde;alizados de acuerdo con su normativa espec&iacute;fica.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Calzada obligatoria para vehículos que transporten mercancías explosivas. Respuesta B: Entrada prohibida a vehículos que transporten mercancías explosivas o inflamables. Respuesta C: Entrada prohibida a vehículos que transporten mercancías peligrosas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 90007587,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe la <span title='acceso.'>entrada</span> a los vehículos que transporten...",
+      "foto": 16213,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "13",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "cisternas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "mercancías peligrosas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "más de mil litros de productos capaces de contaminar el agua.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-110<br><strong>ENTRADA PROHIBIDA A VEH&Iacute;CULOS QUE TRANSPORTEN PRODUCTOS CONTAMINANTES DEL AGUA </strong><br><br>Prohibici&oacute;n de paso a toda clase de veh&iacute;culos que transporten m&aacute;s de 1.000 litros de productos capaces de contaminar el agua.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe la entrada a los vehículos que transporten... Respuesta A: cisternas. Respuesta B: mercancías peligrosas. Respuesta C: más de mil litros de productos capaces de contaminar el agua.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 885136,
+      "pregunta": "Esta señal, ¿prohíbe la <span title='acceso.'>entrada</span> a los vehículos <span title='de la agricultura.'>agrícolas</span> de motor?",
+      "foto": 1195291,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "14",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero solamente a los tractores.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-111<br />\r\n<strong>ENTRADA PROHIBIDA A VEH&Iacute;CULOS AGR&Iacute;COLAS DE MOTOR </strong><br />\r\n<br />\r\nProhibici&oacute;n de acceso a tractores y otras m&aacute;quinas agr&iacute;colas autopropulsadas.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Esta señal, ¿prohíbe la entrada a los vehículos agrícolas de motor? Respuesta A: No. Respuesta B: Sí. Respuesta C: Sí, pero solamente a los tractores.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100010689,
+      "pregunta": "Esta señal, ¿prohibe la <span title='acceso.'>entrada</span> a los carros de mano?",
+      "foto": 16207,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "15",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero solamente si el <span title='vehículo tirado por animales.'>carro</span> dispone de un <span title='pieza sobre la que gira la rueda.'>eje</span> directriz.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-115<br />\r\n<strong>ENTRADA PROHIBIDA A CARROS DE MANO </strong><br />\r\n<br />\r\nProhibici&oacute;n de acceso a carros de mano.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Esta señal, ¿prohibe la entrada a los carros de mano? Respuesta A: No. Respuesta B: Sí, pero solamente si el carro dispone de un eje directriz. Respuesta C: Sí.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 320552,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 16215,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "16",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Entrada prohibida a los peatones.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='acotado, guardado, dedicado.'>reservado</span> a los peatones.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Situación de un <span title='cruce.'>paso</span> para peatones.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-116<br><strong>ENTRADA PROHIBIDA A PEATONES </strong><br><br>Prohibici&oacute;n de acceso a peatones.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Entrada prohibida a los peatones. Respuesta B: Un tramo de vía reservado a los peatones. Respuesta C: Situación de un paso para peatones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 90008196,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe:",
+      "foto": 16205,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "17",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La <span title='acceso.'>entrada</span> a animales de montura.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Las carreras ecuestres.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La <span title='movimiento.'>circulación</span> de vehículos a <span title='el que genera la fuerza del vehículo.'>motor</span> por <span title='formar parte de.'>ser</span> una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> exclusiva para animales de montura.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-117<br />\r\n<strong>ENTRADA PROHIBIDA A ANIMALES DE MONTURA </strong><br />\r\n<br />\r\nProhibici&oacute;n de acceso a animales de montura.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe: Respuesta A: La entrada a animales de montura. Respuesta B: Las carreras ecuestres. Respuesta C: La circulación de vehículos a motor por ser una vía exclusiva para animales de montura.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 7001,
+      "pregunta": "¿A qué vehículos prohíbe la <span title='acceso.'>entrada</span> esta señal?",
+      "foto": 1195374,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "19",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A ciclos y a vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A ciclos y a vehículos eléctricos enchufables.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A todos los vehículos de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong>R‐119</strong></p>\r\n<p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong>ENTRADA PROHIBIDA A CICLOS Y A VEH&Iacute;CULOS DE MOVILIDAD PERSONAL</strong></p>\r\n<p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\">&nbsp;</p>\r\n<p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\">Prohibici&oacute;n de acceso a ciclos y a veh&iacute;culos de movilidad personal.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿A qué vehículos prohíbe la entrada esta señal? Respuesta A: A ciclos y a vehículos de movilidad personal. Respuesta B: A ciclos y a vehículos eléctricos enchufables. Respuesta C: A todos los vehículos de dos ruedas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 320595,
+      "pregunta": "La <span title='signo.'>señal</span> indica que...",
+      "foto": 16202,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "06",
+      "mm_subPunto": "01",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-4 (3-5.2.3)",
+      "refLibroRed": "3-5.2.3",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "está en un callejón sin salida y debe retroceder.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "está prohibido <span title='entrar.'>pasar</span> sin detenerse.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "se aproxima a una elevación del terreno.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>Las se&ntilde;ales de restricci&oacute;n de paso proh&iacute;ben o limitan el acceso a los veh&iacute;culos que se las encuentren de frente en el sentido de su marcha y a partir del lugar en que est&aacute;n situadas.</p>\r\n\r\n<p>R-200<br><strong>PROHIBICI&Oacute;N DE PASAR SIN DETENERSE </strong><br><br>Indica el lugar donde es obligatoria la detenci&oacute;n por la proximidad, seg&uacute;n la inscripci&oacute;n que contenga, de un puesto de aduana, de polic&iacute;a, de peaje u otro, tras los cuales pueden estar instalados medios mec&aacute;nicos de detenci&oacute;n. En todo caso, el conductor as&iacute; detenido no podr&aacute; reanudar su marcha hasta haber cumplido la prescripci&oacute;n que la se&ntilde;al establece.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: La señal indica que... Respuesta A: está en un callejón sin salida y debe retroceder. Respuesta B: está prohibido pasar sin detenerse. Respuesta C: se aproxima a una elevación del terreno.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 85209436,
+      "pregunta": "La <span title='signo.'>señal</span> afecta a...",
+      "foto": 16199,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "06",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-4 (3-5.2.3)",
+      "refLibroRed": "3-5.2.3",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "todos los vehículos cuya <span title='cantidad de materia (peso).'>masa</span> máxima en <span title='mercancías, cosas que se transportan.'>carga</span> supere la indicada.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "los vehículos de <span title='traslado.'>transporte</span> de mercancías, exclusivamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "los vehículos automóviles, exclusivamente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-201<br><strong>LIMITACI&Oacute;N DE MASA </strong><br><br>Prohibici&oacute;n de paso a los veh&iacute;culos cuya masa en carga supere la indicada en toneladas.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: La señal afecta a... Respuesta A: todos los vehículos cuya masa máxima en carga supere la indicada. Respuesta B: los vehículos de transporte de mercancías, exclusivamente. Respuesta C: los vehículos automóviles, exclusivamente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 90008175,
+      "pregunta": "Esta señal, ¿a qué vehículos prohíbe el paso?",
+      "foto": 16198,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "06",
+      "mm_subPunto": "04",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-4 (3-5.2.3)",
+      "refLibroRed": "3-5.2.3",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Solamente a los automóviles cuya longitud supere los 10 metros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sólo a los camiones cuya longitud, incluida la carga, supere la indicada en la señal.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A los vehículos o conjuntos de vehículos cuya longitud máxima, incluida la carga, supere la indicada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-203<br><strong>LIMITACI&Oacute;N DE LONGITUD </strong><br><br>Prohibici&oacute;n de paso a los veh&iacute;culos o conjunto de veh&iacute;culos cuya longitud m&aacute;xima, incluida la carga, supere la indicada.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal, ¿a qué vehículos prohíbe el paso? Respuesta A: Solamente a los automóviles cuya longitud supere los 10 metros. Respuesta B: Sólo a los camiones cuya longitud, incluida la carga, supere la indicada en la señal. Respuesta C: A los vehículos o conjuntos de vehículos cuya longitud máxima, incluida la carga, supere la indicada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 6625,
+      "pregunta": "¿Qué vehículos no pueden <span title='redondo.'>circular</span> por el <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> a cuya <span title='acceso.'>entrada</span> se encuentre esta señal?",
+      "foto": 1191435,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "06",
+      "mm_subPunto": "05",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-4 (3-5.2.3)",
+      "refLibroRed": "3-5.2.3",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Los vehículos cuya longitud sea <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 2 metros, incluida la carga.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Los vehículos cuya <span title='grosor, amplitud.'>anchura</span> sea <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 2 metros, incluida la carga.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los vehículos cuya <span title='longitud a lo alto, tamaño.'>altura</span> sea <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 2 metros, incluida la carga.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-204<br><strong>LIMITACI&Oacute;N DE ANCHURA </strong><br><br>Prohibici&oacute;n de paso a los veh&iacute;culos cuya anchura m&aacute;xima, incluida la carga, supere la indicada.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué vehículos no pueden circular por el tramo de vía a cuya entrada se encuentre esta señal? Respuesta A: Los vehículos cuya longitud sea superior a 2 metros, incluida la carga. Respuesta B: Los vehículos cuya anchura sea superior a 2 metros, incluida la carga. Respuesta C: Los vehículos cuya altura sea superior a 2 metros, incluida la carga.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 90007974,
+      "pregunta": "Esta señal...",
+      "foto": 1193850,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "06",
+      "mm_subPunto": "05",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-4 (3-5.2.3)",
+      "refLibroRed": "3-5.2.3",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "obliga a <span title='conservar, sostener.'>mantener</span> la <span title='distancia, espacio.'>separación</span> mínima que indica entre vehículos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "restringe el <span title='cruce.'>paso</span> a los vehículos con más <span title='longitud a lo alto, tamaño.'>altura</span> de la indicada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "prohíbe el <span title='cruce.'>paso</span> a los vehículos con más <span title='grosor, amplitud.'>anchura</span> de la indicada, incluida la carga.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-204<br><strong>LIMITACI&Oacute;N DE ANCHURA </strong><br><br>Prohibici&oacute;n de paso a los veh&iacute;culos cuya anchura m&aacute;xima, incluida la carga, supere la indicada.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal... Respuesta A: obliga a mantener la separación mínima que indica entre vehículos. Respuesta B: restringe el paso a los vehículos con más altura de la indicada. Respuesta C: prohíbe el paso a los vehículos con más anchura de la indicada, incluida la carga.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 90008168,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe el <span title='cruce.'>paso</span> a los vehículos...",
+      "foto": 15672,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "06",
+      "mm_subPunto": "06",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-4 (3-5.2.3)",
+      "refLibroRed": "3-5.2.3",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "cuya longitud, incluida la carga, supere la indicada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "cuya anchura, incluida la carga, supere la indicada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "cuya altura, incluida la carga, supere la indicada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-205<br><strong>LIMITACI&Oacute;N DE ALTURA </strong><br><br>Prohibici&oacute;n de paso a los veh&iacute;culos cuya altura m&aacute;xima, incluida la carga, supere la indicada.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe el paso a los vehículos... Respuesta A: cuya longitud, incluida la carga, supere la indicada. Respuesta B: cuya anchura, incluida la carga, supere la indicada. Respuesta C: cuya altura, incluida la carga, supere la indicada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 320599,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 15672,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "06",
+      "mm_subPunto": "06",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-4 (3-5.2.3)",
+      "refLibroRed": "3-5.2.3",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Prohibido el <span title='cruce.'>paso</span> a vehículos con <span title='longitud a lo alto, tamaño.'>altura</span> <span title='más grande.'>mayor</span> a 3,5 metros incluida la carga.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Obliga a <span title='redondo.'>circular</span> por el arcén a los vehículos con <span title='longitud a lo alto, tamaño.'>altura</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 3,5 metros.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Vía obligatoria para vehículos con <span title='longitud a lo alto, tamaño.'>altura</span> <span title='lo mismo, idéntico.'>igual</span> o <span title='más grande.'>mayor</span> a 3,5 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-205<br><strong>LIMITACI&Oacute;N DE ALTURA </strong><br><br>Prohibici&oacute;n de paso a los veh&iacute;culos cuya altura m&aacute;xima, incluida la carga, supere la indicada.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Prohibido el paso a vehículos con altura mayor a 3,5 metros incluida la carga. Respuesta B: Obliga a circular por el arcén a los vehículos con altura superior a 3,5 metros. Respuesta C: Vía obligatoria para vehículos con altura igual o mayor a 3,5 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 320717,
+      "pregunta": "A la <span title='visión.'>vista</span> de esta señal, ¿qué <span title='distancia, espacio.'>separación</span> se debe <span title='conservar, sostener.'>mantener</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> que circula delante?",
+      "foto": 16219,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "01",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "TNTP1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "70 metros como máximo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "70 metros como mínimo, excepto para adelantar.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "70 metros como mínimo, en cualquier caso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-300<br><strong>SEPARACI&Oacute;N M&Iacute;NIMA </strong><br><br>Prohibici&oacute;n de circular sin mantener con el veh&iacute;culo precedente una separaci&oacute;n igual o mayor a la indicada en la se&ntilde;al, excepto cuando se vaya a efectuar la maniobra de adelantamiento. Si no aparece ninguna cifra recuerda de forma gen&eacute;rica que debe guardare la distancia de seguridad entre veh&iacute;culos establecida reglamentariamente.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: A la vista de esta señal, ¿qué separación se debe mantener con el vehículo que circula delante? Respuesta A: 70 metros como máximo. Respuesta B: 70 metros como mínimo, excepto para adelantar. Respuesta C: 70 metros como mínimo, en cualquier caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 320093,
+      "pregunta": "La prohibición de <span title='redondo.'>circular</span> a <span title='rapidez, celeridad.'>velocidad</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a la indicada por la <span title='signo.'>señal</span> finaliza...",
+      "foto": 1193239,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "cuando rebase el <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> regulado por semáforo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "solamente cuando encuentre otra <span title='signo.'>señal</span> de \"Fin de prohibiciones\" u otra de \"Velocidad máxima\".",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "solamente cuando encuentre una <span title='signo.'>señal</span> de \"Fin de la <span title='límite máximo o mínimo, prohibición.'>limitación</span> de velocidad\".",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-301<br><strong>VELOCIDAD M&Aacute;XIMA </strong><br><br>Prohibici&oacute;n de circular a velocidad superior, expresada en kil&oacute;metros por hora, a la indicada en la se&ntilde;al.</p>\r\n\r\n<p>Obliga desde el lugar en que est&eacute; situada hasta la pr&oacute;xima se&ntilde;al &laquo;Fin de limitaci&oacute;n de velocidad&raquo;, de &laquo;Fin de prohibiciones&raquo; u otra de &laquo;Velocidad m&aacute;xima&raquo;, salvo que est&eacute; colocada en el mismo poste que una se&ntilde;al de advertencia de peligro o en el mismo panel que esta, en cuyo caso la prohibici&oacute;n finaliza cuando termine el peligro se&ntilde;alado.</p>\r\n\r\n<p>Situada en una v&iacute;a sin prioridad, deja de tener vigencia al salir de una intersecci&oacute;n con una v&iacute;a con prioridad.</p>\r\n\r\n<p>Si el l&iacute;mite indicado por la se&ntilde;al coincide con la velocidad m&aacute;xima permitida para el tipo de v&iacute;a, recuerda de forma gen&eacute;rica la prohibici&oacute;n de superarla.</p>",
+      "style": "",
+      "readable": "Pregunta: La prohibición de circular a velocidad superior a la indicada por la señal finaliza... Respuesta A: cuando rebase el tramo regulado por semáforo. Respuesta B: solamente cuando encuentre otra señal de \"Fin de prohibiciones\" u otra de \"Velocidad máxima\". Respuesta C: solamente cuando encuentre una señal de \"Fin de la limitación de velocidad\".",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100007870,
+      "pregunta": "¿Qué indican estas señales?",
+      "foto": 1194880,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que está prohibido <span title='redondo.'>circular</span> a más de 60 km/h <span title='indica límite o tope.'>hasta</span> <span title='entrar.'>pasar</span> la intersección.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que es obligatorio <span title='redondo.'>circular</span> a 60 km/h.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que está prohibido <span title='redondo.'>circular</span> a más de 60 km/h en toda la vía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-301<br><strong>VELOCIDAD M&Aacute;XIMA </strong><br><br>Prohibici&oacute;n de circular a velocidad superior, expresada en kil&oacute;metros por hora, a la indicada en la se&ntilde;al.</p>\r\n\r\n<p>Obliga desde el lugar en que est&eacute; situada hasta la pr&oacute;xima se&ntilde;al &laquo;Fin de limitaci&oacute;n de velocidad&raquo;, de &laquo;Fin de prohibiciones&raquo; u otra de &laquo;Velocidad m&aacute;xima&raquo;, salvo que est&eacute; colocada en el mismo poste que una se&ntilde;al de advertencia de peligro o en el mismo panel que esta, en cuyo caso la prohibici&oacute;n finaliza cuando termine el peligro se&ntilde;alado.</p>\r\n\r\n<p>Situada en una v&iacute;a sin prioridad, deja de tener vigencia al salir de una intersecci&oacute;n con una v&iacute;a con prioridad.</p>\r\n\r\n<p>Si el l&iacute;mite indicado por la se&ntilde;al coincide con la velocidad m&aacute;xima permitida para el tipo de v&iacute;a, recuerda de forma gen&eacute;rica la prohibici&oacute;n de superarla.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indican estas señales? Respuesta A: Que está prohibido circular a más de 60 km/h hasta pasar la intersección. Respuesta B: Que es obligatorio circular a 60 km/h. Respuesta C: Que está prohibido circular a más de 60 km/h en toda la vía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 6178,
+      "pregunta": "A <span title='infracción.'>falta</span> de otra señalización, ¿cuándo deja de <span title='poseer.'>tener</span> vigencia esta <span title='signo.'>señal</span> de <span title='rapidez, celeridad.'>velocidad</span> máxima situada en una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> sin prioridad?",
+      "foto": 1195384,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Al <span title='abandonar.'>salir</span> de una <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> con cualquier <span title='clase, modelo.'>tipo</span> de vía.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Al <span title='abandonar.'>salir</span> de una <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> con una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> con prioridad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Al <span title='acrecentar, ir a más.'>aumentar</span> el <span title='dígito.'>número</span> de carriles disponibles para la circulación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-301<br><strong>VELOCIDAD M&Aacute;XIMA </strong><br><br>Prohibici&oacute;n de circular a velocidad superior, expresada en kil&oacute;metros por hora, a la indicada en la se&ntilde;al.</p>\r\n\r\n<p>Obliga desde el lugar en que est&eacute; situada hasta la pr&oacute;xima se&ntilde;al &laquo;Fin de limitaci&oacute;n de velocidad&raquo;, de &laquo;Fin de prohibiciones&raquo; u otra de &laquo;Velocidad m&aacute;xima&raquo;, salvo que est&eacute; colocada en el mismo poste que una se&ntilde;al de advertencia de peligro o en el mismo panel que esta, en cuyo caso la prohibici&oacute;n finaliza cuando termine el peligro se&ntilde;alado.</p>\r\n\r\n<p>Situada en una v&iacute;a sin prioridad, deja de tener vigencia al salir de una intersecci&oacute;n con una v&iacute;a con prioridad.</p>\r\n\r\n<p>Si el l&iacute;mite indicado por la se&ntilde;al coincide con la velocidad m&aacute;xima permitida para el tipo de v&iacute;a, recuerda de forma gen&eacute;rica la prohibici&oacute;n de superarla.</p>",
+      "style": "",
+      "readable": "Pregunta: A falta de otra señalización, ¿cuándo deja de tener vigencia esta señal de velocidad máxima situada en una vía sin prioridad? Respuesta A: Al salir de una intersección con cualquier tipo de vía. Respuesta B: Al salir de una intersección con una vía con prioridad. Respuesta C: Al aumentar el número de carriles disponibles para la circulación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    }
+  ],
+  "next_tests": [
+    30603,
+    30604,
+    30605
+  ],
+  "numTest": "30602"
+}

@@ -1,0 +1,1377 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "20402"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100057533,
+      "pregunta": "En esta <span title='calzada, camino, carretera, calle, ruta.'>vía</span> saturada, los vehículos del <span title='parte de la calzada.'>carril</span> derecho van más <span title='veloz.'>rápido</span> que los del <span title='parte de la calzada.'>carril</span> izquierdo, ¿se considera adelantamiento?",
+      "foto": 18580,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-2 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tnt0707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, al <span title='formar parte de.'>ser</span> una <span title='tipo de carretera con dos calzadas.'>autovía</span> se considera adelantamiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, <span title='ahora.'>ya</span> que la <span title='rapidez, celeridad.'>velocidad</span> de <span title='movimiento.'>circulación</span> <span title='está unido, ligado, vinculado, relacionado.'>depende</span> de la del <span title='automóvil, turismo, camión...'>vehículo</span> de delante.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo cuando se adelante a vehículos pesados.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>No</strong> se considera adelantar el hecho de <strong> circular m&aacute;s r&aacute;pido</strong> <strong> que </strong> los <strong> veh&iacute;culos </strong> que circulen por el carril de <strong> al lado</strong>, <strong> cuando</strong>:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>la <strong> circulaci&oacute;n</strong> es tan <strong> densa</strong> que los veh&iacute;culos ocupan toda la anchura de la calzada y,</li>\r\n\t<li><strong>s&oacute;lo </strong> se pueda <strong> circular a</strong> la <strong> velocidad</strong> que circula el <strong> veh&iacute;culo</strong> de <strong> delante</strong> (precedente).<br />\r\n\t&nbsp;</li>\r\n</ul>\r\n\r\n\r\n\r\n<p>En esta situaci&oacute;n, ning&uacute;n conductor deber&aacute; cambiar de carril para adelantar ni para efectuar cualquier otra maniobra que no sea prepararse a girar a la derecha o a la izquierda, salir de la calzada o tomar determinada direcci&oacute;n.</p>\r\n\r\n\r\n\r\n\r\n",
+      "style": "",
+      "readable": "Pregunta: En esta vía saturada, los vehículos del carril derecho van más rápido que los del carril izquierdo, ¿se considera adelantamiento? Respuesta A: Sí, al ser una autovía se considera adelantamiento. Respuesta B: No, ya que la velocidad de circulación depende de la del vehículo de delante. Respuesta C: Solo cuando se adelante a vehículos pesados.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 852116225,
+      "pregunta": "Esta <span title='tipo de carretera con dos calzadas.'>autopista</span> está saturada; a los vehículos del <span title='parte de la calzada.'>carril</span> derecho, ¿les está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='redondo.'>circular</span> a <span title='más grande.'>mayor</span> <span title='rapidez, celeridad.'>velocidad</span> que los del <span title='parte de la calzada.'>carril</span> izquierdo?",
+      "foto": 1193228,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-2 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tnt0707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, porque está prohibido <span title='rebasar, pasar, sobrepasar.'>adelantar</span> por la derecha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, en este <span title='ocasión, situación, circunstancia.'>caso</span> no se considera que los vehículos del <span title='parte de la calzada.'>carril</span> derecho estén adelantando.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, salvo a los camiones, que tendrán que <span title='adaptar encajar, acoplar.'>ajustar</span> su <span title='rapidez, celeridad.'>velocidad</span> a la de los vehículos del <span title='parte de la calzada.'>carril</span> izquierdo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>No</strong> se considera adelantar el hecho de <strong> circular m&aacute;s r&aacute;pido</strong> <strong> que </strong> los <strong> veh&iacute;culos </strong> que circulen por el carril de <strong> al lado</strong>, <strong> cuando</strong>:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>la <strong> circulaci&oacute;n</strong> es tan <strong> densa</strong> que los veh&iacute;culos ocupan toda la anchura de la calzada y,</li>\r\n\t<li><strong>s&oacute;lo </strong> se pueda <strong> circular a</strong> la <strong> velocidad</strong> que circula el <strong> veh&iacute;culo</strong> de <strong> delante</strong> (precedente).<br />\r\n\t&nbsp;</li>\r\n</ul>\r\n\r\n\r\n\r\n<p>En esta situaci&oacute;n, ning&uacute;n conductor deber&aacute; cambiar de carril para adelantar ni para efectuar cualquier otra maniobra que no sea prepararse a girar a la derecha o a la izquierda, salir de la calzada o tomar determinada direcci&oacute;n.</p>\r\n\r\n\r\n\r\n\r\n",
+      "style": "",
+      "readable": "Pregunta: Esta autopista está saturada; a los vehículos del carril derecho, ¿les está permitido circular a mayor velocidad que los del carril izquierdo? Respuesta A: No, porque está prohibido adelantar por la derecha. Respuesta B: Sí, en este caso no se considera que los vehículos del carril derecho estén adelantando. Respuesta C: Sí, salvo a los camiones, que tendrán que ajustar su velocidad a la de los vehículos del carril izquierdo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100055441,
+      "pregunta": "¿Se considera adelantamiento <span title='redondo.'>circular</span> con su <span title='automóvil, turismo, camión...'>vehículo</span> por un <span title='parte de la calzada.'>carril</span> de aceleración a <span title='más grande.'>mayor</span> <span title='rapidez, celeridad.'>velocidad</span> que los que lo hacen por los carriles normales de circulación?",
+      "foto": 190480,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-2 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357756",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sólo si <span title='detrás, más tarde.'>después</span> me incorporo a la vía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357756/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=848fd8edc900470a8193560ba1ca01873dda885fea2cf9af89d60a0ffd88977b",
+      "daily_Preg": "kTAZfmZaO7IJgHDZ9Oe",
+      "bunny_Preg": "d138e2f8-6756-4fec-8974-3b4c8ced9548",
+      "texts": "<p><strong>Tampoco</strong> <strong> se considera</strong> <strong> adelantar</strong> el hecho de <strong> circular</strong> <strong> por</strong> <strong> los carriles o partes</strong> de la v&iacute;a<strong> destinados</strong> al tr&aacute;fico de <strong> determinados veh&iacute;culos</strong> o<strong> </strong> a ciertas <strong> maniobras</strong>, <strong> m&aacute;s r&aacute;pido</strong> que por los carriles normales de circulaci&oacute;n, <strong> o viceversa</strong>.<br><br>Algunos de estos carriles son: carriles de <strong> aceleraci&oacute;n</strong>, <strong> deceleraci&oacute;n</strong>, de <strong> espera</strong>, <strong> bus-taxi</strong>.</p>\r\n\r\n<p>No se considerar&aacute;n adelantamientos los producidos entre ciclistas que circulan en grupo.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Se considera adelantamiento circular con su vehículo por un carril de aceleración a mayor velocidad que los que lo hacen por los carriles normales de circulación? Respuesta A: Sí. Respuesta B: Sólo si después me incorporo a la vía. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 85209671,
+      "pregunta": "Cuando un <span title='autocar, vehículo para transporte colectivo.'>autobús</span> circula por el <span title='parte de la calzada.'>carril</span> <span title='autobús.'>bus</span> más <span title='veloz.'>rápido</span> que los vehículos que lo hacen por los carriles normales, ¿se considera adelantamiento?",
+      "foto": 1192559,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "02",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-2 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0707",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357756",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Solo cuando el <span title='parte de la calzada.'>carril</span> esté <span title='limitado, acotado.'>delimitado</span> por líneas discontinuas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357756/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=848fd8edc900470a8193560ba1ca01873dda885fea2cf9af89d60a0ffd88977b",
+      "daily_Preg": "kTAZfmZaO7IJgHDZ9Oe",
+      "bunny_Preg": "d138e2f8-6756-4fec-8974-3b4c8ced9548",
+      "texts": "<p><strong>Tampoco</strong> <strong> se considera</strong> <strong> adelantar</strong> el hecho de <strong> circular</strong> <strong> por</strong> <strong> los carriles o partes</strong> de la v&iacute;a<strong> destinados</strong> al tr&aacute;fico de <strong> determinados veh&iacute;culos</strong> o<strong> </strong> a ciertas <strong> maniobras</strong>, <strong> m&aacute;s r&aacute;pido</strong> que por los carriles normales de circulaci&oacute;n, <strong> o viceversa</strong>.<br><br>Algunos de estos carriles son: carriles de <strong> aceleraci&oacute;n</strong>, <strong> deceleraci&oacute;n</strong>, de <strong> espera</strong>, <strong> bus-taxi</strong>.</p>\r\n\r\n<p>No se considerar&aacute;n adelantamientos los producidos entre ciclistas que circulan en grupo.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando un autobús circula por el carril bus más rápido que los vehículos que lo hacen por los carriles normales, ¿se considera adelantamiento? Respuesta A: Solo cuando el carril esté delimitado por líneas discontinuas. Respuesta B: Sí. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100057917,
+      "pregunta": "Antes de <span title='empezar.'>iniciar</span> un adelantamiento, el <span title='el que conduce el vehículo.'>conductor</span> está obligado a <span title='ver, mirar con atención.'>comprobar</span> que...",
+      "foto": 1194081,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.1 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tnt0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "el <span title='automóvil, turismo, camión...'>vehículo</span> que circula <span title='adelante.'>delante</span> nos avisa con señales acústicas de la posibilidad de hacerlo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='zona por donde circulan los vehículos.'>calzada</span> dispone de más de un <span title='parte de la calzada.'>carril</span> para su <span title='orientación dentro de una dirección.'>sentido</span> de la circulación.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "su <span title='automóvil, turismo, camión...'>vehículo</span> dispone de <span title='rapidez, celeridad.'>velocidad</span> <span title='bastante.'>suficiente</span> para <span title='ejecutar, hacer.'>realizar</span> la maniobra.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>1. <strong>Mantener una separaci&oacute;n</strong> con el veh&iacute;culo que se quiere adelantar que permita:</p><ul>    <li><strong>Comprobar que existe espacio suficiente</strong> para adelantar <strong>sin peligro</strong>. Para ello, debe tener en cuenta la velocidad de su veh&iacute;culo, la del veh&iacute;culo que va ser adelantado y si existe, la velocidad y distancia del veh&iacute;culo que circula en sentido contrario.</li></ul><ul>    <li>Tener <strong>espacio suficiente para poder acelerar</strong>&nbsp;hasta alcanzar una <strong>velocidad adecuada</strong>&nbsp;para adelantar.</li></ul><p><strong>Esta separaci&oacute;n no debe ser...</strong></p><ul>    <li><strong>Ni muy cercana;</strong>&nbsp;ya que se <strong>reduce el campo&nbsp;</strong><strong>de visi&oacute;n</strong>, sobre todo si el veh&iacute;culo de delante es voluminoso, <strong>e impide alcanzar una velocidad&nbsp;</strong><strong>adecuada</strong>, por lo que ser&aacute; necesario circular m&aacute;s tiempo por el carril del sentido contrario, sobre todo si el veh&iacute;culo adelantado es largo.</li></ul><ul>    <li><strong>Ni muy lejana;</strong>&nbsp;pues aunque la visibilidad sea buena, el exceso de distancia impedir&aacute; adelantar en poco tiempo y espacio.</li></ul>",
+      "style": "",
+      "readable": "Pregunta: Antes de iniciar un adelantamiento, el conductor está obligado a comprobar que... Respuesta A: el vehículo que circula delante nos avisa con señales acústicas de la posibilidad de hacerlo. Respuesta B: la calzada dispone de más de un carril para su sentido de la circulación. Respuesta C: su vehículo dispone de velocidad suficiente para realizar la maniobra.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100058165,
+      "pregunta": "En las circunstancias que se dan en la imagen, el <span title='automóvil, turismo, camión...'>vehículo</span> verde, ¿puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> al <span title='automóvil, turismo, camión...'>vehículo</span> blanco?",
+      "foto": 1193415,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.1 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tnt0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, porque está prohibido cambiar de carril.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque vienen vehículos en <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, porque la <span title='dibujo, línea, raya.'>marca</span> <span title='viaria, de la vía.'>vial</span> prohíbe adelantar.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>1. <strong>Mantener una separaci&oacute;n</strong> con el veh&iacute;culo que se quiere adelantar que permita:</p><ul>    <li><strong>Comprobar que existe espacio suficiente</strong> para adelantar <strong>sin peligro</strong>. Para ello, debe tener en cuenta la velocidad de su veh&iacute;culo, la del veh&iacute;culo que va ser adelantado y si existe, la velocidad y distancia del veh&iacute;culo que circula en sentido contrario.</li></ul><ul>    <li>Tener <strong>espacio suficiente para poder acelerar</strong>&nbsp;hasta alcanzar una <strong>velocidad adecuada</strong>&nbsp;para adelantar.</li></ul><p><strong>Esta separaci&oacute;n no debe ser...</strong></p><ul>    <li><strong>Ni muy cercana;</strong>&nbsp;ya que se <strong>reduce el campo&nbsp;</strong><strong>de visi&oacute;n</strong>, sobre todo si el veh&iacute;culo de delante es voluminoso, <strong>e impide alcanzar una velocidad&nbsp;</strong><strong>adecuada</strong>, por lo que ser&aacute; necesario circular m&aacute;s tiempo por el carril del sentido contrario, sobre todo si el veh&iacute;culo adelantado es largo.</li></ul><ul>    <li><strong>Ni muy lejana;</strong>&nbsp;pues aunque la visibilidad sea buena, el exceso de distancia impedir&aacute; adelantar en poco tiempo y espacio.</li></ul>",
+      "style": "",
+      "readable": "Pregunta: En las circunstancias que se dan en la imagen, el vehículo verde, ¿puede adelantar al vehículo blanco? Respuesta A: No, porque está prohibido cambiar de carril. Respuesta B: No, porque vienen vehículos en sentido contrario. Respuesta C: No, porque la marca vial prohíbe adelantar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100058359,
+      "pregunta": "¿Está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a la vez a los dos camiones?",
+      "foto": 1191927,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.1 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tnt0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, si se tiene la <span title='control, protección.'>seguridad</span> de <span title='capacidad de hacer.'>poder</span> <span title='acabar, finalizar.'>terminar</span> el adelantamiento sin peligro.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque son vehículos pesados y no permiten la visibilidad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo cuando el adelantamiento se produce en <span title='tipo de carretera con dos calzadas.'>autopista</span> o autovía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>2&ordm;. Asegurarse que hay <strong>espacio </strong>suficiente <strong>para volver</strong> a la derecha cuando termine el adelantamiento.</p>\r\n\r\n<p><strong>Ning&uacute;n conductor deber&aacute; adelantar a varios veh&iacute;culos si no</strong> est&aacute; seguro de que al presentarse otro en sentido contrario, <strong>puede desviarse hacia el lado derecho</strong> sin poner en peligro a los veh&iacute;culos adelantados.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Está permitido adelantar a la vez a los dos camiones? Respuesta A: Sí, si se tiene la seguridad de poder terminar el adelantamiento sin peligro. Respuesta B: No, porque son vehículos pesados y no permiten la visibilidad. Respuesta C: Sólo cuando el adelantamiento se produce en autopista o autovía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100010826,
+      "pregunta": "No deberá <span title='empezar.'>iniciar</span> un adelantamiento sin <span title='ver, mirar con atención.'>comprobar</span> previamente que...",
+      "foto": 1193440,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.1 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357696",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "existe <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> <span title='bastante.'>suficiente</span> para <span title='regresar, tornar;'>volver</span> al <span title='parte de la calzada.'>carril</span> derecho cuando termine la maniobra.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "los vehículos que circulan <span title='posterior, trasera.'>detrás</span> mantienen la <span title='espacio, separación.'>distancia</span> de seguridad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "el <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='adelante.'>delante</span> reduce su <span title='rapidez, celeridad.'>velocidad</span> para <span title='ayudar, simplificar.'>facilitar</span> la maniobra.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357696/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d3c0fe6b24c9b6bf9f452a2bbd80a1f8cab41dea9898b7b37ea96159b3a4a5b1",
+      "daily_Preg": "k1QLqyFyZKHy9cDZ9I8",
+      "bunny_Preg": "d8c6e1b1-a248-476e-8a50-446f8e522b21",
+      "texts": "<p>2&ordm;. Asegurarse que hay <strong>espacio </strong>suficiente <strong>para volver</strong> a la derecha cuando termine el adelantamiento.</p>\r\n\r\n<p><strong>Ning&uacute;n conductor deber&aacute; adelantar a varios veh&iacute;culos si no</strong> est&aacute; seguro de que al presentarse otro en sentido contrario, <strong>puede desviarse hacia el lado derecho</strong> sin poner en peligro a los veh&iacute;culos adelantados.</p>",
+      "style": "",
+      "readable": "Pregunta: No deberá iniciar un adelantamiento sin comprobar previamente que... Respuesta A: existe espacio suficiente para volver al carril derecho cuando termine la maniobra. Respuesta B: los vehículos que circulan detrás mantienen la distancia de seguridad. Respuesta C: el vehículo de delante reduce su velocidad para facilitar la maniobra.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 321228,
+      "pregunta": "¿Está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='rebasar, pasar, sobrepasar.'>adelantar</span> <span title='algunos, unos cuantos.'>varios</span> vehículos a la vez?",
+      "foto": 18983,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.1 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tnt0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, porque solamente está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a un vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero solamente está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a dos vehículos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero <span title='delante.'>antes</span> debo <span title='ver, mirar con atención.'>comprobar</span> que <span title='existe.'>hay</span> sitio para <span title='regresar, tornar;'>volver</span> a mi carril.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>2&ordm;. Asegurarse que hay <strong>espacio </strong>suficiente <strong>para volver</strong> a la derecha cuando termine el adelantamiento.</p>\r\n\r\n<p><strong>Ning&uacute;n conductor deber&aacute; adelantar a varios veh&iacute;culos si no</strong> est&aacute; seguro de que al presentarse otro en sentido contrario, <strong>puede desviarse hacia el lado derecho</strong> sin poner en peligro a los veh&iacute;culos adelantados.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Está permitido adelantar varios vehículos a la vez? Respuesta A: No, porque solamente está permitido adelantar a un vehículo. Respuesta B: Sí, pero solamente está permitido adelantar a dos vehículos. Respuesta C: Sí, pero antes debo comprobar que hay sitio para volver a mi carril.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 852115536,
+      "pregunta": "Como <span title='ley.'>norma</span> general, el <span title='automóvil, turismo, camión...'>vehículo</span> gris, ¿puede <span title='efectuar, realizar.'>hacer</span> la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> para <span title='rebasar, pasar, sobrepasar.'>adelantar</span> al <span title='automóvil, turismo, camión...'>vehículo</span> amarillo, que está señalizando su <span title='querer hacer, desear hacer, propósito.'>intención</span> de desplazarse a la <span title='lado izquierdo.'>izquierda</span> para <span title='rebasar, pasar, sobrepasar.'>adelantar</span>?",
+      "foto": 1194672,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.1 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "TNT0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, porque el <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> <span title='color.'>amarillo</span> tiene preferencia.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque el <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> gris tiene preferencia.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si el arcén tiene <span title='grosor, amplitud.'>anchura</span> <span title='bastante.'>suficiente</span> para utilizarlo durante el adelantamiento.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>3&ordm;. <strong>Comprobar </strong>que:</p>\r\n\r\n<ul>\r\n<li>El conductor del veh&iacute;culo <strong>al que pretende&nbsp;</strong><strong>adelantar, no ha indicado su prop&oacute;sito de</strong>&nbsp;<strong>desplazarse</strong> hacia el mismo lado, ya que si lo ha hecho tendr&aacute; preferencia. No obstante, si despu&eacute;s de un tiempo prudencial este conductor no iniciara el desplazamiento, se le podr&aacute; adelantar advirti&eacute;ndoselo previamente con se&ntilde;ales ac&uacute;sticas u &oacute;pticas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los conductores de <strong>los </strong>veh&iacute;culos <strong>que le sigan</strong>&nbsp;por el mismo carril, <strong>no han iniciado la maniobra</strong>&nbsp;de adelantar a su veh&iacute;culo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, el vehículo gris, ¿puede hacer la maniobra para adelantar al vehículo amarillo, que está señalizando su intención de desplazarse a la izquierda para adelantar? Respuesta A: No, porque el conductor del vehículo amarillo tiene preferencia. Respuesta B: Sí, porque el conductor del vehículo gris tiene preferencia. Respuesta C: Solo si el arcén tiene anchura suficiente para utilizarlo durante el adelantamiento.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 320458,
+      "pregunta": "El <span title='automóvil, turismo, camión...'>vehículo</span> verde quiere adelantar, pero el <span title='automóvil, turismo, camión...'>vehículo</span> blanco <span title='ahora.'>ya</span> ha encendido el <span title='alternativo.'>intermitente</span> izquierdo. ¿Quién tiene preferencia?",
+      "foto": 1193642,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.1 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357696",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='automóvil, turismo, camión...'>vehículo</span> blanco.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='automóvil, turismo, camión...'>vehículo</span> verde.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357696/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d3c0fe6b24c9b6bf9f452a2bbd80a1f8cab41dea9898b7b37ea96159b3a4a5b1",
+      "daily_Preg": "k1QLqyFyZKHy9cDZ9I8",
+      "bunny_Preg": "d8c6e1b1-a248-476e-8a50-446f8e522b21",
+      "texts": "<p>3&ordm;. <strong>Comprobar </strong>que:</p>\r\n\r\n<ul>\r\n<li>El conductor del veh&iacute;culo <strong>al que pretende&nbsp;</strong><strong>adelantar, no ha indicado su prop&oacute;sito de</strong>&nbsp;<strong>desplazarse</strong> hacia el mismo lado, ya que si lo ha hecho tendr&aacute; preferencia. No obstante, si despu&eacute;s de un tiempo prudencial este conductor no iniciara el desplazamiento, se le podr&aacute; adelantar advirti&eacute;ndoselo previamente con se&ntilde;ales ac&uacute;sticas u &oacute;pticas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los conductores de <strong>los </strong>veh&iacute;culos <strong>que le sigan</strong>&nbsp;por el mismo carril, <strong>no han iniciado la maniobra</strong>&nbsp;de adelantar a su veh&iacute;culo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El vehículo verde quiere adelantar, pero el vehículo blanco ya ha encendido el intermitente izquierdo. ¿Quién tiene preferencia? Respuesta A: El vehículo blanco. Respuesta B: El vehículo verde.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 320591,
+      "pregunta": "Si va a <span title='rebasar, pasar, sobrepasar.'>adelantar</span> y el <span title='automóvil, turismo, camión...'>vehículo</span> que circula <span title='adelante.'>delante</span> ha encendido el <span title='alternativo.'>intermitente</span> izquierdo, manifestando su <span title='querer hacer, desear hacer, propósito.'>intención</span> de <span title='rebasar, pasar, sobrepasar.'>adelantar</span>, ¿quién tiene <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> en el adelantamiento?",
+      "foto": 1193642,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.1 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357696",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> que <span title='ahora.'>ya</span> ha encendido el intermitente.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El que circule a <span title='más grande.'>mayor</span> velocidad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El que inicie <span title='delante.'>antes</span> el <span title='movimiento, traslado.'>desplazamiento</span> lateral.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357696/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d3c0fe6b24c9b6bf9f452a2bbd80a1f8cab41dea9898b7b37ea96159b3a4a5b1",
+      "daily_Preg": "k1QLqyFyZKHy9cDZ9I8",
+      "bunny_Preg": "d8c6e1b1-a248-476e-8a50-446f8e522b21",
+      "texts": "<p>3&ordm;. <strong>Comprobar </strong>que:</p>\r\n\r\n<ul>\r\n<li>El conductor del veh&iacute;culo <strong>al que pretende&nbsp;</strong><strong>adelantar, no ha indicado su prop&oacute;sito de</strong>&nbsp;<strong>desplazarse</strong> hacia el mismo lado, ya que si lo ha hecho tendr&aacute; preferencia. No obstante, si despu&eacute;s de un tiempo prudencial este conductor no iniciara el desplazamiento, se le podr&aacute; adelantar advirti&eacute;ndoselo previamente con se&ntilde;ales ac&uacute;sticas u &oacute;pticas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los conductores de <strong>los </strong>veh&iacute;culos <strong>que le sigan</strong>&nbsp;por el mismo carril, <strong>no han iniciado la maniobra</strong>&nbsp;de adelantar a su veh&iacute;culo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si va a adelantar y el vehículo que circula delante ha encendido el intermitente izquierdo, manifestando su intención de adelantar, ¿quién tiene preferencia en el adelantamiento? Respuesta A: El conductor del vehículo que ya ha encendido el intermitente. Respuesta B: El que circule a mayor velocidad. Respuesta C: El que inicie antes el desplazamiento lateral.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100057339,
+      "pregunta": "El <span title='automóvil, turismo, camión...'>vehículo</span> blanco que le sigue se está desplazando al <span title='parte de la calzada.'>carril</span> de la <span title='lado izquierdo.'>izquierda</span> para adelantarle, en esta situación, ¿puede usted <span title='empezar.'>iniciar</span> una <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> de adelantamiento?",
+      "foto": 1193551,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.1 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tnt0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Solo si se realiza la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> con <span title='mucha velocidad, celeridad.'>rapidez</span> para <span title='dificultar.'>molestar</span> lo menos posible.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque el <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> blanco tiene preferencia.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que el <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='adelante.'>delante</span> circule a <span title='rapidez, celeridad.'>velocidad</span> reducida.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>3&ordm;. <strong>Comprobar </strong>que:</p>\r\n\r\n<ul>\r\n<li>El conductor del veh&iacute;culo <strong>al que pretende&nbsp;</strong><strong>adelantar, no ha indicado su prop&oacute;sito de</strong>&nbsp;<strong>desplazarse</strong> hacia el mismo lado, ya que si lo ha hecho tendr&aacute; preferencia. No obstante, si despu&eacute;s de un tiempo prudencial este conductor no iniciara el desplazamiento, se le podr&aacute; adelantar advirti&eacute;ndoselo previamente con se&ntilde;ales ac&uacute;sticas u &oacute;pticas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los conductores de <strong>los </strong>veh&iacute;culos <strong>que le sigan</strong>&nbsp;por el mismo carril, <strong>no han iniciado la maniobra</strong>&nbsp;de adelantar a su veh&iacute;culo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El vehículo blanco que le sigue se está desplazando al carril de la izquierda para adelantarle, en esta situación, ¿puede usted iniciar una maniobra de adelantamiento? Respuesta A: Solo si se realiza la maniobra con rapidez para molestar lo menos posible. Respuesta B: No, porque el conductor del vehículo blanco tiene preferencia. Respuesta C: Sí, siempre que el vehículo de delante circule a velocidad reducida.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 884145,
+      "pregunta": "Fuera de poblado, ¿cómo puede <span title='avisar, indicar, decir.'>advertir</span> su <span title='querer hacer, desear hacer, propósito.'>intención</span> de adelantar?",
+      "foto": 190453,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.2 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357696",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Con señales <span title='visuales, que se ven.'>ópticas</span> y acústicas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Con señales acústicas, exclusivamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Con luces de corto o de largo alcance, únicamente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357696/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d3c0fe6b24c9b6bf9f452a2bbd80a1f8cab41dea9898b7b37ea96159b3a4a5b1",
+      "daily_Preg": "k1QLqyFyZKHy9cDZ9I8",
+      "bunny_Preg": "d8c6e1b1-a248-476e-8a50-446f8e522b21",
+      "texts": "<p>Antes de iniciar un adelantamiento que requiera desplazamiento lateral, el conductor que se proponga adelantar deber&aacute; <strong>se&ntilde;alizarlo con suficiente antelaci&oacute;n&nbsp;</strong>utilizando la se&ntilde;alizaci&oacute;n <strong>&oacute;ptica o en su defecto el brazo</strong>. Lo que se se&ntilde;aliza es el desplazamiento lateral, por lo que se debe quitar la se&ntilde;alizaci&oacute;n una vez que el veh&iacute;culo se encuentre en su posici&oacute;n adecuada.</p>\r\n<p><br><strong>Excepcionalmente, para advertir el prop&oacute;sito de adelantar</strong> al conductor del veh&iacute;culo que va delante se utilizar&aacute; las se&ntilde;ales luminosas en forma de <strong>destellos (tanto dentro como fuera de poblado) o</strong> las se&ntilde;ales <strong>ac&uacute;sticas (solo fuera de poblado)</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Fuera de poblado, ¿cómo puede advertir su intención de adelantar? Respuesta A: Con señales ópticas y acústicas. Respuesta B: Con señales acústicas, exclusivamente. Respuesta C: Con luces de corto o de largo alcance, únicamente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 321197,
+      "pregunta": "En <span title='vía interurbana.'>carretera</span> desea <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a <span title='distinto.'>otro</span> vehículo. ¿Cómo puede avisarle?",
+      "foto": 1194054,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.2 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357696",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Con las luces en <span title='racha.'>ráfaga</span> o con señales acústicas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Con el <span title='alternativo.'>intermitente</span> únicamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Con las señales acústicas únicamente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357696/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d3c0fe6b24c9b6bf9f452a2bbd80a1f8cab41dea9898b7b37ea96159b3a4a5b1",
+      "daily_Preg": "k1QLqyFyZKHy9cDZ9I8",
+      "bunny_Preg": "d8c6e1b1-a248-476e-8a50-446f8e522b21",
+      "texts": "<p>Antes de iniciar un adelantamiento que requiera desplazamiento lateral, el conductor que se proponga adelantar deber&aacute; <strong>se&ntilde;alizarlo con suficiente antelaci&oacute;n&nbsp;</strong>utilizando la se&ntilde;alizaci&oacute;n <strong>&oacute;ptica o en su defecto el brazo</strong>. Lo que se se&ntilde;aliza es el desplazamiento lateral, por lo que se debe quitar la se&ntilde;alizaci&oacute;n una vez que el veh&iacute;culo se encuentre en su posici&oacute;n adecuada.</p>\r\n<p><br><strong>Excepcionalmente, para advertir el prop&oacute;sito de adelantar</strong> al conductor del veh&iacute;culo que va delante se utilizar&aacute; las se&ntilde;ales luminosas en forma de <strong>destellos (tanto dentro como fuera de poblado) o</strong> las se&ntilde;ales <strong>ac&uacute;sticas (solo fuera de poblado)</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En carretera desea adelantar a otro vehículo. ¿Cómo puede avisarle? Respuesta A: Con las luces en ráfaga o con señales acústicas. Respuesta B: Con el intermitente únicamente. Respuesta C: Con las señales acústicas únicamente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 8520705,
+      "pregunta": "Para <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a la bicicleta, ¿debe <span title='arrancar.'>encender</span> el intermitente?",
+      "foto": 191200,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.2 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357696",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, porque no es obligatorio.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque para <span title='rebasar, pasar, sobrepasar.'>adelantar</span> es <span title='hace falta.'>necesario</span> cambiar de carril.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No es necesario, porque la <span title='dibujo, línea, raya.'>marca</span> <span title='viaria, de la vía.'>vial</span> me permite adelantar.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357696/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d3c0fe6b24c9b6bf9f452a2bbd80a1f8cab41dea9898b7b37ea96159b3a4a5b1",
+      "daily_Preg": "k1QLqyFyZKHy9cDZ9I8",
+      "bunny_Preg": "d8c6e1b1-a248-476e-8a50-446f8e522b21",
+      "texts": "<p>Antes de iniciar un adelantamiento que requiera desplazamiento lateral, el conductor que se proponga adelantar deber&aacute; <strong>se&ntilde;alizarlo con suficiente antelaci&oacute;n&nbsp;</strong>utilizando la se&ntilde;alizaci&oacute;n <strong>&oacute;ptica o en su defecto el brazo</strong>. Lo que se se&ntilde;aliza es el desplazamiento lateral, por lo que se debe quitar la se&ntilde;alizaci&oacute;n una vez que el veh&iacute;culo se encuentre en su posici&oacute;n adecuada.</p>\r\n<p><br><strong>Excepcionalmente, para advertir el prop&oacute;sito de adelantar</strong> al conductor del veh&iacute;culo que va delante se utilizar&aacute; las se&ntilde;ales luminosas en forma de <strong>destellos (tanto dentro como fuera de poblado) o</strong> las se&ntilde;ales <strong>ac&uacute;sticas (solo fuera de poblado)</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Para adelantar a la bicicleta, ¿debe encender el intermitente? Respuesta A: No, porque no es obligatorio. Respuesta B: Sí, porque para adelantar es necesario cambiar de carril. Respuesta C: No es necesario, porque la marca vial me permite adelantar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 6542,
+      "pregunta": "En esta <span title='calzada, camino, carretera, calle, ruta.'>vía</span> urbana, para <span title='avisar, indicar, decir.'>advertir</span> al <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> blanco su <span title='querer hacer, desear hacer, propósito.'>intención</span> de adelantarle, ¿puede <span title='utilizar.'>usar</span> las señales acústicas?",
+      "foto": 1193001,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.2 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357696",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, está prohibido.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, excepto cuando <span title='existe.'>hay</span> una <span title='signo.'>señal</span> que lo prohíbe.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si las luces del <span title='automóvil, turismo, camión...'>vehículo</span> están averiadas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357696/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d3c0fe6b24c9b6bf9f452a2bbd80a1f8cab41dea9898b7b37ea96159b3a4a5b1",
+      "daily_Preg": "k1QLqyFyZKHy9cDZ9I8",
+      "bunny_Preg": "d8c6e1b1-a248-476e-8a50-446f8e522b21",
+      "texts": "<p>Antes de iniciar un adelantamiento que requiera desplazamiento lateral, el conductor que se proponga adelantar deber&aacute; <strong>se&ntilde;alizarlo con suficiente antelaci&oacute;n&nbsp;</strong>utilizando la se&ntilde;alizaci&oacute;n <strong>&oacute;ptica o en su defecto el brazo</strong>. Lo que se se&ntilde;aliza es el desplazamiento lateral, por lo que se debe quitar la se&ntilde;alizaci&oacute;n una vez que el veh&iacute;culo se encuentre en su posici&oacute;n adecuada.</p>\r\n<p><br><strong>Excepcionalmente, para advertir el prop&oacute;sito de adelantar</strong> al conductor del veh&iacute;culo que va delante se utilizar&aacute; las se&ntilde;ales luminosas en forma de <strong>destellos (tanto dentro como fuera de poblado) o</strong> las se&ntilde;ales <strong>ac&uacute;sticas (solo fuera de poblado)</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta vía urbana, para advertir al conductor del vehículo blanco su intención de adelantarle, ¿puede usar las señales acústicas? Respuesta A: No, está prohibido. Respuesta B: Sí, excepto cuando hay una señal que lo prohíbe. Respuesta C: Sólo si las luces del vehículo están averiadas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 90005501,
+      "pregunta": "De <span title='figura, imagen.'>forma</span> excepcional, ¿cuándo está <span title='que se pueda hacer, autorizado.'>permitido</span> el uso de señales acústicas para <span title='avisar, indicar, decir.'>advertir</span> al <span title='automóvil, turismo, camión...'>vehículo</span> que circula <span title='adelante.'>delante</span> el <span title='objetivo, objeto, fin.'>propósito</span> de adelantarlo?",
+      "foto": 18849,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.2 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357696",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "En poblado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Fuera de poblado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Tanto en <span title='ciudad, pueblo.'>poblado</span> como fuera de <span title='ciudad, pueblo.'>poblado</span>.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357696/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d3c0fe6b24c9b6bf9f452a2bbd80a1f8cab41dea9898b7b37ea96159b3a4a5b1",
+      "daily_Preg": "k1QLqyFyZKHy9cDZ9I8",
+      "bunny_Preg": "d8c6e1b1-a248-476e-8a50-446f8e522b21",
+      "texts": "<p>Antes de iniciar un adelantamiento que requiera desplazamiento lateral, el conductor que se proponga adelantar deber&aacute; <strong>se&ntilde;alizarlo con suficiente antelaci&oacute;n&nbsp;</strong>utilizando la se&ntilde;alizaci&oacute;n <strong>&oacute;ptica o en su defecto el brazo</strong>. Lo que se se&ntilde;aliza es el desplazamiento lateral, por lo que se debe quitar la se&ntilde;alizaci&oacute;n una vez que el veh&iacute;culo se encuentre en su posici&oacute;n adecuada.</p>\r\n<p><br><strong>Excepcionalmente, para advertir el prop&oacute;sito de adelantar</strong> al conductor del veh&iacute;culo que va delante se utilizar&aacute; las se&ntilde;ales luminosas en forma de <strong>destellos (tanto dentro como fuera de poblado) o</strong> las se&ntilde;ales <strong>ac&uacute;sticas (solo fuera de poblado)</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: De forma excepcional, ¿cuándo está permitido el uso de señales acústicas para advertir al vehículo que circula delante el propósito de adelantarlo? Respuesta A: En poblado. Respuesta B: Fuera de poblado. Respuesta C: Tanto en poblado como fuera de poblado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 893286,
+      "pregunta": "En una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> urbana, ¿debe <span title='contactar.'>tocar</span> el <span title='bocina, pito.'>claxon</span> para <span title='avisar, indicar, decir.'>advertir</span> que va a <span title='ejecutar, hacer.'>realizar</span> un adelantamiento?",
+      "foto": 18849,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.2 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357696",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, salvo que se encuentre cerca de un hospital.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que sea a intervalos cortos y el <span title='ruido.'>sonido</span> no sea estridente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357696/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d3c0fe6b24c9b6bf9f452a2bbd80a1f8cab41dea9898b7b37ea96159b3a4a5b1",
+      "daily_Preg": "k1QLqyFyZKHy9cDZ9I8",
+      "bunny_Preg": "d8c6e1b1-a248-476e-8a50-446f8e522b21",
+      "texts": "<p>Antes de iniciar un adelantamiento que requiera desplazamiento lateral, el conductor que se proponga adelantar deber&aacute; <strong>se&ntilde;alizarlo con suficiente antelaci&oacute;n&nbsp;</strong>utilizando la se&ntilde;alizaci&oacute;n <strong>&oacute;ptica o en su defecto el brazo</strong>. Lo que se se&ntilde;aliza es el desplazamiento lateral, por lo que se debe quitar la se&ntilde;alizaci&oacute;n una vez que el veh&iacute;culo se encuentre en su posici&oacute;n adecuada.</p>\r\n<p><br><strong>Excepcionalmente, para advertir el prop&oacute;sito de adelantar</strong> al conductor del veh&iacute;culo que va delante se utilizar&aacute; las se&ntilde;ales luminosas en forma de <strong>destellos (tanto dentro como fuera de poblado) o</strong> las se&ntilde;ales <strong>ac&uacute;sticas (solo fuera de poblado)</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En una vía urbana, ¿debe tocar el claxon para advertir que va a realizar un adelantamiento? Respuesta A: No. Respuesta B: Sí, salvo que se encuentre cerca de un hospital. Respuesta C: Sí, siempre que sea a intervalos cortos y el sonido no sea estridente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 321327,
+      "pregunta": "¿Puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> al <span title='automóvil, turismo, camión...'>vehículo</span> blanco por la derecha?",
+      "foto": 191590,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "TNTP0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque es una autovía.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, está prohibido.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, porque circula incorrectamente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Como norma general se <span class=\"tcolor1\"><strong> adelanta por</strong></span> la <span class=\"tcolor1\"><strong> izquierda</strong></span>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Puede adelantar al vehículo blanco por la derecha? Respuesta A: Sí, porque es una autovía. Respuesta B: No, está prohibido. Respuesta C: Sí, porque circula incorrectamente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 90013039,
+      "pregunta": "Siempre que exista <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> <span title='bastante.'>suficiente</span> y adoptando las máximas precauciones, está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='rebasar, pasar, sobrepasar.'>adelantar</span> por la derecha...",
+      "foto": 1194805,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "en vías interurbanas, en las intersecciones y sus proximidades.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "en autopistas y autovías que discurran <span title='especialmente.'>exclusivamente</span> <span title='adentro, en el interior.'>dentro</span> de poblado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "en vías urbanas con dos o más carriles delimitados por líneas longitudinales.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Excepcionalmente</strong>, se adelantar&aacute; <strong>por la derecha</strong>, si existe espacio suficiente y con la m&aacute;xima precauci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>A los veh&iacute;culos que est&eacute;n indicando</strong> claramente su prop&oacute;sito de <strong>cambiar de direcci&oacute;n a la izquierda o parar</strong> en ese lado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Dentro de poblado</strong>, en v&iacute;as que tengan <strong>por lo menos dos carriles</strong> para el <strong>mismo sentido</strong>, delimitados por marcas longitudinales.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando se circule por una v&iacute;a de <strong>doble sentido</strong> y existan&nbsp;<strong>tranv&iacute;as que circulen por el centro</strong> de la calzada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Siempre que exista espacio suficiente y adoptando las máximas precauciones, está permitido adelantar por la derecha... Respuesta A: en vías interurbanas, en las intersecciones y sus proximidades. Respuesta B: en autopistas y autovías que discurran exclusivamente dentro de poblado. Respuesta C: en vías urbanas con dos o más carriles delimitados por líneas longitudinales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100058515,
+      "pregunta": "¿Por dónde adelantará a este <span title='vehículo sobre raíles.'>tranvía</span> que circula por el <span title='medio.'>centro</span> de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de <span title='dos, par.'>doble</span> <span title='orientación dentro de una dirección.'>sentido</span> de circulación?",
+      "foto": 1193438,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por la <span title='diestra.'>derecha</span> o por la izquierda, es indiferente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Por la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Por la derecha.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Excepcionalmente</strong>, se adelantar&aacute; <strong>por la derecha</strong>, si existe espacio suficiente y con la m&aacute;xima precauci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>A los veh&iacute;culos que est&eacute;n indicando</strong> claramente su prop&oacute;sito de <strong>cambiar de direcci&oacute;n a la izquierda o parar</strong> en ese lado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Dentro de poblado</strong>, en v&iacute;as que tengan <strong>por lo menos dos carriles</strong> para el <strong>mismo sentido</strong>, delimitados por marcas longitudinales.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando se circule por una v&iacute;a de <strong>doble sentido</strong> y existan&nbsp;<strong>tranv&iacute;as que circulen por el centro</strong> de la calzada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Por dónde adelantará a este tranvía que circula por el centro de una vía de doble sentido de circulación? Respuesta A: Por la derecha o por la izquierda, es indiferente. Respuesta B: Por la izquierda. Respuesta C: Por la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 7454768,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> <span title='color.'>amarillo</span> circula a <span title='más grande.'>mayor</span> <span title='rapidez, celeridad.'>velocidad</span> que el del <span title='automóvil, turismo, camión...'>vehículo</span> verde; en esta situación, ¿le está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='ejecutar, hacer.'>realizar</span> el adelantamiento por la derecha?",
+      "foto": 1195884,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No; en este <span title='ocasión, situación, circunstancia.'>caso</span> está prohibido <span title='rebasar, pasar, sobrepasar.'>adelantar</span> por la derecha.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí; puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> por la <span title='diestra.'>derecha</span> de <span title='figura, imagen.'>forma</span> excepcional.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, pero puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> utilizando el <span title='parte de la calzada.'>carril</span> de <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Excepcionalmente</strong>, se adelantar&aacute; <strong>por la derecha</strong>, si existe espacio suficiente y con la m&aacute;xima precauci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>A los veh&iacute;culos que est&eacute;n indicando</strong> claramente su prop&oacute;sito de <strong>cambiar de direcci&oacute;n a la izquierda o parar</strong> en ese lado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Dentro de poblado</strong>, en v&iacute;as que tengan <strong>por lo menos dos carriles</strong> para el <strong>mismo sentido</strong>, delimitados por marcas longitudinales.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando se circule por una v&iacute;a de <strong>doble sentido</strong> y existan&nbsp;<strong>tranv&iacute;as que circulen por el centro</strong> de la calzada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El conductor del vehículo amarillo circula a mayor velocidad que el del vehículo verde; en esta situación, ¿le está permitido realizar el adelantamiento por la derecha? Respuesta A: No; en este caso está prohibido adelantar por la derecha. Respuesta B: Sí; puede adelantar por la derecha de forma excepcional. Respuesta C: No, pero puede adelantar utilizando el carril de sentido contrario.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100058437,
+      "pregunta": "En una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='de la ciudad o poblado.'>urbana</span> con dos carriles de <span title='movimiento.'>circulación</span> para el mismo <span title='orientación dentro de una dirección.'>sentido</span> de la marcha, ¿le está <span title='que se pueda hacer, autorizado.'>permitido</span> a un <span title='conductor de bicicleta.'>ciclista</span> <span title='rebasar, pasar, sobrepasar.'>adelantar</span> por la <span title='diestra.'>derecha</span> a un turismo?",
+      "foto": 16505,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que no exista <span title='riesgo.'>peligro</span> para los <span title='otros.'>demás</span> usuarios.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, deberá adelantarle por la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si el <span title='coche.'>turismo</span> se encuentra detenido o en <span title='ocasión, situación, circunstancia.'>caso</span> de retención.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Excepcionalmente</strong>, se adelantar&aacute; <strong>por la derecha</strong>, si existe espacio suficiente y con la m&aacute;xima precauci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>A los veh&iacute;culos que est&eacute;n indicando</strong> claramente su prop&oacute;sito de <strong>cambiar de direcci&oacute;n a la izquierda o parar</strong> en ese lado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Dentro de poblado</strong>, en v&iacute;as que tengan <strong>por lo menos dos carriles</strong> para el <strong>mismo sentido</strong>, delimitados por marcas longitudinales.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando se circule por una v&iacute;a de <strong>doble sentido</strong> y existan&nbsp;<strong>tranv&iacute;as que circulen por el centro</strong> de la calzada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En una vía urbana con dos carriles de circulación para el mismo sentido de la marcha, ¿le está permitido a un ciclista adelantar por la derecha a un turismo? Respuesta A: Sí, siempre que no exista peligro para los demás usuarios. Respuesta B: No, deberá adelantarle por la izquierda. Respuesta C: Solo si el turismo se encuentra detenido o en caso de retención.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100057123,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> verde, ¿puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> por la derecha?",
+      "foto": 1193397,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, si existe <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> suficiente.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, aunque solo si circula por poblado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Excepcionalmente</strong>, se adelantar&aacute; <strong>por la derecha</strong>, si existe espacio suficiente y con la m&aacute;xima precauci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>A los veh&iacute;culos que est&eacute;n indicando</strong> claramente su prop&oacute;sito de <strong>cambiar de direcci&oacute;n a la izquierda o parar</strong> en ese lado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Dentro de poblado</strong>, en v&iacute;as que tengan <strong>por lo menos dos carriles</strong> para el <strong>mismo sentido</strong>, delimitados por marcas longitudinales.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando se circule por una v&iacute;a de <strong>doble sentido</strong> y existan&nbsp;<strong>tranv&iacute;as que circulen por el centro</strong> de la calzada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El conductor del vehículo verde, ¿puede adelantar por la derecha? Respuesta A: No, en ningún caso. Respuesta B: Sí, si existe espacio suficiente. Respuesta C: Sí, aunque solo si circula por poblado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 320869,
+      "pregunta": "El adelantamiento se efectuará por la <span title='diestra.'>derecha</span> y adoptando las máximas precauciones...",
+      "foto": 1192513,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "siempre que se adelante a un <span title='automóvil, turismo, camión...'>vehículo</span> articulado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "en vías con más de un <span title='parte de la calzada.'>carril</span> en el mismo sentido.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "cuando el <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> al que se pretende <span title='rebasar, pasar, sobrepasar.'>adelantar</span> está indicando <span title='que se ve bien, que se entiende bien.'>claramente</span> su <span title='objetivo, objeto, fin.'>propósito</span> de <span title='virar, torcer.'>girar</span> a la izquierda.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Excepcionalmente</strong>, se adelantar&aacute; <strong>por la derecha</strong>, si existe espacio suficiente y con la m&aacute;xima precauci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>A los veh&iacute;culos que est&eacute;n indicando</strong> claramente su prop&oacute;sito de <strong>cambiar de direcci&oacute;n a la izquierda o parar</strong> en ese lado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Dentro de poblado</strong>, en v&iacute;as que tengan <strong>por lo menos dos carriles</strong> para el <strong>mismo sentido</strong>, delimitados por marcas longitudinales.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando se circule por una v&iacute;a de <strong>doble sentido</strong> y existan&nbsp;<strong>tranv&iacute;as que circulen por el centro</strong> de la calzada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El adelantamiento se efectuará por la derecha y adoptando las máximas precauciones... Respuesta A: siempre que se adelante a un vehículo articulado. Respuesta B: en vías con más de un carril en el mismo sentido. Respuesta C: cuando el conductor del vehículo al que se pretende adelantar está indicando claramente su propósito de girar a la izquierda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 320608,
+      "pregunta": "En esta <span title='calzada, camino, carretera, calle, ruta.'>vía</span> urbana, ¿está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='rebasar, pasar, sobrepasar.'>adelantar</span> por la derecha?",
+      "foto": 191412,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque es una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de <span title='orientación dentro de una dirección.'>sentido</span> <span title='solo.'>único</span> y los carriles están delimitados.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero solamente cuando el <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='adelante.'>delante</span> va a <span title='virar, torcer.'>girar</span> a la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, el adelantamiento <span title='en todos los casos o situaciones.'>siempre</span> se realizará por la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Excepcionalmente</strong>, se adelantar&aacute; <strong>por la derecha</strong>, si existe espacio suficiente y con la m&aacute;xima precauci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>A los veh&iacute;culos que est&eacute;n indicando</strong> claramente su prop&oacute;sito de <strong>cambiar de direcci&oacute;n a la izquierda o parar</strong> en ese lado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Dentro de poblado</strong>, en v&iacute;as que tengan <strong>por lo menos dos carriles</strong> para el <strong>mismo sentido</strong>, delimitados por marcas longitudinales.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando se circule por una v&iacute;a de <strong>doble sentido</strong> y existan&nbsp;<strong>tranv&iacute;as que circulen por el centro</strong> de la calzada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En esta vía urbana, ¿está permitido adelantar por la derecha? Respuesta A: Sí, porque es una vía de sentido único y los carriles están delimitados. Respuesta B: Sí, pero solamente cuando el vehículo de delante va a girar a la izquierda. Respuesta C: No, el adelantamiento siempre se realizará por la izquierda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100058347,
+      "pregunta": "A la <span title='visión.'>vista</span> de la imagen, ¿es obligatorio <span title='rebasar, pasar, sobrepasar.'>adelantar</span> al <span title='vehículo sobre raíles.'>tranvía</span> por la derecha?",
+      "foto": 1190940,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, se le puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> por la <span title='diestra.'>derecha</span> o por la izquierda.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, en todo caso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, se le debe <span title='rebasar, pasar, sobrepasar.'>adelantar</span> por la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Excepcionalmente</strong>, se adelantar&aacute; <strong>por la derecha</strong>, si existe espacio suficiente y con la m&aacute;xima precauci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>A los veh&iacute;culos que est&eacute;n indicando</strong> claramente su prop&oacute;sito de <strong>cambiar de direcci&oacute;n a la izquierda o parar</strong> en ese lado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Dentro de poblado</strong>, en v&iacute;as que tengan <strong>por lo menos dos carriles</strong> para el <strong>mismo sentido</strong>, delimitados por marcas longitudinales.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando se circule por una v&iacute;a de <strong>doble sentido</strong> y existan&nbsp;<strong>tranv&iacute;as que circulen por el centro</strong> de la calzada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: A la vista de la imagen, ¿es obligatorio adelantar al tranvía por la derecha? Respuesta A: No, se le puede adelantar por la derecha o por la izquierda. Respuesta B: Sí, en todo caso. Respuesta C: No, se le debe adelantar por la izquierda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 320130,
+      "pregunta": "En carretera, ¿cuándo puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> por la derecha?",
+      "foto": 1193101,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando conduzca por una <span title='zona por donde circulan los vehículos.'>calzada</span> con más de dos carriles.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cuando el <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='adelante.'>delante</span> vaya a <span title='virar, torcer.'>girar</span> a la <span title='lado izquierdo.'>izquierda</span> y exista <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> <span title='abierto para circular, no está ocupado.'>libre</span> en la calzada.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando esté <span title='abierto para circular, no está ocupado.'>libre</span> el <span title='parte de la calzada.'>carril</span> de la derecha.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Excepcionalmente</strong>, se adelantar&aacute; <strong>por la derecha</strong>, si existe espacio suficiente y con la m&aacute;xima precauci&oacute;n:</p>\r\n\r\n<ul>\r\n<li><strong>A los veh&iacute;culos que est&eacute;n indicando</strong> claramente su prop&oacute;sito de <strong>cambiar de direcci&oacute;n a la izquierda o parar</strong> en ese lado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Dentro de poblado</strong>, en v&iacute;as que tengan <strong>por lo menos dos carriles</strong> para el <strong>mismo sentido</strong>, delimitados por marcas longitudinales.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando se circule por una v&iacute;a de <strong>doble sentido</strong> y existan&nbsp;<strong>tranv&iacute;as que circulen por el centro</strong> de la calzada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En carretera, ¿cuándo puede adelantar por la derecha? Respuesta A: Cuando conduzca por una calzada con más de dos carriles. Respuesta B: Cuando el vehículo de delante vaya a girar a la izquierda y exista espacio libre en la calzada. Respuesta C: Cuando esté libre el carril de la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100058098,
+      "pregunta": "En una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de dos carriles para el mismo sentido, si tras <span title='ejecutar, hacer.'>realizar</span> un adelantamiento va a <span title='continuar.'>seguir</span> adelantando, ¿puede continuar circulando por el <span title='parte de la calzada.'>carril</span> izquierdo?",
+      "foto": 190318,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, es obligatorio <span title='regresar, tornar;'>volver</span> al <span title='parte de la calzada.'>carril</span> derecho.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sólo si no molesta indebidamente a los vehículos que circulen por <span title='posterior, trasera.'>detrás</span> a <span title='más grande.'>mayor</span> velocidad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, en todo caso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En las calzadas que tengan<strong> por lo menos dos carriles</strong> en el <strong>sentido de su marcha</strong>, el conductor que vaya a realizar un nuevo adelantamiento,<strong>&nbsp;podr&aacute; permanecer en el carril</strong> que haya utilizado para el anterior, a condici&oacute;n de asegurarse de que puede hacerlo <strong>sin molestar</strong> indebidamente <strong>a los conductores que circulen detr&aacute;s</strong> de su veh&iacute;culo m&aacute;s velozmente.</p>",
+      "style": "",
+      "readable": "Pregunta: En una vía de dos carriles para el mismo sentido, si tras realizar un adelantamiento va a seguir adelantando, ¿puede continuar circulando por el carril izquierdo? Respuesta A: No, es obligatorio volver al carril derecho. Respuesta B: Sólo si no molesta indebidamente a los vehículos que circulen por detrás a mayor velocidad. Respuesta C: Sí, en todo caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    }
+  ],
+  "next_tests": [
+    20402,
+    20403,
+    20404
+  ],
+  "numTest": "20401"
+}

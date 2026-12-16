@@ -1,0 +1,62 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "70101"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 6733,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1194904,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "20",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 3,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Entrada prohibida a vehículos, excepto motocicletas, en función de su <span title='señal, etiqueta.'>distintivo</span> ambiental.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Entrada prohibida a vehículos en función de su <span title='señal, etiqueta.'>distintivo</span> <span title='referido al ambiente, (lluvia, niebla, humo, polvo).'>ambiental</span> u otros criterios ambientales.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Entrada prohibida a vehículos a <span title='el que genera la fuerza del vehículo.'>motor</span> en función de su <span title='señal, etiqueta.'>distintivo</span> ambiental.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong>R‐120</strong></p>\r\n<p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong>ENTRADA PROHIBIDA A VEH&Iacute;CULOS EN FUNCI&Oacute;N DE SU DISTINTIVO AMBIENTAL U OTROS CRITERIOS AMBIENTALES</strong></p>\r\n<p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\">&nbsp;</p>\r\n<p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\">Prohibici&oacute;n de acceso a veh&iacute;culos en funci&oacute;n de su distintivo ambiental u otros criterios ambientales que se establezcan. Las condiciones se especificar&aacute;n en un panel complementario S-860 o en un cartel en el que se incluya la se&ntilde;al, haciendo referencia en su caso a la clasificaci&oacute;n de cada veh&iacute;culo en funci&oacute;n de su distintivo ambiental, seg&uacute;n lo establecido reglamentariamente.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Entrada prohibida a vehículos, excepto motocicletas, en función de su distintivo ambiental. Respuesta B: Entrada prohibida a vehículos en función de su distintivo ambiental u otros criterios ambientales. Respuesta C: Entrada prohibida a vehículos a motor en función de su distintivo ambiental.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    }
+  ],
+  "next_tests": [
+    70101,
+    70102,
+    70103
+  ],
+  "numTest": "60301"
+}

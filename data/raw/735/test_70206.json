@@ -1,0 +1,1459 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "70207"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 892944,
+      "pregunta": "Los medicamentos que se consumen para <span title='intentar.'>tratar</span> un resfriado, ¿pueden alterar las capacidades para <span title='manejar, llevar, guiar.'>conducir</span> con seguridad?",
+      "foto": 1193311,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque pueden <span title='hacer, fabricar.'>producir</span> somnolencia.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, son beneficiosos porque eliminan la sensación de <span title='cansancio.'>fatiga</span> y la somnolencia.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, los medicamentos <span title='jamás.'>nunca</span> alteran las capacidades para conducir.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>Los s&iacute;ntomas de esta enfermedad suelen ser muy similares a los de un simple resfriado: ojos llorosos, visi&oacute;n borrosa, necesidad de sonarse constantemente, estornudos, fatiga, dolores de cabeza, etc, y&nbsp;<strong>pueden producir</strong> <strong> errores</strong> en el <strong> c&aacute;lculo de las distancias</strong> y una<strong> menor capacidad para mantener la concentraci&oacute;n </strong> en el tr&aacute;fico, adem&aacute;s de la somnolencia que puede provocar los antihistam&iacute;nicos utilizados para aliviar los s&iacute;ntomas.</p>\r\n\r\n<p><strong><em>Una enfermedad respiratoria sin el debido tratamiento (resfriado, alergia, etc), puede causar en el conductor somnolencia, p&eacute;rdida de atenci&oacute;n y de concentraci&oacute;n.</em></strong></p>\r\n\r\n<div><strong>Consejos para conductores al&eacute;rgicos:</strong></div>\r\n<ul>\r\n<li>Circular con las ventanas cerradas y no utilizar la ventilaci&oacute;n exterior, salvo que el veh&iacute;culo tenga filtro antipolen.</li>\r\n<li>No poner fuerte el aire acondicionado.</li>\r\n<li>Mantener limpio el habit&aacute;culo y el filtro antipolen.</li>\r\n<li>No consumir alcohol junto con medicaci&oacute;n.</li>\r\n<li>Intentar no realizar viajes demasiado largos.</li>\r\n<li>Utiliza gafas de sol.</li>\r\n<li>Evita conducir al amanecer y por zonas h&uacute;medas.</li>\r\n<li>No automedicarse.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Los medicamentos que se consumen para tratar un resfriado, ¿pueden alterar las capacidades para conducir con seguridad? Respuesta A: Sí, porque pueden producir somnolencia. Respuesta B: Sí, son beneficiosos porque eliminan la sensación de fatiga y la somnolencia. Respuesta C: No, los medicamentos nunca alteran las capacidades para conducir.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100058465,
+      "pregunta": "Los síntomas de las enfermedades más comunes, como gripes, resfriados o alergias, ¿pueden <span title='repercutir, influir.'>afectar</span> a las capacidades para <span title='manejar, llevar, guiar.'>conducir</span> con seguridad?",
+      "foto": 1191068,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, y resultan tan familiares que a veces se olvidan sus síntomas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero no es <span title='hace falta.'>necesario</span> <span title='coger.'>tomar</span> ninguna precaución.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, sus síntomas no afectan a las capacidades para conducir.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>Los s&iacute;ntomas de esta enfermedad suelen ser muy similares a los de un simple resfriado: ojos llorosos, visi&oacute;n borrosa, necesidad de sonarse constantemente, estornudos, fatiga, dolores de cabeza, etc, y&nbsp;<strong>pueden producir</strong> <strong> errores</strong> en el <strong> c&aacute;lculo de las distancias</strong> y una<strong> menor capacidad para mantener la concentraci&oacute;n </strong> en el tr&aacute;fico, adem&aacute;s de la somnolencia que puede provocar los antihistam&iacute;nicos utilizados para aliviar los s&iacute;ntomas.</p>\r\n\r\n<p><strong><em>Una enfermedad respiratoria sin el debido tratamiento (resfriado, alergia, etc), puede causar en el conductor somnolencia, p&eacute;rdida de atenci&oacute;n y de concentraci&oacute;n.</em></strong></p>\r\n\r\n<div><strong>Consejos para conductores al&eacute;rgicos:</strong></div>\r\n<ul>\r\n<li>Circular con las ventanas cerradas y no utilizar la ventilaci&oacute;n exterior, salvo que el veh&iacute;culo tenga filtro antipolen.</li>\r\n<li>No poner fuerte el aire acondicionado.</li>\r\n<li>Mantener limpio el habit&aacute;culo y el filtro antipolen.</li>\r\n<li>No consumir alcohol junto con medicaci&oacute;n.</li>\r\n<li>Intentar no realizar viajes demasiado largos.</li>\r\n<li>Utiliza gafas de sol.</li>\r\n<li>Evita conducir al amanecer y por zonas h&uacute;medas.</li>\r\n<li>No automedicarse.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Los síntomas de las enfermedades más comunes, como gripes, resfriados o alergias, ¿pueden afectar a las capacidades para conducir con seguridad? Respuesta A: Sí, y resultan tan familiares que a veces se olvidan sus síntomas. Respuesta B: Sí, pero no es necesario tomar ninguna precaución. Respuesta C: No, sus síntomas no afectan a las capacidades para conducir.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 852113880,
+      "pregunta": "Entre los síntomas de la alergia al polen, se encuentra...",
+      "foto": 1191068,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "náuseas y vómitos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "dolores musculares.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "continuos estornudos y ojos irritados.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>Los s&iacute;ntomas de esta enfermedad suelen ser muy similares a los de un simple resfriado: ojos llorosos, visi&oacute;n borrosa, necesidad de sonarse constantemente, estornudos, fatiga, dolores de cabeza, etc, y&nbsp;<strong>pueden producir</strong> <strong> errores</strong> en el <strong> c&aacute;lculo de las distancias</strong> y una<strong> menor capacidad para mantener la concentraci&oacute;n </strong> en el tr&aacute;fico, adem&aacute;s de la somnolencia que puede provocar los antihistam&iacute;nicos utilizados para aliviar los s&iacute;ntomas.</p>\r\n\r\n<p><strong><em>Una enfermedad respiratoria sin el debido tratamiento (resfriado, alergia, etc), puede causar en el conductor somnolencia, p&eacute;rdida de atenci&oacute;n y de concentraci&oacute;n.</em></strong></p>\r\n\r\n<div><strong>Consejos para conductores al&eacute;rgicos:</strong></div>\r\n<ul>\r\n<li>Circular con las ventanas cerradas y no utilizar la ventilaci&oacute;n exterior, salvo que el veh&iacute;culo tenga filtro antipolen.</li>\r\n<li>No poner fuerte el aire acondicionado.</li>\r\n<li>Mantener limpio el habit&aacute;culo y el filtro antipolen.</li>\r\n<li>No consumir alcohol junto con medicaci&oacute;n.</li>\r\n<li>Intentar no realizar viajes demasiado largos.</li>\r\n<li>Utiliza gafas de sol.</li>\r\n<li>Evita conducir al amanecer y por zonas h&uacute;medas.</li>\r\n<li>No automedicarse.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Entre los síntomas de la alergia al polen, se encuentra... Respuesta A: náuseas y vómitos. Respuesta B: dolores musculares. Respuesta C: continuos estornudos y ojos irritados.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100010804,
+      "pregunta": "Si padece una alergia <span title='relacionado con la respiración'>respiratoria</span> estacional, para <span title='redondo.'>circular</span> con <span title='más grande.'>mayor</span> <span title='control, protección.'>seguridad</span> en la <span title='tiempo, periodo, temporada.'>época</span> del año en que sus síntomas aparecen con más fuerza, es aconsejable...",
+      "foto": 1191068,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "conducir con las ventanillas cerradas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "aumentar la dosis de medicamento.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "conducir al <span title='salir del sol, empezar el día, alba, aurora.'>amanecer</span> o al atardecer, que es cuando <span title='existe.'>hay</span> menos polen en el ambiente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>Los s&iacute;ntomas de esta enfermedad suelen ser muy similares a los de un simple resfriado: ojos llorosos, visi&oacute;n borrosa, necesidad de sonarse constantemente, estornudos, fatiga, dolores de cabeza, etc, y&nbsp;<strong>pueden producir</strong> <strong> errores</strong> en el <strong> c&aacute;lculo de las distancias</strong> y una<strong> menor capacidad para mantener la concentraci&oacute;n </strong> en el tr&aacute;fico, adem&aacute;s de la somnolencia que puede provocar los antihistam&iacute;nicos utilizados para aliviar los s&iacute;ntomas.</p>\r\n\r\n<p><strong><em>Una enfermedad respiratoria sin el debido tratamiento (resfriado, alergia, etc), puede causar en el conductor somnolencia, p&eacute;rdida de atenci&oacute;n y de concentraci&oacute;n.</em></strong></p>\r\n\r\n<div><strong>Consejos para conductores al&eacute;rgicos:</strong></div>\r\n<ul>\r\n<li>Circular con las ventanas cerradas y no utilizar la ventilaci&oacute;n exterior, salvo que el veh&iacute;culo tenga filtro antipolen.</li>\r\n<li>No poner fuerte el aire acondicionado.</li>\r\n<li>Mantener limpio el habit&aacute;culo y el filtro antipolen.</li>\r\n<li>No consumir alcohol junto con medicaci&oacute;n.</li>\r\n<li>Intentar no realizar viajes demasiado largos.</li>\r\n<li>Utiliza gafas de sol.</li>\r\n<li>Evita conducir al amanecer y por zonas h&uacute;medas.</li>\r\n<li>No automedicarse.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si padece una alergia respiratoria estacional, para circular con mayor seguridad en la época del año en que sus síntomas aparecen con más fuerza, es aconsejable... Respuesta A: conducir con las ventanillas cerradas. Respuesta B: aumentar la dosis de medicamento. Respuesta C: conducir al amanecer o al atardecer, que es cuando hay menos polen en el ambiente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 90008161,
+      "pregunta": "Cuando se padece una alergia <span title='relacionado con la respiración'>respiratoria</span> es conveniente...",
+      "foto": 1191068,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "TNTP1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "conducir con las ventanillas abiertas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "seguir el tratamiento y consejo de su médico.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "viajar al amanecer.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>Los s&iacute;ntomas de esta enfermedad suelen ser muy similares a los de un simple resfriado: ojos llorosos, visi&oacute;n borrosa, necesidad de sonarse constantemente, estornudos, fatiga, dolores de cabeza, etc, y&nbsp;<strong>pueden producir</strong> <strong> errores</strong> en el <strong> c&aacute;lculo de las distancias</strong> y una<strong> menor capacidad para mantener la concentraci&oacute;n </strong> en el tr&aacute;fico, adem&aacute;s de la somnolencia que puede provocar los antihistam&iacute;nicos utilizados para aliviar los s&iacute;ntomas.</p>\r\n\r\n<p><strong><em>Una enfermedad respiratoria sin el debido tratamiento (resfriado, alergia, etc), puede causar en el conductor somnolencia, p&eacute;rdida de atenci&oacute;n y de concentraci&oacute;n.</em></strong></p>\r\n\r\n<div><strong>Consejos para conductores al&eacute;rgicos:</strong></div>\r\n<ul>\r\n<li>Circular con las ventanas cerradas y no utilizar la ventilaci&oacute;n exterior, salvo que el veh&iacute;culo tenga filtro antipolen.</li>\r\n<li>No poner fuerte el aire acondicionado.</li>\r\n<li>Mantener limpio el habit&aacute;culo y el filtro antipolen.</li>\r\n<li>No consumir alcohol junto con medicaci&oacute;n.</li>\r\n<li>Intentar no realizar viajes demasiado largos.</li>\r\n<li>Utiliza gafas de sol.</li>\r\n<li>Evita conducir al amanecer y por zonas h&uacute;medas.</li>\r\n<li>No automedicarse.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Cuando se padece una alergia respiratoria es conveniente... Respuesta A: conducir con las ventanillas abiertas. Respuesta B: seguir el tratamiento y consejo de su médico. Respuesta C: viajar al amanecer.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 85209673,
+      "pregunta": "Cuando se padece una alergia <span title='relacionado con la respiración'>respiratoria</span> y se tiene una crisis de estornudos, la <span title='conjunto de cualidades, aptitud, destreza.'>capacidad</span> del <span title='el que conduce el vehículo.'>conductor</span> para <span title='conservar, sostener.'>mantener</span> la <span title='reunir en un mismo lugar toda nuestra atención, estar atento, atención.'>concentración</span> en el tráfico...",
+      "foto": 1191068,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "es la misma que cuando no estornuda.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "aumenta.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "disminuye.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>Los s&iacute;ntomas de esta enfermedad suelen ser muy similares a los de un simple resfriado: ojos llorosos, visi&oacute;n borrosa, necesidad de sonarse constantemente, estornudos, fatiga, dolores de cabeza, etc, y&nbsp;<strong>pueden producir</strong> <strong> errores</strong> en el <strong> c&aacute;lculo de las distancias</strong> y una<strong> menor capacidad para mantener la concentraci&oacute;n </strong> en el tr&aacute;fico, adem&aacute;s de la somnolencia que puede provocar los antihistam&iacute;nicos utilizados para aliviar los s&iacute;ntomas.</p>\r\n\r\n<p><strong><em>Una enfermedad respiratoria sin el debido tratamiento (resfriado, alergia, etc), puede causar en el conductor somnolencia, p&eacute;rdida de atenci&oacute;n y de concentraci&oacute;n.</em></strong></p>\r\n\r\n<div><strong>Consejos para conductores al&eacute;rgicos:</strong></div>\r\n<ul>\r\n<li>Circular con las ventanas cerradas y no utilizar la ventilaci&oacute;n exterior, salvo que el veh&iacute;culo tenga filtro antipolen.</li>\r\n<li>No poner fuerte el aire acondicionado.</li>\r\n<li>Mantener limpio el habit&aacute;culo y el filtro antipolen.</li>\r\n<li>No consumir alcohol junto con medicaci&oacute;n.</li>\r\n<li>Intentar no realizar viajes demasiado largos.</li>\r\n<li>Utiliza gafas de sol.</li>\r\n<li>Evita conducir al amanecer y por zonas h&uacute;medas.</li>\r\n<li>No automedicarse.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Cuando se padece una alergia respiratoria y se tiene una crisis de estornudos, la capacidad del conductor para mantener la concentración en el tráfico... Respuesta A: es la misma que cuando no estornuda. Respuesta B: aumenta. Respuesta C: disminuye.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 6744,
+      "pregunta": "En general, un <span title='el que conduce el vehículo.'>conductor</span> resfriado...",
+      "foto": 1191068,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "se desorienta con mucha facilidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "sufre <span title='sueño, adormecimiento, pesadez, sopor.'>somnolencia</span> y le cuesta <span title='esfuerzo.'>trabajo</span> concentrarse.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "muestra una conducta muy impulsiva y agresiva.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>Los s&iacute;ntomas de esta enfermedad suelen ser muy similares a los de un simple resfriado: ojos llorosos, visi&oacute;n borrosa, necesidad de sonarse constantemente, estornudos, fatiga, dolores de cabeza, etc, y&nbsp;<strong>pueden producir</strong> <strong> errores</strong> en el <strong> c&aacute;lculo de las distancias</strong> y una<strong> menor capacidad para mantener la concentraci&oacute;n </strong> en el tr&aacute;fico, adem&aacute;s de la somnolencia que puede provocar los antihistam&iacute;nicos utilizados para aliviar los s&iacute;ntomas.</p>\r\n\r\n<p><strong><em>Una enfermedad respiratoria sin el debido tratamiento (resfriado, alergia, etc), puede causar en el conductor somnolencia, p&eacute;rdida de atenci&oacute;n y de concentraci&oacute;n.</em></strong></p>\r\n\r\n<div><strong>Consejos para conductores al&eacute;rgicos:</strong></div>\r\n<ul>\r\n<li>Circular con las ventanas cerradas y no utilizar la ventilaci&oacute;n exterior, salvo que el veh&iacute;culo tenga filtro antipolen.</li>\r\n<li>No poner fuerte el aire acondicionado.</li>\r\n<li>Mantener limpio el habit&aacute;culo y el filtro antipolen.</li>\r\n<li>No consumir alcohol junto con medicaci&oacute;n.</li>\r\n<li>Intentar no realizar viajes demasiado largos.</li>\r\n<li>Utiliza gafas de sol.</li>\r\n<li>Evita conducir al amanecer y por zonas h&uacute;medas.</li>\r\n<li>No automedicarse.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En general, un conductor resfriado... Respuesta A: se desorienta con mucha facilidad. Respuesta B: sufre somnolencia y le cuesta trabajo concentrarse. Respuesta C: muestra una conducta muy impulsiva y agresiva.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 8515097,
+      "pregunta": "El <span title='peligro.'>riesgo</span> de <span title='padecer.'>sufrir</span> un <span title='siniestro, golpe.'>accidente</span> puede verse incrementado si tiene alergia al polen. Para <span title='menguar, reducir, aminorar.'>disminuir</span> dicho <span title='peligro.'>riesgo</span>, cuando la <span title='reunir en un mismo lugar toda nuestra atención, estar atento, atención.'>concentración</span> de polen es elevada, se recomienda...",
+      "foto": 1191068,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "evitar <span title='manejar, llevar, guiar.'>conducir</span> al <span title='salir del sol, empezar el día, alba, aurora.'>amanecer</span> y por carreteras, donde la vegetación sea abundante.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "circular con las ventanillas abiertas para que el aire expulse el polen del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "llevar la ventilación exterior, aunque el <span title='automóvil, turismo, camión...'>vehículo</span> no tenga <span title='colador.'>filtro</span> antipolen.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>Los s&iacute;ntomas de esta enfermedad suelen ser muy similares a los de un simple resfriado: ojos llorosos, visi&oacute;n borrosa, necesidad de sonarse constantemente, estornudos, fatiga, dolores de cabeza, etc, y&nbsp;<strong>pueden producir</strong> <strong> errores</strong> en el <strong> c&aacute;lculo de las distancias</strong> y una<strong> menor capacidad para mantener la concentraci&oacute;n </strong> en el tr&aacute;fico, adem&aacute;s de la somnolencia que puede provocar los antihistam&iacute;nicos utilizados para aliviar los s&iacute;ntomas.</p>\r\n\r\n<p><strong><em>Una enfermedad respiratoria sin el debido tratamiento (resfriado, alergia, etc), puede causar en el conductor somnolencia, p&eacute;rdida de atenci&oacute;n y de concentraci&oacute;n.</em></strong></p>\r\n\r\n<div><strong>Consejos para conductores al&eacute;rgicos:</strong></div>\r\n<ul>\r\n<li>Circular con las ventanas cerradas y no utilizar la ventilaci&oacute;n exterior, salvo que el veh&iacute;culo tenga filtro antipolen.</li>\r\n<li>No poner fuerte el aire acondicionado.</li>\r\n<li>Mantener limpio el habit&aacute;culo y el filtro antipolen.</li>\r\n<li>No consumir alcohol junto con medicaci&oacute;n.</li>\r\n<li>Intentar no realizar viajes demasiado largos.</li>\r\n<li>Utiliza gafas de sol.</li>\r\n<li>Evita conducir al amanecer y por zonas h&uacute;medas.</li>\r\n<li>No automedicarse.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El riesgo de sufrir un accidente puede verse incrementado si tiene alergia al polen. Para disminuir dicho riesgo, cuando la concentración de polen es elevada, se recomienda... Respuesta A: evitar conducir al amanecer y por carreteras, donde la vegetación sea abundante. Respuesta B: circular con las ventanillas abiertas para que el aire expulse el polen del vehículo. Respuesta C: llevar la ventilación exterior, aunque el vehículo no tenga filtro antipolen.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100007874,
+      "pregunta": "Si padece una alergia <span title='relacionado con la respiración'>respiratoria</span> es aconsejable...",
+      "foto": 1191068,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "no <span title='trasladar, transportar.'>llevar</span> la ventilación <span title='externo, periferia.'>exterior</span> puesta, salvo que el <span title='automóvil, turismo, camión...'>vehículo</span> tenga un <span title='colador.'>filtro</span> antipolen.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "circular con el aire acondicionado muy fuerte si el <span title='automóvil, turismo, camión...'>vehículo</span> no tiene un <span title='colador.'>filtro</span> antipolen.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "circular con las ventanillas abiertas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>Los s&iacute;ntomas de esta enfermedad suelen ser muy similares a los de un simple resfriado: ojos llorosos, visi&oacute;n borrosa, necesidad de sonarse constantemente, estornudos, fatiga, dolores de cabeza, etc, y&nbsp;<strong>pueden producir</strong> <strong> errores</strong> en el <strong> c&aacute;lculo de las distancias</strong> y una<strong> menor capacidad para mantener la concentraci&oacute;n </strong> en el tr&aacute;fico, adem&aacute;s de la somnolencia que puede provocar los antihistam&iacute;nicos utilizados para aliviar los s&iacute;ntomas.</p>\r\n\r\n<p><strong><em>Una enfermedad respiratoria sin el debido tratamiento (resfriado, alergia, etc), puede causar en el conductor somnolencia, p&eacute;rdida de atenci&oacute;n y de concentraci&oacute;n.</em></strong></p>\r\n\r\n<div><strong>Consejos para conductores al&eacute;rgicos:</strong></div>\r\n<ul>\r\n<li>Circular con las ventanas cerradas y no utilizar la ventilaci&oacute;n exterior, salvo que el veh&iacute;culo tenga filtro antipolen.</li>\r\n<li>No poner fuerte el aire acondicionado.</li>\r\n<li>Mantener limpio el habit&aacute;culo y el filtro antipolen.</li>\r\n<li>No consumir alcohol junto con medicaci&oacute;n.</li>\r\n<li>Intentar no realizar viajes demasiado largos.</li>\r\n<li>Utiliza gafas de sol.</li>\r\n<li>Evita conducir al amanecer y por zonas h&uacute;medas.</li>\r\n<li>No automedicarse.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si padece una alergia respiratoria es aconsejable... Respuesta A: no llevar la ventilación exterior puesta, salvo que el vehículo tenga un filtro antipolen. Respuesta B: circular con el aire acondicionado muy fuerte si el vehículo no tiene un filtro antipolen. Respuesta C: circular con las ventanillas abiertas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 90008637,
+      "pregunta": "¿Puede <span title='disminuir.'>reducir</span> los efectos de una alergia <span title='relacionado con la respiración'>respiratoria</span> si mantiene <span title='aseado, transparente.'>limpio</span> y <span title='correcto.'>bien</span> ventilado el <span title='interno.'>interior</span> del vehículo?",
+      "foto": 1191561,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='también.'>además</span> se aconseja cambiar periódicamente el <span title='colador.'>filtro</span> antipolen.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='encima.'>sobre</span> todo si se circula con las ventanillas bajadas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No; es <span title='bastante.'>suficiente</span> con <span title='continuar.'>seguir</span> un tratamiento médico.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>Los s&iacute;ntomas de esta enfermedad suelen ser muy similares a los de un simple resfriado: ojos llorosos, visi&oacute;n borrosa, necesidad de sonarse constantemente, estornudos, fatiga, dolores de cabeza, etc, y&nbsp;<strong>pueden producir</strong> <strong> errores</strong> en el <strong> c&aacute;lculo de las distancias</strong> y una<strong> menor capacidad para mantener la concentraci&oacute;n </strong> en el tr&aacute;fico, adem&aacute;s de la somnolencia que puede provocar los antihistam&iacute;nicos utilizados para aliviar los s&iacute;ntomas.</p>\r\n\r\n<p><strong><em>Una enfermedad respiratoria sin el debido tratamiento (resfriado, alergia, etc), puede causar en el conductor somnolencia, p&eacute;rdida de atenci&oacute;n y de concentraci&oacute;n.</em></strong></p>\r\n\r\n<div><strong>Consejos para conductores al&eacute;rgicos:</strong></div>\r\n<ul>\r\n<li>Circular con las ventanas cerradas y no utilizar la ventilaci&oacute;n exterior, salvo que el veh&iacute;culo tenga filtro antipolen.</li>\r\n<li>No poner fuerte el aire acondicionado.</li>\r\n<li>Mantener limpio el habit&aacute;culo y el filtro antipolen.</li>\r\n<li>No consumir alcohol junto con medicaci&oacute;n.</li>\r\n<li>Intentar no realizar viajes demasiado largos.</li>\r\n<li>Utiliza gafas de sol.</li>\r\n<li>Evita conducir al amanecer y por zonas h&uacute;medas.</li>\r\n<li>No automedicarse.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Puede reducir los efectos de una alergia respiratoria si mantiene limpio y bien ventilado el interior del vehículo? Respuesta A: Sí, además se aconseja cambiar periódicamente el filtro antipolen. Respuesta B: Sí, sobre todo si se circula con las ventanillas bajadas. Respuesta C: No; es suficiente con seguir un tratamiento médico.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 90013037,
+      "pregunta": "En general, una <span title='conductor, peatón, viajero.'>persona</span> que se encuentra bajo los efectos del estrés conduce de manera...",
+      "foto": 1194788,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "menos temeraria.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "más temeraria.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "más segura.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>El estr&eacute;s, adem&aacute;s de que puede <strong> ocasionar importantes problemas de salud</strong> si se padece durante mucho tiempo, puede <strong> alterar</strong> <strong> gravemente las capacidades para conducir</strong> con seguridad, provocando los siguientes efectos sobre el conductor:</p>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> agresividad, hostilidad </strong> y <strong> competitividad </strong> hacia los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El comportamiento puede volverse m&aacute;s <strong> imprudente </strong> y se aceptan <strong> mayores niveles de riesgo</strong>, por lo que la conducci&oacute;n se vuelve <strong> m&aacute;s</strong> <strong> temeraria</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> tendencia a</strong> <strong> no respetar </strong> las se&ntilde;ales y las normas de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> toma de decisiones</strong> suele ser <strong> m&aacute;s lenta</strong> y se cometen m&aacute;s <strong> errores</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Afecta a la percepci&oacute;n y a la atenci&oacute;n. Resulta especialmente <strong>dif&iacute;cil mantener la concentraci&oacute;n</strong>, por lo que aumenta la probabilidad de sufrir una <strong> distracci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> fatiga </strong> puede aparecer con mayor facilidad.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En general, una persona que se encuentra bajo los efectos del estrés conduce de manera... Respuesta A: menos temeraria. Respuesta B: más temeraria. Respuesta C: más segura.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 835507,
+      "pregunta": "Normalmente, un <span title='el que conduce el vehículo.'>conductor</span> que se encuentra bajo los efectos del estrés...",
+      "foto": 1195033,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "es más hostil con los <span title='otros.'>demás</span> usuarios.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "respeta más la señalización.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "asume menos riesgos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>El estr&eacute;s, adem&aacute;s de que puede <strong> ocasionar importantes problemas de salud</strong> si se padece durante mucho tiempo, puede <strong> alterar</strong> <strong> gravemente las capacidades para conducir</strong> con seguridad, provocando los siguientes efectos sobre el conductor:</p>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> agresividad, hostilidad </strong> y <strong> competitividad </strong> hacia los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El comportamiento puede volverse m&aacute;s <strong> imprudente </strong> y se aceptan <strong> mayores niveles de riesgo</strong>, por lo que la conducci&oacute;n se vuelve <strong> m&aacute;s</strong> <strong> temeraria</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> tendencia a</strong> <strong> no respetar </strong> las se&ntilde;ales y las normas de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> toma de decisiones</strong> suele ser <strong> m&aacute;s lenta</strong> y se cometen m&aacute;s <strong> errores</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Afecta a la percepci&oacute;n y a la atenci&oacute;n. Resulta especialmente <strong>dif&iacute;cil mantener la concentraci&oacute;n</strong>, por lo que aumenta la probabilidad de sufrir una <strong> distracci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> fatiga </strong> puede aparecer con mayor facilidad.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Normalmente, un conductor que se encuentra bajo los efectos del estrés... Respuesta A: es más hostil con los demás usuarios. Respuesta B: respeta más la señalización. Respuesta C: asume menos riesgos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 892000,
+      "pregunta": "El estrés, ¿puede alterar las capacidades para <span title='manejar, llevar, guiar.'>conducir</span> con seguridad?",
+      "foto": 0,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí; por ejemplo, afecta a la <span title='sensación.'>percepción</span> y a la atención.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si el <span title='el que conduce el vehículo.'>conductor</span> duerme menos de cuatro horas diarias.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "foto64": "0",
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>El estr&eacute;s, adem&aacute;s de que puede <strong> ocasionar importantes problemas de salud</strong> si se padece durante mucho tiempo, puede <strong> alterar</strong> <strong> gravemente las capacidades para conducir</strong> con seguridad, provocando los siguientes efectos sobre el conductor:</p>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> agresividad, hostilidad </strong> y <strong> competitividad </strong> hacia los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El comportamiento puede volverse m&aacute;s <strong> imprudente </strong> y se aceptan <strong> mayores niveles de riesgo</strong>, por lo que la conducci&oacute;n se vuelve <strong> m&aacute;s</strong> <strong> temeraria</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> tendencia a</strong> <strong> no respetar </strong> las se&ntilde;ales y las normas de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> toma de decisiones</strong> suele ser <strong> m&aacute;s lenta</strong> y se cometen m&aacute;s <strong> errores</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Afecta a la percepci&oacute;n y a la atenci&oacute;n. Resulta especialmente <strong>dif&iacute;cil mantener la concentraci&oacute;n</strong>, por lo que aumenta la probabilidad de sufrir una <strong> distracci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> fatiga </strong> puede aparecer con mayor facilidad.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El estrés, ¿puede alterar las capacidades para conducir con seguridad? Respuesta A: No, en ningún caso. Respuesta B: Sí; por ejemplo, afecta a la percepción y a la atención. Respuesta C: Sólo si el conductor duerme menos de cuatro horas diarias.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 884952,
+      "pregunta": "Uno de los efectos del estrés es...",
+      "foto": 1193562,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "el incremento de la <span title='conjunto de cualidades, aptitud, destreza.'>capacidad</span> de concentración.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "un <span title='actuación, como hacer.'>comportamiento</span> más prudente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la aparición de <span title='cansancio.'>fatiga</span> al volante.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>El estr&eacute;s, adem&aacute;s de que puede <strong> ocasionar importantes problemas de salud</strong> si se padece durante mucho tiempo, puede <strong> alterar</strong> <strong> gravemente las capacidades para conducir</strong> con seguridad, provocando los siguientes efectos sobre el conductor:</p>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> agresividad, hostilidad </strong> y <strong> competitividad </strong> hacia los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El comportamiento puede volverse m&aacute;s <strong> imprudente </strong> y se aceptan <strong> mayores niveles de riesgo</strong>, por lo que la conducci&oacute;n se vuelve <strong> m&aacute;s</strong> <strong> temeraria</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> tendencia a</strong> <strong> no respetar </strong> las se&ntilde;ales y las normas de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> toma de decisiones</strong> suele ser <strong> m&aacute;s lenta</strong> y se cometen m&aacute;s <strong> errores</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Afecta a la percepci&oacute;n y a la atenci&oacute;n. Resulta especialmente <strong>dif&iacute;cil mantener la concentraci&oacute;n</strong>, por lo que aumenta la probabilidad de sufrir una <strong> distracci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> fatiga </strong> puede aparecer con mayor facilidad.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Uno de los efectos del estrés es... Respuesta A: el incremento de la capacidad de concentración. Respuesta B: un comportamiento más prudente. Respuesta C: la aparición de fatiga al volante.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100010895,
+      "pregunta": "Enfermedades como el estrés, la ansiedad o la depresión, ¿pueden <span title='repercutir, influir.'>afectar</span> a la <span title='conjunto de cualidades, aptitud, destreza.'>capacidad</span> de <span title='cuidado, interés, dedicación.'>atención</span> del conductor?",
+      "foto": 1192564,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, el <span title='el que conduce el vehículo.'>conductor</span> se distrae con <span title='más grande.'>mayor</span> facilidad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si se circula por vías con alta densidad de tráfico.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>El estr&eacute;s, adem&aacute;s de que puede <strong> ocasionar importantes problemas de salud</strong> si se padece durante mucho tiempo, puede <strong> alterar</strong> <strong> gravemente las capacidades para conducir</strong> con seguridad, provocando los siguientes efectos sobre el conductor:</p>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> agresividad, hostilidad </strong> y <strong> competitividad </strong> hacia los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El comportamiento puede volverse m&aacute;s <strong> imprudente </strong> y se aceptan <strong> mayores niveles de riesgo</strong>, por lo que la conducci&oacute;n se vuelve <strong> m&aacute;s</strong> <strong> temeraria</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> tendencia a</strong> <strong> no respetar </strong> las se&ntilde;ales y las normas de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> toma de decisiones</strong> suele ser <strong> m&aacute;s lenta</strong> y se cometen m&aacute;s <strong> errores</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Afecta a la percepci&oacute;n y a la atenci&oacute;n. Resulta especialmente <strong>dif&iacute;cil mantener la concentraci&oacute;n</strong>, por lo que aumenta la probabilidad de sufrir una <strong> distracci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> fatiga </strong> puede aparecer con mayor facilidad.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Enfermedades como el estrés, la ansiedad o la depresión, ¿pueden afectar a la capacidad de atención del conductor? Respuesta A: No. Respuesta B: Sí, el conductor se distrae con mayor facilidad. Respuesta C: Solo si se circula por vías con alta densidad de tráfico.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 6373,
+      "pregunta": "En general, un <span title='el que conduce el vehículo.'>conductor</span> con problemas de estrés...",
+      "foto": 1193641,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "es excesivamente prudente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "tiene menos tendencia a <span title='poseer.'>tener</span> problemas de <span title='cansancio.'>fatiga</span> y somnolencia.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "tarda más en <span title='coger.'>tomar</span> decisiones.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>El estr&eacute;s, adem&aacute;s de que puede <strong> ocasionar importantes problemas de salud</strong> si se padece durante mucho tiempo, puede <strong> alterar</strong> <strong> gravemente las capacidades para conducir</strong> con seguridad, provocando los siguientes efectos sobre el conductor:</p>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> agresividad, hostilidad </strong> y <strong> competitividad </strong> hacia los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El comportamiento puede volverse m&aacute;s <strong> imprudente </strong> y se aceptan <strong> mayores niveles de riesgo</strong>, por lo que la conducci&oacute;n se vuelve <strong> m&aacute;s</strong> <strong> temeraria</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> tendencia a</strong> <strong> no respetar </strong> las se&ntilde;ales y las normas de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> toma de decisiones</strong> suele ser <strong> m&aacute;s lenta</strong> y se cometen m&aacute;s <strong> errores</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Afecta a la percepci&oacute;n y a la atenci&oacute;n. Resulta especialmente <strong>dif&iacute;cil mantener la concentraci&oacute;n</strong>, por lo que aumenta la probabilidad de sufrir una <strong> distracci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> fatiga </strong> puede aparecer con mayor facilidad.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En general, un conductor con problemas de estrés... Respuesta A: es excesivamente prudente. Respuesta B: tiene menos tendencia a tener problemas de fatiga y somnolencia. Respuesta C: tarda más en tomar decisiones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100111517,
+      "pregunta": "Padecer estrés durante <span title='muy.'>mucho</span> tiempo, ¿puede ocasionar importantes problemas de salud?",
+      "foto": 1195082,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No; el estrés es solo un mecanismo de <span title='protección.'>defensa</span> <span title='delante de.'>ante</span> situaciones críticas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero no afecta a las capacidades para <span title='manejar, llevar, guiar.'>conducir</span> con seguridad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, y puede <span title='repercutir, influir.'>afectar</span> a las capacidades para <span title='manejar, llevar, guiar.'>conducir</span> con seguridad.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>El estr&eacute;s, adem&aacute;s de que puede <strong> ocasionar importantes problemas de salud</strong> si se padece durante mucho tiempo, puede <strong> alterar</strong> <strong> gravemente las capacidades para conducir</strong> con seguridad, provocando los siguientes efectos sobre el conductor:</p>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> agresividad, hostilidad </strong> y <strong> competitividad </strong> hacia los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El comportamiento puede volverse m&aacute;s <strong> imprudente </strong> y se aceptan <strong> mayores niveles de riesgo</strong>, por lo que la conducci&oacute;n se vuelve <strong> m&aacute;s</strong> <strong> temeraria</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Aumenta la <strong> tendencia a</strong> <strong> no respetar </strong> las se&ntilde;ales y las normas de circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> toma de decisiones</strong> suele ser <strong> m&aacute;s lenta</strong> y se cometen m&aacute;s <strong> errores</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Afecta a la percepci&oacute;n y a la atenci&oacute;n. Resulta especialmente <strong>dif&iacute;cil mantener la concentraci&oacute;n</strong>, por lo que aumenta la probabilidad de sufrir una <strong> distracci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> fatiga </strong> puede aparecer con mayor facilidad.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Padecer estrés durante mucho tiempo, ¿puede ocasionar importantes problemas de salud? Respuesta A: No; el estrés es solo un mecanismo de defensa ante situaciones críticas. Respuesta B: Sí, pero no afecta a las capacidades para conducir con seguridad. Respuesta C: Sí, y puede afectar a las capacidades para conducir con seguridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 29544,
+      "pregunta": "En general, un <span title='el que conduce el vehículo.'>conductor</span> que sufre un <span title='problema, molestia, dificultad, inconveniente.'>trastorno</span> depresivo...",
+      "foto": 1194195,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "es más irritable y más ansioso al volante.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "es menos irritable y menos ansioso al volante.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "es más ansioso al volante, pero menos irritable.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: En general, un conductor que sufre un trastorno depresivo... Respuesta A: es más irritable y más ansioso al volante. Respuesta B: es menos irritable y menos ansioso al volante. Respuesta C: es más ansioso al volante, pero menos irritable.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100087201,
+      "pregunta": "La depresión es una <span title='mal, dolencia, padecimiento.'>enfermedad</span> que...",
+      "foto": 1194596,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "puede <span title='repercutir, influir.'>afectar</span> a las capacidades para <span title='manejar, llevar, guiar.'>conducir</span> con seguridad.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "es mejor no <span title='intentar.'>tratar</span> con medicamentos si se conduce a diario.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "no afecta a las capacidades para <span title='manejar, llevar, guiar.'>conducir</span> con seguridad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: La depresión es una enfermedad que... Respuesta A: puede afectar a las capacidades para conducir con seguridad. Respuesta B: es mejor no tratar con medicamentos si se conduce a diario. Respuesta C: no afecta a las capacidades para conducir con seguridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 113923,
+      "pregunta": "Según la Organización Mundial de la Salud, la depresión afecta a más de 300 millones de personas. Si sufrimos un <span title='problema, molestia, dificultad, inconveniente.'>trastorno</span> depresivo debemos <span title='conocer.'>saber</span> que con esta enfermedad...",
+      "foto": 1194652,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "no se puede obtener, en ningún caso, el <span title='autorización, carné.'>permiso</span> de conducción de la <span title='categoría.'>clase</span> B.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "no se alteran las capacidades para <span title='manejar, llevar, guiar.'>conducir</span> con seguridad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "aumentan las distracciones, <span title='ahora.'>ya</span> que el <span title='el que conduce el vehículo.'>conductor</span> está centrado en sus pensamientos.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: Según la Organización Mundial de la Salud, la depresión afecta a más de 300 millones de personas. Si sufrimos un trastorno depresivo debemos saber que con esta enfermedad... Respuesta A: no se puede obtener, en ningún caso, el permiso de conducción de la clase B. Respuesta B: no se alteran las capacidades para conducir con seguridad. Respuesta C: aumentan las distracciones, ya que el conductor está centrado en sus pensamientos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 90010026,
+      "pregunta": "La depresión es una <span title='importante.'>grave</span> <span title='mal, dolencia, padecimiento.'>enfermedad</span> que se sufre cada vez con más frecuencia. Si se padece debemos <span title='conocer.'>saber</span> que...",
+      "foto": 1194195,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "no debemos <span title='manejar, llevar, guiar.'>conducir</span> <span title='indica límite o tope.'>hasta</span> pasada al menos una <span title='sesenta minutos.'>hora</span> de habernos medicado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "se pierde <span title='aviso, indicación.'>información</span> del <span title='lo que nos rodea, medio, circunstancias.'>entorno</span> y el <span title='el que conduce el vehículo.'>conductor</span> puede tardar en detectar sucesos importantes.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "si no nos medicamos no tiene efectos <span title='encima.'>sobre</span> la conducción.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: La depresión es una grave enfermedad que se sufre cada vez con más frecuencia. Si se padece debemos saber que... Respuesta A: no debemos conducir hasta pasada al menos una hora de habernos medicado. Respuesta B: se pierde información del entorno y el conductor puede tardar en detectar sucesos importantes. Respuesta C: si no nos medicamos no tiene efectos sobre la conducción.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100011278,
+      "pregunta": "Los conductores que sufren un <span title='problema, molestia, dificultad, inconveniente.'>trastorno</span> depresivo, ¿son más propensos, en general, a <span title='padecer.'>sufrir</span> trastornos de <span title='Sopor.'>sueño</span> y a fatigarse con rapidez?",
+      "foto": 1194195,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, por lo que se debe <span title='impedir, eludir.'>evitar</span> <span title='manejar, llevar, guiar.'>conducir</span> de noche.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, sufren trastornos de sueño, pero la depresión hace que tarde más en <span title='asomar.'>aparecer</span> la fatiga.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, la depresión no produce <span title='sueño, adormecimiento, pesadez, sopor.'>somnolencia</span> ni fatiga.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: Los conductores que sufren un trastorno depresivo, ¿son más propensos, en general, a sufrir trastornos de sueño y a fatigarse con rapidez? Respuesta A: Sí, por lo que se debe evitar conducir de noche. Respuesta B: Sí, sufren trastornos de sueño, pero la depresión hace que tarde más en aparecer la fatiga. Respuesta C: No, la depresión no produce somnolencia ni fatiga.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 85209273,
+      "pregunta": "Cuando se padece una depresión, <span title='delante.'>antes</span> de ponerse al <span title='mando de la dirección.'>volante</span> es aconsejable...",
+      "foto": 1193073,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "consultar a un especialista.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "consumir alguna bebida alcohólica para tranquilizarse.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "tomar tranquilizantes durante algunos días.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: Cuando se padece una depresión, antes de ponerse al volante es aconsejable... Respuesta A: consultar a un especialista. Respuesta B: consumir alguna bebida alcohólica para tranquilizarse. Respuesta C: tomar tranquilizantes durante algunos días.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 320013,
+      "pregunta": "La depresión es una <span title='importante.'>grave</span> <span title='mal, dolencia, padecimiento.'>enfermedad</span> que se sufre cada vez con más frecuencia. Si se padece debemos <span title='conocer.'>saber</span> que...",
+      "foto": 1194195,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "no debemos <span title='manejar, llevar, guiar.'>conducir</span> <span title='indica límite o tope.'>hasta</span> pasada al menos una <span title='sesenta minutos.'>hora</span> de habernos medicado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "los medicamentos para su tratamiento pueden <span title='hacer, fabricar.'>producir</span> alteraciones que afectan a la conducción.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "si no nos medicamos no tiene efectos <span title='encima.'>sobre</span> la conducción.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: La depresión es una grave enfermedad que se sufre cada vez con más frecuencia. Si se padece debemos saber que... Respuesta A: no debemos conducir hasta pasada al menos una hora de habernos medicado. Respuesta B: los medicamentos para su tratamiento pueden producir alteraciones que afectan a la conducción. Respuesta C: si no nos medicamos no tiene efectos sobre la conducción.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 6489,
+      "pregunta": "En general, un <span title='el que conduce el vehículo.'>conductor</span> que sufre un <span title='problema, molestia, dificultad, inconveniente.'>trastorno</span> depresivo...",
+      "foto": 18140,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "recoger mejor la <span title='aviso, indicación.'>información</span> relevante, especialmente en un <span title='lo que nos rodea, medio, circunstancias.'>entorno</span> de <span title='circulación.'>tráfico</span> complejo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "es más <span title='sencillo.'>fácil</span> que se distraiga y que sufra somnolencia.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "se concentra con <span title='más grande.'>mayor</span> facilidad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: En general, un conductor que sufre un trastorno depresivo... Respuesta A: recoger mejor la información relevante, especialmente en un entorno de tráfico complejo. Respuesta B: es más fácil que se distraiga y que sufra somnolencia. Respuesta C: se concentra con mayor facilidad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100058183,
+      "pregunta": "La depresión, ¿puede <span title='repercutir, influir.'>afectar</span> a la conducción?",
+      "foto": 1192169,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, cuesta más <span title='esfuerzo.'>trabajo</span> <span title='conservar, sostener.'>mantener</span> la <span title='cuidado, interés, dedicación.'>atención</span> necesaria, por ejemplo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La depresión no afecta, pero si la medicación que se consume para tratarla.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: La depresión, ¿puede afectar a la conducción? Respuesta A: Sí, cuesta más trabajo mantener la atención necesaria, por ejemplo. Respuesta B: No, en ningún caso. Respuesta C: La depresión no afecta, pero si la medicación que se consume para tratarla.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 6353,
+      "pregunta": "En general, un <span title='el que conduce el vehículo.'>conductor</span> que se encuentra bajo los efectos de la depresión...",
+      "foto": 1192169,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "mantiene la <span title='reunir en un mismo lugar toda nuestra atención, estar atento, atención.'>concentración</span> al <span title='mando de la dirección.'>volante</span> con <span title='más grande.'>mayor</span> facilidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "es más <span title='veloz.'>rápido</span> tomando decisiones y <span title='en todos los casos o situaciones.'>siempre</span> elige la opción más segura.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "es más <span title='que responde a los estímulos'>sensible</span> a la <span title='sueño, adormecimiento, pesadez, sopor.'>somnolencia</span> y a la fatiga.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: En general, un conductor que se encuentra bajo los efectos de la depresión... Respuesta A: mantiene la concentración al volante con mayor facilidad. Respuesta B: es más rápido tomando decisiones y siempre elige la opción más segura. Respuesta C: es más sensible a la somnolencia y a la fatiga.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100087130,
+      "pregunta": "Según la Organización Mundial de la Salud, la depresión afecta a más de 300 millones de personas. Si sufrimos un <span title='problema, molestia, dificultad, inconveniente.'>trastorno</span> depresivo debemos <span title='conocer.'>saber</span> que con esta enfermedad...",
+      "foto": 1194652,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "no se alteran las capacidades para <span title='manejar, llevar, guiar.'>conducir</span> con seguridad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "cualquier suceso puede alterar al <span title='el que conduce el vehículo.'>conductor</span> y <span title='causar, inducir.'>provocar</span> reacciones impulsivas.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "no se puede obtener, en ningún caso, el <span title='autorización, carné.'>permiso</span> de conducción de la <span title='categoría.'>clase</span> B.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: Según la Organización Mundial de la Salud, la depresión afecta a más de 300 millones de personas. Si sufrimos un trastorno depresivo debemos saber que con esta enfermedad... Respuesta A: no se alteran las capacidades para conducir con seguridad. Respuesta B: cualquier suceso puede alterar al conductor y provocar reacciones impulsivas. Respuesta C: no se puede obtener, en ningún caso, el permiso de conducción de la clase B.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 321613,
+      "pregunta": "Bajo los efectos de la depresión...",
+      "foto": 1192169,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "se tiene más seguridad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "disminuyen las distracciones.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "se pierde <span title='aviso, indicación.'>información</span> del entorno.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: Bajo los efectos de la depresión... Respuesta A: se tiene más seguridad. Respuesta B: disminuyen las distracciones. Respuesta C: se pierde información del entorno.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 6294,
+      "pregunta": "Los trastornos depresivos, ¿pueden <span title='causar, inducir.'>provocar</span> en el <span title='el que conduce el vehículo.'>conductor</span> graves alteraciones que afecten a las capacidades para <span title='manejar, llevar, guiar.'>conducir</span> con seguridad?",
+      "foto": 1195082,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "TNTP1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, la depresión no altera las capacidades necesarias <span title='fuerza de un motor.'>par</span> una conducción segura.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero las alteraciones las provoca la medicación, no la enfermedad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, y el <span title='el que conduce el vehículo.'>conductor</span> suele mostrarse irritable y con síntomas de ansiedad.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>La depresi&oacute;n es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p>\r\n\r\n<ul>\r\n<li><strong>Aumentan las distracciones</strong>.\r\n<ul>\r\n<li>El conductor centra toda su atenci&oacute;n en sus pensamientos y desatiende el entorno del tr&aacute;fico.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se pierde informaci&oacute;n del entorno</strong>.\r\n<ul>\r\n<li>La b&uacute;squeda de informaci&oacute;n importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se tiene m&aacute;s inseguridad</strong>.\r\n<ul>\r\n<li>La toma de decisiones es m&aacute;s incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>.\r\n<ul>\r\n<li>Es aconsejable <strong> no conducir de noche</strong>, por entornos mon&oacute;tonos o durante muchas horas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se produce m&aacute;s irritabilidad y ansiedad</strong>.\r\n<ul>\r\n<li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los dem&aacute;s.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Cuando se padece una depresi&oacute;n, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: Los trastornos depresivos, ¿pueden provocar en el conductor graves alteraciones que afecten a las capacidades para conducir con seguridad? Respuesta A: No, la depresión no altera las capacidades necesarias par una conducción segura. Respuesta B: Sí, pero las alteraciones las provoca la medicación, no la enfermedad. Respuesta C: Sí, y el conductor suele mostrarse irritable y con síntomas de ansiedad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    }
+  ],
+  "next_tests": [
+    70207,
+    70208,
+    70209
+  ],
+  "numTest": "70206"
+}
