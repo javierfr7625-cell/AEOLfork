@@ -12,7 +12,6 @@ import {
   ZoomIn,
 } from 'lucide-react';
 import type { Question, TestAttempt, TestMode } from '../types';
-import { statusFromErrors } from '../utils/status';
 import { ModalDialog } from './ModalDialog';
 import { SafeHtml } from './SafeHtml';
 
@@ -217,7 +216,7 @@ export function TestRunner({
       <div className="max-w-3xl mx-auto p-8 text-center">
         <p className="text-label-2">No hay preguntas disponibles para este modo.</p>
         <button type="button" onClick={onExit} className="btn btn-primary mt-4">
-          Volver a los tests
+          Volver al inicio
         </button>
       </div>
     );
@@ -242,16 +241,12 @@ export function TestRunner({
       <main className="max-w-4xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
         <section className="card p-5 sm:p-6">
           <div className="flex items-center gap-4">
-            <span className={`tile w-14 h-14 ${
-                { perfect: 'bg-ok', passed: 'bg-sys-gray', failed: 'bg-bad', pending: '' }[
-                  statusFromErrors(wrongList.length)
-                ]
-              }`}>
+            <span className={`tile w-14 h-14 ${passed ? 'bg-sys-green' : 'bg-sys-red'}`}>
               {passed ? <CheckCircle2 className="w-8 h-8" /> : <XCircle className="w-8 h-8" />}
             </span>
             <div>
               <div className="text-[13px] text-label-2">
-                {title}{title !== MODE_LABELS[mode] && `, ${MODE_LABELS[mode].toLowerCase()}`}
+                {title} · {MODE_LABELS[mode]}
               </div>
               <h1 className="text-2xl font-bold tracking-tight">
                 {mode === 'reto'
@@ -268,7 +263,7 @@ export function TestRunner({
           </div>
           <div className="flex flex-wrap justify-end gap-2 mt-5 pt-4 border-t border-sep">
             <button type="button" onClick={onExit} className="btn">
-              Volver a los tests
+              Volver a inicio
             </button>
             <button
               type="button"
@@ -414,8 +409,7 @@ export function TestRunner({
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         {/* Imagen y referencia */}
-        <div className="lg:col-span-5 space-y-5">
-        <div className="card overflow-hidden">
+        <div className="lg:col-span-5 card overflow-hidden">
           {currentQuestion.image ? (
             <button
               type="button"
@@ -467,42 +461,6 @@ export function TestRunner({
               )}
             </div>
           </div>
-        </div>
-
-          {/* Navegador de preguntas */}
-          {mode !== 'reto' && (
-            <nav aria-label="Preguntas" className="grid grid-cols-[repeat(auto-fill,minmax(34px,1fr))] pointer-coarse:grid-cols-[repeat(auto-fill,minmax(42px,1fr))] gap-1.5">
-              {questions.map((q, idx) => {
-                const sel = answers[q.id];
-                const isCurrent = idx === currentIndex;
-                const flagged = flaggedQuestions.includes(q.id);
-
-                let pillCls = 'bg-fill hover:bg-fill-hover';
-                if (sel !== undefined) {
-                  if (!isImmediateMode) pillCls = 'bg-accent text-white';
-                  else pillCls = q.options[sel]?.isCorrect ? 'bg-ok text-white' : 'bg-bad text-white';
-                }
-
-                return (
-                  <button
-                    key={q.id}
-                    type="button"
-                    onClick={() => setCurrentIndex(idx)}
-                    aria-current={isCurrent ? 'true' : undefined}
-                    aria-label={`Pregunta ${idx + 1}${flagged ? ', marcada' : ''}`}
-                    className={`relative h-8 pointer-coarse:h-10 rounded-lg text-xs font-medium tabular-nums ${pillCls} ${
-                      isCurrent ? 'ring-2 ring-accent-text ring-offset-2 ring-offset-window' : ''
-                    }`}
-                  >
-                    {idx + 1}
-                    {flagged && (
-                      <span className="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-sys-orange border-[1.5px] border-window" />
-                    )}
-                  </button>
-                );
-              })}
-            </nav>
-          )}
         </div>
 
         {/* Pregunta, respuestas y explicación */}
@@ -608,6 +566,41 @@ export function TestRunner({
           )}
         </div>
       </div>
+
+      {/* Navegador de preguntas */}
+      {mode !== 'reto' && (
+        <nav aria-label="Preguntas" className="card p-3.5 flex flex-wrap gap-2 justify-center">
+          {questions.map((q, idx) => {
+            const sel = answers[q.id];
+            const isCurrent = idx === currentIndex;
+            const flagged = flaggedQuestions.includes(q.id);
+
+            let pillCls = 'bg-fill hover:bg-fill-hover';
+            if (sel !== undefined) {
+              if (!isImmediateMode) pillCls = 'bg-accent text-white';
+              else pillCls = q.options[sel]?.isCorrect ? 'bg-ok text-white' : 'bg-bad text-white';
+            }
+
+            return (
+              <button
+                key={q.id}
+                type="button"
+                onClick={() => setCurrentIndex(idx)}
+                aria-current={isCurrent ? 'true' : undefined}
+                aria-label={`Pregunta ${idx + 1}${flagged ? ', marcada' : ''}`}
+                className={`relative w-8 h-8 pointer-coarse:w-10 pointer-coarse:h-10 rounded-lg text-xs font-medium tabular-nums ${pillCls} ${
+                  isCurrent ? 'ring-2 ring-accent-text ring-offset-2 ring-offset-card' : ''
+                }`}
+              >
+                {idx + 1}
+                {flagged && (
+                  <span className="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-sys-orange border-[1.5px] border-card" />
+                )}
+              </button>
+            );
+          })}
+        </nav>
+      )}
 
       <ModalDialog
         open={zoomOpen}

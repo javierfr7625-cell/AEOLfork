@@ -31,8 +31,6 @@ export interface FamilySummary {
   isThematic: boolean;
   testsCount: number;
   questionsCount: number;
-  /** Ids de los tests en orden, para pintar el progreso sin cargar las preguntas */
-  testIds: number[];
 }
 
 export interface TestsDataset {

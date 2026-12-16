@@ -1,11 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { Categories } from './components/Categories';
 import { Dashboard } from './components/Dashboard';
 import { Header } from './components/Header';
-import { SettingsDialog } from './components/SettingsDialog';
 import { TestLaunchModal } from './components/TestLaunchModal';
 import { TestRunner } from './components/TestRunner';
-import { Welcome } from './components/Welcome';
 import type {
   FamilySummary,
   Question,
@@ -16,7 +13,6 @@ import type {
   UserProgress,
 } from './types';
 import { attemptKey, clearProgress, loadProgress, saveProgress } from './utils/storage';
-import { useTheme } from './utils/theme';
 
 interface ActiveTestSession {
   familyId: number;
@@ -27,8 +23,6 @@ interface ActiveTestSession {
   initialIndex?: number;
   initialAnswers?: Record<number, number>;
 }
-
-type View = 'welcome' | 'categories' | 'tests';
 
 function shuffleArray<T>(items: T[]): T[] {
   const arr = [...items];
@@ -87,10 +81,6 @@ function generateDgtExam(allQuestions: Question[]): Question[] {
 }
 
 export function App() {
-  const [theme, setTheme] = useTheme();
-  const [view, setView] = useState<View>('welcome');
-  const [settingsOpen, setSettingsOpen] = useState(false);
-  const [resumePending, setResumePending] = useState(false);
   const [families, setFamilies] = useState<FamilySummary[]>([]);
   const [activeFamilyId, setActiveFamilyId] = useState<number>(134);
   const [datasetsCache, setDatasetsCache] = useState<Record<number, TestsDataset>>({});
@@ -135,23 +125,18 @@ export function App() {
     return map;
   }, [dataset]);
 
-  // Los fallos y marcas se guardan juntos: aquí se cuentan solo los de esta categoría
-  const errorCount = useMemo(
-    () =>
-      Object.entries(progress.questionErrors).filter(
-        ([id, count]) => count > 0 && allQuestionsMap.has(Number(id))
-      ).length,
-    [progress.questionErrors, allQuestionsMap]
-  );
-  const flaggedCount = useMemo(
-    () => progress.flaggedQuestions.filter((id) => allQuestionsMap.has(id)).length,
-    [progress.flaggedQuestions, allQuestionsMap]
-  );
+  const totalQuestions = useMemo(() => {
+    if (!dataset) return 0;
+    return dataset.tests.reduce((acc, t) => acc + t.questions.length, 0);
+  }, [dataset]);
 
-  // Cada pantalla empieza arriba
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [view, activeFamilyId, activeSession]);
+  const approvedCount = useMemo(() => {
+    if (!dataset) return 0;
+    return dataset.tests.filter((t) => {
+      const atts = progress.attemptsByTest[attemptKey(activeFamilyId, t.id)];
+      return atts && atts.length > 0 && atts[atts.length - 1].errors <= 3;
+    }).length;
+  }, [dataset, progress.attemptsByTest, activeFamilyId]);
 
   const updateProgress = useCallback((updater: (prev: UserProgress) => UserProgress) => {
     setProgress((prev) => {
@@ -255,32 +240,25 @@ export function App() {
   }, [progress.flaggedQuestions, allQuestionsMap, activeFamilyId]);
 
   const handleResumeSession = useCallback(() => {
-    if (!progress.lastSession) return;
-    setActiveFamilyId(progress.lastSession.familyId || 134);
-    setView('tests');
-    setResumePending(true);
-  }, [progress.lastSession]);
-
-  // El test a medias puede ser de otra categoría: se abre cuando sus preguntas han cargado
-  useEffect(() => {
-    if (!resumePending || !dataset) return;
-    setResumePending(false);
     const s = progress.lastSession;
     if (!s) return;
-    const questions = s.questionIds
+    if (s.familyId && s.familyId !== activeFamilyId) {
+      setActiveFamilyId(s.familyId);
+    }
+    const qs = s.questionIds
       .map((id) => allQuestionsMap.get(id))
       .filter((q): q is Question => Boolean(q));
-    if (questions.length === 0) return;
+    if (qs.length === 0) return;
     setActiveSession({
-      familyId: activeFamilyId,
+      familyId: s.familyId || activeFamilyId,
       testId: s.testId,
       title: s.title,
       mode: s.mode,
-      questions,
+      questions: qs,
       initialIndex: s.currentIndex,
       initialAnswers: s.answers,
     });
-  }, [resumePending, dataset, progress.lastSession, allQuestionsMap, activeFamilyId]);
+  }, [progress.lastSession, activeFamilyId, allQuestionsMap]);
 
   const handleToggleFlag = useCallback(
     (questionId: number) => {
@@ -363,58 +341,11 @@ export function App() {
     );
   }
 
-  const settings = (
-    <SettingsDialog
-      open={settingsOpen}
-      onClose={() => setSettingsOpen(false)}
-      progress={progress}
-      onImportProgress={handleImportProgress}
-      onResetProgress={handleResetProgress}
-      theme={theme}
-      onThemeChange={setTheme}
-    />
-  );
-
-  if (view === 'welcome') {
-    return (
-      <>
-        <Welcome
-          lastSession={progress.lastSession}
-          onOpenCategories={() => setView('categories')}
-          onResume={handleResumeSession}
-          onOpenSettings={() => setSettingsOpen(true)}
-        />
-        {settings}
-      </>
-    );
-  }
-
-  if (view === 'categories') {
-    return (
-      <>
-        <Header
-          backLabel="Portada"
-          onBack={() => setView('welcome')}
-          onOpenSettings={() => setSettingsOpen(true)}
-        />
-        <Categories
-          families={families}
-          progress={progress}
-          onSelect={(id) => {
-            setActiveFamilyId(id);
-            setView('tests');
-          }}
-        />
-        {settings}
-      </>
-    );
-  }
-
-  if (!dataset || resumePending) {
+  if (!dataset || families.length === 0) {
     return (
       <div className="min-h-dvh flex flex-col items-center justify-center gap-3">
-        <div className="w-7 h-7 rounded-full border-2 border-accent-text border-t-transparent animate-spin" />
-        <p className="text-[13px] text-label-2">Cargando los tests…</p>
+        <div className="w-7 h-7 rounded-full border-2 border-accent border-t-transparent animate-spin" />
+        <p className="text-[13px] text-label-2">Cargando tests del Permiso B…</p>
       </div>
     );
   }
@@ -429,14 +360,14 @@ export function App() {
   return (
     <div className="min-h-dvh flex flex-col">
       <Header
-        backLabel={activeSession ? 'Salir del test' : 'Categorías'}
-        onBack={() => (activeSession ? setActiveSession(null) : setView('categories'))}
-        onOpenSettings={activeSession ? undefined : () => setSettingsOpen(true)}
-      >
-        {activeSession && (
-          <span className="text-[13px] text-label-2 truncate">{dataset.familyName}</span>
-        )}
-      </Header>
+        familyName={dataset.familyName}
+        totalQuestions={totalQuestions}
+        approvedCount={approvedCount}
+        totalTests={dataset.tests.length}
+        bestStreak={progress.bestRetoStreak}
+        onGoHome={() => setActiveSession(null)}
+        showHomeButton={activeSession !== null}
+      />
 
       {activeSession ? (
         <TestRunner
@@ -465,18 +396,18 @@ export function App() {
         />
       ) : (
         <Dashboard
-          key={activeFamilyId}
-          familyId={activeFamilyId}
-          familyName={dataset.familyName}
+          families={families}
+          activeFamilyId={activeFamilyId}
           isThematic={Boolean(dataset.isThematic)}
           tests={dataset.tests}
           progress={progress}
-          errorCount={errorCount}
-          flaggedCount={flaggedCount}
+          onSelectFamily={(id) => setActiveFamilyId(id)}
           onSelectTest={(t) => setSelectedTestForModal(t)}
           onStartSpecial={handleStartSpecial}
           onStartFlagged={handleStartFlagged}
           onResumeSession={handleResumeSession}
+          onResetProgress={handleResetProgress}
+          onImportProgress={handleImportProgress}
         />
       )}
 
@@ -491,7 +422,6 @@ export function App() {
         onClose={() => setSelectedTestForModal(null)}
         onStart={handleStartTest}
       />
-      {settings}
     </div>
   );
 }

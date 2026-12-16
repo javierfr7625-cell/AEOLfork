@@ -6,12 +6,11 @@
     <script>
       try {
         const stored = localStorage.getItem('aeol_theme');
-        // 'navy' era el antiguo tema azul oscuro, sustituido por el naranja
-        const theme = stored === 'navy' ? 'orange' : stored;
-        document.documentElement.dataset.theme = ['dark', 'orange'].includes(theme) ? theme : 'light';
+        const system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = ['light', 'dark', 'navy'].includes(stored) ? stored : system;
       } catch {}
     </script>
-    <title>AEOLfork</title>
+    <title>AEOL Permiso B — Tests DGT</title>
   </head>
   <body>
     <div id="root"></div>

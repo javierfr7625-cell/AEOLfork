@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* ------------------------------------------------------------------
-   Temas: claro, oscuro y naranja.
+   Temas: claro, oscuro y azul oscuro.
    Para cambiar un color basta con tocar la variable del tema.
    ------------------------------------------------------------------ */
 :root,
@@ -26,61 +26,58 @@
   --bad-soft: #fdebea;
   --warn-text: #8a4b00;
   --warn-soft: #fff3df;
-  --mid: #c8c8cd;
   --shadow-card: 0 0 0 0.5px rgb(0 0 0 / 0.1), 0 1px 2px rgb(0 0 0 / 0.05);
   --shadow-pop: 0 0 0 0.5px rgb(0 0 0 / 0.18), 0 18px 50px rgb(0 0 0 / 0.24);
 }
 
 [data-theme="dark"] {
   color-scheme: dark;
-  --window: #000000;
-  --sidebar: #0d0d0e;
-  --card: #121213;
-  --control: #2c2c2e;
-  --fill: rgb(255 255 255 / 0.09);
+  --window: #1c1c1e;
+  --sidebar: #252527;
+  --card: #2a2a2c;
+  --control: #48484b;
+  --fill: rgb(255 255 255 / 0.075);
   --fill-hover: rgb(255 255 255 / 0.13);
-  --sep: rgb(255 255 255 / 0.15);
-  --edge: rgb(255 255 255 / 0.22);
-  --label: #ffffff;
+  --sep: rgb(255 255 255 / 0.11);
+  --edge: rgb(255 255 255 / 0.16);
+  --label: #f5f5f7;
   --label-2: #aeaeb4;
   --accent: #0a74e6;
   --accent-text: #64b0ff;
   --accent-soft: rgb(10 132 255 / 0.2);
   --ok-text: #63db82;
-  --ok-soft: #10301a;
+  --ok-soft: #1f3a27;
   --bad-text: #ff8f87;
-  --bad-soft: #3d1614;
+  --bad-soft: #452524;
   --warn-text: #ffbd59;
-  --warn-soft: #35260c;
-  --mid: #5c5c61;
-  --shadow-card: 0 0 0 0.5px rgb(255 255 255 / 0.2), 0 1px 2px rgb(0 0 0 / 0.3);
+  --warn-soft: #42321a;
+  --shadow-card: 0 0 0 0.5px rgb(255 255 255 / 0.1), 0 1px 2px rgb(0 0 0 / 0.3);
   --shadow-pop: 0 0 0 0.5px rgb(255 255 255 / 0.2), 0 18px 50px rgb(0 0 0 / 0.6);
 }
 
-[data-theme="orange"] {
+[data-theme="navy"] {
   color-scheme: dark;
-  --window: #1a1613;
-  --sidebar: #231d18;
-  --card: #2e261f;
-  --control: #54453a;
-  --fill: rgb(255 205 160 / 0.08);
-  --fill-hover: rgb(255 205 160 / 0.15);
-  --sep: rgb(255 205 160 / 0.13);
-  --edge: rgb(255 205 160 / 0.2);
-  --label: #f8f2ec;
-  --label-2: #c4b5a7;
-  --accent: #b65c14;
-  --accent-text: #eea066;
-  --accent-soft: rgb(214 120 45 / 0.22);
-  --ok-text: #7fdc92;
-  --ok-soft: #223a26;
-  --bad-text: #ff988d;
-  --bad-soft: #4b2323;
-  --warn-text: #f7cd6a;
-  --warn-soft: #463814;
-  --mid: #67676c;
-  --shadow-card: 0 0 0 0.5px rgb(255 205 160 / 0.13), 0 1px 2px rgb(0 0 0 / 0.3);
-  --shadow-pop: 0 0 0 0.5px rgb(255 205 160 / 0.24), 0 18px 50px rgb(0 0 0 / 0.6);
+  --window: #0b1831;
+  --sidebar: #0f2142;
+  --card: #142a51;
+  --control: #2a477b;
+  --fill: rgb(150 190 255 / 0.1);
+  --fill-hover: rgb(150 190 255 / 0.18);
+  --sep: rgb(150 190 255 / 0.15);
+  --edge: rgb(150 190 255 / 0.24);
+  --label: #edf3ff;
+  --label-2: #a9bcdd;
+  --accent: #2b6fe6;
+  --accent-text: #8abaff;
+  --accent-soft: rgb(74 140 255 / 0.24);
+  --ok-text: #6fe0a0;
+  --ok-soft: #123f42;
+  --bad-text: #ff9c9c;
+  --bad-soft: #43264a;
+  --warn-text: #ffc76b;
+  --warn-soft: #3b3746;
+  --shadow-card: 0 0 0 0.5px rgb(150 190 255 / 0.16), 0 1px 2px rgb(0 8 30 / 0.35);
+  --shadow-pop: 0 0 0 0.5px rgb(150 190 255 / 0.28), 0 18px 50px rgb(0 6 24 / 0.65);
 }
 
 @theme inline {
@@ -102,7 +99,6 @@
   --color-ok-soft: var(--ok-soft);
   --color-bad-text: var(--bad-text);
   --color-bad-soft: var(--bad-soft);
-  --color-mid: var(--mid);
   --color-warn-text: var(--warn-text);
   --color-warn-soft: var(--warn-soft);
   --shadow-card: var(--shadow-card);
@@ -111,7 +107,6 @@
 
 /* Colores del sistema de macOS, iguales en los tres temas */
 @theme {
-  --color-asphalt: #35353a;
   --color-ok: #1c8238;
   --color-bad: #d32f24;
   --color-sys-blue: #0a84ff;
