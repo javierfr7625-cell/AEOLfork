@@ -26,6 +26,7 @@
   --bad-soft: #fdebea;
   --warn-text: #8a4b00;
   --warn-soft: #fff3df;
+  --mid: #c8c8cd;
   --shadow-card: 0 0 0 0.5px rgb(0 0 0 / 0.1), 0 1px 2px rgb(0 0 0 / 0.05);
   --shadow-pop: 0 0 0 0.5px rgb(0 0 0 / 0.18), 0 18px 50px rgb(0 0 0 / 0.24);
 }
@@ -51,6 +52,7 @@
   --bad-soft: #452524;
   --warn-text: #ffbd59;
   --warn-soft: #42321a;
+  --mid: #5c5c61;
   --shadow-card: 0 0 0 0.5px rgb(255 255 255 / 0.1), 0 1px 2px rgb(0 0 0 / 0.3);
   --shadow-pop: 0 0 0 0.5px rgb(255 255 255 / 0.2), 0 18px 50px rgb(0 0 0 / 0.6);
 }
@@ -76,6 +78,7 @@
   --bad-soft: #4b2323;
   --warn-text: #f7cd6a;
   --warn-soft: #463814;
+  --mid: #67676c;
   --shadow-card: 0 0 0 0.5px rgb(255 205 160 / 0.13), 0 1px 2px rgb(0 0 0 / 0.3);
   --shadow-pop: 0 0 0 0.5px rgb(255 205 160 / 0.24), 0 18px 50px rgb(0 0 0 / 0.6);
 }
@@ -99,6 +102,7 @@
   --color-ok-soft: var(--ok-soft);
   --color-bad-text: var(--bad-text);
   --color-bad-soft: var(--bad-soft);
+  --color-mid: var(--mid);
   --color-warn-text: var(--warn-text);
   --color-warn-soft: var(--warn-soft);
   --shadow-card: var(--shadow-card);
@@ -107,6 +111,7 @@
 
 /* Colores del sistema de macOS, iguales en los tres temas */
 @theme {
+  --color-asphalt: #35353a;
   --color-ok: #1c8238;
   --color-bad: #d32f24;
   --color-sys-blue: #0a84ff;

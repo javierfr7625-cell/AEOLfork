@@ -10,6 +10,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import type { TestAttempt, TestItem, TestMode } from '../types';
+import { STATUS_TEXT, statusFromErrors } from '../utils/status';
 import { ModalDialog } from './ModalDialog';
 
 interface TestLaunchModalProps {
@@ -93,7 +94,7 @@ export function TestLaunchModal({
         {lastAttempt ? (
           <p
             className={`flex items-center gap-1.5 mt-1.5 text-[13px] ${
-              lastAttempt.errors <= 3 ? 'text-ok-text' : 'text-bad-text'
+              STATUS_TEXT[statusFromErrors(lastAttempt.errors)]
             }`}
           >
             {lastAttempt.errors <= 3 ? (
@@ -161,7 +162,7 @@ export function TestLaunchModal({
                       </div>
                     </div>
                     <div className="text-right tabular-nums">
-                      <div className={`font-medium ${att.errors <= 3 ? 'text-ok-text' : 'text-bad-text'}`}>
+                      <div className={`font-medium ${STATUS_TEXT[statusFromErrors(att.errors)]}`}>
                         {att.errors} {att.errors === 1 ? 'error' : 'errores'}
                       </div>
                       <div className="text-xs text-label-2">

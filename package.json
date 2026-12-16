@@ -1,7 +1,7 @@
 {
   "name": "aeol-permiso-b",
   "private": true,
-  "version": "1.1.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -33,7 +33,7 @@
   "description": "Tests del permiso B de la DGT",
   "build": {
     "appId": "com.aeolfork.permisob",
-    "productName": "AEOL Permiso B",
+    "productName": "AEOLfork",
     "files": [
       "dist/**",
       "electron/**",
@@ -50,7 +50,7 @@
     "nsis": {
       "oneClick": true,
       "perMachine": false,
-      "artifactName": "Instalar AEOL Permiso B.${ext}"
+      "artifactName": "Instalar AEOLfork.${ext}"
     }
   }
 }

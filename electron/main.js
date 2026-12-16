@@ -13,6 +13,9 @@ protocol.registerSchemesAsPrivileged([
   { scheme: 'app', privileges: { standard: true, secure: true, supportFetchAPI: true } },
 ]);
 
+// La app se llamaba «AEOL Permiso B»: se mantiene su carpeta para no perder el progreso
+app.setPath('userData', path.join(app.getPath('appData'), 'AEOL Permiso B'));
+
 let mainWindow = null;
 
 function serveFile(request) {
@@ -38,9 +41,9 @@ function createWindow() {
   mainWindow = new BrowserWindow({
     width: 1280,
     height: 820,
-    minWidth: 480,
+    minWidth: 420,
     minHeight: 560,
-    title: 'AEOL Permiso B',
+    title: 'AEOLfork',
     backgroundColor: '#1c1c1e',
     show: false,
     // Sin corrector, la app no descarga diccionarios y funciona sin internet
