@@ -325,6 +325,11 @@ export function App() {
     setProgress(clearProgress());
   }, []);
 
+  const handleImportProgress = useCallback((imported: UserProgress) => {
+    saveProgress(imported);
+    setProgress(imported);
+  }, []);
+
   if (loadError) {
     return (
       <div className="min-h-dvh flex items-center justify-center p-6 text-center">
@@ -402,6 +407,7 @@ export function App() {
           onStartFlagged={handleStartFlagged}
           onResumeSession={handleResumeSession}
           onResetProgress={handleResetProgress}
+          onImportProgress={handleImportProgress}
         />
       )}
 

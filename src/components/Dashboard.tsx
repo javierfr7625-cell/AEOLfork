@@ -7,6 +7,7 @@ import {
   ChevronDown,
   ChevronRight,
   CircleDashed,
+  Download,
   FileCheck2,
   Flame,
   FolderKanban,
@@ -14,11 +15,13 @@ import {
   Play,
   RotateCcw,
   Search,
+  Settings,
   Shuffle,
+  Upload,
   XCircle,
 } from 'lucide-react';
 import type { FamilySummary, TestItem, TestMode, UserProgress } from '../types';
-import { attemptKey } from '../utils/storage';
+import { attemptKey, exportProgressJson, parseImportedProgress } from '../utils/storage';
 import { Brand } from './Header';
 import { ModalDialog } from './ModalDialog';
 
@@ -34,6 +37,7 @@ interface DashboardProps {
   onStartFlagged: () => void;
   onResumeSession: () => void;
   onResetProgress: () => void;
+  onImportProgress: (progress: UserProgress) => void;
 }
 
 type FilterTab = 'all' | 'pending' | 'failed' | 'passed';
@@ -50,10 +54,15 @@ export function Dashboard({
   onStartFlagged,
   onResumeSession,
   onResetProgress,
+  onImportProgress,
 }: DashboardProps) {
   const [filter, setFilter] = useState<FilterTab>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [resetConfirmOpen, setResetConfirmOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [importFeedback, setImportFeedback] = useState<{ type: 'ok' | 'error'; text: string } | null>(
+    null
+  );
   const [expandedTemas, setExpandedTemas] = useState<Record<string, boolean>>({});
 
   const stats = useMemo(() => {
@@ -137,6 +146,41 @@ export function Dashboard({
     }
     setExpandedTemas(next);
   };
+
+  const handleExport = () => {
+    const json = exportProgressJson(progress);
+    const blob = new Blob([json], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const date = new Date().toISOString().slice(0, 10);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `aeol-progreso-${date}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    setImportFeedback({ type: 'ok', text: 'Copia de seguridad descargada en JSON.' });
+  };
+
+  const handleImportFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    e.target.value = '';
+    if (!file) return;
+    try {
+      const text = await file.text();
+      const imported = parseImportedProgress(text);
+      onImportProgress(imported);
+      setImportFeedback({ type: 'ok', text: 'Datos importados y restaurados correctamente.' });
+    } catch (err) {
+      setImportFeedback({
+        type: 'error',
+        text: err instanceof Error ? err.message : 'No se pudo importar el archivo.',
+      });
+    }
+  };
+
+  const totalAttemptsCount = useMemo(
+    () => Object.values(progress.attemptsByTest).reduce((acc, list) => acc + list.length, 0),
+    [progress.attemptsByTest]
+  );
 
   const hasErrors = stats.totalErrorQuestions > 0;
 
@@ -327,6 +371,20 @@ export function Dashboard({
 
         <h2 className="px-2 mt-5 mb-1 text-xs font-semibold text-label-2">Practicar</h2>
         <div className="space-y-0.5">{practiceRows}</div>
+
+        <div className="mt-auto pt-4 border-t border-sep">
+          <button
+            type="button"
+            onClick={() => {
+              setImportFeedback(null);
+              setSettingsOpen(true);
+            }}
+            className="w-full flex items-center gap-2.5 h-8 px-2 rounded-lg text-[13px] hover:bg-fill-hover"
+          >
+            <Settings className="w-[17px] h-[17px] text-label-2 shrink-0" />
+            <span className="font-medium">Ajustes</span>
+          </button>
+        </div>
       </aside>
 
       <main className="max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-5">
@@ -432,8 +490,18 @@ export function Dashboard({
             </span>
             <button
               type="button"
+              onClick={() => {
+                setImportFeedback(null);
+                setSettingsOpen(true);
+              }}
+              className="lg:hidden sm:ml-auto py-1 font-medium text-accent-text hover:underline"
+            >
+              Ajustes…
+            </button>
+            <button
+              type="button"
               onClick={() => setResetConfirmOpen(true)}
-              className="sm:ml-auto py-1 font-medium text-bad-text hover:underline"
+              className="lg:ml-auto py-1 font-medium text-bad-text hover:underline"
             >
               Reiniciar tests…
             </button>
@@ -526,6 +594,76 @@ export function Dashboard({
           </p>
         )}
       </main>
+
+      <ModalDialog
+        open={settingsOpen}
+        onClose={() => setSettingsOpen(false)}
+        labelledBy="settings-title"
+        maxWidthClass="max-w-md"
+      >
+        <div className="p-5">
+          <h1 id="settings-title" className="text-[17px] font-bold tracking-tight">
+            Ajustes y datos
+          </h1>
+          <p className="text-[13px] text-label-2 mt-1">
+            Exporta tu progreso en JSON para guardarlo o pásalo a otro navegador o dispositivo.
+          </p>
+
+          <dl className="mt-4 rounded-[10px] bg-fill px-3.5 divide-y divide-sep text-[13px]">
+            <div className="flex items-center justify-between py-2">
+              <dt className="text-label-2">Intentos registrados</dt>
+              <dd className="font-medium tabular-nums">{totalAttemptsCount}</dd>
+            </div>
+            <div className="flex items-center justify-between py-2">
+              <dt className="text-label-2">Preguntas falladas</dt>
+              <dd className="font-medium tabular-nums">{stats.totalErrorQuestions}</dd>
+            </div>
+            <div className="flex items-center justify-between py-2">
+              <dt className="text-label-2">Preguntas marcadas</dt>
+              <dd className="font-medium tabular-nums">{progress.flaggedQuestions.length}</dd>
+            </div>
+            <div className="flex items-center justify-between py-2">
+              <dt className="text-label-2">Mejor racha en Reto</dt>
+              <dd className="font-medium tabular-nums">{progress.bestRetoStreak}</dd>
+            </div>
+          </dl>
+
+          {importFeedback && (
+            <div
+              className={`mt-3 px-3 py-2 rounded-lg text-[13px] font-medium ${
+                importFeedback.type === 'ok'
+                  ? 'bg-ok-soft text-ok-text'
+                  : 'bg-bad-soft text-bad-text'
+              }`}
+            >
+              {importFeedback.text}
+            </div>
+          )}
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4">
+            <button type="button" onClick={handleExport} className="btn btn-primary w-full">
+              <Download className="w-4 h-4" />
+              Exportar JSON
+            </button>
+            <label className="btn w-full cursor-pointer">
+              <Upload className="w-4 h-4" />
+              Importar JSON
+              <input
+                type="file"
+                accept=".json,application/json"
+                onChange={handleImportFile}
+                className="sr-only"
+              />
+            </label>
+          </div>
+
+          <div className="flex justify-end mt-4">
+            <button type="button" className="btn" onClick={() => setSettingsOpen(false)}>
+              Cerrar
+            </button>
+          </div>
+        </div>
+      </ModalDialog>
 
       <ModalDialog
         open={resetConfirmOpen}
