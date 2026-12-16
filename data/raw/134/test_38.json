@@ -1,0 +1,1427 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "39"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100057980,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de producirse un <span title='fuego.'>incendio</span> en el <span title='interno.'>interior</span> de un túnel, ¿qué <span title='dimensión.'>medida</span> de seguridad, entre otras, adoptará el conductor?",
+      "foto": 18921,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.2 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0903",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Dejará arrancado el <span title='el que genera la fuerza del vehículo.'>motor</span> de su <span title='automóvil, turismo, camión...'>vehículo</span> y abandonará el túnel.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Apagará el <span title='el que genera la fuerza del vehículo.'>motor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> y permanecerá en su interior.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Apartará su <span title='automóvil, turismo, camión...'>vehículo</span> a la <span title='diestra.'>derecha</span> para <span title='abandonar, desistir.'>dejar</span> <span title='cruce.'>paso</span> a los servicios de emergencia.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Se aproximar&aacute; el veh&iacute;culo</strong> todo lo posible hacia <strong>la derecha</strong>, para no obstruir el paso a los veh&iacute;culos de emergencia.</p>\r\n\r\n<p><strong>Se parar&aacute; el motor</strong>, dejando <strong>la llave puesta</strong> y las <strong>puertas abiertas</strong>.</p>\r\n\r\n<p><strong>Los ocupantes</strong> abandonar&aacute;n el veh&iacute;culo dirigi&eacute;ndose r&aacute;pidamente <strong>al refugio o salida m&aacute;s pr&oacute;ximo</strong>, <strong>en sentido contrario al fuego</strong>, sin que <strong>en ning&uacute;n caso transiten por la calzada</strong> si existen zonas excluidas a la circulaci&oacute;n de veh&iacute;culos.</p>",
+      "style": "",
+      "readable": "Pregunta: En caso de producirse un incendio en el interior de un túnel, ¿qué medida de seguridad, entre otras, adoptará el conductor? Respuesta A: Dejará arrancado el motor de su vehículo y abandonará el túnel. Respuesta B: Apagará el motor del vehículo y permanecerá en su interior. Respuesta C: Apartará su vehículo a la derecha para dejar paso a los servicios de emergencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 320534,
+      "pregunta": "En un poblado, ¿está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='utilizar.'>usar</span> las advertencias acústicas?",
+      "foto": 1193833,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "01",
+      "mm_punto": "11",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 1,
+      "refLibro": "TC 2.1-2.2.1 (2-1)",
+      "refLibroRed": "2-1",
+      "video_Preg": "tntp0605",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146614064",
+      "refLibroPubli": "tc-2-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='especialmente.'>exclusivamente</span> para <span title='impedir, eludir.'>evitar</span> un accidente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, para <span title='impedir, eludir.'>evitar</span> un <span title='siniestro, golpe.'>accidente</span> o <span title='indicar, advertir.'>avisar</span> a los <span title='otros.'>demás</span> usuarios de que se realiza un servicio de urgencia.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146614064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=967c48eb86351e4155541bff5ea4d910db004ae55903b9229c1699de1ae9c2ae",
+      "daily_Preg": "k1LpV7xi1jVQHIDZ9Ey",
+      "bunny_Preg": "a3cc51ab-d1b5-4580-bb80-04579b9d978a",
+      "texts": "<p><strong>Las advertencias ac&uacute;sticas solo se podr&aacute;n utilizar</strong> (veh&iacute;culos no prioritarios)...</p>\r\n\r\n<ul>\r\n<li><strong>Tanto dentro como fuera de poblado;</strong>&nbsp;para <strong>evitar </strong>un posible <strong>accidente </strong>o <strong>atropello</strong>, cuando se realice un <strong>servicio </strong>de <strong>urgencia </strong>y de modo especial, en <strong>v&iacute;as estrechas</strong> con <strong>muchas curvas</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&Uacute;nicamente <strong>fuera de poblado;</strong>&nbsp;para <strong>advertir </strong>la <strong>intenci&oacute;n </strong>de <strong>adelantar</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>El uso del claxon est&aacute; limitado porque <strong>produce contaminaci&oacute;n ac&uacute;stica</strong>, pudiendo llegar a provocar alteraciones nerviosas a las personas que est&aacute;n expuestas a altos niveles de ruido durante cierto tiempo (atascos, obras, etc). Por ello, <strong>debe utilizarse</strong> de forma <strong>suave</strong>, con <strong>toques cortos </strong>y&nbsp;<strong>breves</strong>, quedando <strong>prohibido</strong> su <strong>uso inmotivado</strong>, exagerado o con fines distintos a los relacionados con el tr&aacute;fico (saludar, recriminar, etc).</p>",
+      "style": "",
+      "readable": "Pregunta: En un poblado, ¿está permitido usar las advertencias acústicas? Respuesta A: Sí, exclusivamente para evitar un accidente. Respuesta B: No. Respuesta C: Sí, para evitar un accidente o avisar a los demás usuarios de que se realiza un servicio de urgencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-1/?v=5_1788332968"
+    },
+    {
+      "preguntaCodigo": 90002056,
+      "pregunta": "En una <span title='espacio, lugar.'>zona</span> de <span title='trabajos.'>obras</span> se encuentra un <span title='cartel, soporte plano.'>panel</span> <span title='que indica una dirección, o un camino para ir a un lugar.'>direccional</span> provisional, ¿qué indica?",
+      "foto": 17688,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "03",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 3,
+      "refLibro": "TC 3.3-2.1 (3-3)",
+      "refLibroRed": "3-3",
+      "video_Preg": "tntp1009",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557027",
+      "refLibroPubli": "tc-3-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Advierte del <span title='riesgo.'>peligro</span> por obras.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='existencia, estancia.'>presencia</span> de una <span title='recodo.'>curva</span> y su dirección.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Prohíbe el <span title='cruce.'>paso</span> e informa <span title='encima.'>sobre</span> el <span title='orientación dentro de una dirección.'>sentido</span> de la circulación.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557027/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=194531b882d75ba4ee0d11a3fb90e3cd4ebd324fbd5dc27140e272a127c4c2fb",
+      "daily_Preg": "k1yLoM0rOYr96qDZ9NW",
+      "bunny_Preg": "a566e50f-d356-49fd-87a0-cd6918b1b14a",
+      "texts": "<p><strong><span class=\"tcolor1\">Panel direccional provisional</span></strong></p>\r\n\r\n<p><span class=\"tcolor1\">Proh&iacute;be</span> el <span class=\"tcolor1\"> paso</span> e <span class=\"tcolor1\"> informa</span> sobre el <span class=\"tcolor1\"> sentido</span> de circulaci&oacute;n.</p>",
+      "style": "",
+      "readable": "Pregunta: En una zona de obras se encuentra un panel direccional provisional, ¿qué indica? Respuesta A: Advierte del peligro por obras. Respuesta B: La presencia de una curva y su dirección. Respuesta C: Prohíbe el paso e informa sobre el sentido de la circulación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-3/?v=5_1788346422"
+    },
+    {
+      "preguntaCodigo": 745632,
+      "pregunta": "Al <span title='empezar a circular.'>incorporarse</span> a una <span title='tipo de carretera con dos calzadas.'>autopista</span> por un <span title='parte de la calzada.'>carril</span> de aceleración, ¿qué debe hacer?",
+      "foto": 16542,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 2,
+      "refLibro": "TC 2.2-2 (2-2.1)",
+      "refLibroRed": "2-2.1",
+      "video_Preg": "tnt0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Acelerar; los vehículos que circulan por la <span title='tipo de carretera con dos calzadas.'>autopista</span> deben ceder el paso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Acelerar <span title='indica límite o tope.'>hasta</span> alcanzar la <span title='rapidez, celeridad.'>velocidad</span> máxima permitida de la vía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Ceder el <span title='cruce.'>paso</span> e <span title='empezar a circular.'>incorporarse</span> a una <span title='rapidez, celeridad.'>velocidad</span> adecuada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando la <strong> incorporaci&oacute;n</strong> se realice utilizando un <strong> carril de aceleraci&oacute;n</strong>, el conductor deber&aacute;:<br>&nbsp;</p>\r\n<ol>\r\n<li><strong>Asegurarse</strong> al principio del carril de que puede hacerlo sin peligro.</li>\r\n<li><strong>Ceder el paso</strong> a los que circulen por la v&iacute;a a la que pretende incorporarse, llegando a <strong>detenerse</strong>, si fuera necesario, <strong>al principio del carril</strong>.</li>\r\n<li><strong>Acelerar</strong> hasta alcanzar la velocidad adecuada al final del carril para incorporarse a la v&iacute;a sin peligro.</li>\r\n</ol>\r\n\r\n\r\n<p><em>Es importante tomar la decisi&oacute;n al principio del carril, ya que cuanto m&aacute;s avance, menos espacio quedar&aacute; para acelerar y adecuar la velocidad a la del resto de veh&iacute;culos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Al incorporarse a una autopista por un carril de aceleración, ¿qué debe hacer? Respuesta A: Acelerar; los vehículos que circulan por la autopista deben ceder el paso. Respuesta B: Acelerar hasta alcanzar la velocidad máxima permitida de la vía. Respuesta C: Ceder el paso e incorporarse a una velocidad adecuada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-2/?v=5_1788332987"
+    },
+    {
+      "preguntaCodigo": 100058026,
+      "pregunta": "En una motocicleta, ¿cuánto puede sobresalir, por su parte <span title='anterior.'>delantera</span> y por la posterior, la <span title='mercancías, cosas que se transportan.'>carga</span> transportada?",
+      "foto": 1193349,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "12",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.4 (5-2.4)",
+      "refLibroRed": "5-2.4",
+      "video_Preg": "tntp1611",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304548",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "Nada por <span title='adelante.'>delante</span> y <span title='indica límite o tope.'>hasta</span> 0,25 metros por detrás.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Nada, no puede <span title='salir por encima del límite.'>sobresalir</span> la <span title='mercancías, cosas que se transportan.'>carga</span> ni por <span title='adelante.'>delante</span> ni por detrás.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Hasta 0,25 metros tanto por <span title='adelante.'>delante</span> como por detrás.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304548/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9c7ac5d94aea99074c7c579a1ee9d8864685b1b0c6ec3aa6470fe7435f2e2d01",
+      "daily_Preg": "k4XNf0XcegQSp4DZ9NM",
+      "bunny_Preg": "7fb0a5cc-8ebe-4609-94a7-8ff0a3a4c6e2",
+      "texts": "<p>En los veh&iacute;culos de <strong> anchura inferior a un metro</strong> (motos, ciclomotores, etc.), la carga podr&aacute; sobresalir:</p>\r\n\r\n<ul>\r\n<li><strong>0,25</strong> metros por la parte <strong> trasera</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>0,50</strong> metros a <strong> cada lado</strong> de su eje longitudinal.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos veh&iacute;culos <strong>la carga no podr&aacute; sobresalir por la parte delantera</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En una motocicleta, ¿cuánto puede sobresalir, por su parte delantera y por la posterior, la carga transportada? Respuesta A: Nada por delante y hasta 0,25 metros por detrás. Respuesta B: Nada, no puede sobresalir la carga ni por delante ni por detrás. Respuesta C: Hasta 0,25 metros tanto por delante como por detrás.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 90008161,
+      "pregunta": "Cuando se padece una alergia <span title='relacionado con la respiración'>respiratoria</span> es conveniente...",
+      "foto": 1191068,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.1 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "TNTP1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "conducir con las ventanillas abiertas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "seguir el tratamiento y consejo de su médico.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "viajar al amanecer.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p>Los s&iacute;ntomas de esta enfermedad suelen ser muy similares a los de un simple resfriado: ojos llorosos, visi&oacute;n borrosa, necesidad de sonarse constantemente, estornudos, fatiga, dolores de cabeza, etc, y&nbsp;<strong>pueden producir</strong> <strong> errores</strong> en el <strong> c&aacute;lculo de las distancias</strong> y una<strong> menor capacidad para mantener la concentraci&oacute;n </strong> en el tr&aacute;fico, adem&aacute;s de la somnolencia que puede provocar los antihistam&iacute;nicos utilizados para aliviar los s&iacute;ntomas.</p>\r\n\r\n<p><strong><em>Una enfermedad respiratoria sin el debido tratamiento (resfriado, alergia, etc), puede causar en el conductor somnolencia, p&eacute;rdida de atenci&oacute;n y de concentraci&oacute;n.</em></strong></p>\r\n\r\n<div><strong>Consejos para conductores al&eacute;rgicos:</strong></div>\r\n<ul>\r\n<li>Circular con las ventanas cerradas y no utilizar la ventilaci&oacute;n exterior, salvo que el veh&iacute;culo tenga filtro antipolen.</li>\r\n<li>No poner fuerte el aire acondicionado.</li>\r\n<li>Mantener limpio el habit&aacute;culo y el filtro antipolen.</li>\r\n<li>No consumir alcohol junto con medicaci&oacute;n.</li>\r\n<li>Intentar no realizar viajes demasiado largos.</li>\r\n<li>Utiliza gafas de sol.</li>\r\n<li>Evita conducir al amanecer y por zonas h&uacute;medas.</li>\r\n<li>No automedicarse.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Cuando se padece una alergia respiratoria es conveniente... Respuesta A: conducir con las ventanillas abiertas. Respuesta B: seguir el tratamiento y consejo de su médico. Respuesta C: viajar al amanecer.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 6359,
+      "pregunta": "Si el <span title='mecanismo.'>sistema</span> de navegación del GPS es portátil, ¿qué es recomendable?",
+      "foto": 1192935,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "22",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-5.1 (7-2.5)",
+      "refLibroRed": "7-2.5",
+      "video_Preg": "tntp1917",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304587",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Colocar los cables de conexión de <span title='figura, imagen.'>forma</span> que no entorpezcan la conducción.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Colocarlo en el salpicadero, en el <span title='sitio, espacio, paraje.'>lugar</span> en que se encuentre el airbag.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Seguir <span title='en todos los casos o situaciones.'>siempre</span> sus instrucciones, aunque estén en <span title='lo contrario, desacuerdo, incompatible, opuesto.'>contradicción</span> con la señalización.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304587/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=1c7a17e4d14b17754115d463decc4d1031969030de1df331e22c16fc758b96e6",
+      "daily_Preg": "k2Zh2opckAgU4hDZ9Nc",
+      "bunny_Preg": "dadfd6db-bc7e-4fca-b396-e8f3e76cd1ab",
+      "texts": "<p>Los navegadores pueden ser una gran ayuda para el conductor,<strong> </strong> pero tambi&eacute;n <strong> pueden suponer una importante causa de distracci&oacute;n</strong>, si no se hace un buen uso de ellos. Siguiendo las recomendaciones que se detallan a continuaci&oacute;n, se reduce&nbsp;la posibilidad de tener un accidente debido a su utilizaci&oacute;n...</p>\r\n\r\n<ul>\r\n<li><strong>Programa el navegador GPS antes de iniciar el viaje </strong> (ruta, limitaciones de velocidad, etc.). Manejar un GPS mientras se conduce, es muy peligroso, ya que nos distrae de la conducci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>Aunque el sistema de navegaci&oacute;n puede ayudarnos a controlar la velocidad, la principal fuente de informaci&oacute;n debe ser siempre el veloc&iacute;metro.</em></strong></p>\r\n\r\n\r\n<ul>\r\n<li><strong>Escucha las instrucciones de voz y evita mirar la pantalla. </strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>F&iacute;jate en la se&ntilde;alizaci&oacute;n, el estado de la carretera y del tr&aacute;fico</strong>. Aunque el navegador suele aconsejar el camino m&aacute;s adecuado en cada momento, <strong> el criterio del conductor debe prevalecer en todo momento.</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si el navegador es<strong> port&aacute;til</strong>:\r\n<ul>\r\n<li>Utiliza el <strong> soporte adecuado</strong> al dispositivo.</li>\r\n<li>Colocarlo a una <strong> altura correcta</strong>, <strong> sin que entorpezca la visi&oacute;n</strong> de la carretera, y en un lugar que permita consultarlo <strong> sin tener que apartar la vista</strong> de la conducci&oacute;n. El GPS no debe estar <strong> nunca cerca de un airbag</strong>, ya que puede dificultar su apertura y poner en peligro a los ocupantes del veh&iacute;culo.</li>\r\n<li>Distribuye <strong> los cables</strong> de manera que <strong> no entorpezcan</strong> la conducci&oacute;n, especialmente al manejo del volante y de la palanca del cambio de velocidades.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si el sistema de navegación del GPS es portátil, ¿qué es recomendable? Respuesta A: Colocar los cables de conexión de forma que no entorpezcan la conducción. Respuesta B: Colocarlo en el salpicadero, en el lugar en que se encuentre el airbag. Respuesta C: Seguir siempre sus instrucciones, aunque estén en contradicción con la señalización.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 85209422,
+      "pregunta": "En este cruce, ¿puede <span title='entrar.'>pasar</span> cuando se enciende la <span title='iluminación.'>luz</span> verde?",
+      "foto": 1192575,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-2.5 (1-5.1)",
+      "refLibroRed": "1-5.1",
+      "video_Preg": "tntp0503",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148985201",
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, siempre, porque tengo preferencia.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero debo <span title='aguardar.'>esperar</span> <span title='indica límite o tope.'>hasta</span> poder <span title='entrar.'>pasar</span> sin bloquearlo.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero debo ceder el <span title='cruce.'>paso</span> a los vehículos de la derecha.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148985201/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=92892b4a631ff68426be3d4d430499697e50ef4ee70793a6b521137962ac1d98",
+      "daily_Preg": "k7d8I5hESe08TCDZ9Aw",
+      "bunny_Preg": "f137cd1b-df24-43eb-84b0-4f54647188c5",
+      "texts": "<p><strong>Aun</strong> cuando <strong>goce de prioridad</strong> de paso, <strong> ning&uacute;n conductor</strong> deber&aacute;<strong>&nbsp;penetrar</strong> en una intersecci&oacute;n, en un <strong>paso para peatones</strong> o en un&nbsp;<strong>paso para ciclistas</strong>, <strong>si </strong>la situaci&oacute;n de la circulaci&oacute;n es tal que, previsiblemente <strong>pueda&nbsp;quedar</strong> <strong> detenido</strong>&nbsp;de forma que <strong>impida</strong> u obstruya&nbsp;la <strong>circulaci&oacute;n transversal</strong>.<br><br>Si esto ocurre, el&nbsp;conductor que tenga<strong>&nbsp;detenido</strong>&nbsp;su <strong>veh&iacute;culo </strong>en una <strong>intersecci&oacute;n </strong>regulada por <strong>sem&aacute;foros </strong>y su situaci&oacute;n <strong>sea </strong>un&nbsp;<strong>obst&aacute;culo </strong>para&nbsp;la circulaci&oacute;n, <strong>deber&aacute; salir </strong> <strong>de aqu&eacute;lla sin esperar a que se permita&nbsp;la circulaci&oacute;n en la direcci&oacute;n que se propone tomar</strong>, siempre que al hacerlo no entorpezca la marcha de los que avancen en sentido permitido.</p>",
+      "style": "",
+      "readable": "Pregunta: En este cruce, ¿puede pasar cuando se enciende la luz verde? Respuesta A: Sí, siempre, porque tengo preferencia. Respuesta B: Sí, pero debo esperar hasta poder pasar sin bloquearlo. Respuesta C: Sí, pero debo ceder el paso a los vehículos de la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90006554,
+      "pregunta": "¿Quién debe <span title='utilizar.'>usar</span> los cinturones de <span title='control, protección.'>seguridad</span> en un autobús?",
+      "foto": 1191613,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-1.1.1 (5-1.1.1)",
+      "refLibroRed": "5-1.1.1",
+      "video_Preg": "tntp1603",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304565",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "El <span title='el que conduce el vehículo.'>conductor</span> solamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Además del conductor, los pasajeros de más de 3 años de edad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Todos los pasajeros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304565/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ae856f3a2ed3278071488202eb0d27c288ba3214630e293ffcdc84d73db20556",
+      "daily_Preg": "k6N1BkP714o2V2DZ9Ni",
+      "bunny_Preg": "7144e85e-f6f5-45ff-870d-ffaf2ad5ae45",
+      "texts": "<p>El conductor y los ocupantes de los veh&iacute;culos estar&aacute;n obligados a utilizar, debidamente abrochados, los <strong> cinturones de seguridad homologados</strong>, tanto en la circulaci&oacute;n por v&iacute;as urbanas como interurbanas. No ser&aacute; exigible en aquellos veh&iacute;culos que no los tengan instalados. <br><br><br>En los veh&iacute;culos de <strong> m&aacute;s de nueve plazas</strong>, el <strong> conductor</strong>, el gu&iacute;a o la persona encargada del grupo, a trav&eacute;s de medios audiovisuales o mediante letreros o pictogramas colocados en lugares visibles de cada asiento, <strong> informar&aacute; </strong> a los pasajeros de la <strong> obligaci&oacute;n </strong> de llevar abrochados los cinturones de seguridad u otros sistemas de retenci&oacute;n infantil homologados. <br><br>Los <strong> menores de edad </strong> de estatura igual o inferior a 135 cm <strong> de tres o m&aacute;s a&ntilde;os</strong>, deber&aacute;n utilizar <strong> sistemas de retenci&oacute;n infantil homologados </strong> debidamente adaptados a su talla y peso. <strong> Cuando no se disponga </strong> de estos sistemas utilizar&aacute;n los <strong> cinturones de seguridad adecuados</strong>. <br>�</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Quién debe usar los cinturones de seguridad en un autobús? Respuesta A: El conductor solamente. Respuesta B: Además del conductor, los pasajeros de más de 3 años de edad. Respuesta C: Todos los pasajeros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 852116291,
+      "pregunta": "En una intersección, un <span title='automóvil, turismo, camión...'>vehículo</span> parece que va a incumplir la <span title='preferencia.'>prioridad</span> de paso, ¿qué puede <span title='efectuar, realizar.'>hacer</span> para anticiparse a un <span title='realizable, alcanzable.'>posible</span> peligro?",
+      "foto": 5169,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "10",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 10,
+      "capitulo": 1,
+      "refLibro": "TC 10-1.2 (10-2.1)",
+      "refLibroRed": "10-2.1",
+      "video_Preg": "tntp2401",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568581",
+      "refLibroPubli": "tc-10",
+      "opciones": [
+        {
+          "respuesta": "Continuar la marcha, porque en <span title='ocasión, situación, circunstancia.'>caso</span> de <span title='siniestro, golpe.'>accidente</span> la culpa será del <span title='distinto.'>otro</span> conductor.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Acelerar para <span title='acercarse, entrar.'>llegar</span> <span title='delante.'>antes</span> a la <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> que el <span title='distinto.'>otro</span> vehículo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Colocar el pie <span title='encima.'>sobre</span> el <span title='palanca de pie.'>pedal</span> de freno, sin presionarlo, por si hubiese que frenar.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568581/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a276963de897390c345e881ff5c85b8d10e1bd7431abc7fe5e67e137c56f7b4e",
+      "daily_Preg": "k67IzJyRTkp5DNDZ9Jk",
+      "bunny_Preg": "85ec1bd5-f463-462c-9895-3de4931a4a7f",
+      "texts": "<p>Para disponer de <strong> tiempo suficiente</strong><strong> </strong> para evitar riesgos, y <strong> reducir la distancia</strong><strong> </strong> que se recorre antes de reaccionar ante posibles imprevistos, se recomienda...</p>\r\n\r\n<ul>\r\n<li><strong>Desconfiar de los dem&aacute;s y prepararse para actuar.</strong>&nbsp;Se <strong> puede reducir</strong><strong> </strong> sensiblemente<strong> el tiempo de reacci&oacute;n</strong> si imaginamos qu&eacute; ser&iacute;a lo peor<strong> </strong> que podr&iacute;a ocurrir y nos preparamos para ello (por ejemplo, colocando el pie sobre el pedal de freno, sin llegar a presionar).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Adaptar la velocidad a las circunstancias.</strong><strong>&nbsp;</strong>Para anticiparse a los riesgos y detener el veh&iacute;culo con seguridad, es necesario circular siempre a una velocidad adecuada a las circunstancias.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Hacerse ver y entender.</strong><strong>&nbsp;</strong>Los dem&aacute;s conductores tambi&eacute;n deben poder anticiparse a nuestro comportamiento. Por ello, debe <strong> se&ntilde;alizar</strong><strong> </strong> con antelaci&oacute;n <strong> las maniobras</strong><strong> </strong> que quiera realizar y mantener la se&ntilde;alizaci&oacute;n hasta terminarla. Tambi&eacute;n debe hacer un uso adecuado del sistema de <strong> iluminaci&oacute;n</strong>, sobre todo cuando las condiciones de luminosidad son desfavorables. Adem&aacute;s, se <strong> debe</strong> <strong> evitar</strong> <strong> caer en los &aacute;ngulos muertos</strong><strong> </strong> de los retrovisores de otros veh&iacute;culos, especialmente si son veh&iacute;culos pesados.</li>\r\n</ul>\r\n\r\n\r\n<p><em><strong>Un conductor preventivo es consciente de que todos cometemos errores y se anticipa al riesgo.</strong></em></p>",
+      "style": "",
+      "readable": "Pregunta: En una intersección, un vehículo parece que va a incumplir la prioridad de paso, ¿qué puede hacer para anticiparse a un posible peligro? Respuesta A: Continuar la marcha, porque en caso de accidente la culpa será del otro conductor. Respuesta B: Acelerar para llegar antes a la intersección que el otro vehículo. Respuesta C: Colocar el pie sobre el pedal de freno, sin presionarlo, por si hubiese que frenar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-10/?v=5_1788348836"
+    },
+    {
+      "preguntaCodigo": 90007897,
+      "pregunta": "La <span title='deber.'>obligación</span> de <span title='abandonar, desistir.'>dejar</span> <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> <span title='bastante.'>suficiente</span> para <span title='autorizar dejar hacer.'>permitir</span> el adelantamiento no será aplicable...",
+      "foto": 1193644,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "donde esté prohibido el adelantamiento.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "en vías con un <span title='solo.'>único</span> <span title='parte de la calzada.'>carril</span> para cada sentido.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "en carreteras convencionales.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Ser&aacute; suficiente mantener una <strong>distancia para no colisionar</strong>:</p>\r\n\r\n<ul>\r\n<li>En <strong>poblado</strong>.</li>\r\n<li>Donde est&eacute; <strong>prohibido adelantar</strong>.</li>\r\n<li>Donde hubiese <strong>m&aacute;s de un carril en el mismo sentido</strong>.</li>\r\n<li>Cuando la <strong>circulaci&oacute;n </strong>est&eacute; <strong>saturada</strong>.</li>\r\n<li>Cuando se <strong>tenga la intenci&oacute;n de adelantar</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>La separaci&oacute;n <strong>m&iacute;nima </strong>que se debe mantener puede indicarse con la se&ntilde;al (R-300) Separaci&oacute;n m&iacute;nima. Esta separaci&oacute;n <strong>no podr&aacute; ser inferior</strong> a la que se indique en la se&ntilde;al, <strong>excepto para adelantar</strong>. Si aparece sin indicaci&oacute;n de metros, recuerda que debe guardar la distancia de seguridad.</p>",
+      "style": "",
+      "readable": "Pregunta: La obligación de dejar espacio suficiente para permitir el adelantamiento no será aplicable... Respuesta A: donde esté prohibido el adelantamiento. Respuesta B: en vías con un único carril para cada sentido. Respuesta C: en carreteras convencionales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 320621,
+      "pregunta": "Cuando se realiza una inmovilización para parar o <span title='aparcar.'>estacionar</span> deberá utilizarse el <span title='señal.'>indicador</span> de dirección...",
+      "foto": 1193604,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0907",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295236",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "del <span title='costado.'>lado</span> izquierdo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "correspondiente al <span title='costado.'>lado</span> en el que se pare o estacione.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "del <span title='costado.'>lado</span> derecho.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295236/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=df5b755cb0ce84d802339a2460e7d6d33fbc9ed28d0aba053ef1ff8811a59bca",
+      "daily_Preg": "k3zCd89FwKckPSDZ9Om",
+      "bunny_Preg": "727a9d03-b067-4af6-a447-61f09824e10c",
+      "texts": "<p>1&deg;&nbsp;<strong>Observar</strong>&nbsp;que puede hacerlo sin entorpecer ni poner en peligro a los dem&aacute;s.</p>\r\n\r\n<p>2&deg;&nbsp;<strong>Se&ntilde;alizar</strong>&nbsp;con el intermitente o el brazo en la posici&oacute;n adecuada y, si reduce la velocidad considerablemente, con la luz de freno o el brazo movi&eacute;ndolo de arriba abajo.</p>\r\n\r\n<p>3&deg;&nbsp;<strong>Realizar</strong>&nbsp;la maniobra,&nbsp;reduciendo progresivamente la velocidad y <strong>teniendo en cuenta&nbsp;el lugar y la forma de colocar el veh&iacute;culo</strong>, <strong>las prohibiciones</strong> que puedan existir y <strong>las precauciones necesarias</strong> para que el veh&iacute;culo quede bien inmovilizado.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando se realiza una inmovilización para parar o estacionar deberá utilizarse el indicador de dirección... Respuesta A: del lado izquierdo. Respuesta B: correspondiente al lado en el que se pare o estacione. Respuesta C: del lado derecho.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100057617,
+      "pregunta": "Cuando la <span title='mercancías, cosas que se transportan.'>carga</span> sobresale de un vehículo, ¿es obligatorio señalizarla con el <span title='cartel, soporte plano.'>panel</span> de la imagen?",
+      "foto": 18370,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "13",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.5.1 (5-2.5.1)",
+      "refLibroRed": "5-2.5.1",
+      "video_Preg": "tntp1613",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304551",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "No, excepto para los vehículos destinados al <span title='traslado.'>transporte</span> de mercancías.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo es obligatorio si la <span title='mercancías, cosas que se transportan.'>carga</span> sobresale por la parte trasera.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, para todo <span title='clase, modelo.'>tipo</span> de vehículos, pero solo cuando la <span title='mercancías, cosas que se transportan.'>carga</span> sea indivisible.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304551/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=cd45b126c8f7a9af6c9f7d9d2d7c849af9a52e834194c727e3e088c9c0365167",
+      "daily_Preg": "k1YzeZ87powpC7DZ9Oa",
+      "bunny_Preg": "3c6dd703-f942-41e2-80cc-2a708248be7f",
+      "texts": "<p>De <strong> d&iacute;a</strong> y con tiempo claro:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Por la parte&nbsp;<strong>delantera,</strong> <strong> no</strong> es necesario.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Por la parte&nbsp;<strong>trasera,</strong>&nbsp;se colocar&aacute; <strong> 1 </strong>o <strong> 2 paneles&nbsp;</strong>(V-20).\r\n\r\n\t<ul>\r\n\t\t<li>Se colocar&aacute;n <strong>2 paneles</strong> en los extremos de la carga <strong>cuando sobresalga</strong> longitudinalmente <strong>por toda la anchura de la parte trasera</strong> del veh&iacute;culo. Sus <strong>franjas formar&aacute;n</strong> una geometr&iacute;a de <strong>V invertida</strong>.</li>\r\n\t</ul>\r\n\t</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: Cuando la carga sobresale de un vehículo, ¿es obligatorio señalizarla con el panel de la imagen? Respuesta A: No, excepto para los vehículos destinados al transporte de mercancías. Respuesta B: Solo es obligatorio si la carga sobresale por la parte trasera. Respuesta C: Sí, para todo tipo de vehículos, pero solo cuando la carga sea indivisible.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 85209486,
+      "pregunta": "Para contaminar lo menos <span title='realizable, alcanzable.'>posible</span> es recomendable...",
+      "foto": 1192581,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "10",
+      "mm_subMenu": "09",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 10,
+      "capitulo": 1,
+      "refLibro": "TC 10-2.4 (10-2.4)",
+      "refLibroRed": "10-2.4",
+      "video_Preg": "tntp2405",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568553",
+      "refLibroPubli": "tc-10",
+      "opciones": [
+        {
+          "respuesta": "mantener <span title='en todos los casos o situaciones.'>siempre</span> la misma velocidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "utilizar lo menos <span title='realizable, alcanzable.'>posible</span> el <span title='traslado.'>transporte</span> público.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "mantener la <span title='rapidez, celeridad.'>velocidad</span> lo más <span title='igual, semejante, homogéneo, equivalente, idéntico.'>uniforme</span> <span title='realizable, alcanzable.'>posible</span> evitando acelerones y frenazos innecesarios.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568553/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=25393060f3dc45d9e890645f7b60bf28f6a8df03ab44e26101508a4bdc0fb6ec",
+      "daily_Preg": "k8Kp5z24B7lolVDZ9JE",
+      "bunny_Preg": "45aae2d3-746b-41f7-b025-311cb17cca02",
+      "texts": "<p>Tanto <strong>el consumo de combustible</strong> como <strong>las emisiones contaminantes aumentan con la velocidad</strong> (al aumentar la velocidad aumenta la resistencia a la rodadura y la resistencia al aire). Por ello, se recomienda circular a una velocidad moderada y adecuada a las circunstancias.</p>\r\n\r\n<p>Adem&aacute;s, para conseguir una conducci&oacute;n eficiente <strong>debe mantenerse la velocidad lo m&aacute;s uniforme posible, evitando acelerones y frenazos innecesarios</strong> (hay que mantener una media de <strong>velocidad constante</strong> durante el mayor tiempo posible).</p>\r\n\r\n<p>Esto se consigue con las <strong> t&eacute;cnicas de visi&oacute;n, anticipaci&oacute;n y espacio</strong><strong> </strong> de la conducci&oacute;n preventiva.</p>\r\n\r\n\r\n<p><strong><em>Si se aleja del veh&iacute;culo de delante podr&aacute; mantener una velocidad m&aacute;s constante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: Para contaminar lo menos posible es recomendable... Respuesta A: mantener siempre la misma velocidad. Respuesta B: utilizar lo menos posible el transporte público. Respuesta C: mantener la velocidad lo más uniforme posible evitando acelerones y frenazos innecesarios.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-10/?v=5_1788348836"
+    },
+    {
+      "preguntaCodigo": 100111559,
+      "pregunta": "Estaciona en el arcén de una <span title='tramo de carretera que atraviesa una población.'>travesía</span> insuficientemente iluminada, ¿qué luces debe <span title='abandonar, desistir.'>dejar</span> encendidas?",
+      "foto": 1194878,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "04",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 4,
+      "capitulo": 1,
+      "refLibro": "TC 4-1.1.1 (4-1.1.1)",
+      "refLibroRed": "4-1.1.1",
+      "video_Preg": "tntp1503",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304497",
+      "refLibroPubli": "tc-4",
+      "opciones": [
+        {
+          "respuesta": "Ninguna.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Las luces de <span title='situación, ubicación.'>posición</span> o las de estacionamiento.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Las luces de corto <span title='choque por detrás.'>alcance</span> y las de emergencia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304497/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=e4266b637410713343b044153918be9f6f3dc8a46502dc06828d2c519999706b",
+      "daily_Preg": "k4nuURabZNqDIMDZ9Oc",
+      "bunny_Preg": "38dc73fb-ecab-44d1-b8fd-94c9a84fcff5",
+      "texts": "<p><strong>Deber&aacute;n dejar encendidas las luces de posici&oacute;n</strong> los veh&iacute;culos que se encuentren entre el ocaso y la salida del sol (<strong>de noche</strong>), <strong>o</strong> bajo <strong>condiciones</strong> meteorol&oacute;gicas o ambientales <strong>que disminuyan sensiblemente la visibilidad</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Inmovilizados</strong> en la calzada o arc&eacute;n de cualquier v&iacute;a (incluidos los t&uacute;neles, pasos inferiores, tramos afectados por la se&ntilde;al t&uacute;nel y los lugares cerrados).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Estacionados</strong>:\r\n<ul>\r\n<li>En el <strong>arc&eacute;n no transitable de una v&iacute;a interurbana</strong>.</li>\r\n<li>En la <strong>calzada o arc&eacute;n de una traves&iacute;a insuficientemente iluminada</strong> (<strong>pueden sustituirse</strong> por las <strong>luces de estacionamiento</strong>, o por las luces de posici&oacute;n del lado correspondiente a la calzada, cuando&nbsp;el estacionamiento sea&nbsp;<strong>en l&iacute;nea</strong>).</li>\r\n<li>En la <strong>calzada o arc&eacute;n de una v&iacute;a urbana</strong>, cuando la <strong>iluminaci&oacute;n no permita</strong> a otros usuarios <strong>distinguir</strong> al veh&iacute;culo a suficiente distancia.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s,&nbsp;<strong>las luces de posici&oacute;n deben encenderse</strong> autom&aacute;ticamente <strong>siempre que</strong> el veh&iacute;culo <strong>tenga encendida la luz de cruce, carretera o antiniebla</strong>. Por ello, las llevar&aacute;n encendidas todos los veh&iacute;culos que circulen entre el ocaso y la salida del sol, cuando las condiciones meteorol&oacute;gicas o ambientales disminuyan sensiblemente la visibilidad y al circular por t&uacute;neles, pasos inferiores o tramos de v&iacute;a afectados por la se&ntilde;al t&uacute;nel.</p>",
+      "style": "",
+      "readable": "Pregunta: Estaciona en el arcén de una travesía insuficientemente iluminada, ¿qué luces debe dejar encendidas? Respuesta A: Ninguna. Respuesta B: Las luces de posición o las de estacionamiento. Respuesta C: Las luces de corto alcance y las de emergencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-4/?v=5_1788346814"
+    },
+    {
+      "preguntaCodigo": 85208174,
+      "pregunta": "¿Qué produce más distracciones en la conducción?",
+      "foto": 1191557,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "20",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-5.1 (7-2.5)",
+      "refLibroRed": "7-2.5",
+      "video_Preg": "tntp1917",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304587",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Escuchar la radio.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Usar el teléfono móvil.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Observar las señales.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304587/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=1c7a17e4d14b17754115d463decc4d1031969030de1df331e22c16fc758b96e6",
+      "daily_Preg": "k2Zh2opckAgU4hDZ9Nc",
+      "bunny_Preg": "dadfd6db-bc7e-4fca-b396-e8f3e76cd1ab",
+      "texts": "<p>La principal causa de distracciones son los factores relacionados con el estado psicof&iacute;sico y el&nbsp;comportamiento del conductor, como:</p>\r\n\r\n<ul>\r\n<li>La<strong> fatiga </strong> y la<strong> somnolencia</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El<strong> estr&eacute;s</strong>, la<strong> ansiedad </strong> o la<strong> depresi&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> edad avanzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El consumo de<strong> alcohol</strong>,<strong> drogas</strong> y algunos <strong> f&aacute;rmacos</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Caracter&iacute;sticas de su personalidad</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Comportamientos que requieren la atenci&oacute;n</strong> del conductor<strong> </strong> durante demasiado tiempo (conductas interferentes), como por ejemplo:\r\n<ul>\r\n<li>Usar el <strong> tel&eacute;fono m&oacute;vil </strong> (es la conducta que produce m&aacute;s distracciones).</li>\r\n<li>Mirar un mapa, seguir indicaciones o manipular un<strong>&nbsp;GPS</strong> para llegar a un destino. No obstante, este dispositivo es <strong>compatible con la atenci&oacute;n permanente</strong>&nbsp;a la conducci&oacute;n.</li>\r\n<li>Manipular el <strong> aparato de m&uacute;sica.</strong></li>\r\n<li><strong>Pensar </strong> en cosas ajenas al tr&aacute;fico que requieran mucha concentraci&oacute;n.</li>\r\n<li>Concentrar la atenci&oacute;n en una <strong> conversaci&oacute;n o discutir</strong> con un acompa&ntilde;ante.</li>\r\n<li><strong>Girar la cabeza </strong> para hablar con un pasajero.</li>\r\n<li><strong>Jugar </strong> con un ni&ntilde;o o con los acompa&ntilde;antes.</li>\r\n<li>Expulsar a un <strong> insecto </strong> del veh&iacute;culo.</li>\r\n<li><strong>Comer, beber o fumar </strong> conduciendo.</li>\r\n<li><strong>Mirarse en el espejo</strong> retrovisor o quedarse mirando a alg&uacute;n <strong> objeto del entorno de la v&iacute;a</strong>,<strong> </strong> como por ejemplo, los <strong> carteles publicitarios</strong>.</li>\r\n<li><strong>Buscar </strong> un lugar para estacionar o<strong> </strong> informaciones en la v&iacute;a, como un hotel, un restaurante, etc.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<p><br><strong><em>Para conducir de forma segura, debe centrar toda su atenci&oacute;n en la tarea de la conducci&oacute;n.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué produce más distracciones en la conducción? Respuesta A: Escuchar la radio. Respuesta B: Usar el teléfono móvil. Respuesta C: Observar las señales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 884565,
+      "pregunta": "Este pictograma incluido en el envase de un medicamento, ¿permite la conducción de vehículos mientras dure el tratamiento con el mismo?",
+      "foto": 1194900,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "17",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.2 (7-2.3.2)",
+      "refLibroRed": "7-2.3.2",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, aunque advierte de posibles efectos secundarios que afectan a la conducción.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, indica que el medicamento no tiene efectos secundarios negativos para la conducción.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, su ingesta es incompatible con la conducción de vehículos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p><strong>Precauciones</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Conducir automedicado</strong> puede ser <strong>muy peligroso por los efectos secundarios</strong> de algunos medicamentos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Consultar al m&eacute;dico</strong> o al farmac&eacute;utico y <strong>leer el prospecto</strong> por si afectan a la conducci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Seguir la pauta</strong> marcada por el m&eacute;dico, en cuanto a horas de toma y dosis.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No mezclar medicamentos</strong>, si no lo ha indicado el m&eacute;dico.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Al inicio</strong> de cualquier tratamiento hay que <strong>ser muy prudente</strong> y conducir solo cuando sea necesario. No obstante, debemos evitarlo bajo tratamientos con algunos psicof&aacute;rmacos u otros medicamentos que produzcan sue&ntilde;o.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No mezclar medicamentos con alcohol</strong>. Se pueden potenciar muchos de sus efectos secundarios, como la somnolencia.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuidado con el caf&eacute; u otras sustancias, pueden alterar los efectos de los medicamentos.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, es importante saber que<strong> todas las personas no reaccionan igual ante los tratamientos</strong> farmacol&oacute;gicos.</p>\r\n\r\n<p>Existen <strong> circunstancias individuales</strong>, como la edad, el h&aacute;bito de consumo, el estado f&iacute;sico, la fatiga o estar en ayunas, que <strong> pueden variar el efecto de los f&aacute;rmacos</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Este pictograma incluido en el envase de un medicamento, ¿permite la conducción de vehículos mientras dure el tratamiento con el mismo? Respuesta A: Sí, aunque advierte de posibles efectos secundarios que afectan a la conducción. Respuesta B: Sí, indica que el medicamento no tiene efectos secundarios negativos para la conducción. Respuesta C: No, su ingesta es incompatible con la conducción de vehículos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100086712,
+      "pregunta": "¿Qué significa esta <span title='signo.'>señal</span> situada a la <span title='acceso.'>entrada</span> de una calle?",
+      "foto": 1194904,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "10",
+      "mm_subMenu": "12",
+      "mm_punto": "01",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 10,
+      "capitulo": 1,
+      "refLibro": "TC 10-3.1",
+      "refLibroRed": "",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-10",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Entrada prohibida a todos los vehículos excepto motocicletas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Zona de bajas emisiones.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Entrada prohibida a todos los vehículos a motor.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Se entiende por zona de baja emisi&oacute;n el &aacute;mbito delimitado por una Administraci&oacute;n p&uacute;blica, en ejercicio de sus competencias, dentro de su territorio, de car&aacute;cter continuo, y en el que se aplican <strong>restricciones de acceso, circulaci&oacute;n y estacionamiento de veh&iacute;culos</strong> para mejorar la calidad del aire y mitigar las emisiones de gases de efecto invernadero. Los conductores est&aacute;n obligados a respetar estas restricciones y su incumplimiento constituye una infracci&oacute;n grave.</p>\r\n\r\n<p>Se hace necesaria la inclusi&oacute;n de una <strong>nueva se&ntilde;al</strong> armonizada que permita homogenizar y facilitar la interpretaci&oacute;n a todos los ciudadanos y conductores profesionales en todas las ciudades espa&ntilde;olas de la <strong>entrada a una ZBE</strong>, as&iacute; como de las restricciones de circulaci&oacute;n que les afectan.</p>\r\n\r\n<p><strong>Se&ntilde;al R-120. Entrada prohibida a veh&iacute;culos en funci&oacute;n de su distintivo ambiental u otros criterios ambientales.</strong></p>\r\n<ul>\r\n<li>Prohibici&oacute;n de acceso a veh&iacute;culos en funci&oacute;n de su distintivo ambiental u otros criterios ambientales que se establezcan. Las condiciones se especificar&aacute;n en un panel complementario o en un cartel en el que se incluya la se&ntilde;al.</li>\r\n</ul>\r\n\r\n<p>Las entidades locales facilitar&aacute;n al Punto de Acceso Nacional de informaci&oacute;n de tr&aacute;fico la identificaci&oacute;n de las &aacute;reas y v&iacute;as incluidas en las Zonas de Bajas Emisiones u otras medidas UVAR, incluyendo la informaci&oacute;n relativa a los criterios de acceso y sus horarios, as&iacute; como la informaci&oacute;n din&aacute;mica y est&aacute;tica de restricciones temporales a la circulaci&oacute;n en aplicaci&oacute;n de los protocolos de contaminaci&oacute;n ambiental. Tambi&eacute;n se incluir&aacute;n las tipolog&iacute;as de autorizaciones existentes.<br>&nbsp;</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué significa esta señal situada a la entrada de una calle? Respuesta A: Entrada prohibida a todos los vehículos excepto motocicletas. Respuesta B: Zona de bajas emisiones. Respuesta C: Entrada prohibida a todos los vehículos a motor.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-10/?v=5_1788348836"
+    },
+    {
+      "preguntaCodigo": 85208894,
+      "pregunta": "¿Quién debe <span title='ejecutar, hacer.'>realizar</span> las actuaciones de soporte vital básico a las víctimas de un accidente?",
+      "foto": 1191087,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "05",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.3 (8-2.3)",
+      "refLibroRed": "8-2.3",
+      "video_Preg": "tntp2209",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568495",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "El <span title='particular, individual.'>personal</span> especializado, siempre.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Estas actuaciones <span title='en todos los casos o situaciones.'>siempre</span> deben realizarse en un hospital.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='particular, individual.'>personal</span> especializado, salvo que la <span title='conductor, peatón, viajero.'>persona</span> que le auxilie esté totalmente <span title='contrato con aseguradora.'>seguro</span> de conocerlas y <span title='capacidad de hacer.'>poder</span> realizarlas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568495/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c12052996c56e7d5985d6d3409ddfd0c037167143ff2cc9a65cf8f9665c697ae",
+      "daily_Preg": "k6ruLTR3sWIeizDZ9Is",
+      "bunny_Preg": "fab765b3-37a3-4dd5-922d-5e9870ad4913",
+      "texts": "<p>El tercer paso, socorrer, es sin duda esencial. Puede parecer un error atender a los heridos en &ldquo;&uacute;ltimo lugar&rdquo;, pero hay que pensar que si se act&uacute;a directamente, la asistencia se retrasar&aacute; y se estar&aacute; expuesto a peligros innecesarios.</p>\r\n\r\n<p>La persona que auxilia tiene la misi&oacute;n de mantener en las mejores condiciones posibles al herido hasta que llegue la ayuda sanitaria.</p>\r\n<p>Como norma general, el comportamiento adecuado ser&aacute;:</p>\r\n\r\n<ul>\r\n<li>Actuar <strong>con rapidez pero sin precipitaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Establecer un <strong>ambiente de seguridad</strong>, tranquilizar a las v&iacute;ctimas y buscar la colaboraci&oacute;n de otras personas, procurando que act&uacute;en s&oacute;lo las necesarias para no estorbarse en la atenci&oacute;n a los accidentados.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Prestar a los heridos el auxilio que resulte m&aacute;s adecuado seg&uacute;n las circunstancias. El auxilio debe ser extremadamente cuidadoso con el fin de no agravar su estado. <strong>Si tiene dudas, debe abstenerse de actuar</strong> sobre los heridos y dedicarse a proteger, pedir auxilio y prestar apoyo emocional.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe <strong>atender en primer lugar a las v&iacute;ctimas inconscientes, con dificultades respiratorias graves o con hemorragias masivas</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Aflojar las prendas</strong> que puedan oprimir el cuello y las v&iacute;as respiratorias del herido (si es necesario cortarlas o rasgarlas para no moverle).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tapar a los heridos</strong> ligeramente <strong>incluso en verano</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No dar medicamentos, alcohol, pomadas, cremas, etc.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No dar de beber a los heridos como norma general, y menos bebidas alcoh&oacute;licas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Evitar que los heridos anden o hacerlos andar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Quién debe realizar las actuaciones de soporte vital básico a las víctimas de un accidente? Respuesta A: El personal especializado, siempre. Respuesta B: Estas actuaciones siempre deben realizarse en un hospital. Respuesta C: El personal especializado, salvo que la persona que le auxilie esté totalmente seguro de conocerlas y poder realizarlas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85207987,
+      "pregunta": "¿Está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='hacer señales.'>señalizar</span> una <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> con el brazo?",
+      "foto": 1195952,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 1,
+      "refLibro": "TC 2.1-2.2 (2-1)",
+      "refLibroRed": "2-1",
+      "video_Preg": "tntp0603",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146614065",
+      "refLibroPubli": "tc-2-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, pero debe <span title='formar parte de.'>ser</span> visible por los <span title='otros.'>demás</span> usuarios.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, se señaliza únicamente con los intermitentes.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero es obligatorio <span title='aplicar, usar.'>utilizar</span> a la vez los intermitentes.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146614065/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b6315a78e880ee637116efcd0dbcb2d570f7e35fb1bf1d2ec7e23cfad9d42a4e",
+      "daily_Preg": "k5xbEB1gcdVLawDZ9EA",
+      "bunny_Preg": "90e630e7-216e-4008-af88-3289990846ba",
+      "texts": "<p><strong>Antes</strong> de realizar <strong> cualquier maniobra</strong>, el <strong> conductor</strong> debe <strong> indicar su intenci&oacute;n </strong> de forma <strong> clara </strong> y con suficiente <strong> antelaci&oacute;n</strong>, para facilitar al resto de usuarios su entendimiento y darles tiempo para adaptar su comportamiento.<br><br>Para cumplir con esta obligaci&oacute;n el conductor <strong> utilizar&aacute;:</strong></p>\r\n\r\n<ul>\r\n<li>Los <strong>indicadores de direcci&oacute;n (intermitentes)</strong> del veh&iacute;culo, que&nbsp;se mantendr&aacute;n encendidos todo el tiempo que dure la maniobra y se quitar&aacute;n en cuanto se termine.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En su defecto, el <strong> brazo. </strong>Para que las se&ntilde;ales sean v&aacute;lidas deben hacerse correctamente y ser visibles para todos los usuarios (en los veh&iacute;culos con carrocer&iacute;a cerrada generalmente se utilizar&aacute; el brazo izquierdo).</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Está permitido señalizar una maniobra con el brazo? Respuesta A: Sí, pero debe ser visible por los demás usuarios. Respuesta B: No, se señaliza únicamente con los intermitentes. Respuesta C: Sí, pero es obligatorio utilizar a la vez los intermitentes.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-1/?v=5_1788332968"
+    },
+    {
+      "preguntaCodigo": 8510150,
+      "pregunta": "Cuando nieva y la capa de nieve no es muy alta, ¿es recomendable <span title='redondo.'>circular</span> <span title='encima.'>sobre</span> las marcas dejadas por otros vehículos?",
+      "foto": 1192496,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "11",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.5 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2113",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568442",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que con el <span title='cruce.'>paso</span> de los vehículos se haya deshelado esa zona.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, <span title='en todos los casos o situaciones.'>siempre</span> se conseguirá <span title='más grande.'>mayor</span> <span title='agarre.'>adherencia</span> al <span title='redondo.'>circular</span> <span title='encima.'>sobre</span> nieve compacta.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si la capa de nieve que existe en el fondo de las marcas, está helada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568442/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=e64599ce249ccdac9d4c984cc13cbbaaf484599caf8f01ddb1cc1f350e78ad45",
+      "daily_Preg": "k1Ss12aZru44DhDZ9I6",
+      "bunny_Preg": "6a89ccf2-1db1-42a1-b137-32b8c3d16768",
+      "texts": "<p>La nieve es <strong> especialmente deslizante</strong> cuando caen los <strong> primeros copos</strong> <strong> o</strong> est&aacute; <strong> reci&eacute;n ca&iacute;da y blanda</strong>. Cuando est&aacute; <strong> endurecida</strong> (congelada), es <strong> igual que el hielo.</strong></p>\r\n\r\n<p>Para <strong> evitar</strong> que el <strong> veh&iacute;culo</strong> pierda adherencia y <strong> patine</strong>, el conductor <strong> debe</strong>:</p>\r\n\r\n<ul>\r\n<li>Utilizar la <strong> marcha</strong> m&aacute;s <strong> alta</strong> posible (<strong>2&ordf; &oacute; 3&ordf;</strong>) para <strong> iniciar</strong> la marcha, <strong> circular</strong>, en <strong> curvas</strong> y en <strong> pendientes ascendentes</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Utilizar la <strong> marcha</strong> m&aacute;s <strong> corta</strong> posible, en las pendientes <strong> descendentes</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Utilizar los mandos del veh&iacute;culo con <strong> antelaci&oacute;n y suavidad</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Circular a <strong> velocidad reducida y aumentar la distancia</strong> de seguridad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Circular <strong> por los surcos</strong> de los dem&aacute;s veh&iacute;culos <strong> si hay mucha nieve</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Eliminar la nieve que queda acumulada en los pasos de rueda.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Utilizar cadenas o neum&aacute;ticos especiales</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, si viaja hacia alguna zona en la que pueda nevar, por si se queda bloqueado, es aconsejable llevar el dep&oacute;sito de combustible lleno, ropa de abrigo, agua y comida, linternas, etc.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando nieva y la capa de nieve no es muy alta, ¿es recomendable circular sobre las marcas dejadas por otros vehículos? Respuesta A: Sí, siempre que con el paso de los vehículos se haya deshelado esa zona. Respuesta B: No, siempre se conseguirá mayor adherencia al circular sobre nieve compacta. Respuesta C: Solo si la capa de nieve que existe en el fondo de las marcas, está helada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 85208835,
+      "pregunta": "La <span title='iluminación.'>luz</span> <span title='para mejorar la visión cuando hay niebla.'>antiniebla</span> <span title='posterior, detrás.'>trasera</span> deberá utilizarse en <span title='ocasión, situación, circunstancia.'>caso</span> de...",
+      "foto": 16497,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "04",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 4,
+      "capitulo": 1,
+      "refLibro": "TC 4-2.3.2 (4-2.3)",
+      "refLibroRed": "4-2.3",
+      "video_Preg": "tntp1507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304484",
+      "refLibroPubli": "tc-4",
+      "opciones": [
+        {
+          "respuesta": "nubes densas de humo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "heladas nocturnas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "frenada brusca.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304484/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=118e6849b43dd0ed9875f505bf267eadd7dc2fea5b490ed020de081da7483208",
+      "daily_Preg": "k4N5hoIa2nrHBJDZ9O4",
+      "bunny_Preg": "a02c3be0-513c-4073-953b-b48be395dd27",
+      "texts": "<p>La luz antiniebla trasera, <strong>solo podr&aacute; encenderse cuando est&eacute; encendida</strong> la luz de <strong>cruce, carretera o antiniebla delantera</strong>.</p>\r\n\r\n<p>Se utilizar&aacute; cuando existan <strong> condiciones</strong> <strong> meteorol&oacute;gicas</strong> o ambientales <strong>especialmente desfavorables</strong>, como:</p>\r\n\r\n<ul>\r\n<li>niebla <strong>espesa</strong>,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>lluvia <strong>muy intensa</strong>,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>nevada <strong>fuerte </strong>o</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>nubes <strong>densas </strong>de polvo o humo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: La luz antiniebla trasera deberá utilizarse en caso de... Respuesta A: nubes densas de humo. Respuesta B: heladas nocturnas. Respuesta C: frenada brusca.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-4/?v=5_1788346814"
+    },
+    {
+      "preguntaCodigo": 85208820,
+      "pregunta": "Un <span title='lesionado, accidentado.'>herido</span> tiene quemaduras. ¿Qué debe hacer?",
+      "foto": 1191038,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "20",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-3.3.3 (8-3.3)",
+      "refLibroRed": "8-3.3",
+      "video_Preg": "tntp2215",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568508",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Limpiar la herida.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Quitarle la <span title='prenda, vestido.'>ropa</span> pegada a la quemadura.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Tapar la <span title='abrasión por calor.'>quemadura</span> con gasas húmedas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568508/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9d0aa0df42bb5ce044e11f299475c661ff0d06e29cb56273a75a8efba3ff3e3f",
+      "daily_Preg": "k77Uj8tCKtLC2wDZ9Jm",
+      "bunny_Preg": "759d9eaf-5909-42cb-a3d4-358d45485044",
+      "texts": "<p>El comportamiento correcto ante un herido con quemaduras es...</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>No tocar</strong> la zona quemada, <strong>ni retirar la ropa</strong> que quede adherida a la piel.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>No pinchar ni cortar las ampollas</strong> que puedan aparecer por la quemadura.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>No aplicar nunca pomada o ung&uuml;ento</strong> alguno en la zona quemada.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Aplicar agua fr&iacute;a</strong>. Si es posible introducir la zona quemada en agua.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Cubrir la herida con ap&oacute;sitos limpios y humedecidos en agua</strong>. Si la zona quemada es extensa, se pueden utilizar telas que est&eacute;n a mano (por ejemplo s&aacute;banas o toallas limpias). De esta forma disminuye en parte la p&eacute;rdida de l&iacute;quido por las mismas.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Fijar los ap&oacute;sitos con un vendaje, una vez colocados y siempre que sea posible.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>En caso de tener que vendar dos superficies quemadas <strong>no vendarlas nunca juntas</strong>, <strong>siempre</strong> hacerlo por <strong>separado</strong>.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Si es posible, <strong>mantener elevada la zona quemada</strong> para disminuir el edema, el dolor y la hinchaz&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Vigilar al herido, sobre todo la posible aparici&oacute;n de shock (colapso) y, en caso de quemaduras en la regi&oacute;n de la cara, la aparici&oacute;n de dificultades respiratorias.</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: Un herido tiene quemaduras. ¿Qué debe hacer? Respuesta A: Limpiar la herida. Respuesta B: Quitarle la ropa pegada a la quemadura. Respuesta C: Tapar la quemadura con gasas húmedas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85208822,
+      "pregunta": "Circulando a 100 km/h se rompe el freno de pie. ¿Cómo se puede detener el vehículo?",
+      "foto": 1192492,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "03",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 3,
+      "refLibro": "TC 7.3-3.1.2 (7-3.3.1)",
+      "refLibroRed": "7-3.3.1",
+      "video_Preg": "tntp2009",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "150763782",
+      "refLibroPubli": "tc-7-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Con el freno de mano solamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Pisando varias veces el <span title='palanca de pie.'>pedal</span> del <span title='sistema de conexión y desconexión del movimiento.'>embrague</span> y el <span title='palanca de pie.'>pedal</span> del freno.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Poniendo <span title='marchas.'>velocidades</span> más cortas y al <span title='último.'>final</span> con el freno de mano. ",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/150763782/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=8658143229936d16c986294ab552485e2c3e9513198c803c9cbeeea7f82792ca",
+      "daily_Preg": "k7A3KEUZS0crX9DZ9Bg",
+      "bunny_Preg": "8d9a9f9e-0c21-4e4b-982d-29c91afad858",
+      "texts": "<p>Si los frenos del veh&iacute;culo dejan de funcionar, el conductor debe:</p>\r\n\r\n<p><strong>1.</strong></p>\r\n<p>Pisar y soltar el pedal de freno (bombear). Puede recuperar su eficacia moment&aacute;neamente si el problema es la existencia de aire en el circuito.</p>\r\n\r\n<p><strong>2.</strong></p>\r\n<p>Si cree que los frenos se han sobrecalentado, suelte el pedal y deje que se ventilen.</p>\r\n\r\n<p><strong>3.</strong></p>\r\n<p>Circule arrimado a la derecha y reduzca a marchas inferiores. Si lo necesita puede utilizar el freno de mano, pero de forma suave y progresiva.</p>\r\n\r\n<p><strong>4.</strong></p>\r\n<p>Si no consigue detener el veh&iacute;culo, busque una zona de frenado de emergencia (lecho de frenado). Si no existe, busque una salida, a ser posible ascendente.</p>\r\n\r\n<p><strong>5.</strong></p>\r\n<p>Como &uacute;ltimo recurso, intente rozar con un talud, cuneta o barrera bionda (evite siempre el impacto frontal). En tal caso, corte el contacto y sujete el volante.</p>",
+      "style": "",
+      "readable": "Pregunta: Circulando a 100 km/h se rompe el freno de pie. ¿Cómo se puede detener el vehículo? Respuesta A: Con el freno de mano solamente. Respuesta B: Pisando varias veces el pedal del embrague y el pedal del freno. Respuesta C: Poniendo velocidades más cortas y al final con el freno de mano. ",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-3/?v=5_1788347217"
+    },
+    {
+      "preguntaCodigo": 90008620,
+      "pregunta": "Las advertencias acústicas se pueden utilizar...",
+      "foto": 1192486,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "01",
+      "mm_punto": "11",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 1,
+      "refLibro": "TC 2.1-2.2.1 (2-1)",
+      "refLibroRed": "2-1",
+      "video_Preg": "tntp0605",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146614064",
+      "refLibroPubli": "tc-2-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "para <span title='avisar, indicar, decir.'>advertir</span> el <span title='objetivo, objeto, fin.'>propósito</span> de <span title='rebasar, pasar, sobrepasar.'>adelantar</span> únicamente <span title='adentro, en el interior.'>dentro</span> de poblado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "en vías anchas con pocas curvas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "en vías estrechas con muchas curvas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146614064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=967c48eb86351e4155541bff5ea4d910db004ae55903b9229c1699de1ae9c2ae",
+      "daily_Preg": "k1LpV7xi1jVQHIDZ9Ey",
+      "bunny_Preg": "a3cc51ab-d1b5-4580-bb80-04579b9d978a",
+      "texts": "<p><strong>Las advertencias ac&uacute;sticas solo se podr&aacute;n utilizar</strong> (veh&iacute;culos no prioritarios)...</p>\r\n\r\n<ul>\r\n<li><strong>Tanto dentro como fuera de poblado;</strong>&nbsp;para <strong>evitar </strong>un posible <strong>accidente </strong>o <strong>atropello</strong>, cuando se realice un <strong>servicio </strong>de <strong>urgencia </strong>y de modo especial, en <strong>v&iacute;as estrechas</strong> con <strong>muchas curvas</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>&Uacute;nicamente <strong>fuera de poblado;</strong>&nbsp;para <strong>advertir </strong>la <strong>intenci&oacute;n </strong>de <strong>adelantar</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>El uso del claxon est&aacute; limitado porque <strong>produce contaminaci&oacute;n ac&uacute;stica</strong>, pudiendo llegar a provocar alteraciones nerviosas a las personas que est&aacute;n expuestas a altos niveles de ruido durante cierto tiempo (atascos, obras, etc). Por ello, <strong>debe utilizarse</strong> de forma <strong>suave</strong>, con <strong>toques cortos </strong>y&nbsp;<strong>breves</strong>, quedando <strong>prohibido</strong> su <strong>uso inmotivado</strong>, exagerado o con fines distintos a los relacionados con el tr&aacute;fico (saludar, recriminar, etc).</p>",
+      "style": "",
+      "readable": "Pregunta: Las advertencias acústicas se pueden utilizar... Respuesta A: para advertir el propósito de adelantar únicamente dentro de poblado. Respuesta B: en vías anchas con pocas curvas. Respuesta C: en vías estrechas con muchas curvas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-1/?v=5_1788332968"
+    },
+    {
+      "preguntaCodigo": 100058045,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 16167,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "14",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Peligro debido a que la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> desemboca en un muelle o en una corriente de agua.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Peligro por desbordamiento de un rio.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de un <span title='obra de paso en la vía.'>puente</span> móvil.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-27<br><strong>MUELLE </strong><br><br>Peligro debido a que la v&iacute;a desemboca en un muelle o en una corriente de agua.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Peligro debido a que la vía desemboca en un muelle o en una corriente de agua. Respuesta B: Peligro por desbordamiento de un rio. Respuesta C: Peligro por la proximidad de un puente móvil.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 100111547,
+      "pregunta": "El <span title='altura, cantidad.'>nivel</span> de <span title='cuidado, interés, dedicación.'>atención</span> de un conductor, ¿disminuye cuando utiliza el teléfono móvil?",
+      "foto": 190587,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "21",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-5.1 (7-2.5)",
+      "refLibroRed": "7-2.5",
+      "video_Preg": "tntp1917",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304587",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Solo si no utiliza un <span title='mecanismo.'>sistema</span> de manos libres o si escribe un mensaje de texto.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, aunque utilice un <span title='mecanismo, elemento.'>dispositivo</span> de manos libres.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No; hablar por teléfono no afecta a la <span title='cuidado, interés, dedicación.'>atención</span> del conductor.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304587/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=1c7a17e4d14b17754115d463decc4d1031969030de1df331e22c16fc758b96e6",
+      "daily_Preg": "k2Zh2opckAgU4hDZ9Nc",
+      "bunny_Preg": "dadfd6db-bc7e-4fca-b396-e8f3e76cd1ab",
+      "texts": "<p>Aunque el uso del tel&eacute;fono m&oacute;vil con<strong> </strong> un dispositivo<strong> manos libres est&aacute; permitido</strong>, debes saber que <strong> tambi&eacute;n puede producir distracciones</strong>, ya que parte de la<strong> atenci&oacute;n </strong> del conductor<strong> se desv&iacute;a hacia la conversaci&oacute;n</strong> y resulta m&aacute;s dif&iacute;cil mantener el nivel de atenci&oacute;n adecuado para conducir con seguridad.</p>\r\n\r\n\r\n<p><strong><em>Tras un minuto y medio de conversaci&oacute;n, incluso con manos libres, el conductor deja de percibir una parte importante de las se&ntilde;ales, reduce su atenci&oacute;n en un 40% y su velocidad media de circulaci&oacute;n, adem&aacute;s, tarda m&aacute;s en reaccionar ante los imprevistos.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: El nivel de atención de un conductor, ¿disminuye cuando utiliza el teléfono móvil? Respuesta A: Solo si no utiliza un sistema de manos libres o si escribe un mensaje de texto. Respuesta B: Sí, aunque utilice un dispositivo de manos libres. Respuesta C: No; hablar por teléfono no afecta a la atención del conductor.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100115260,
+      "pregunta": "Se considera que un <span title='automóvil, turismo, camión...'>vehículo</span> estacionado perturba gravemente la <span title='movimiento.'>circulación</span> cuando...",
+      "foto": 1194119,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "17",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.3 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295237",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la <span title='espacio, separación.'>distancia</span> entre el <span title='automóvil, turismo, camión...'>vehículo</span> y el <span title='límite, filo.'>borde</span> <span title='lo contrario, contrapuesto.'>opuesto</span> de la <span title='zona por donde circulan los vehículos.'>calzada</span> sea <span title='menor, bajo.'>inferior</span> a cinco metros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "estacione en medianas, isletas u otros elementos de canalización del tráfico.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "estacione en una <span title='espacio, lugar.'>zona</span> reservada a <span title='mercancías, cosas que se transportan.'>carga</span> y descarga, fuera de las horas de utilización.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295237/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=1d8422a6060b28b8efa606a1a2d0481abc319539100d47951c7c9e31a53fdbbd",
+      "daily_Preg": "k4Fwe7O6UP01UVDZ9Nk",
+      "bunny_Preg": "86cb8865-1b03-4666-b5fb-45200bb023cc",
+      "texts": "<p>Las paradas y estacionamientos <em><strong>marcados en negrita/cursiva</strong></em>, adem&aacute;s de estar prohibidos, pueden considerarse peligrosos o que obstaculizan gravemente la circulaci&oacute;n, cuando constituyan un riesgo u obst&aacute;culo en los siguientes casos:</p>\r\n\r\n<p>1.- <em>Cuando la <strong>distancia entre el veh&iacute;culo y el borde opuesto de la calzada o una marca longitudinal que no pueda ser atravesada sea inferior a 3 metros</strong> o, en cualquier caso, cuando no se permita el paso de otros veh&iacute;culos.&nbsp;</em></p>\r\n\r\n<p>2.- <em>En las <strong>medianas, separadores, isletas u otros elementos de canalizaci&oacute;n</strong> del tr&aacute;fico.&nbsp;</em></p>\r\n\r\n<p><em>3.- <em>Los que <strong>obstaculicen los pasos rebajados para disminuidos f&iacute;sicos</strong>.</em></em></p>\r\n\r\n<p><em><em>4.- </em></em><em>Cuando se&nbsp;<strong>impida incorporarse a la circulaci&oacute;n a otro veh&iacute;culo</strong> debidamente parado o estacionado.</em></p>\r\n\r\n<p>5.-<em>&nbsp;Cuando se <strong>impida el giro autorizado por la se&ntilde;al</strong> correspondiente</em>.</p>\r\n\r\n<p>6.- <em>Los que <strong>obstaculicen la utilizaci&oacute;n normal del paso de salida o acceso a un inmueble</strong> de personas o animales, o de veh&iacute;culos en un <strong>vado se&ntilde;alizado</strong> correctamente</em>.</p>\r\n\r\n<p><em><strong>Las dem&aacute;s paradas o estacionamientos que sin estar incluidos en los apartados anteriores, constituyan un peligro u obstaculicen gravemente el tr&aacute;fico de peatones, veh&iacute;culos o animales</strong>.</em></p>\r\n\r\n<p>En los casos en los que el veh&iacute;culo se encuentre parado o estacionado en un lugar peligroso o que obstaculice gravemente la circulaci&oacute;n, los agentes podr&aacute;n proceder a su retirada de la v&iacute;a y su dep&oacute;sito.</p>",
+      "style": "",
+      "readable": "Pregunta: Se considera que un vehículo estacionado perturba gravemente la circulación cuando... Respuesta A: la distancia entre el vehículo y el borde opuesto de la calzada sea inferior a cinco metros. Respuesta B: estacione en medianas, isletas u otros elementos de canalización del tráfico. Respuesta C: estacione en una zona reservada a carga y descarga, fuera de las horas de utilización.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100056209,
+      "pregunta": "Si tiene que <span title='bajar la carga, vaciar.'>descargar</span> su <span title='automóvil, turismo, camión...'>vehículo</span> <span title='adentro, en el interior.'>dentro</span> de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> pública, debe hacerlo...",
+      "foto": 18061,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.1 (5-2.1)",
+      "refLibroRed": "5-2.1",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "depositando la mercancía en la <span title='espacio, lugar.'>zona</span> <span title='para los peatones.'>peatonal</span> más próxima.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "lo más rápidamente posible, evitando ruidos y molestias innecesarias.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "sin que sea <span title='hace falta.'>necesario</span> respetar las normas <span title='encima.'>sobre</span> paradas o estacionamientos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>Como <strong>norma general</strong> las operaciones de <strong>carga o descarga</strong> deber&aacute;n realizarse <strong>fuera de la v&iacute;a</strong>. Excepcionalmente, cuando sea imprescindible realizarlas en la v&iacute;a, <strong>se deben tener en cuenta</strong> las siguientes normas:</p>\r\n\r\n<ul>\r\n<li>Si es posible <strong>se realizar&aacute;n por el lado</strong> del veh&iacute;culo <strong>m&aacute;s pr&oacute;ximo al borde de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se respetar&aacute;n las normas</strong> sobre las paradas y estacionamientos, <strong>y</strong> en poblado adem&aacute;s, <strong>las que dicte la autoridad municipal</strong> sobre horas y lugares.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar</strong> el veh&iacute;culo adecuadamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Queda <strong>prohibido depositar mercanc&iacute;a en la calzada, arc&eacute;n y zonas peatonales</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se deber&aacute;n utilizar los medios necesarios para hacerlo r&aacute;pidamente evitando peligros, ruidos y molestias innecesarias a los dem&aacute;s usuarios.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si tiene que descargar su vehículo dentro de la vía pública, debe hacerlo... Respuesta A: depositando la mercancía en la zona peatonal más próxima. Respuesta B: lo más rápidamente posible, evitando ruidos y molestias innecesarias. Respuesta C: sin que sea necesario respetar las normas sobre paradas o estacionamientos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 90006660,
+      "pregunta": "¿Qué <span title='sucede pasa.'>ocurre</span> cuando se deja el chaleco <span title='que refleja la luz (como un espejo).'>reflectante</span> expuesto a la luz?",
+      "foto": 18088,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Nada, la <span title='iluminación.'>luz</span> no daña el material.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que pierde sus propiedades reflectantes.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que cambia de color, aunque mantiene sus propiedades reflectantes.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Chaleco reflectante</strong><strong> </strong> de alta visibilidad:</p>\r\n\r\n<ul>\r\n<li>Debe ser <strong> homologado</strong><strong> </strong> y podr&aacute; ser amarillo, rojo anaranjado o rojo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Debe utilizarse cuando se salga del veh&iacute;culo y se ocupe la calzada o el arc&eacute;n de las v&iacute;as interurbanas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe guardar en un lugar <strong> no expuesto a la luz</strong>, pero que sea <strong> accesible</strong><strong> </strong> y permita salir del veh&iacute;culo con &eacute;l puesto.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el caso de que se realicen funciones de veh&iacute;culo piloto de protecci&oacute;n o acompa&ntilde;amiento, se deber&aacute;n llevar chalecos tanto para el conductor como para cada uno de los miembros del personal auxiliar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué ocurre cuando se deja el chaleco reflectante expuesto a la luz? Respuesta A: Nada, la luz no daña el material. Respuesta B: Que pierde sus propiedades reflectantes. Respuesta C: Que cambia de color, aunque mantiene sus propiedades reflectantes.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    }
+  ],
+  "next_tests": [
+    39,
+    40,
+    41
+  ],
+  "numTest": "38"
+}

@@ -1,0 +1,314 @@
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { Dashboard } from './components/Dashboard';
+import { Header } from './components/Header';
+import { TestLaunchModal } from './components/TestLaunchModal';
+import { TestRunner } from './components/TestRunner';
+import type { Question, TestAttempt, TestItem, TestMode, TestsDataset, UserProgress } from './types';
+import { clearProgress, loadProgress, saveProgress } from './utils/storage';
+
+interface ActiveTestSession {
+  testId: number | null;
+  title: string;
+  mode: TestMode;
+  questions: Question[];
+  initialIndex?: number;
+  initialAnswers?: Record<number, number>;
+}
+
+function shuffleArray<T>(items: T[]): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+export function App() {
+  const [dataset, setDataset] = useState<TestsDataset | null>(null);
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [progress, setProgress] = useState<UserProgress>(() => loadProgress());
+  const [selectedTestForModal, setSelectedTestForModal] = useState<TestItem | null>(null);
+  const [activeSession, setActiveSession] = useState<ActiveTestSession | null>(null);
+
+  useEffect(() => {
+    fetch('/data/tests134.json')
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((data: TestsDataset) => setDataset(data))
+      .catch((err) => setLoadError(err.message));
+  }, []);
+
+  const allQuestionsMap = useMemo(() => {
+    const map = new Map<number, Question>();
+    if (!dataset) return map;
+    for (const t of dataset.tests) {
+      for (const q of t.questions) {
+        map.set(q.id, q);
+      }
+    }
+    return map;
+  }, [dataset]);
+
+  const approvedCount = useMemo(() => {
+    if (!dataset) return 0;
+    return dataset.tests.filter((t) => {
+      const atts = progress.attemptsByTest[t.id];
+      return atts && atts.length > 0 && atts[atts.length - 1].errors <= 3;
+    }).length;
+  }, [dataset, progress.attemptsByTest]);
+
+  const updateProgress = useCallback((updater: (prev: UserProgress) => UserProgress) => {
+    setProgress((prev) => {
+      const next = updater(prev);
+      saveProgress(next);
+      return next;
+    });
+  }, []);
+
+  const handleStartTest = useCallback(
+    (test: TestItem, mode: TestMode) => {
+      setSelectedTestForModal(null);
+      let questions = test.questions;
+
+      if (mode === 'repaso') {
+        const atts = progress.attemptsByTest[test.id] || [];
+        const last = atts[atts.length - 1];
+        if (last && last.wrongQuestionIds.length > 0) {
+          const wrongSet = new Set(last.wrongQuestionIds);
+          const filtered = test.questions.filter((q) => wrongSet.has(q.id));
+          if (filtered.length > 0) questions = filtered;
+        }
+      }
+
+      setActiveSession({
+        testId: test.id,
+        title: `Test ${test.id}`,
+        mode,
+        questions,
+      });
+    },
+    [progress.attemptsByTest]
+  );
+
+  const handleStartSpecial = useCallback(
+    (mode: Extract<TestMode, 'aleatorio' | 'errores' | 'mas_fallados' | 'reto'>) => {
+      if (!dataset) return;
+      const allQuestions = Array.from(allQuestionsMap.values());
+
+      if (mode === 'aleatorio') {
+        setActiveSession({
+          testId: null,
+          title: 'Test Aleatorio',
+          mode: 'aleatorio',
+          questions: shuffleArray(allQuestions).slice(0, 30),
+        });
+      } else if (mode === 'reto') {
+        setActiveSession({
+          testId: null,
+          title: 'Modo Reto',
+          mode: 'reto',
+          questions: shuffleArray(allQuestions).slice(0, 150),
+        });
+      } else if (mode === 'mas_fallados' || mode === 'errores') {
+        const sortedIds = Object.entries(progress.questionErrors)
+          .filter(([, count]) => count > 0)
+          .sort((a, b) => b[1] - a[1])
+          .map(([id]) => Number(id));
+        const qs = sortedIds
+          .map((id) => allQuestionsMap.get(id))
+          .filter((q): q is Question => Boolean(q));
+        const selected = mode === 'errores' ? shuffleArray(qs).slice(0, 30) : qs.slice(0, 30);
+        setActiveSession({
+          testId: null,
+          title: mode === 'errores' ? 'Test de Errores' : 'Más Fallados',
+          mode,
+          questions: selected,
+        });
+      }
+    },
+    [dataset, allQuestionsMap, progress.questionErrors]
+  );
+
+  const handleStartFlagged = useCallback(() => {
+    const qs = progress.flaggedQuestions
+      .map((id) => allQuestionsMap.get(id))
+      .filter((q): q is Question => Boolean(q));
+    if (qs.length === 0) return;
+    setActiveSession({
+      testId: null,
+      title: 'Preguntas Marcadas',
+      mode: 'repaso',
+      questions: qs,
+    });
+  }, [progress.flaggedQuestions, allQuestionsMap]);
+
+  const handleResumeSession = useCallback(() => {
+    const s = progress.lastSession;
+    if (!s) return;
+    const qs = s.questionIds
+      .map((id) => allQuestionsMap.get(id))
+      .filter((q): q is Question => Boolean(q));
+    if (qs.length === 0) return;
+    setActiveSession({
+      testId: s.testId,
+      title: s.title,
+      mode: s.mode,
+      questions: qs,
+      initialIndex: s.currentIndex,
+      initialAnswers: s.answers,
+    });
+  }, [progress.lastSession, allQuestionsMap]);
+
+  const handleToggleFlag = useCallback(
+    (questionId: number) => {
+      updateProgress((prev) => {
+        const exists = prev.flaggedQuestions.includes(questionId);
+        return {
+          ...prev,
+          flaggedQuestions: exists
+            ? prev.flaggedQuestions.filter((id) => id !== questionId)
+            : [...prev.flaggedQuestions, questionId],
+        };
+      });
+    },
+    [updateProgress]
+  );
+
+  const handleSaveSession = useCallback(
+    (currentIndex: number, answers: Record<number, number>) => {
+      if (!activeSession) return;
+      updateProgress((prev) => ({
+        ...prev,
+        lastSession: {
+          testId: activeSession.testId,
+          title: activeSession.title,
+          mode: activeSession.mode,
+          currentIndex,
+          answers,
+          questionIds: activeSession.questions.map((q) => q.id),
+          startedAt: prev.lastSession?.startedAt ?? Date.now(),
+        },
+      }));
+    },
+    [activeSession, updateProgress]
+  );
+
+  const handleFinishTest = useCallback(
+    (attempt: TestAttempt, wrongIds: number[], streak?: number) => {
+      updateProgress((prev) => {
+        const nextErrors = { ...prev.questionErrors };
+        for (const id of wrongIds) {
+          nextErrors[id] = (nextErrors[id] || 0) + 1;
+        }
+        const nextAttempts = { ...prev.attemptsByTest };
+        if (activeSession?.testId !== null && activeSession?.testId !== undefined) {
+          const existing = nextAttempts[activeSession.testId] || [];
+          nextAttempts[activeSession.testId] = [...existing, attempt];
+        }
+        return {
+          ...prev,
+          attemptsByTest: nextAttempts,
+          questionErrors: nextErrors,
+          lastSession: null,
+          bestRetoStreak:
+            streak !== undefined ? Math.max(prev.bestRetoStreak, streak) : prev.bestRetoStreak,
+        };
+      });
+    },
+    [activeSession, updateProgress]
+  );
+
+  const handleResetProgress = useCallback(() => {
+    setProgress(clearProgress());
+  }, []);
+
+  if (loadError) {
+    return (
+      <div className="min-h-dvh flex items-center justify-center p-6 text-center">
+        <div className="max-w-md space-y-2">
+          <h1 className="text-xl font-bold text-rose-600">Error cargando los tests</h1>
+          <p className="text-sm text-slate-500">{loadError}</p>
+        </div>
+      </div>
+    );
+  }
+
+  if (!dataset) {
+    return (
+      <div className="min-h-dvh flex flex-col items-center justify-center gap-3">
+        <div className="w-10 h-10 rounded-full border-4 border-sky-500 border-t-transparent animate-spin" />
+        <p className="text-sm font-medium text-slate-500">Cargando 87 tests del Permiso B...</p>
+      </div>
+    );
+  }
+
+  return (
+    <div className="min-h-dvh flex flex-col">
+      <Header
+        approvedCount={approvedCount}
+        totalTests={dataset.tests.length}
+        bestStreak={progress.bestRetoStreak}
+        onGoHome={() => setActiveSession(null)}
+        showHomeButton={activeSession !== null}
+      />
+
+      {activeSession ? (
+        <TestRunner
+          key={`${activeSession.testId ?? activeSession.title}-${activeSession.mode}`}
+          testId={activeSession.testId}
+          title={activeSession.title}
+          mode={activeSession.mode}
+          questions={activeSession.questions}
+          initialIndex={activeSession.initialIndex}
+          initialAnswers={activeSession.initialAnswers}
+          flaggedQuestions={progress.flaggedQuestions}
+          onToggleFlag={handleToggleFlag}
+          onSaveSession={handleSaveSession}
+          onFinishTest={handleFinishTest}
+          onExit={() => setActiveSession(null)}
+          nextTestTitle={
+            activeSession.testId !== null && activeSession.testId < dataset.tests.length
+              ? `Test ${activeSession.testId + 1}`
+              : undefined
+          }
+          onNextTest={
+            activeSession.testId !== null && activeSession.testId < dataset.tests.length
+              ? () => {
+                  const nextTest = dataset.tests.find((t) => t.id === activeSession.testId! + 1);
+                  if (nextTest) {
+                    handleStartTest(
+                      nextTest,
+                      activeSession.mode === 'repaso' ? 'estudio' : activeSession.mode
+                    );
+                  }
+                }
+              : undefined
+          }
+        />
+      ) : (
+        <Dashboard
+          tests={dataset.tests}
+          progress={progress}
+          onSelectTest={(t) => setSelectedTestForModal(t)}
+          onStartSpecial={handleStartSpecial}
+          onStartFlagged={handleStartFlagged}
+          onResumeSession={handleResumeSession}
+          onResetProgress={handleResetProgress}
+        />
+      )}
+
+      <TestLaunchModal
+        test={selectedTestForModal}
+        attempts={
+          selectedTestForModal ? progress.attemptsByTest[selectedTestForModal.id] || [] : []
+        }
+        onClose={() => setSelectedTestForModal(null)}
+        onStart={handleStartTest}
+      />
+    </div>
+  );
+}
+export default App;

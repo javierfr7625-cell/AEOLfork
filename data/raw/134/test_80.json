@@ -1,0 +1,1427 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "81"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100057935,
+      "pregunta": "Por la <span title='zona por donde circulan los vehículos.'>calzada</span> a cuya <span title='acceso.'>entrada</span> está situada esta señal, ¿qué vehículos están obligados a circular?",
+      "foto": 1195262,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "08",
+      "mm_subPunto": "07",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-6 (3-5.2.5)",
+      "refLibroRed": "3-5.2.5",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Solamente los camiones.         \t",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solamente los furgones y camiones pesados.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Toda <span title='categoría.'>clase</span> de camiones y furgones, independientemente de su masa.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-406</p>\r\n<p class=\"MsoNormal\"><strong>CALZADA OBLIGATORIA PARA CAMIONES, TRACTOCAMIONES Y FURGONES O FURGONETAS</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Obligaci&oacute;n para los conductores de toda clase de camiones, tractocamiones y furgones o furgonetas, independientemente de su masa, de circular por la calzada a cuya entrada est&eacute; situada. La inscripci&oacute;n de una cifra de tonelaje sobre la silueta del veh&iacute;culo o en una placa suplementaria, significa que la obligaci&oacute;n solo se aplica cuando la masa m&aacute;xima autorizada del veh&iacute;culo o del conjunto de veh&iacute;culos supere la citada cifra.</p>",
+      "style": "",
+      "readable": "Pregunta: Por la calzada a cuya entrada está situada esta señal, ¿qué vehículos están obligados a circular? Respuesta A: Solamente los camiones.         \t Respuesta B: Solamente los furgones y camiones pesados. Respuesta C: Toda clase de camiones y furgones, independientemente de su masa.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100041210,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 16162,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "06",
+      "mm_punto": "45",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3 (3-5.1)",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "tntp1101",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Peligro por <span title='piso.'>suelo</span> agrietado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Peligro en la <span title='tiempo, periodo, temporada.'>época</span> invernal por <span title='realizable, alcanzable.'>posible</span> <span title='existencia, estancia.'>presencia</span> de niebla.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Peligro en la <span title='tiempo, periodo, temporada.'>época</span> invernal por <span title='realizable, alcanzable.'>posible</span> <span title='existencia, estancia.'>presencia</span> de <span title='agua congelada.'>hielo</span> o nieve.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>P-34</p>\r\n<p class=\"MsoNormal\"><strong>PRESENCIA DE HIELO O NIEVE</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Peligro por la proximidad de un tramo en el que frecuentemente, durante la &eacute;poca invernal, hay presencia de hielo o nieve y los consiguientes peligros asociados.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Peligro por suelo agrietado. Respuesta B: Peligro en la época invernal por posible presencia de niebla. Respuesta C: Peligro en la época invernal por posible presencia de hielo o nieve.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 85210407,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica...",
+      "foto": 16194,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "05",
+      "mm_subPunto": "01",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3 (3-5.2.2)",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "que puedo circular, pero los peatones tienen preferencia.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "que sólo pueden <span title='redondo.'>circular</span> los vehículos de <span title='mercancías, cosas que se transportan.'>carga</span> y descarga.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "que está prohibido circular.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>Las se&ntilde;ales de prohibici&oacute;n de entrada, <strong>proh&iacute;ben el acceso&nbsp;</strong>a los veh&iacute;culos o usuarios que las encuentren de frente, en el sentido de su marcha y a partir del lugar en que est&aacute;n situadas.</p>\r\n\r\n<p>R-100<br><strong>CIRCULACI&Oacute;N PROHIBIDA </strong><br><br>Prohibici&oacute;n de circulaci&oacute;n de toda clase de veh&iacute;culos en ambos sentidos.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica... Respuesta A: que puedo circular, pero los peatones tienen preferencia. Respuesta B: que sólo pueden circular los vehículos de carga y descarga. Respuesta C: que está prohibido circular.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 90007293,
+      "pregunta": "Como <span title='ley.'>norma</span> general, es aconsejable <span title='conservar, sostener.'>mantener</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> que circula delante...",
+      "foto": 1193755,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "10",
+      "mm_subMenu": "04",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 10,
+      "capitulo": 1,
+      "refLibro": "TC 10-1.3.1 (10-1.3)",
+      "refLibroRed": "10-1.3",
+      "video_Preg": "tntp2401",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568581",
+      "refLibroPubli": "tc-10",
+      "opciones": [
+        {
+          "respuesta": "un intervalo mínimo de 4 segundos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "un intervalo mínimo de 2 segundos, aunque es recomendable ampliarlo a 3 segundos cuando se circule fuera de poblado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "un intervalo mínimo de 1 segundo, aunque puede ampliarse a 2 segundos cuando se circule por una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> fuera de poblado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568581/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a276963de897390c345e881ff5c85b8d10e1bd7431abc7fe5e67e137c56f7b4e",
+      "daily_Preg": "k67IzJyRTkp5DNDZ9Jk",
+      "bunny_Preg": "85ec1bd5-f463-462c-9895-3de4931a4a7f",
+      "texts": "<p><strong>Para evitar accidentes por alcance</strong>, cuando circulamos, debemos mantener con el veh&iacute;culo que nos precede una distancia de seguridad frontal de <strong> al menos 2 segundos en zona urbana y de 3 segundos en carretera</strong>. No obstante, en determinadas circunstancias debemos aumentar esta distancia <strong> al menos un segundo m&aacute;s</strong>.</p>\r\n\r\n<p>Ejemplos:</p>\r\n\r\n<ul>\r\n<li>Conduciendo bajo <strong> condiciones ambientales adversas</strong><strong> </strong> (de noche, lluvia, etc).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando el <strong> estado del conductor</strong><strong> </strong> no sea adecuado (fatiga, somnolencia, etc).<strong> </strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando otro veh&iacute;culo <strong> nos sigue demasiado cerca</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Para saber si circula con una buena distancia de seguridad puedes seguir estos pasos:</p>\r\n\r\n<ul>\r\n<li>Tome un punto de referencia de la v&iacute;a fijo (por ejemplo, un edificio, una se&ntilde;al, un poste, sem&aacute;foro, etc).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando las ruedas traseras del veh&iacute;culo que circula delante pasen por &eacute;l, diga mentalmente&nbsp;&ldquo;mil ciento uno, mil ciento dos, mil ciento tres&rdquo;.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si en el mismo momento en que termine, su veh&iacute;culo pasa por el punto de referencia, circula a unos tres segundos del veh&iacute;culo que le precede.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, es aconsejable mantener con el vehículo que circula delante... Respuesta A: un intervalo mínimo de 4 segundos. Respuesta B: un intervalo mínimo de 2 segundos, aunque es recomendable ampliarlo a 3 segundos cuando se circule fuera de poblado. Respuesta C: un intervalo mínimo de 1 segundo, aunque puede ampliarse a 2 segundos cuando se circule por una vía fuera de poblado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-10/?v=5_1788348836"
+    },
+    {
+      "preguntaCodigo": 85208763,
+      "pregunta": "¿Cuál es la función del <span title='mecanismo.'>sistema</span> <span title='no permite que se bloquee.'>antibloqueo</span> de frenos ABS?",
+      "foto": 1192553,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "03",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 3,
+      "refLibro": "TC 7.3-3.1.2 (7-3.3.1)",
+      "refLibroRed": "7-3.3.1",
+      "video_Preg": "tntp2009",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "150763782",
+      "refLibroPubli": "tc-7-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Evita el bloqueo de las ruedas sólo en calzadas secas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Hace que los neumáticos se desgasten menos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Impide el bloqueo de las ruedas durante el frenado.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/150763782/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=8658143229936d16c986294ab552485e2c3e9513198c803c9cbeeea7f82792ca",
+      "daily_Preg": "k7A3KEUZS0crX9DZ9Bg",
+      "bunny_Preg": "8d9a9f9e-0c21-4e4b-982d-29c91afad858",
+      "texts": "<p>En caso de emergencia (veh&iacute;culo con sistema de frenado antibloqueo ABS); el ABS tiene la misi&oacute;n de <strong> evitar el bloqueo de las ruedas</strong> en caso de frenada brusca. <strong> Act&uacute;a</strong> corrigiendo autom&aacute;ticamente el fallo del conductor, <strong>&nbsp;regulando la potencia de frenado de cada rueda en funci&oacute;n de su adherencia</strong>. De esta forma permite controlar la trayectoria del veh&iacute;culo y aprovechar al m&aacute;ximo la potencia de frenado.</p>\r\n\r\n<p>Ante una <strong>frenada de emergencia</strong>, junto con el pedal de freno, debe pisarse a fondo el pedal del embrague para evitar que el motor se pare y el ABS deje de actuar. Adem&aacute;s, se debe ejercer una presi&oacute;n constante sobre el pedal de freno sin soltarlo (el sistema se encarga de modular la presi&oacute;n del l&iacute;quido de frenos, transmitiendo al pedal golpeteo, vibraciones o ruidos).</p>\r\n\r\n<p>Adem&aacute;s del ABS, existen otros avances tecnol&oacute;gicos que mejoran el funcionamiento del sistema de frenado ante una frenada de emergencia. Uno de ellos es el <strong>sistema de asistencia a la frenada (BAS)</strong>, el cual <strong>detecta cuando</strong> el conductor pisa <strong>el pedal del freno</strong> con la intenci&oacute;n de detener <strong>urgentemente</strong> el veh&iacute;culo, y <strong>asegura que todas las ruedas reciben la m&aacute;xima presi&oacute;n de frenado</strong> sin llegar a bloquearlas.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuál es la función del sistema antibloqueo de frenos ABS? Respuesta A: Evita el bloqueo de las ruedas sólo en calzadas secas. Respuesta B: Hace que los neumáticos se desgasten menos. Respuesta C: Impide el bloqueo de las ruedas durante el frenado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-3/?v=5_1788347217"
+    },
+    {
+      "preguntaCodigo": 33668,
+      "pregunta": "Si la parte rígida de la <span title='estructura del vehículo, chapa.'>carrocería</span> es de <span title='grande.'>gran</span> resistencia, ¿es aconsejable no <span title='utilizar.'>usar</span> el <span title='cinta de seguridad de los asientos del vehículo.'>cinturón</span> de seguridad?",
+      "foto": 1191461,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "03",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 3,
+      "refLibro": "TC 7.3-3.2.1 (7-3.3.2)",
+      "refLibroRed": "7-3.3.2",
+      "video_Preg": "tntp2017",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "150763777",
+      "refLibroPubli": "tc-7-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque los ocupantes del <span title='automóvil, turismo, camión...'>vehículo</span> están <span title='correcto.'>bien</span> protegidos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sólo en los vehículos todo <span title='finca o suelo.'>terreno</span> o en los de más de 3.500 kg de MMA.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/150763777/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c0d11606b848b607a0ffcc24a57ff978beb885a99b605520765113fe0c9538b0",
+      "daily_Preg": "k5AelQaYqaiwNUDZ9AI",
+      "bunny_Preg": "937a5265-e427-4122-9ac5-da913873197d",
+      "texts": "<p>Durante un accidente, el chasis y la carrocer&iacute;a cumplen estas dos <strong> funciones</strong>:<br>&nbsp;</p>\r\n<ul>\r\n<li><strong>Absorber la m&aacute;xima cantidad de la energ&iacute;a</strong><strong> </strong> que se libera en el accidente, ya que <strong> la que no absorba</strong> el veh&iacute;culo <strong> pueden absorberla los ocupantes, sufriendo graves lesiones</strong> como consecuencia de ello.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Proteger a los ocupantes</strong>, evitando que las deformaciones que se producen lleguen a provocarles alguna lesi&oacute;n o que queden atrapados en su interior.<br>&nbsp;</li>\r\n</ul>\r\n\r\n<p>Para cumplir con estas funciones, los veh&iacute;culos tienen unas <strong>estructuras de deformaci&oacute;n programada</strong> que absorben energ&iacute;a y mantienen un habit&aacute;culo de seguridad para los ocupantes. No obstante, aunque la carrocer&iacute;a tenga una gran resistencia, es imprescindible utilizar correctamente el cintur&oacute;n de seguridad, as&iacute; como mantener una posici&oacute;n adecuada y ajustar correctamente el resto de elementos de seguridad pasiva para que resulten eficaces.</p>\r\n\r\n\r\n<p><em><strong>No debemos modificar la carrocer&iacute;a, ya que en caso de atropello el peat&oacute;n podr&iacute;a sufrir lesiones m&aacute;s graves.</strong></em></p>",
+      "style": "",
+      "readable": "Pregunta: Si la parte rígida de la carrocería es de gran resistencia, ¿es aconsejable no usar el cinturón de seguridad? Respuesta A: Sí, porque los ocupantes del vehículo están bien protegidos. Respuesta B: Sólo en los vehículos todo terreno o en los de más de 3.500 kg de MMA. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-3/?v=5_1788347217"
+    },
+    {
+      "preguntaCodigo": 847502,
+      "pregunta": "¿Es <span title='hace falta.'>necesario</span> <span title='examinar.'>revisar</span> el funcionamiento del <span title='mecanismo.'>sistema</span> de <span title='iluminación, luz.'>alumbrado</span> de un vehículo?",
+      "foto": 1193711,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "03",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 3,
+      "refLibro": "TC 7.3-3.1.5 (7-3.3.1)",
+      "refLibroRed": "7-3.3.1",
+      "video_Preg": "tntp2013",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "150763776",
+      "refLibroPubli": "tc-7-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Solo si el <span title='automóvil, turismo, camión...'>vehículo</span> no lleva instaladas luces de xenón.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, no es necesario.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí; <span title='figura, imagen.'>forma</span> parte del mantenimiento preventivo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/150763776/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=4a4d309c7182c169ff1bbe82e2ec3e18441712d6ac9b2b7e8c937739513e87ba",
+      "daily_Preg": "k1laKMKiay3CE0DZ9BK",
+      "bunny_Preg": "1d970a5b-a6ae-46c9-8b37-1794cb47afc5",
+      "texts": "<p><strong>Las luces sirven para ver, ser vistos y se&ntilde;alizar</strong>. Por ello, es muy importante <strong>utilizarlas correctamente y revisar</strong> con frecuencia su regulaci&oacute;n, funcionamiento y estado. Si tenemos un <strong>reglaje demasiado bajo tardaremos m&aacute;s tiempo en percibir un obst&aacute;culo</strong>, y <strong>si lo tenemos demasiado alto deslumbraremos</strong> a los dem&aacute;s usuarios. Y respecto al estado, en cuanto disminuya la intensidad luminosa, sustituiremos las l&aacute;mparas del autom&oacute;vil.</p>\r\n<p>Los avances que incorporan los veh&iacute;culos en su sistema de alumbrado son:</p>\r\n\r\n<ul>\r\n<li><strong>L&aacute;mparas de xen&oacute;n y bixen&oacute;n.</strong>&nbsp;Emiten una potente luz azulada, m&aacute;s similar a la luz natural, que permite ver a mayor distancia, iluminan mejor el borde de la calzada, reducen la fatiga ocular y la probabilidad de deslumbrar.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Diodos Emisores de Luz (LED).</strong>&nbsp;La luz que emiten es mucho m&aacute;s clara que las l&aacute;mparas de xen&oacute;n, e iluminan una distancia hasta tres veces mayor.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Luces de d&iacute;a</strong><strong> </strong> (diurnas).&nbsp;El brillo y contraste de las luces aumenta la visibilidad del veh&iacute;culo en todas las circunstancias. Se ha calculado que disponer de luces diurnas podr&iacute;a salvar m&aacute;s de <strong> 200 vidas al a&ntilde;o</strong><strong> </strong> en Espa&ntilde;a.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Es necesario revisar el funcionamiento del sistema de alumbrado de un vehículo? Respuesta A: Solo si el vehículo no lleva instaladas luces de xenón. Respuesta B: No, no es necesario. Respuesta C: Sí; forma parte del mantenimiento preventivo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-3/?v=5_1788347217"
+    },
+    {
+      "preguntaCodigo": 100040958,
+      "pregunta": "Deberán emplearse señales acústicas...",
+      "foto": 1192486,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "01",
+      "mm_punto": "11",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 1,
+      "refLibro": "TC 2.1-2.2.1 (2-1)",
+      "refLibroRed": "2-1",
+      "video_Preg": "TNTP0605",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146614064",
+      "refLibroPubli": "tc-2-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "de <span title='ruido.'>sonido</span> no estridente.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "de cualquier sonido.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "de <span title='ruido.'>sonido</span> muy agudo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146614064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=967c48eb86351e4155541bff5ea4d910db004ae55903b9229c1699de1ae9c2ae",
+      "daily_Preg": "k1LpV7xi1jVQHIDZ9Ey",
+      "bunny_Preg": "a3cc51ab-d1b5-4580-bb80-04579b9d978a",
+      "texts": "<p>Excepcionalmente, se podr&aacute;n realizar se&ntilde;ales ac&uacute;sticas para <strong>advertir </strong>de la presencia del veh&iacute;culo a los dem&aacute;s usuarios de la v&iacute;a. Un tipo de se&ntilde;al ac&uacute;stica es el claxon.</p>\r\n\r\n<p><br />\r\nEl <strong>sonido </strong>del claxon ser&aacute; <strong>uniforme </strong>y de <strong>suficiente intensidad</strong> (nunca estridente), para que sea percibido por los dem&aacute;s usuarios.</p>\r\n\r\n<p><br />\r\nQueda <strong>prohibido </strong>que el claxon emita <strong>notas musicales</strong> variadas y cualquier <strong>tono que puedan inducir a confusi&oacute;n</strong> sobre la naturaleza del veh&iacute;culo, quedando prohibido utilizar aparatos de se&ntilde;ales ac&uacute;sticas especiales, cuyo uso est&aacute; reservado exclusivamente para veh&iacute;culos prioritarios debidamente autorizados.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Deberán emplearse señales acústicas... Respuesta A: de sonido no estridente. Respuesta B: de cualquier sonido. Respuesta C: de sonido muy agudo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-1/?v=5_1788332968"
+    },
+    {
+      "preguntaCodigo": 90001000,
+      "pregunta": "Cuando empieza a nevar, los conductores, ¿deben <span title='esmerar, .exagerar.'>extremar</span> la <span title='cuidado.'>precaución</span> y <span title='redondo.'>circular</span> a una <span title='rapidez, celeridad.'>velocidad</span> moderada?",
+      "foto": 1192499,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "04",
+      "mm_punto": "11",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 4,
+      "refLibro": "TC 7.4-4.5 (7-4.4)",
+      "refLibroRed": "7-4.4",
+      "video_Preg": "tntp2113",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568442",
+      "refLibroPubli": "tc-7-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, y las frenadas y aceleraciones las harán de <span title='figura, imagen.'>forma</span> <span title='flojo.'>suave</span> y progresiva.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, y si no llevan <span title='para que las ruedas se agarren en la nieve.'>cadenas</span> detendrán el <span title='automóvil, turismo, camión...'>vehículo</span> inmediatamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, sólo circularán a <span title='rapidez, celeridad.'>velocidad</span> <span title='controlada, reducida no ir tan deprisa.'>moderada</span> si la <span title='con nieve.'>nevada</span> es intensa.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568442/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=e64599ce249ccdac9d4c984cc13cbbaaf484599caf8f01ddb1cc1f350e78ad45",
+      "daily_Preg": "k1Ss12aZru44DhDZ9I6",
+      "bunny_Preg": "6a89ccf2-1db1-42a1-b137-32b8c3d16768",
+      "texts": "<p>La nieve es <strong> especialmente deslizante</strong> cuando caen los <strong> primeros copos</strong> <strong> o</strong> est&aacute; <strong> reci&eacute;n ca&iacute;da y blanda</strong>. Cuando est&aacute; <strong> endurecida</strong> (congelada), es <strong> igual que el hielo.</strong></p>\r\n\r\n<p>Para <strong> evitar</strong> que el <strong> veh&iacute;culo</strong> pierda adherencia y <strong> patine</strong>, el conductor <strong> debe</strong>:</p>\r\n\r\n<ul>\r\n<li>Utilizar la <strong> marcha</strong> m&aacute;s <strong> alta</strong> posible (<strong>2&ordf; &oacute; 3&ordf;</strong>) para <strong> iniciar</strong> la marcha, <strong> circular</strong>, en <strong> curvas</strong> y en <strong> pendientes ascendentes</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Utilizar la <strong> marcha</strong> m&aacute;s <strong> corta</strong> posible, en las pendientes <strong> descendentes</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Utilizar los mandos del veh&iacute;culo con <strong> antelaci&oacute;n y suavidad</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Circular a <strong> velocidad reducida y aumentar la distancia</strong> de seguridad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Circular <strong> por los surcos</strong> de los dem&aacute;s veh&iacute;culos <strong> si hay mucha nieve</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Eliminar la nieve que queda acumulada en los pasos de rueda.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Utilizar cadenas o neum&aacute;ticos especiales</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, si viaja hacia alguna zona en la que pueda nevar, por si se queda bloqueado, es aconsejable llevar el dep&oacute;sito de combustible lleno, ropa de abrigo, agua y comida, linternas, etc.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando empieza a nevar, los conductores, ¿deben extremar la precaución y circular a una velocidad moderada? Respuesta A: Sí, y las frenadas y aceleraciones las harán de forma suave y progresiva. Respuesta B: Sí, y si no llevan cadenas detendrán el vehículo inmediatamente. Respuesta C: No, sólo circularán a velocidad moderada si la nevada es intensa.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-4/?v=5_1788347260"
+    },
+    {
+      "preguntaCodigo": 100115304,
+      "pregunta": "¿A qué <span title='rapidez, celeridad.'>velocidad</span> máxima le está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='redondo.'>circular</span> por una <span title='tipo de carretera con dos calzadas.'>autovía</span> a un <span title='automóvil, turismo, camión...'>vehículo</span> derivado de turismo?",
+      "foto": 18797,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "04",
+      "mm_punto": "01",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 4,
+      "refLibro": "TC 1.4-1.1 (1-4.1)",
+      "refLibroRed": "1-4.1",
+      "video_Preg": "tntp0401",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "90 km/h",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "120 km/h",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "100 km/h",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Aunque la Ley de tr&aacute;fico determina los l&iacute;mites de velocidad y los casos en los que se debe moderar, los conductores deben adecuar la velocidad a las diferentes situaciones en las que se desarrolla el tr&aacute;fico, ya que a pesar de respetar los l&iacute;mites de velocidad, puede ser inadecuada para esas condiciones.</p>\r\n\r\n<ul>\r\n<li><strong>Velocidad m&aacute;xima</strong>: l&iacute;mite <strong>superior </strong>de velocidad permitido para circular por una v&iacute;a.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Velocidad m&iacute;nima</strong>: l&iacute;mite <strong>inferior </strong>de velocidad permitido para circular por una v&iacute;a.</li>\r\n</ul>\r\n\r\n\r\n<p>Los <strong>titulares de la v&iacute;a fijar&aacute;n, mediante el empleo de la se&ntilde;alizaci&oacute;n</strong> correspondiente, <strong>las limitaciones de velocidad espec&iacute;ficas que correspondan</strong> con arreglo a las caracter&iacute;sticas del tramo de la v&iacute;a. En defecto de se&ntilde;alizaci&oacute;n espec&iacute;fica, se cumplir&aacute; la gen&eacute;rica establecida para cada v&iacute;a.</p>\r\n\r\n<p>Adem&aacute;s, en<strong> carreteras convencionales con separaci&oacute;n f&iacute;sica</strong> de los dos sentidos de circulaci&oacute;n, <strong>el titular de la v&iacute;a podr&aacute; fijar </strong>(mediante se&ntilde;al)<strong> un l&iacute;mite m&aacute;ximo de 100 km/h</strong> para turismos, motocicletas y autocaravanas con masa m&aacute;xima autorizada igual o inferior a 3.500 kg.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿A qué velocidad máxima le está permitido circular por una autovía a un vehículo derivado de turismo? Respuesta A: 90 km/h Respuesta B: 120 km/h Respuesta C: 100 km/h",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-4/?v=5_1788332883"
+    },
+    {
+      "preguntaCodigo": 100086703,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de accidente, ¿qué <span title='clase, modelo.'>tipo</span> de <span title='protector del cuello en los asientos.'>reposacabezas</span> es más efectivo?",
+      "foto": 1192470,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "03",
+      "mm_punto": "21",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 3,
+      "refLibro": "TC 7.3-3.2.6 (7-3.3.2)",
+      "refLibroRed": "7-3.3.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='protector del cuello en los asientos.'>reposacabezas</span> activo, que se acopla a la <span title='parte superior, delantera.'>cabeza</span> de <span title='forma, modo.'>manera</span> automática.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='protector del cuello en los asientos.'>reposacabezas</span> activo es tan efectivo como el pasivo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='protector del cuello en los asientos.'>reposacabezas</span> pasivo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Tiene la misi&oacute;n de <strong>evitar el latigazo cervical </strong>que se produce en una <strong>colisi&oacute;n por alcance</strong> (cuando un veh&iacute;culo es golpeado por detr&aacute;s por otro).&nbsp;</p>\r\n\r\n<p>Para que cumpla bien su funci&oacute;n debe estar correctamente regulado en:</p>\r\n\r\n<ul>\r\n<li><strong>Altura.</strong>&nbsp;La <strong>parte frontal</strong> del reposacabezas debe quedar <strong>a la altura de los ojos</strong> y <strong>el borde</strong> debe quedar <strong>situado entre &eacute;sta y el l&iacute;mite superior de la cabeza</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Distancia.</strong>&nbsp;La separaci&oacute;n entre la cabeza y el apoyacabezas debe ser la <strong> m&iacute;nima posible</strong> (<strong>nunca superior a 4 cm</strong>).</li>\r\n</ul>\r\n\r\n<p>Algunos veh&iacute;culos incorporan <strong>reposacabezas activos</strong>, que se ajustan autom&aacute;ticamente a la cabeza en caso de accidente para reducir el riesgo de lesiones cervicales.</p>\r\n\r\n<p><em><strong>El latigazo cervical suele provocar entre otros, dolores musculares y de cabeza, disminuci&oacute;n de la movilidad del cuello, v&eacute;rtigo o mareos.</strong></em></p>",
+      "style": "",
+      "readable": "Pregunta: En caso de accidente, ¿qué tipo de reposacabezas es más efectivo? Respuesta A: El reposacabezas activo, que se acopla a la cabeza de manera automática. Respuesta B: El reposacabezas activo es tan efectivo como el pasivo. Respuesta C: El reposacabezas pasivo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-3/?v=5_1788347217"
+    },
+    {
+      "preguntaCodigo": 100007651,
+      "pregunta": "¿Debe <span title='ingresar, acceder, penetrar.'>entrar</span> en una <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> en una <span title='lugar o sitio donde está una cosa, posición.'>situación</span> en la que el <span title='circulación.'>tráfico</span> esté tan <span title='atascado.'>saturado</span> que, al detenerse, posiblemente obstaculice la <span title='movimiento.'>circulación</span> transversal?",
+      "foto": 1194691,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "04",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.4-2.1 (3-4.2)",
+      "refLibroRed": "3-4.2",
+      "video_Preg": "tntp1011",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152557024",
+      "refLibroPubli": "tc-3-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que tenga <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, aunque tenga <span title='preferencia.'>prioridad</span> de paso.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si conduce un <span title='automóvil, turismo, camión...'>vehículo</span> de servicio público, como un taxi.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152557024/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=2b7191cf15da16c810cd645f2452d4150c9c23d93e20ec086861401c7746af58",
+      "daily_Preg": "k2hqpzJ0BOkpDaDZ9N4",
+      "bunny_Preg": "0a08cb60-d9a2-435d-946f-e66edb5d0d74",
+      "texts": "<p>Una <strong>luz verde no intermitente significa que est&aacute; permitido el paso con prioridad, salvo</strong> que la situaci&oacute;n de la circulaci&oacute;n sea tal, <strong>que previsiblemente</strong> el veh&iacute;culo <strong>pueda quedar detenido en una intersecci&oacute;n, paso para peatones o para ciclistas</strong>, de forma que impida u <strong>obstruya la circulaci&oacute;n</strong> transversal de sus usuarios.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Debe entrar en una intersección en una situación en la que el tráfico esté tan saturado que, al detenerse, posiblemente obstaculice la circulación transversal? Respuesta A: Sí, siempre que tenga prioridad de paso. Respuesta B: No, aunque tenga prioridad de paso. Respuesta C: Sólo si conduce un vehículo de servicio público, como un taxi.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-4/?v=5_1788346454"
+    },
+    {
+      "preguntaCodigo": 85211952,
+      "pregunta": "La <span title='rapidez, celeridad.'>velocidad</span> que se adapta a los límites establecidos, al <span title='situación, circunstancia.'>estado</span> de la vía, del conductor, y del vehículo, permitiendo dominar el mismo <span title='delante de.'>ante</span> un imprevisto, se denomina...",
+      "foto": 1194805,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 4,
+      "refLibro": "TC 1.4-3 (1-4.3)",
+      "refLibroRed": "1-4.3",
+      "video_Preg": "tntp0415",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "157406146",
+      "refLibroPubli": "tc-1-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "velocidad máxima.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "velocidad mínima.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "velocidad adecuada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/157406146/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=afe7e112adf549fdda5e8619764de766e63acdf6f089d18adffac1d85a7f4fb3",
+      "daily_Preg": "k2tQaXHtm65NRYDZ9Iu",
+      "bunny_Preg": "5d9d0d67-2256-4886-9db3-c1287c8add6b",
+      "texts": "<p>Para que la <strong>velocidad </strong>sea <strong>adecuada</strong><strong> </strong>en todas las circunstancias, adem&aacute;s de respetar los l&iacute;mites de velocidad establecidos, el conductor deber&aacute; tener en cuenta:</p>\r\n\r\n<ul>\r\n<li>Sus condiciones f&iacute;sicas y ps&iacute;quicas.</li>\r\n<li>Las caracter&iacute;sticas y estado de la v&iacute;a, del veh&iacute;culo y de su carga.</li>\r\n<li>Las condiciones meteorol&oacute;gicas, ambientales y de circulaci&oacute;n.</li>\r\n<li>En general, las circunstancias que se den en cada momento, a fin de <strong>adaptar la velocidad</strong><strong> </strong>de su veh&iacute;culo a ellas, y as&iacute; poder detenerlo dentro de los l&iacute;mites de su campo de visi&oacute;n y ante cualquier obst&aacute;culo que se presente.</li>\r\n</ul>\r\n\r\n<p><em>Para que puedas controlar el veh&iacute;culo ante cualquier imprevisto, debes adaptar la velocidad a las circunstancias del momento.</em></p>",
+      "style": "",
+      "readable": "Pregunta: La velocidad que se adapta a los límites establecidos, al estado de la vía, del conductor, y del vehículo, permitiendo dominar el mismo ante un imprevisto, se denomina... Respuesta A: velocidad máxima. Respuesta B: velocidad mínima. Respuesta C: velocidad adecuada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-4/?v=5_1788332883"
+    },
+    {
+      "preguntaCodigo": 6955,
+      "pregunta": "¿Cuál es una de las normas especiales de <span title='movimiento.'>circulación</span> que se aplican en las zonas de coexistencia?",
+      "foto": 1195248,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "67",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La <span title='rapidez, celeridad.'>velocidad</span> máxima de los vehículos será de 20 km/h, salvo que una <span title='signo.'>señal</span> establezca <span title='distinto.'>otro</span> límite.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Salvo que se establezca lo contrario, los ciclos pueden <span title='redondo.'>circular</span> en <span title='los dos.'>ambos</span> sentidos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Está prohibida la <span title='movimiento.'>circulación</span> de vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>S-47</strong><br><strong>ZONA DE COEXISTENCIA</strong></p>\r\n\r\n<p>Indica una zona de circulaci&oacute;n que est&aacute; destinada en primer lugar a los peatones y en las que se aplican las normas especiales de circulaci&oacute;n siguientes:</p>\r\n<ul>\r\n<li>la velocidad m&aacute;xima de los veh&iacute;culos ser&aacute; de 20 km/h;</li>\r\n<li>la circulaci&oacute;n est&aacute; compartida entre veh&iacute;culos, ciclistas y peatones;</li>\r\n<li>los peatones tienen prioridad, pueden usar toda la zona de circulaci&oacute;n y por tanto no se se&ntilde;alizan pasos peatonales;</li>\r\n<li>los ciclos y, en su caso, los VMP pueden circular en ambos sentidos, salvo que la autoridad competente establezca lo contrario;</li>\r\n<li>los veh&iacute;culos pueden estacionarse &uacute;nicamente en los lugares designados por se&ntilde;ales o por marcas;</li>\r\n<li>los juegos y los deportes no est&aacute;n autorizados.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuál es una de las normas especiales de circulación que se aplican en las zonas de coexistencia? Respuesta A: La velocidad máxima de los vehículos será de 20 km/h, salvo que una señal establezca otro límite. Respuesta B: Salvo que se establezca lo contrario, los ciclos pueden circular en ambos sentidos. Respuesta C: Está prohibida la circulación de vehículos de movilidad personal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 835806,
+      "pregunta": "Conducir con sueño, con <span title='cansancio.'>fatiga</span> o bajo los efectos del alcohol, ¿puede <span title='persuadir, afectar.'>influir</span> en la <span title='conjunto de cualidades, aptitud, destreza.'>capacidad</span> de <span title='activación.'>reacción</span> del <span title='el que conduce el vehículo.'>conductor</span> <span title='delante de.'>ante</span> una <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de emergencia?",
+      "foto": 191519,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-1.3.1 (7-2.1)",
+      "refLibroRed": "7-2.1",
+      "video_Preg": "tntp1903",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304637",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, aumentando la <span title='espacio, separación.'>distancia</span> de reacción.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, disminuyendo la <span title='espacio, separación.'>distancia</span> de reacción.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304637/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=30668e3ca83ba39881ea9f7151e05249543a8e371c7c0c55abb823a40ba781cd",
+      "daily_Preg": "k5VLFZGSPZm6g4DZ9NS",
+      "bunny_Preg": "b613d6eb-cfce-475e-930d-eef9e4f03d8a",
+      "texts": "<p>El <strong> tiempo de reacci&oacute;n, y</strong>&nbsp;por tanto&nbsp;la <strong> distancia de reacci&oacute;n</strong>, <strong> aumentan</strong> por...</p>\r\n\r\n<ul>\r\n<li>El <strong> mal estado del conductor</strong>:\r\n<ul>\r\n<li>La <strong> edad avanzada</strong>.</li>\r\n<li>La <strong> fatiga</strong>, el <strong> sue&ntilde;o </strong> y algunas <strong> enfermedades</strong>.</li>\r\n<li>El consumo de <strong> alcohol</strong>, <strong> drogas</strong> y determinados<strong> medicamentos </strong> (tranquilizantes entre otros).</li>\r\n<li>El estado de <strong>&aacute;nimo</strong>, por ejemplo despu&eacute;s de una fuerte discusi&oacute;n.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Las <strong> temperaturas</strong> elevadas en el interior del veh&iacute;culo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Conducir con sueño, con fatiga o bajo los efectos del alcohol, ¿puede influir en la capacidad de reacción del conductor ante una situación de emergencia? Respuesta A: Sí, aumentando la distancia de reacción. Respuesta B: Sí, disminuyendo la distancia de reacción. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 321402,
+      "pregunta": "Es recomendable que los guantes que se utilicen para <span title='manejar, llevar, guiar.'>conducir</span> una motocicleta...",
+      "foto": 1193162,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "03",
+      "mm_punto": "22",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 3,
+      "refLibro": "TC 7.3-3.2.7 (7-3.3.2)",
+      "refLibroRed": "7-3.3.2",
+      "video_Preg": "tntp2021",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "permitan un agarre firme.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "sean reflectantes.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "sean muy gruesos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Deben permitir un agarre firme, adem&aacute;s protegen del fr&iacute;o y permiten mantener sensibilidad en las manos para un adecuado control del veh&iacute;culo, adem&aacute;s de proteger eficazmente en caso de ca&iacute;da. Suelen tener protectores de dedos y remaches en la palma de la mano.</p>",
+      "style": "",
+      "readable": "Pregunta: Es recomendable que los guantes que se utilicen para conducir una motocicleta... Respuesta A: permitan un agarre firme. Respuesta B: sean reflectantes. Respuesta C: sean muy gruesos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-3/?v=5_1788347217"
+    },
+    {
+      "preguntaCodigo": 320363,
+      "pregunta": "Como <span title='ley.'>norma</span> general, está prohibido cambiar el <span title='orientación dentro de una dirección.'>sentido</span> de la <span title='velocidad, la, 2a, 3a'>marcha</span> cuando...",
+      "foto": 1194061,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "06",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 6,
+      "refLibro": "TC 2.6-3 (2-6.2)",
+      "refLibroRed": "2-6.2",
+      "video_Preg": "tntp0807",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146888875",
+      "refLibroPubli": "tc-2-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "se aproxime a un <span title='cruce.'>paso</span> a nivel.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "está prohibido adelantar, salvo que el cambio de <span title='orientación dentro de una dirección.'>sentido</span> esté autorizado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "no se pueda marchar hacia adelante.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146888875/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=0d982044985d7696ce154f61cef40cbce6203ffa0ba4dfef7db76e38b719d540",
+      "daily_Preg": "k6tTp1USag7S49DZ9EI",
+      "bunny_Preg": "fe17d479-b0df-4e97-8e14-68a6d4a72379",
+      "texts": "<p>En los casos comentados, puede existir alguna de las se&ntilde;ales que autorice el <strong>cambio de sentido</strong> de la marcha.</p>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, está prohibido cambiar el sentido de la marcha cuando... Respuesta A: se aproxime a un paso a nivel. Respuesta B: está prohibido adelantar, salvo que el cambio de sentido esté autorizado. Respuesta C: no se pueda marchar hacia adelante.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-6/?v=5_1788333107"
+    },
+    {
+      "preguntaCodigo": 852116196,
+      "pregunta": "¿Cuándo debe <span title='empezar.'>iniciar</span> las advertencias para <span title='ejecutar, hacer.'>realizar</span> una maniobra?",
+      "foto": 1193091,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 1,
+      "refLibro": "TC 2.1-2.2 (2-1)",
+      "refLibroRed": "2-1",
+      "video_Preg": "tntp0603",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146614065",
+      "refLibroPubli": "tc-2-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Con <span title='anterioridad, anticipación, adelantarse.'>antelación</span> <span title='bastante.'>suficiente</span> al inicio de la maniobra.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Una vez iniciada la maniobra.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Justo <span title='delante.'>antes</span> de <span title='empezar.'>iniciar</span> la maniobra.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146614065/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b6315a78e880ee637116efcd0dbcb2d570f7e35fb1bf1d2ec7e23cfad9d42a4e",
+      "daily_Preg": "k5xbEB1gcdVLawDZ9EA",
+      "bunny_Preg": "90e630e7-216e-4008-af88-3289990846ba",
+      "texts": "<p><strong>Antes</strong> de realizar <strong> cualquier maniobra</strong>, el <strong> conductor</strong> debe <strong> indicar su intenci&oacute;n </strong> de forma <strong> clara </strong> y con suficiente <strong> antelaci&oacute;n</strong>, para facilitar al resto de usuarios su entendimiento y darles tiempo para adaptar su comportamiento.<br><br>Para cumplir con esta obligaci&oacute;n el conductor <strong> utilizar&aacute;:</strong></p>\r\n\r\n<ul>\r\n<li>Los <strong>indicadores de direcci&oacute;n (intermitentes)</strong> del veh&iacute;culo, que&nbsp;se mantendr&aacute;n encendidos todo el tiempo que dure la maniobra y se quitar&aacute;n en cuanto se termine.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En su defecto, el <strong> brazo. </strong>Para que las se&ntilde;ales sean v&aacute;lidas deben hacerse correctamente y ser visibles para todos los usuarios (en los veh&iacute;culos con carrocer&iacute;a cerrada generalmente se utilizar&aacute; el brazo izquierdo).</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuándo debe iniciar las advertencias para realizar una maniobra? Respuesta A: Con antelación suficiente al inicio de la maniobra. Respuesta B: Una vez iniciada la maniobra. Respuesta C: Justo antes de iniciar la maniobra.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-1/?v=5_1788332968"
+    },
+    {
+      "preguntaCodigo": 90007951,
+      "pregunta": "Se prohíbe <span title='redondo.'>circular</span> con el llamado <span title='salida, fuga.'>escape</span> libre...",
+      "foto": 1193573,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "10",
+      "mm_subMenu": "11",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 10,
+      "capitulo": 1,
+      "refLibro": "TC 10-2.6 (10-2.6)",
+      "refLibroRed": "10-2.6",
+      "video_Preg": "tntp2409",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568579",
+      "refLibroPubli": "tc-10",
+      "opciones": [
+        {
+          "respuesta": "tanto en vías urbanas como interurbanas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "sólo en vías urbanas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "sólo en vías interurbanas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568579/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b4738207c97c63fbd4729f43c2df39fe6b33208727c17b091f52a252ff0840bc",
+      "daily_Preg": "k7qMehryCahQH8DZ9J6",
+      "bunny_Preg": "c36040ec-e5a1-4785-9cdc-143f2b78581d",
+      "texts": "<p><strong>Se proh&iacute;be la circulaci&oacute;n</strong><strong> </strong>de veh&iacute;culos a motor y ciclomotores:</p>\r\n\r\n<ul>\r\n<li>Cuando los gases salgan del motor a trav&eacute;s de un <strong> silenciador incompleto</strong><strong>, </strong> inadecuado, deteriorado <strong> o</strong><strong> </strong> a trav&eacute;s de <strong> tubos resonadores</strong><strong>. </strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Con el llamado <strong> escape libre</strong>, sin el dispositivo silenciador de las explosiones, excepto si el veh&iacute;culo es el&eacute;ctrico.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Sin un dispositivo que evite la proyecci&oacute;n de combustible no quemado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando lancen humos que puedan dificultar la visibilidad o resultar nocivos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Produciendo ruidos</strong><strong> </strong> innecesarios (claxon, m&uacute;sica, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En general, si emiten <strong> ruidos, humos o gases</strong><strong> </strong> en valores superiores a los l&iacute;mites establecidos. En esos casos los agentes de la autoridad, <strong> adem&aacute;s de</strong><strong> </strong> aplicar <strong> la sanci&oacute;n</strong><strong> </strong> que corresponda, <strong> podr&aacute;n inmovilizar el veh&iacute;culo. </strong></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Se prohíbe circular con el llamado escape libre... Respuesta A: tanto en vías urbanas como interurbanas. Respuesta B: sólo en vías urbanas. Respuesta C: sólo en vías interurbanas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-10/?v=5_1788348836"
+    },
+    {
+      "preguntaCodigo": 8515075,
+      "pregunta": "El <span title='protector de la cabeza.'>casco</span> de este <span title='el que conduce la motocicleta.'>motorista</span> no lleva pantalla de protección. ¿Es aconsejable el uso de <span title='anteojos.'>gafas</span> protectoras durante la conducción?",
+      "foto": 1194099,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "06",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-1.1.3 (5-1.1.3)",
+      "refLibroRed": "5-1.1.3",
+      "video_Preg": "tntp1607",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque protegen los ojos durante la conducción.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, es un <span title='parte, componente.'>elemento</span> decorativo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si va a <span title='redondo.'>circular</span> por vías interurbanas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong>conductores y pasajeros de motocicletas</strong> o motocicletas con sidecar, de<strong> veh&iacute;culos de tres ruedas y cuadriciclos, de ciclomotores y</strong> de veh&iacute;culos especiales tipo &laquo;<strong>quad</strong>&raquo;, deber&aacute;n utilizar los siguientes elementos de protecci&oacute;n:&nbsp;</p>\r\n\r\n<ul>\r\n<li><strong>Cascos </strong>de protecci&oacute;n homologados conforme al Reglamento UNECE R22, adecuadamente abrochados, cuando circulen en todo tipo de v&iacute;as.</li>\r\n<li><strong>Guantes </strong>de protecci&oacute;n cuando circulen por v&iacute;as <strong>interurbanas</strong>. Las especificaciones t&eacute;cnicas de dichos guantes ser&aacute;n las que establezca el Ministerio del Interior.</li>\r\n<li><strong>Calzado cerrado</strong>, que cubra todo el pie, cuando circulen en todo tipo de v&iacute;as.&nbsp;</li>\r\n</ul>\r\n<p><br>Cuando estos veh&iacute;culos cuenten con <strong>estructuras de autoprotecci&oacute;n y est&eacute;n dotados de cinturones de seguridad</strong> y as&iacute; conste en la correspondiente tarjeta de inspecci&oacute;n t&eacute;cnica o en el certificado de caracter&iacute;sticas del ciclomotor, sus conductores y pasajeros quedar&aacute;n <strong>exentos</strong> de utilizar el casco de protecci&oacute;n, los guantes de protecci&oacute;n y el calzado cerrado, viniendo <strong>obligados a usar el </strong>referido <strong>cintur&oacute;n </strong>de seguridad cuando circulen en todo tipo de v&iacute;as.&nbsp;</p>\r\n<p><br>Los agentes encargados de la vigilancia del tr&aacute;fico, podr&aacute;n inmovilizar el veh&iacute;culo cuando el conductor o pasajero no haga uso del casco de protecci&oacute;n.</p>\r\n<p><br>Si el casco no tiene visera de protecci&oacute;n, es aconsejable utilizar <strong>gafas </strong>de protecci&oacute;n para evitar problemas oculares.</p>",
+      "style": "",
+      "readable": "Pregunta: El casco de este motorista no lleva pantalla de protección. ¿Es aconsejable el uso de gafas protectoras durante la conducción? Respuesta A: Sí, porque protegen los ojos durante la conducción. Respuesta B: No, es un elemento decorativo. Respuesta C: Sólo si va a circular por vías interurbanas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 90006723,
+      "pregunta": "¿A qué vehículos prohíbe el adelantamiento esta señal?",
+      "foto": 1194743,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "07",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A los camiones de más de 3.500 kg de MMA.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A todos los vehículos de motor, incluidos camiones.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A todos los camiones de menos de 3.500 kg de MMA.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-306<br><strong>ADELANTAMIENTO PROHIBIDO PARA CAMIONES </strong><br><br>Prohibici&oacute;n a los camiones cuya masa m&aacute;xima autorizada exceda de 3.500 kilogramos de adelantar a los veh&iacute;culos a motor que circulen por la calzada, incluso cuando dicha maniobra no implique invadir la zona reservada al sentido contrario de circulaci&oacute;n.</p>\r\n\r\n<p>La prohibici&oacute;n se aplica desde el lugar en que est&eacute; situada la se&ntilde;al hasta la siguiente se&ntilde;al de &ldquo;Fin de prohibici&oacute;n de adelantamiento&rdquo; o &ldquo;Fin de prohibiciones&rdquo;.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿A qué vehículos prohíbe el adelantamiento esta señal? Respuesta A: A los camiones de más de 3.500 kg de MMA. Respuesta B: A todos los vehículos de motor, incluidos camiones. Respuesta C: A todos los camiones de menos de 3.500 kg de MMA.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 85208885,
+      "pregunta": "Al <span title='empezar.'>iniciar</span> un tratamiento médico...",
+      "foto": 1192506,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "17",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.2 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "nunca se puede conducir.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "siempre se puede conducir.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "hay que <span title='formar parte de.'>ser</span> más prudente conduciendo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p><strong>Precauciones</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Conducir automedicado</strong> puede ser <strong>muy peligroso por los efectos secundarios</strong> de algunos medicamentos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Consultar al m&eacute;dico</strong> o al farmac&eacute;utico y <strong>leer el prospecto</strong> por si afectan a la conducci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Seguir la pauta</strong> marcada por el m&eacute;dico, en cuanto a horas de toma y dosis.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No mezclar medicamentos</strong>, si no lo ha indicado el m&eacute;dico.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Al inicio</strong> de cualquier tratamiento hay que <strong>ser muy prudente</strong> y conducir solo cuando sea necesario. No obstante, debemos evitarlo bajo tratamientos con algunos psicof&aacute;rmacos u otros medicamentos que produzcan sue&ntilde;o.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No mezclar medicamentos con alcohol</strong>. Se pueden potenciar muchos de sus efectos secundarios, como la somnolencia.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuidado con el caf&eacute; u otras sustancias, pueden alterar los efectos de los medicamentos.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, es importante saber que<strong> todas las personas no reaccionan igual ante los tratamientos</strong> farmacol&oacute;gicos.</p>\r\n\r\n<p>Existen <strong> circunstancias individuales</strong>, como la edad, el h&aacute;bito de consumo, el estado f&iacute;sico, la fatiga o estar en ayunas, que <strong> pueden variar el efecto de los f&aacute;rmacos</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Al iniciar un tratamiento médico... Respuesta A: nunca se puede conducir. Respuesta B: siempre se puede conducir. Respuesta C: hay que ser más prudente conduciendo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 85210832,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe...",
+      "foto": 16456,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "09",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la <span title='inmovilización.'>parada</span> los días indicados en la señal.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "el <span title='aparcamiento.'>estacionamiento</span> entre la 1 y las 15 horas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "el <span title='aparcamiento.'>estacionamiento</span> desde las 9 horas del día 1 <span title='indica límite o tope.'>hasta</span> las 9 horas del día 16.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-308<br><strong>ESTACIONAMIENTO PROHIBIDO </strong><br><br>Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en el sentido de la marcha. No proh&iacute;be la parada.<br><br></p>\r\n\r\n<p class=\"MsoNormal\">R-308c</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA PRIMERA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 1 hasta las 9 horas del d&iacute;a 16. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308d</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA SEGUNDA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 16 hasta las 9 horas del d&iacute;a 1. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308f</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA AMBOS LADOS DE LA SE&Ntilde;AL</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre las intersecciones o las se&ntilde;ales R‐308g y R‐308h m&aacute;s pr&oacute;ximas hacia ambos lados de la se&ntilde;al. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308g</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308h m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308h</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308g m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe... Respuesta A: la parada los días indicados en la señal. Respuesta B: el estacionamiento entre la 1 y las 15 horas. Respuesta C: el estacionamiento desde las 9 horas del día 1 hasta las 9 horas del día 16.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 852115762,
+      "pregunta": "Cuando son víctimas de atropello, las lesiones más graves en los ciclistas, que pueden incluso <span title='causar, inducir.'>provocar</span> la muerte, se localizan en...",
+      "foto": 1195034,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.4 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1815",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146377401",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "las piernas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la cabeza.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "las manos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146377401/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2aae01d8cf75625a5bf38746dc045fe705691cb0bb75bb6daa6f9d1570458b9",
+      "daily_Preg": "k4Kahw4AN5k4rbDZ9EU",
+      "bunny_Preg": "c2209d50-ed6a-4baf-925c-269972b48620",
+      "texts": "<p>Para evitar accidentes los conductores deber&aacute;n:</p>\r\n\r\n<ul>\r\n<li>En los <strong>adelantamientos</strong>...\r\n<ul>\r\n<li><strong>no iniciar</strong> ni continuar un <strong>adelantamiento si vienen ciclistas</strong> que circulan <strong>en sentido&nbsp;contrario</strong>.</li>\r\n<li>dejar en todo momento una <strong>separaci&oacute;n lateral de seguridad de al menos un metro y medio</strong>.</li>\r\n<li>dejar una <strong>separaci&oacute;n lateral superior </strong>si conducen veh&iacute;culos de <strong>grandes </strong>dimensiones, por los golpes de aire que pueden provocar; en los <strong>ascensos prolongados</strong> ya que debido al esfuerzo y pedaleo, los ciclistas pueden tener trayectorias oscilantes; los d&iacute;as de <strong>viento </strong>en los que se pueden desestabilizar con facilidad o si el ciclista lleva un <strong>pasajero</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<ul>\r\n<li>Extremar la <strong>precauci&oacute;n si llueve</strong>, <strong>hay viento o mala visibilidad</strong>, ya que tienen <strong>m&aacute;s probabilidad de caerse </strong>o moverse bruscamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Evitar las se&ntilde;ales ac&uacute;sticas </strong>cerca de ellos, en caso necesario hacerlo a una distancia suficiente <strong>para no asustarlos</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Extremar la precauci&oacute;n en </strong>urbanizaciones, zonas de ocio y dem&aacute;s <strong>lugares frecuentados por ciclistas</strong>, especialmente en verano y d&iacute;as de fiesta, o cuando existan veh&iacute;culos estacionados u obst&aacute;culos que necesiten esquivar.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Evitar las distracciones</strong>, ya que est&aacute;n relacionadas de forma directa con los accidentes sufridos por ellos.</li>\r\n</ul>\r\n\r\n\r\n<p>Las <strong>lesiones m&aacute;s graves </strong>en los <strong>ciclistas</strong>, cuando son v&iacute;ctimas de un <strong>atropello</strong>, se localizan en la <strong>cabeza</strong>. El uso del casco reduce considerablemente la probabilidad de sufrir este tipo de lesiones, en cualquier tipo de v&iacute;a.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando son víctimas de atropello, las lesiones más graves en los ciclistas, que pueden incluso provocar la muerte, se localizan en... Respuesta A: las piernas. Respuesta B: la cabeza. Respuesta C: las manos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 85208897,
+      "pregunta": "La <span title='valor, tasación, límite, nivel.'>tasa</span> máxima de <span title='bebidas alcohólicas.'>alcohol</span> para un <span title='el que conduce el vehículo.'>conductor</span> de <span title='autocar, vehículo para transporte colectivo.'>autobús</span> es de...",
+      "foto": 1193384,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "25",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-6 (7-2.6)",
+      "refLibroRed": "7-2.6",
+      "video_Preg": "tntp1921",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "0,25 miligramos por litro de aire espirado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "0,40 miligramos por litro de aire espirado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "0,15 miligramos por litro de aire espirado.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>La <strong>tasa de alcoholemia es la cantidad de alcohol que existe en la sangre</strong>, se mide por la:</p>\r\n\r\n<ul>\r\n<li>Cantidad de <strong>gramos</strong> de alcohol que hay en un litro de <strong>sangre</strong> <strong> (g/l).</strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cantidad de <strong>miligramos</strong> de alcohol que hay en un litro de <strong>aire espirado</strong> <strong> (mg/l).</strong></li>\r\n</ul>\r\n<p><br>Por debajo de las tasas permitidas, tambi&eacute;n es posible tener un accidente debido a los efectos del alcohol.</p>\r\n\r\n<p><em><strong>La &uacute;nica tasa realmente segura es 0,0 g/l.</strong></em></p>\r\n\r\n<p>Los <strong>efectos del alcohol son mayores en los conductores con poca experiencia</strong> al volante. Por eso, a los conductores noveles se les aplica una tasa de alcoholemia menor.</p>\r\n\r\n<p>La tasa m&aacute;xima de alcoholemia seg&uacute;n el tipo de conductor es la siguiente:</p>\r\n\r\n<ul>\r\n<li><strong>Menor de edad:</strong> 0 mg/l en aire espirado y 0 g/l en sangre.<br>&nbsp;</li>\r\n<li><strong>Novel </strong><em>(durante los 2 a&ntilde;os siguientes a la obtenci&oacute;n del primer permiso o licencia de conducci&oacute;n)</em><strong> y Profesional </strong><em>(transporte de mercanc&iacute;as en camiones y furgones de MMA mayor de 3,5 t, viajeros en autob&uacute;s de m&aacute;s de 9 plazas,&nbsp;o servicio p&uacute;blico, transporte escolar y de menores, mercanc&iacute;as peligrosas, transportes especiales o servicio de urgencia)</em><strong>:</strong> 0,15 mg/l en aire espirado y 0,3 g/l en sangre.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Resto de conductores, incluidos los de Bicicletas y Veh&iacute;culos de Movilidad Personal:</strong> 0,25 mg/l en aire espirado y 0,5 g/l en sangre.</li>\r\n</ul>\r\n\r\n<p>Solo se contar&aacute; la antig&uuml;edad de la licencia de conducci&oacute;n cuando se conduzca alg&uacute;n veh&iacute;culo de los que autoriza a conducir dicha licencia.</p>\r\n\r\n<p><strong>A partir de julio de 2022, los autobuses</strong> de m&aacute;s de 9 plazas incluido el conductor con <strong>interface para alcohol&iacute;metros antiarranque</strong> deber&aacute;n disponer de ellos y <strong>su uso ser&aacute; obligatorio</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: La tasa máxima de alcohol para un conductor de autobús es de... Respuesta A: 0,25 miligramos por litro de aire espirado. Respuesta B: 0,40 miligramos por litro de aire espirado. Respuesta C: 0,15 miligramos por litro de aire espirado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 852115916,
+      "pregunta": "Los medicamentos, ¿producen los mismos efectos secundarios en todas las personas que los consumen?",
+      "foto": 1193311,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "17",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-3.2 (7-2.3)",
+      "refLibroRed": "7-2.3",
+      "video_Preg": "tntp1911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304652",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, siempre.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, sus efectos varían <span title='conforme a, como.'>según</span> las circunstancias personales y físicas de cada persona.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero solo en tratamientos prolongados.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304652/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9f1fc09af93034bc9d1f2e4eb1e787e02269770b4fad108c33e0af364e132180",
+      "daily_Preg": "k3seSVHSf9aLFrDZ9Oy",
+      "bunny_Preg": "b05ebdcc-0494-4cbe-8fa1-56d08e21d663",
+      "texts": "<p><strong>Precauciones</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Conducir automedicado</strong> puede ser <strong>muy peligroso por los efectos secundarios</strong> de algunos medicamentos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Consultar al m&eacute;dico</strong> o al farmac&eacute;utico y <strong>leer el prospecto</strong> por si afectan a la conducci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Seguir la pauta</strong> marcada por el m&eacute;dico, en cuanto a horas de toma y dosis.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No mezclar medicamentos</strong>, si no lo ha indicado el m&eacute;dico.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Al inicio</strong> de cualquier tratamiento hay que <strong>ser muy prudente</strong> y conducir solo cuando sea necesario. No obstante, debemos evitarlo bajo tratamientos con algunos psicof&aacute;rmacos u otros medicamentos que produzcan sue&ntilde;o.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No mezclar medicamentos con alcohol</strong>. Se pueden potenciar muchos de sus efectos secundarios, como la somnolencia.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuidado con el caf&eacute; u otras sustancias, pueden alterar los efectos de los medicamentos.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, es importante saber que<strong> todas las personas no reaccionan igual ante los tratamientos</strong> farmacol&oacute;gicos.</p>\r\n\r\n<p>Existen <strong> circunstancias individuales</strong>, como la edad, el h&aacute;bito de consumo, el estado f&iacute;sico, la fatiga o estar en ayunas, que <strong> pueden variar el efecto de los f&aacute;rmacos</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Los medicamentos, ¿producen los mismos efectos secundarios en todas las personas que los consumen? Respuesta A: Sí, siempre. Respuesta B: No, sus efectos varían según las circunstancias personales y físicas de cada persona. Respuesta C: Sí, pero solo en tratamientos prolongados.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100041238,
+      "pregunta": "El <span title='automóvil, turismo, camión...'>vehículo</span> que se observa en la fotografía, ¿está correctamente estacionado?",
+      "foto": 17595,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.1 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0907",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295236",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque se encuentra fuera de la <span title='espacio, lugar.'>zona</span> <span title='lugar por el que se puede transitar, accesible, practicable.'>transitable</span> del arcén.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo si el <span title='aparcamiento.'>estacionamiento</span> dura menos de dos minutos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, porque obstaculiza la circulación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295236/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=df5b755cb0ce84d802339a2460e7d6d33fbc9ed28d0aba053ef1ff8811a59bca",
+      "daily_Preg": "k3zCd89FwKckPSDZ9Om",
+      "bunny_Preg": "727a9d03-b067-4af6-a447-61f09824e10c",
+      "texts": "<p>Solo se podr&aacute; <strong> parar o estacionar</strong> <strong> FUERA</strong> de la <strong> calzada y</strong> de la <strong> parte transitable</strong> del <strong> arc&eacute;n*</strong>.</p>\r\n\r\n<p>En este tipo de v&iacute;as <strong> solo</strong> se puede parar o estacionar en el <strong> lado derecho</strong> (independientemente de los sentidos).</p>\r\n\r\n\r\n<p><em>* La <strong>parte transitable del arc&eacute;n</strong> es la zona que pueden utilizar determinados usuarios. Por ello, en v&iacute;as <strong>interurbanas</strong> solo se puede parar o estacionar <strong>fuera del arc&eacute;n transitable</strong>. Si el arc&eacute;n <strong>NO es transitable</strong>, <strong>se podr&aacute;</strong> parar o estacionar en &eacute;l, aunque est&eacute; pavimentado.</em></p>",
+      "style": "",
+      "readable": "Pregunta: El vehículo que se observa en la fotografía, ¿está correctamente estacionado? Respuesta A: Sí, porque se encuentra fuera de la zona transitable del arcén. Respuesta B: Solo si el estacionamiento dura menos de dos minutos. Respuesta C: No, porque obstaculiza la circulación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100056609,
+      "pregunta": "En esta vía, ¿puede parar su <span title='automóvil, turismo, camión...'>vehículo</span> en el arcén para <span title='mirar, descubrir, observar, percibir.'>ver</span> el paisaje?",
+      "foto": 191335,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.1 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0907",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295236",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque el arcén es ancho.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, está prohibido.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si la <span title='inmovilización.'>parada</span> es <span title='menor, bajo.'>inferior</span> a un minuto.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295236/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=df5b755cb0ce84d802339a2460e7d6d33fbc9ed28d0aba053ef1ff8811a59bca",
+      "daily_Preg": "k3zCd89FwKckPSDZ9Om",
+      "bunny_Preg": "727a9d03-b067-4af6-a447-61f09824e10c",
+      "texts": "<p>Solo se podr&aacute; <strong> parar o estacionar</strong> <strong> FUERA</strong> de la <strong> calzada y</strong> de la <strong> parte transitable</strong> del <strong> arc&eacute;n*</strong>.</p>\r\n\r\n<p>En este tipo de v&iacute;as <strong> solo</strong> se puede parar o estacionar en el <strong> lado derecho</strong> (independientemente de los sentidos).</p>\r\n\r\n\r\n<p><em>* La <strong>parte transitable del arc&eacute;n</strong> es la zona que pueden utilizar determinados usuarios. Por ello, en v&iacute;as <strong>interurbanas</strong> solo se puede parar o estacionar <strong>fuera del arc&eacute;n transitable</strong>. Si el arc&eacute;n <strong>NO es transitable</strong>, <strong>se podr&aacute;</strong> parar o estacionar en &eacute;l, aunque est&eacute; pavimentado.</em></p>",
+      "style": "",
+      "readable": "Pregunta: En esta vía, ¿puede parar su vehículo en el arcén para ver el paisaje? Respuesta A: Sí, porque el arcén es ancho. Respuesta B: No, está prohibido. Respuesta C: Solo si la parada es inferior a un minuto.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100055993,
+      "pregunta": "Está prohibido parar en...",
+      "foto": "191595",
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.3 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "TNTP0911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295237",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "todas las curvas y cambios de rasante.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "los tramos de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> afectados por la <span title='signo.'>señal</span> “túnel”.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "las proximidades de <span title='cruce.'>paso</span> a <span title='altura, cantidad.'>nivel</span> y pasos para peatones.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295237/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=1d8422a6060b28b8efa606a1a2d0481abc319539100d47951c7c9e31a53fdbbd",
+      "daily_Preg": "k4Fwe7O6UP01UVDZ9Nk",
+      "bunny_Preg": "86cb8865-1b03-4666-b5fb-45200bb023cc",
+      "texts": "<ol>\r\n<li>En <strong> curvas</strong> y <strong> cambios de rasante de visibilidad reducida</strong> y en sus proximidades.</li>\r\n<li>En <strong> t&uacute;neles</strong>, <strong> pasos inferiores</strong> y <strong> tramos</strong> con la <strong> se&ntilde;al \"T&uacute;nel\".</strong></li>\r\n<li>En las <strong> intersecciones</strong> y en sus proximidades, <strong>si dificulta el giro</strong> a otros veh&iacute;culos;&nbsp;o en&nbsp;v&iacute;as <strong> interurbanas, si</strong>&nbsp;se genera peligro por falta de&nbsp;<strong>visibilidad</strong>.</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: Está prohibido parar en... Respuesta A: todas las curvas y cambios de rasante. Respuesta B: los tramos de vía afectados por la señal “túnel”. Respuesta C: las proximidades de paso a nivel y pasos para peatones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 90006589,
+      "pregunta": "Se prohíbe <span title='redondo.'>circular</span> por autopistas a los...",
+      "foto": 5224,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-2.2 (1-2.2)",
+      "refLibroRed": "1-2.2",
+      "video_Preg": "tntp0203",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596307",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "vehículos que no sean capaces de alcanzar en <span title='plano, liso.'>llano</span> 60 km/h.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "vehículos con remolque.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "vehículos que transporten <span title='cosas.'>mercancías</span> peligrosas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596307/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=732bb64bebbc53fcaec40d537024758d10743f25e07e426b0fbd41b91080728d",
+      "daily_Preg": "k61brhfmqrkU2FDZ9C6",
+      "bunny_Preg": "5c43d77a-e4f3-4498-bd30-918d10e19f21",
+      "texts": "<p>Se permite circular por autopistas y autov&iacute;as a:</p>\r\n\r\n<ul>\r\n<li>Todos los autom&oacute;viles capaces de alcanzar en llano la velocidad de 60 km/h.</li>\r\n<li>Los veh&iacute;culos especiales:\r\n<ul>\r\n<li>si <strong>superan </strong>las masas y dimensiones establecidas, si lo <strong>indica </strong>su <strong>autorizaci&oacute;n especial</strong>.</li>\r\n<li>si <strong>no superan</strong> dichas masas o dimensiones, si pueden <strong>superar</strong> <strong>en llano </strong>los 60 km/h.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<p>Se <strong>proh&iacute;be </strong>su utilizaci&oacute;n a los ciclos*, ciclomotores y ciclos de motor, veh&iacute;culos para personas de movilidad reducida, peatones, animales, veh&iacute;culos de tracci&oacute;n animal y veh&iacute;culos de movilidad personal (VMP).</p>\r\n\r\n<p><em>* Los ciclistas <strong>mayores de 14 a&ntilde;os</strong> podr&aacute;n <strong>circular </strong>por los <strong>arcenes </strong>de las <strong>autov&iacute;as</strong>, <strong>salvo </strong>que en la entrada se encuentren con la se&ntilde;al de <strong>prohibici&oacute;n</strong>.</em></p>\r\n\r\n<p>Las&nbsp;<strong>autopistas y autov&iacute;as tambi&eacute;n pueden discurrir por poblado.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Se prohíbe circular por autopistas a los... Respuesta A: vehículos que no sean capaces de alcanzar en llano 60 km/h. Respuesta B: vehículos con remolque. Respuesta C: vehículos que transporten mercancías peligrosas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    }
+  ],
+  "next_tests": [
+    81,
+    82,
+    83
+  ],
+  "numTest": "80"
+}
