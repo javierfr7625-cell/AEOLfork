@@ -17,6 +17,9 @@ hecha con React Native y Expo. Funciona sin internet, desde Android 7.
 Cada subida a la rama `app-android` crea el APK sola. Se descarga en la pestaña **Actions**, dentro de la
 última ejecución de «Crear APK», en el apartado **Artifacts**.
 
+Para preparar una release, sube una etiqueta con la versión, por ejemplo `android-v1.0.0`: GitHub crea el
+APK y lo deja en un borrador en **Releases**, listo para revisar y publicar.
+
 ### Con Android Studio
 
 Ejecuta antes `npm ci` en la carpeta del proyecto y abre la carpeta `android`.

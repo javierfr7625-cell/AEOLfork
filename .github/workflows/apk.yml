@@ -1,14 +1,17 @@
 # Crea el APK en GitHub, sin instalar nada en el ordenador.
 # Se lanza con cada subida a la rama app-android. El APK queda en Actions, dentro de la
 # última ejecución de «Crear APK», en el apartado «Artifacts».
+# Con una etiqueta android-v1.2.3 se crea además un borrador de release con el APK,
+# para revisarlo antes de publicarlo.
 name: Crear APK
 on:
   push:
     branches: [app-android]
+    tags: ['android-v*']
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   apk:
@@ -32,3 +35,11 @@ jobs:
           name: AEOLfork-apk
           path: '*.apk'
           if-no-files-found: error
+      - name: Crear el borrador de la release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${GITHUB_REF_NAME#android-v}"
+          gh release create "$GITHUB_REF_NAME" "AEOLfork-$version.apk" --verify-tag --draft --latest=false \
+            --title "AEOLfork para Android $version" --notes "Borrador creado automáticamente."
