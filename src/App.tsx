@@ -229,8 +229,8 @@ export function App() {
     return (
       <div className="min-h-dvh flex items-center justify-center p-6 text-center">
         <div className="max-w-md space-y-2">
-          <h1 className="text-xl font-bold text-rose-600">Error cargando los tests</h1>
-          <p className="text-sm text-slate-500">{loadError}</p>
+          <h1 className="text-xl font-semibold text-bad-text">Error cargando los tests</h1>
+          <p className="text-sm text-label-2">{loadError}</p>
         </div>
       </div>
     );
@@ -239,8 +239,8 @@ export function App() {
   if (!dataset) {
     return (
       <div className="min-h-dvh flex flex-col items-center justify-center gap-3">
-        <div className="w-10 h-10 rounded-full border-4 border-sky-500 border-t-transparent animate-spin" />
-        <p className="text-sm font-medium text-slate-500">Cargando 87 tests del Permiso B...</p>
+        <div className="w-7 h-7 rounded-full border-[3px] border-edge border-t-label-2 animate-spin" />
+        <p className="text-sm text-label-2">Cargando 87 tests del Permiso B...</p>
       </div>
     );
   }

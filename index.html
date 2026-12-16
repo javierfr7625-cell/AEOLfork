@@ -1,20 +1,18 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="light dark" />
     <script>
       try {
         const stored = localStorage.getItem('aeol_theme');
-        document.querySelector('meta[name="color-scheme"]').content = stored || 'light dark';
-        const isDark = stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches);
-        document.documentElement.classList.toggle('dark', isDark);
+        const system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = ['light', 'dark', 'navy'].includes(stored) ? stored : system;
       } catch {}
     </script>
     <title>AEOL Permiso B — Tests DGT</title>
   </head>
-  <body class="antialiased selection:bg-sky-500/20 selection:text-sky-700 dark:selection:text-sky-300">
+  <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

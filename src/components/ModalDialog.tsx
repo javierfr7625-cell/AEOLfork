@@ -70,9 +70,9 @@ export function ModalDialog({
       ref={dialogRef}
       aria-labelledby={labelledBy}
       {...({ closedby: 'any' } as Record<string, string>)}
-      className={`w-[calc(100%-2rem)] ${maxWidthClass} rounded-2xl shadow-2xl`}
+      className={`w-[calc(100%-2rem)] ${maxWidthClass} rounded-2xl shadow-pop`}
     >
-      <div className="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden">
+      <div className="bg-card text-label rounded-2xl overflow-hidden">
         {children}
       </div>
     </dialog>
