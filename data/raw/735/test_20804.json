@@ -1,0 +1,546 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "30101"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100058111,
+      "pregunta": "Está prohibido parar...",
+      "foto": 15480,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "17",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.3 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0911",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295237",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "en las proximidades de los pasos para peatones.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "delante de los vados señalizados correctamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "donde se ocasione <span title='peligro.'>riesgo</span> para el <span title='lo que queda.'>resto</span> de usuarios.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295237/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=1d8422a6060b28b8efa606a1a2d0481abc319539100d47951c7c9e31a53fdbbd",
+      "daily_Preg": "k4Fwe7O6UP01UVDZ9Nk",
+      "bunny_Preg": "86cb8865-1b03-4666-b5fb-45200bb023cc",
+      "texts": "<p>Las paradas y estacionamientos <em><strong>marcados en negrita/cursiva</strong></em>, adem&aacute;s de estar prohibidos, pueden considerarse peligrosos o que obstaculizan gravemente la circulaci&oacute;n, cuando constituyan un riesgo u obst&aacute;culo en los siguientes casos:</p>\r\n\r\n<p>1.- <em>Cuando la <strong>distancia entre el veh&iacute;culo y el borde opuesto de la calzada o una marca longitudinal que no pueda ser atravesada sea inferior a 3 metros</strong> o, en cualquier caso, cuando no se permita el paso de otros veh&iacute;culos.&nbsp;</em></p>\r\n\r\n<p>2.- <em>En las <strong>medianas, separadores, isletas u otros elementos de canalizaci&oacute;n</strong> del tr&aacute;fico.&nbsp;</em></p>\r\n\r\n<p><em>3.- <em>Los que <strong>obstaculicen los pasos rebajados para disminuidos f&iacute;sicos</strong>.</em></em></p>\r\n\r\n<p><em><em>4.- </em></em><em>Cuando se&nbsp;<strong>impida incorporarse a la circulaci&oacute;n a otro veh&iacute;culo</strong> debidamente parado o estacionado.</em></p>\r\n\r\n<p>5.-<em>&nbsp;Cuando se <strong>impida el giro autorizado por la se&ntilde;al</strong> correspondiente</em>.</p>\r\n\r\n<p>6.- <em>Los que <strong>obstaculicen la utilizaci&oacute;n normal del paso de salida o acceso a un inmueble</strong> de personas o animales, o de veh&iacute;culos en un <strong>vado se&ntilde;alizado</strong> correctamente</em>.</p>\r\n\r\n<p><em><strong>Las dem&aacute;s paradas o estacionamientos que sin estar incluidos en los apartados anteriores, constituyan un peligro u obstaculicen gravemente el tr&aacute;fico de peatones, veh&iacute;culos o animales</strong>.</em></p>\r\n\r\n<p>En los casos en los que el veh&iacute;culo se encuentre parado o estacionado en un lugar peligroso o que obstaculice gravemente la circulaci&oacute;n, los agentes podr&aacute;n proceder a su retirada de la v&iacute;a y su dep&oacute;sito.</p>",
+      "style": "",
+      "readable": "Pregunta: Está prohibido parar... Respuesta A: en las proximidades de los pasos para peatones. Respuesta B: delante de los vados señalizados correctamente. Respuesta C: donde se ocasione riesgo para el resto de usuarios.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 826348,
+      "pregunta": "Si va a <span title='aparcar.'>estacionar</span> un <span title='coche.'>turismo</span> en <span title='plano, liso.'>llano</span> y el <span title='el que conduce el vehículo.'>conductor</span> se aleja, entre otras medidas, debe...",
+      "foto": 5170,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "18",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.4 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0913",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295235",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "tomar las precauciones necesarias para <span title='no dejar, tapar.'>impedir</span> su uso sin autorización.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "colocar calzos o <span title='correcto.'>bien</span> apoyar las ruedas en la acera.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "colocar <span title='en todos los casos o situaciones.'>siempre</span> en la caja de cambios la <span title='situación, ubicación.'>posición</span> de estacionamiento.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295235/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=3e42dc57e21732ba7e0636ce8429e9635bafd520536708635b8b54e14a1f8344",
+      "daily_Preg": "k2g2WJhPnp5fVcDZ9Oi",
+      "bunny_Preg": "ee2764ff-a047-46e4-90d9-b4e003e8161b",
+      "texts": "<p>Una vez que el veh&iacute;culo se encuentra inmovilizado en el lugar y de la forma adecuada, si se quiere abandonar el puesto de conducci&oacute;n, deber&aacute; asegurar su inmovilizaci&oacute;n y encender las luces que correspondan.</p>\r\n\r\n<p><strong>Medidas a adoptar para asegurar su inmovilizaci&oacute;n...</strong></p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> y desconectar el sistema de arranque.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar accionado el <strong>freno de estacionamiento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si se aleja del veh&iacute;culo, <strong>impida su uso sin autorizaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, si la inmovilizaci&oacute;n se ha realizado en una pendiente se debe:</p>\r\n\r\n<p><strong>Colocar la marcha adecuada...</strong></p>\r\n\r\n<ul>\r\n<li>La 1&ordf; en pendientes ascendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La marcha atr&aacute;s en las descendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La posici&oacute;n de estacionamiento (P) independientemente del tipo de pendiente, en veh&iacute;culos con caja de cambios autom&aacute;tica.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Adem&aacute;s</strong>, cuando se trate de un <strong>conjunto de veh&iacute;culos</strong>, un <strong>veh&iacute;culo de m&aacute;s de 3,5 t</strong> de MMA, o un <strong>autob&uacute;s</strong>, su conductor deber&aacute; dejarlo <strong>debidamente calzado</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>apoyando una de las ruedas directrices en el bordillo de la acera</strong>, inclin&aacute;ndolas hacia el centro de la calzada en pendientes ascendentes y hacia fuera en pendientes descendentes&nbsp;o,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>colocando calzos adecuados</strong>, sin poder utilizar piedras u otros elementos no destinados a dicha funci&oacute;n. Los calzos deben retirarse antes de iniciar la marcha.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si va a estacionar un turismo en llano y el conductor se aleja, entre otras medidas, debe... Respuesta A: tomar las precauciones necesarias para impedir su uso sin autorización. Respuesta B: colocar calzos o bien apoyar las ruedas en la acera. Respuesta C: colocar siempre en la caja de cambios la posición de estacionamiento.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100010788,
+      "pregunta": "Si deja un <span title='automóvil, turismo, camión...'>vehículo</span> estacionado en llano, ¿qué debe hacer?",
+      "foto": 18880,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "18",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.4 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0913",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295235",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Apoyar la <span title='llanta más neumático.'>rueda</span> directriz en el bordillo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Parar el <span title='el que genera la fuerza del vehículo.'>motor</span> y <span title='mover.'>accionar</span> el freno de estacionamiento.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Dejar <span title='en todos los casos o situaciones.'>siempre</span> puesta la <span title='la de delante.'>primera</span> velocidad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295235/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=3e42dc57e21732ba7e0636ce8429e9635bafd520536708635b8b54e14a1f8344",
+      "daily_Preg": "k2g2WJhPnp5fVcDZ9Oi",
+      "bunny_Preg": "ee2764ff-a047-46e4-90d9-b4e003e8161b",
+      "texts": "<p>Una vez que el veh&iacute;culo se encuentra inmovilizado en el lugar y de la forma adecuada, si se quiere abandonar el puesto de conducci&oacute;n, deber&aacute; asegurar su inmovilizaci&oacute;n y encender las luces que correspondan.</p>\r\n\r\n<p><strong>Medidas a adoptar para asegurar su inmovilizaci&oacute;n...</strong></p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> y desconectar el sistema de arranque.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar accionado el <strong>freno de estacionamiento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si se aleja del veh&iacute;culo, <strong>impida su uso sin autorizaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, si la inmovilizaci&oacute;n se ha realizado en una pendiente se debe:</p>\r\n\r\n<p><strong>Colocar la marcha adecuada...</strong></p>\r\n\r\n<ul>\r\n<li>La 1&ordf; en pendientes ascendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La marcha atr&aacute;s en las descendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La posici&oacute;n de estacionamiento (P) independientemente del tipo de pendiente, en veh&iacute;culos con caja de cambios autom&aacute;tica.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Adem&aacute;s</strong>, cuando se trate de un <strong>conjunto de veh&iacute;culos</strong>, un <strong>veh&iacute;culo de m&aacute;s de 3,5 t</strong> de MMA, o un <strong>autob&uacute;s</strong>, su conductor deber&aacute; dejarlo <strong>debidamente calzado</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>apoyando una de las ruedas directrices en el bordillo de la acera</strong>, inclin&aacute;ndolas hacia el centro de la calzada en pendientes ascendentes y hacia fuera en pendientes descendentes&nbsp;o,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>colocando calzos adecuados</strong>, sin poder utilizar piedras u otros elementos no destinados a dicha funci&oacute;n. Los calzos deben retirarse antes de iniciar la marcha.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si deja un vehículo estacionado en llano, ¿qué debe hacer? Respuesta A: Apoyar la rueda directriz en el bordillo. Respuesta B: Parar el motor y accionar el freno de estacionamiento. Respuesta C: Dejar siempre puesta la primera velocidad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 893877,
+      "pregunta": "Al <span title='aparcar.'>estacionar</span> un <span title='automóvil, turismo, camión...'>vehículo</span> con caja de cambios <span title='libro de instrucciones.'>manual</span> en una <span title='inclinación, cuesta, rampa.'>pendiente</span> descendente, ¿qué precauciones debe adoptar?",
+      "foto": 1191069,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "18",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.4 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0913",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295235",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Parar el motor, <span title='colocar.'>poner</span> el freno de <span title='aparcamiento.'>estacionamiento</span> y <span title='abandonar, desistir.'>dejar</span> colocada la 1ª marcha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Parar el motor, <span title='colocar.'>poner</span> el freno de <span title='aparcamiento.'>estacionamiento</span> y <span title='abandonar, desistir.'>dejar</span> colocada la <span title='velocidad, la, 2a, 3a'>marcha</span> atrás.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Parar el motor, <span title='colocar.'>poner</span> el freno de <span title='aparcamiento.'>estacionamiento</span> y <span title='abandonar, desistir.'>dejar</span> puesta una marcha.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295235/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=3e42dc57e21732ba7e0636ce8429e9635bafd520536708635b8b54e14a1f8344",
+      "daily_Preg": "k2g2WJhPnp5fVcDZ9Oi",
+      "bunny_Preg": "ee2764ff-a047-46e4-90d9-b4e003e8161b",
+      "texts": "<p>Una vez que el veh&iacute;culo se encuentra inmovilizado en el lugar y de la forma adecuada, si se quiere abandonar el puesto de conducci&oacute;n, deber&aacute; asegurar su inmovilizaci&oacute;n y encender las luces que correspondan.</p>\r\n\r\n<p><strong>Medidas a adoptar para asegurar su inmovilizaci&oacute;n...</strong></p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> y desconectar el sistema de arranque.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar accionado el <strong>freno de estacionamiento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si se aleja del veh&iacute;culo, <strong>impida su uso sin autorizaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, si la inmovilizaci&oacute;n se ha realizado en una pendiente se debe:</p>\r\n\r\n<p><strong>Colocar la marcha adecuada...</strong></p>\r\n\r\n<ul>\r\n<li>La 1&ordf; en pendientes ascendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La marcha atr&aacute;s en las descendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La posici&oacute;n de estacionamiento (P) independientemente del tipo de pendiente, en veh&iacute;culos con caja de cambios autom&aacute;tica.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Adem&aacute;s</strong>, cuando se trate de un <strong>conjunto de veh&iacute;culos</strong>, un <strong>veh&iacute;culo de m&aacute;s de 3,5 t</strong> de MMA, o un <strong>autob&uacute;s</strong>, su conductor deber&aacute; dejarlo <strong>debidamente calzado</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>apoyando una de las ruedas directrices en el bordillo de la acera</strong>, inclin&aacute;ndolas hacia el centro de la calzada en pendientes ascendentes y hacia fuera en pendientes descendentes&nbsp;o,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>colocando calzos adecuados</strong>, sin poder utilizar piedras u otros elementos no destinados a dicha funci&oacute;n. Los calzos deben retirarse antes de iniciar la marcha.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Al estacionar un vehículo con caja de cambios manual en una pendiente descendente, ¿qué precauciones debe adoptar? Respuesta A: Parar el motor, poner el freno de estacionamiento y dejar colocada la 1ª marcha. Respuesta B: Parar el motor, poner el freno de estacionamiento y dejar colocada la marcha atrás. Respuesta C: Parar el motor, poner el freno de estacionamiento y dejar puesta una marcha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100025530,
+      "pregunta": "Estaciona su vehículo, <span title='que tiene.'>dotado</span> de caja de cambios manual, en <span title='inclinación, cuesta, rampa.'>pendiente</span> <span title='hacia abajo, bajada, cuesta abajo.'>descendente</span> (en bajada). ¿Qué <span title='rapidez, celeridad.'>velocidad</span> debe <span title='abandonar, desistir.'>dejar</span> puesta?",
+      "foto": 18935,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "18",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.4 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0913",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295235",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Ninguna, basta con echar el freno de estacionamiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='velocidad, la, 2a, 3a'>marcha</span> atrás.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La <span title='la de delante.'>primera</span> velocidad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295235/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=3e42dc57e21732ba7e0636ce8429e9635bafd520536708635b8b54e14a1f8344",
+      "daily_Preg": "k2g2WJhPnp5fVcDZ9Oi",
+      "bunny_Preg": "ee2764ff-a047-46e4-90d9-b4e003e8161b",
+      "texts": "<p>Una vez que el veh&iacute;culo se encuentra inmovilizado en el lugar y de la forma adecuada, si se quiere abandonar el puesto de conducci&oacute;n, deber&aacute; asegurar su inmovilizaci&oacute;n y encender las luces que correspondan.</p>\r\n\r\n<p><strong>Medidas a adoptar para asegurar su inmovilizaci&oacute;n...</strong></p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> y desconectar el sistema de arranque.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar accionado el <strong>freno de estacionamiento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si se aleja del veh&iacute;culo, <strong>impida su uso sin autorizaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, si la inmovilizaci&oacute;n se ha realizado en una pendiente se debe:</p>\r\n\r\n<p><strong>Colocar la marcha adecuada...</strong></p>\r\n\r\n<ul>\r\n<li>La 1&ordf; en pendientes ascendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La marcha atr&aacute;s en las descendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La posici&oacute;n de estacionamiento (P) independientemente del tipo de pendiente, en veh&iacute;culos con caja de cambios autom&aacute;tica.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Adem&aacute;s</strong>, cuando se trate de un <strong>conjunto de veh&iacute;culos</strong>, un <strong>veh&iacute;culo de m&aacute;s de 3,5 t</strong> de MMA, o un <strong>autob&uacute;s</strong>, su conductor deber&aacute; dejarlo <strong>debidamente calzado</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>apoyando una de las ruedas directrices en el bordillo de la acera</strong>, inclin&aacute;ndolas hacia el centro de la calzada en pendientes ascendentes y hacia fuera en pendientes descendentes&nbsp;o,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>colocando calzos adecuados</strong>, sin poder utilizar piedras u otros elementos no destinados a dicha funci&oacute;n. Los calzos deben retirarse antes de iniciar la marcha.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Estaciona su vehículo, dotado de caja de cambios manual, en pendiente descendente (en bajada). ¿Qué velocidad debe dejar puesta? Respuesta A: Ninguna, basta con echar el freno de estacionamiento. Respuesta B: La marcha atrás. Respuesta C: La primera velocidad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100057063,
+      "pregunta": "Si estaciona un <span title='automóvil, turismo, camión...'>vehículo</span> provisto de caja de cambios <span title='libro de instrucciones.'>manual</span> en una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> con una fuerte pendiente, deberá <span title='abandonar, desistir.'>dejar</span> colocada...",
+      "foto": 1194127,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "18",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.4 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0913",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295235",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la <span title='la de delante.'>primera</span> <span title='rapidez, celeridad.'>velocidad</span> si la <span title='inclinación, cuesta, rampa.'>pendiente</span> es descendente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='la de delante.'>primera</span> <span title='rapidez, celeridad.'>velocidad</span> si la <span title='inclinación, cuesta, rampa.'>pendiente</span> es ascendente.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la <span title='velocidad, la, 2a, 3a'>marcha</span> <span title='detrás posterior.'>atrás</span> si la <span title='inclinación, cuesta, rampa.'>pendiente</span> es ascendente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295235/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=3e42dc57e21732ba7e0636ce8429e9635bafd520536708635b8b54e14a1f8344",
+      "daily_Preg": "k2g2WJhPnp5fVcDZ9Oi",
+      "bunny_Preg": "ee2764ff-a047-46e4-90d9-b4e003e8161b",
+      "texts": "<p>Una vez que el veh&iacute;culo se encuentra inmovilizado en el lugar y de la forma adecuada, si se quiere abandonar el puesto de conducci&oacute;n, deber&aacute; asegurar su inmovilizaci&oacute;n y encender las luces que correspondan.</p>\r\n\r\n<p><strong>Medidas a adoptar para asegurar su inmovilizaci&oacute;n...</strong></p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> y desconectar el sistema de arranque.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar accionado el <strong>freno de estacionamiento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si se aleja del veh&iacute;culo, <strong>impida su uso sin autorizaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, si la inmovilizaci&oacute;n se ha realizado en una pendiente se debe:</p>\r\n\r\n<p><strong>Colocar la marcha adecuada...</strong></p>\r\n\r\n<ul>\r\n<li>La 1&ordf; en pendientes ascendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La marcha atr&aacute;s en las descendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La posici&oacute;n de estacionamiento (P) independientemente del tipo de pendiente, en veh&iacute;culos con caja de cambios autom&aacute;tica.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Adem&aacute;s</strong>, cuando se trate de un <strong>conjunto de veh&iacute;culos</strong>, un <strong>veh&iacute;culo de m&aacute;s de 3,5 t</strong> de MMA, o un <strong>autob&uacute;s</strong>, su conductor deber&aacute; dejarlo <strong>debidamente calzado</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>apoyando una de las ruedas directrices en el bordillo de la acera</strong>, inclin&aacute;ndolas hacia el centro de la calzada en pendientes ascendentes y hacia fuera en pendientes descendentes&nbsp;o,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>colocando calzos adecuados</strong>, sin poder utilizar piedras u otros elementos no destinados a dicha funci&oacute;n. Los calzos deben retirarse antes de iniciar la marcha.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si estaciona un vehículo provisto de caja de cambios manual en una vía con una fuerte pendiente, deberá dejar colocada... Respuesta A: la primera velocidad si la pendiente es descendente. Respuesta B: la primera velocidad si la pendiente es ascendente. Respuesta C: la marcha atrás si la pendiente es ascendente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 90006714,
+      "pregunta": "Si estaciona un <span title='coche.'>turismo</span> con un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> <span title='de poco peso.'>ligero</span> en una <span title='inclinación, cuesta, rampa.'>pendiente</span> sensible, debe...",
+      "foto": 1191071,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "18",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.4 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0913",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295235",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "colocar calzos o apoyar las ruedas <span title='que dirigen la trayectoria del vehículo.'>directrices</span> en el bordillo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "calzar el <span title='vehículo sin motor arrastrado por otro.'>remolque</span> con una <span title='peña.'>piedra</span> o un <span title='parte, componente.'>elemento</span> similar.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "accionar el freno de mano y <span title='abandonar, desistir.'>dejar</span> la caja de cambios en <span title='sitio, lugar.'>punto</span> muerto.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295235/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=3e42dc57e21732ba7e0636ce8429e9635bafd520536708635b8b54e14a1f8344",
+      "daily_Preg": "k2g2WJhPnp5fVcDZ9Oi",
+      "bunny_Preg": "ee2764ff-a047-46e4-90d9-b4e003e8161b",
+      "texts": "<p>Una vez que el veh&iacute;culo se encuentra inmovilizado en el lugar y de la forma adecuada, si se quiere abandonar el puesto de conducci&oacute;n, deber&aacute; asegurar su inmovilizaci&oacute;n y encender las luces que correspondan.</p>\r\n\r\n<p><strong>Medidas a adoptar para asegurar su inmovilizaci&oacute;n...</strong></p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> y desconectar el sistema de arranque.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar accionado el <strong>freno de estacionamiento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si se aleja del veh&iacute;culo, <strong>impida su uso sin autorizaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, si la inmovilizaci&oacute;n se ha realizado en una pendiente se debe:</p>\r\n\r\n<p><strong>Colocar la marcha adecuada...</strong></p>\r\n\r\n<ul>\r\n<li>La 1&ordf; en pendientes ascendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La marcha atr&aacute;s en las descendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La posici&oacute;n de estacionamiento (P) independientemente del tipo de pendiente, en veh&iacute;culos con caja de cambios autom&aacute;tica.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Adem&aacute;s</strong>, cuando se trate de un <strong>conjunto de veh&iacute;culos</strong>, un <strong>veh&iacute;culo de m&aacute;s de 3,5 t</strong> de MMA, o un <strong>autob&uacute;s</strong>, su conductor deber&aacute; dejarlo <strong>debidamente calzado</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>apoyando una de las ruedas directrices en el bordillo de la acera</strong>, inclin&aacute;ndolas hacia el centro de la calzada en pendientes ascendentes y hacia fuera en pendientes descendentes&nbsp;o,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>colocando calzos adecuados</strong>, sin poder utilizar piedras u otros elementos no destinados a dicha funci&oacute;n. Los calzos deben retirarse antes de iniciar la marcha.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si estaciona un turismo con un remolque ligero en una pendiente sensible, debe... Respuesta A: colocar calzos o apoyar las ruedas directrices en el bordillo. Respuesta B: calzar el remolque con una piedra o un elemento similar. Respuesta C: accionar el freno de mano y dejar la caja de cambios en punto muerto.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100058430,
+      "pregunta": "Al <span title='aparcar.'>estacionar</span> un <span title='automóvil, turismo, camión...'>vehículo</span> en <span title='inclinación, cuesta, rampa.'>pendiente</span> ascendente, su <span title='el que conduce el vehículo.'>conductor</span> deberá...",
+      "foto": 1192497,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "18",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.4 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "TNTP0913",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295235",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "apoyar una <span title='llanta más neumático.'>rueda</span> <span title='anterior.'>delantera</span> en el <span title='limite de la acera, desnivel.'>bordillo</span> y orientarla hacia fuera de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "dejar accionado el freno de estacionamiento.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "dejar seleccionada la <span title='velocidad, la, 2a, 3a'>marcha</span> atrás.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295235/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=3e42dc57e21732ba7e0636ce8429e9635bafd520536708635b8b54e14a1f8344",
+      "daily_Preg": "k2g2WJhPnp5fVcDZ9Oi",
+      "bunny_Preg": "ee2764ff-a047-46e4-90d9-b4e003e8161b",
+      "texts": "<p>Una vez que el veh&iacute;culo se encuentra inmovilizado en el lugar y de la forma adecuada, si se quiere abandonar el puesto de conducci&oacute;n, deber&aacute; asegurar su inmovilizaci&oacute;n y encender las luces que correspondan.</p>\r\n\r\n<p><strong>Medidas a adoptar para asegurar su inmovilizaci&oacute;n...</strong></p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> y desconectar el sistema de arranque.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar accionado el <strong>freno de estacionamiento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si se aleja del veh&iacute;culo, <strong>impida su uso sin autorizaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, si la inmovilizaci&oacute;n se ha realizado en una pendiente se debe:</p>\r\n\r\n<p><strong>Colocar la marcha adecuada...</strong></p>\r\n\r\n<ul>\r\n<li>La 1&ordf; en pendientes ascendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La marcha atr&aacute;s en las descendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La posici&oacute;n de estacionamiento (P) independientemente del tipo de pendiente, en veh&iacute;culos con caja de cambios autom&aacute;tica.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Adem&aacute;s</strong>, cuando se trate de un <strong>conjunto de veh&iacute;culos</strong>, un <strong>veh&iacute;culo de m&aacute;s de 3,5 t</strong> de MMA, o un <strong>autob&uacute;s</strong>, su conductor deber&aacute; dejarlo <strong>debidamente calzado</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>apoyando una de las ruedas directrices en el bordillo de la acera</strong>, inclin&aacute;ndolas hacia el centro de la calzada en pendientes ascendentes y hacia fuera en pendientes descendentes&nbsp;o,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>colocando calzos adecuados</strong>, sin poder utilizar piedras u otros elementos no destinados a dicha funci&oacute;n. Los calzos deben retirarse antes de iniciar la marcha.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Al estacionar un vehículo en pendiente ascendente, su conductor deberá... Respuesta A: apoyar una rueda delantera en el bordillo y orientarla hacia fuera de la calzada. Respuesta B: dejar accionado el freno de estacionamiento. Respuesta C: dejar seleccionada la marcha atrás.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100057949,
+      "pregunta": "Cuando tenga que <span title='apearse, descender.'>bajar</span> del <span title='automóvil, turismo, camión...'>vehículo</span> para <span title='bajar la carga, vaciar.'>descargar</span> el equipaje, ¿debe <span title='desconectar, parar.'>apagar</span> el motor?",
+      "foto": 18061,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "18",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.4 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0913",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295235",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Solo es obligatorio si el <span title='automóvil, turismo, camión...'>vehículo</span> está correctamente estacionado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, y <span title='también.'>además</span> se debe <span title='apagar, parar, detener.'>desconectar</span> el <span title='mecanismo.'>sistema</span> de arranque.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, es <span title='bastante.'>suficiente</span> con <span title='abandonar, desistir.'>dejar</span> accionado el freno de mano.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295235/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=3e42dc57e21732ba7e0636ce8429e9635bafd520536708635b8b54e14a1f8344",
+      "daily_Preg": "k2g2WJhPnp5fVcDZ9Oi",
+      "bunny_Preg": "ee2764ff-a047-46e4-90d9-b4e003e8161b",
+      "texts": "<p>Una vez que el veh&iacute;culo se encuentra inmovilizado en el lugar y de la forma adecuada, si se quiere abandonar el puesto de conducci&oacute;n, deber&aacute; asegurar su inmovilizaci&oacute;n y encender las luces que correspondan.</p>\r\n\r\n<p><strong>Medidas a adoptar para asegurar su inmovilizaci&oacute;n...</strong></p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> y desconectar el sistema de arranque.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar accionado el <strong>freno de estacionamiento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si se aleja del veh&iacute;culo, <strong>impida su uso sin autorizaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, si la inmovilizaci&oacute;n se ha realizado en una pendiente se debe:</p>\r\n\r\n<p><strong>Colocar la marcha adecuada...</strong></p>\r\n\r\n<ul>\r\n<li>La 1&ordf; en pendientes ascendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La marcha atr&aacute;s en las descendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La posici&oacute;n de estacionamiento (P) independientemente del tipo de pendiente, en veh&iacute;culos con caja de cambios autom&aacute;tica.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Adem&aacute;s</strong>, cuando se trate de un <strong>conjunto de veh&iacute;culos</strong>, un <strong>veh&iacute;culo de m&aacute;s de 3,5 t</strong> de MMA, o un <strong>autob&uacute;s</strong>, su conductor deber&aacute; dejarlo <strong>debidamente calzado</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>apoyando una de las ruedas directrices en el bordillo de la acera</strong>, inclin&aacute;ndolas hacia el centro de la calzada en pendientes ascendentes y hacia fuera en pendientes descendentes&nbsp;o,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>colocando calzos adecuados</strong>, sin poder utilizar piedras u otros elementos no destinados a dicha funci&oacute;n. Los calzos deben retirarse antes de iniciar la marcha.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Cuando tenga que bajar del vehículo para descargar el equipaje, ¿debe apagar el motor? Respuesta A: Solo es obligatorio si el vehículo está correctamente estacionado. Respuesta B: Sí, y además se debe desconectar el sistema de arranque. Respuesta C: No, es suficiente con dejar accionado el freno de mano.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 7508513,
+      "pregunta": "Al <span title='aparcar.'>estacionar</span> un <span title='automóvil, turismo, camión...'>vehículo</span> con <span title='vehículo sin motor arrastrado por otro.'>remolque</span> en una <span title='inclinación, cuesta, rampa.'>pendiente</span> ascendente, si no dispone de calzos, ¿qué debe hacer?",
+      "foto": 1194625,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "18",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.4 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0913",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295235",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Utilizar como calzos elementos naturales, como piedras o maderos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Es <span title='bastante.'>suficiente</span> que deje engranada la <span title='velocidad, la, 2a, 3a'>marcha</span> <span title='detrás posterior.'>atrás</span> o la <span title='la de delante.'>primera</span> velocidad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Apoyar una de las ruedas delanteras en el bordillo, orientada hacia el <span title='medio.'>centro</span> de la calzada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295235/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=3e42dc57e21732ba7e0636ce8429e9635bafd520536708635b8b54e14a1f8344",
+      "daily_Preg": "k2g2WJhPnp5fVcDZ9Oi",
+      "bunny_Preg": "ee2764ff-a047-46e4-90d9-b4e003e8161b",
+      "texts": "<p>Una vez que el veh&iacute;culo se encuentra inmovilizado en el lugar y de la forma adecuada, si se quiere abandonar el puesto de conducci&oacute;n, deber&aacute; asegurar su inmovilizaci&oacute;n y encender las luces que correspondan.</p>\r\n\r\n<p><strong>Medidas a adoptar para asegurar su inmovilizaci&oacute;n...</strong></p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> y desconectar el sistema de arranque.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar accionado el <strong>freno de estacionamiento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si se aleja del veh&iacute;culo, <strong>impida su uso sin autorizaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, si la inmovilizaci&oacute;n se ha realizado en una pendiente se debe:</p>\r\n\r\n<p><strong>Colocar la marcha adecuada...</strong></p>\r\n\r\n<ul>\r\n<li>La 1&ordf; en pendientes ascendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La marcha atr&aacute;s en las descendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La posici&oacute;n de estacionamiento (P) independientemente del tipo de pendiente, en veh&iacute;culos con caja de cambios autom&aacute;tica.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Adem&aacute;s</strong>, cuando se trate de un <strong>conjunto de veh&iacute;culos</strong>, un <strong>veh&iacute;culo de m&aacute;s de 3,5 t</strong> de MMA, o un <strong>autob&uacute;s</strong>, su conductor deber&aacute; dejarlo <strong>debidamente calzado</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>apoyando una de las ruedas directrices en el bordillo de la acera</strong>, inclin&aacute;ndolas hacia el centro de la calzada en pendientes ascendentes y hacia fuera en pendientes descendentes&nbsp;o,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>colocando calzos adecuados</strong>, sin poder utilizar piedras u otros elementos no destinados a dicha funci&oacute;n. Los calzos deben retirarse antes de iniciar la marcha.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Al estacionar un vehículo con remolque en una pendiente ascendente, si no dispone de calzos, ¿qué debe hacer? Respuesta A: Utilizar como calzos elementos naturales, como piedras o maderos. Respuesta B: Es suficiente que deje engranada la marcha atrás o la primera velocidad. Respuesta C: Apoyar una de las ruedas delanteras en el bordillo, orientada hacia el centro de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100057923,
+      "pregunta": "Si su <span title='automóvil, turismo, camión...'>vehículo</span> está provisto de caja de cambios manual, en una <span title='avenida, vía urbana.'>calle</span> con <span title='inclinación, cuesta, rampa.'>pendiente</span> ascendente, ¿cómo debe estacionar?",
+      "foto": 1194127,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "18",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-2.4 (2-8.2)",
+      "refLibroRed": "2-8.2",
+      "video_Preg": "tntp0913",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152295235",
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Basta con <span title='colocar.'>poner</span> el freno de estacionamiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Poniendo el freno de <span title='aparcamiento.'>estacionamiento</span> y la <span title='la de delante.'>primera</span> velocidad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Poniendo el freno de <span title='aparcamiento.'>estacionamiento</span> y la <span title='velocidad, la, 2a, 3a'>marcha</span> atrás.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152295235/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=3e42dc57e21732ba7e0636ce8429e9635bafd520536708635b8b54e14a1f8344",
+      "daily_Preg": "k2g2WJhPnp5fVcDZ9Oi",
+      "bunny_Preg": "ee2764ff-a047-46e4-90d9-b4e003e8161b",
+      "texts": "<p>Una vez que el veh&iacute;culo se encuentra inmovilizado en el lugar y de la forma adecuada, si se quiere abandonar el puesto de conducci&oacute;n, deber&aacute; asegurar su inmovilizaci&oacute;n y encender las luces que correspondan.</p>\r\n\r\n<p><strong>Medidas a adoptar para asegurar su inmovilizaci&oacute;n...</strong></p>\r\n\r\n<ul>\r\n<li><strong>Parar el motor</strong> y desconectar el sistema de arranque.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar accionado el <strong>freno de estacionamiento</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si se aleja del veh&iacute;culo, <strong>impida su uso sin autorizaci&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, si la inmovilizaci&oacute;n se ha realizado en una pendiente se debe:</p>\r\n\r\n<p><strong>Colocar la marcha adecuada...</strong></p>\r\n\r\n<ul>\r\n<li>La 1&ordf; en pendientes ascendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La marcha atr&aacute;s en las descendentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La posici&oacute;n de estacionamiento (P) independientemente del tipo de pendiente, en veh&iacute;culos con caja de cambios autom&aacute;tica.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Adem&aacute;s</strong>, cuando se trate de un <strong>conjunto de veh&iacute;culos</strong>, un <strong>veh&iacute;culo de m&aacute;s de 3,5 t</strong> de MMA, o un <strong>autob&uacute;s</strong>, su conductor deber&aacute; dejarlo <strong>debidamente calzado</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>apoyando una de las ruedas directrices en el bordillo de la acera</strong>, inclin&aacute;ndolas hacia el centro de la calzada en pendientes ascendentes y hacia fuera en pendientes descendentes&nbsp;o,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>colocando calzos adecuados</strong>, sin poder utilizar piedras u otros elementos no destinados a dicha funci&oacute;n. Los calzos deben retirarse antes de iniciar la marcha.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si su vehículo está provisto de caja de cambios manual, en una calle con pendiente ascendente, ¿cómo debe estacionar? Respuesta A: Basta con poner el freno de estacionamiento. Respuesta B: Poniendo el freno de estacionamiento y la primera velocidad. Respuesta C: Poniendo el freno de estacionamiento y la marcha atrás.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    }
+  ],
+  "next_tests": [
+    30101,
+    30201,
+    30301
+  ],
+  "numTest": "20804"
+}

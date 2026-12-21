@@ -1,0 +1,1435 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "38"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 85208865,
+      "pregunta": "Son remolques ligeros aquellos cuya MMA...",
+      "foto": 18772,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "00",
+      "mm_subMenu": "08",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": -1,
+      "capitulo": 1,
+      "refLibro": "TC Def-2.1 (Def-2)",
+      "refLibroRed": "Def-2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-def",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "es <span title='lo mismo, idéntico.'>igual</span> a 750 kg.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "supera los 750 kg.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "no supera los 750 kg.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Veh&iacute;culo <strong> no autopropulsado</strong> dise&ntilde;ado <strong> para ser remolcado</strong> por un veh&iacute;culo a&nbsp;motor.</p>\r\n\r\n<p>Ejemplos...</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li><strong>Remolque de enganche o completo.</strong>&nbsp;Tiene dos ejes como m&iacute;nimo, siendo al menos uno de direcci&oacute;n.</li>\r\n\t<li><strong>Remolque con eje central.</strong>&nbsp;Su eje o ejes est&aacute;n pr&oacute;ximos al centro de gravedad y su dispositivo de enganche es fijo.</li>\r\n</ul>\r\n\r\n\r\n\r\n<p>Seg&uacute;n su masa m&aacute;xima autorizada (MMA) se clasifican en...</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Remolques <strong>ligeros,</strong>&nbsp;los que tienen una <strong>MMA de hasta 750</strong> kg.</li>\r\n\t<li>Remolques <strong>no ligeros,</strong>&nbsp;los que tienen una <strong>MMA superior a 750</strong> kg.</li>\r\n</ul>\r\n",
+      "style": "",
+      "readable": "Pregunta: Son remolques ligeros aquellos cuya MMA... Respuesta A: es igual a 750 kg. Respuesta B: supera los 750 kg. Respuesta C: no supera los 750 kg.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-def/?v=5_1788281468"
+    },
+    {
+      "preguntaCodigo": 100011028,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de condiciones meteorológicas especialmente desfavorables, como fuerte nevada, ¿qué <span title='iluminación.'>luz</span> <span title='para mejorar la visión cuando hay niebla.'>antiniebla</span> debemos <span title='trasladar, transportar.'>llevar</span> encendida?",
+      "foto": 191510,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "04",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 4,
+      "capitulo": 1,
+      "refLibro": "TC 4-2.3.2 (4-2.3)",
+      "refLibroRed": "4-2.3",
+      "video_Preg": "tntp1507",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304484",
+      "refLibroPubli": "tc-4",
+      "opciones": [
+        {
+          "respuesta": "La <span title='para mejorar la visión cuando hay niebla.'>antiniebla</span> <span title='posterior, detrás.'>trasera</span> y en ningún <span title='ocasión, situación, circunstancia.'>caso</span> encenderemos la <span title='para mejorar la visión cuando hay niebla.'>antiniebla</span> delantera.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='para mejorar la visión cuando hay niebla.'>antiniebla</span> <span title='anterior.'>delantera</span> y en ningún <span title='ocasión, situación, circunstancia.'>caso</span> encenderemos la <span title='para mejorar la visión cuando hay niebla.'>antiniebla</span> trasera.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La <span title='para mejorar la visión cuando hay niebla.'>antiniebla</span> <span title='posterior, detrás.'>trasera</span> y si se dispone de ella, la <span title='para mejorar la visión cuando hay niebla.'>antiniebla</span> delantera.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304484/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=118e6849b43dd0ed9875f505bf267eadd7dc2fea5b490ed020de081da7483208",
+      "daily_Preg": "k4N5hoIa2nrHBJDZ9O4",
+      "bunny_Preg": "a02c3be0-513c-4073-953b-b48be395dd27",
+      "texts": "<p>La luz antiniebla trasera, <strong>solo podr&aacute; encenderse cuando est&eacute; encendida</strong> la luz de <strong>cruce, carretera o antiniebla delantera</strong>.</p>\r\n\r\n<p>Se utilizar&aacute; cuando existan <strong> condiciones</strong> <strong> meteorol&oacute;gicas</strong> o ambientales <strong>especialmente desfavorables</strong>, como:</p>\r\n\r\n<ul>\r\n<li>niebla <strong>espesa</strong>,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>lluvia <strong>muy intensa</strong>,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>nevada <strong>fuerte </strong>o</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>nubes <strong>densas </strong>de polvo o humo.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En caso de condiciones meteorológicas especialmente desfavorables, como fuerte nevada, ¿qué luz antiniebla debemos llevar encendida? Respuesta A: La antiniebla trasera y en ningún caso encenderemos la antiniebla delantera. Respuesta B: La antiniebla delantera y en ningún caso encenderemos la antiniebla trasera. Respuesta C: La antiniebla trasera y si se dispone de ella, la antiniebla delantera.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-4/?v=5_1788346814"
+    },
+    {
+      "preguntaCodigo": 85208985,
+      "pregunta": "Con las luces de corto alcance, ¿está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='efectuar, realizar.'>hacer</span> ráfagas?",
+      "foto": 1193169,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "01",
+      "mm_punto": "11",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 1,
+      "refLibro": "TC 2.1-2.2.1 (2-1)",
+      "refLibroRed": "2-1",
+      "video_Preg": "tntp0605",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146614064",
+      "refLibroPubli": "tc-2-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, tanto en vías urbanas como en vías interurbanas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, sólo en vías interurbanas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, sólo en vías urbanas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146614064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=967c48eb86351e4155541bff5ea4d910db004ae55903b9229c1699de1ae9c2ae",
+      "daily_Preg": "k1LpV7xi1jVQHIDZ9Ey",
+      "bunny_Preg": "a3cc51ab-d1b5-4580-bb80-04579b9d978a",
+      "texts": "<p>Se puede <strong>utilizar </strong>de <strong>forma intermitente</strong>, la <strong>luz</strong> de&nbsp;<strong>cruce</strong>, de <strong>carretera o ambas</strong> alternativamente, a intervalos muy cortos y de modo que se <strong>evite&nbsp;</strong>el <strong>deslumbramiento</strong>, en los mismos casos en los que se pueden utilizar las advertencias ac&uacute;sticas y para sustituirlas, ya que los destellos no producen contaminaci&oacute;n.</p>\r\n\r\n<p>Est&aacute; <strong>prohibido hacer destellos</strong> con fines diferentes a los comentados (<strong>avisar </strong>a otros conductores de la <strong>presencia </strong>de los <strong>agentes </strong>para eludir su control, saludar, etc).</p>",
+      "style": "",
+      "readable": "Pregunta: Con las luces de corto alcance, ¿está permitido hacer ráfagas? Respuesta A: Sí, tanto en vías urbanas como en vías interurbanas. Respuesta B: Sí, sólo en vías interurbanas. Respuesta C: Sí, sólo en vías urbanas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-1/?v=5_1788332968"
+    },
+    {
+      "preguntaCodigo": 100010615,
+      "pregunta": "La <span title='más grande.'>mayor</span> parte de los accidentes de <span title='circulación.'>tráfico</span> con atropello mortal a peatones tienen <span title='sitio, espacio, paraje.'>lugar</span> en...",
+      "foto": 1194310,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.5 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1817",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146377400",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "vías urbanas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "carreteras convencionales.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "autopistas y autovías.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146377400/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=633f567c37667de495cf81dca6724e06e9e048dde986b611851fb837a7d22275",
+      "daily_Preg": "k6cajBXrz92JgUDZ9EK",
+      "bunny_Preg": "70ba7548-9e67-4f9e-8c2a-0173b19ad7ef",
+      "texts": "<p>Los peatones <strong> son especialmente vulnerables </strong> a los peligros del tr&aacute;fico, por lo que es necesario que los conductores les presten una <strong> atenci&oacute;n especial</strong>, principalmente a <strong> los ni&ntilde;os y los mayores</strong>, que son los grupos de peatones que tienen <strong> m&aacute;s riesgo </strong> de sufrir un accidente de graves consecuencias.</p>\r\n<p>Al a&ntilde;o suelen ocurrir diez mil accidentes con v&iacute;ctimas&nbsp;de atropello, en los cuales fallecen trescientos&nbsp;peatones. En la siguiente tabla podemos observar&nbsp;una comparativa entre cantidad de accidentes&nbsp;y fallecidos por tipo de v&iacute;a, as&iacute; como la proporci&oacute;n&nbsp;de fallecidos por n&uacute;mero de accidentes:<br><br></p>\r\n<table style=\"border-collapse: collapse; width: 48.7828%; height: 124.815px; border-width: 1px; border-color: #f1c40f;\" border=\"1\"><colgroup><col style=\"width: 25.0073%;\"><col style=\"width: 25.0073%;\"><col style=\"width: 25.0073%;\"><col style=\"width: 25.0073%;\"></colgroup>\r\n<tbody>\r\n<tr style=\"height: 58.871px;\">\r\n<td style=\"text-align: center; border-color: #f1c40f;\">TIPO DE V&Iacute;A</td>\r\n<td style=\"text-align: center; border-color: #f1c40f;\">ACCIDENTES&nbsp;(ATROPELLO)</td>\r\n<td style=\"text-align: center; border-color: #f1c40f;\">PEATONES&nbsp;FALLECIDOS</td>\r\n<td style=\"text-align: center; border-color: #f1c40f;\">PROPORCI&Oacute;N</td>\r\n</tr>\r\n<tr style=\"height: 36.4718px;\">\r\n<td style=\"text-align: center; border-color: #f1c40f;\">Urbana</td>\r\n<td style=\"text-align: center; border-color: #f1c40f;\">9.400</td>\r\n<td style=\"text-align: center; border-color: #f1c40f;\">180</td>\r\n<td style=\"text-align: center; border-color: #f1c40f;\">1,92%</td>\r\n</tr>\r\n<tr style=\"height: 29.4718px;\">\r\n<td style=\"text-align: center; border-color: #f1c40f;\">Interurbana</td>\r\n<td style=\"text-align: center; border-color: #f1c40f;\">600</td>\r\n<td style=\"text-align: center; border-color: #f1c40f;\">120</td>\r\n<td style=\"text-align: center; border-color: #f1c40f;\">20%</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n\r\n<p>De estos datos podemos apreciar que&nbsp;<strong>en v&iacute;a urbana ocurren m&aacute;s atropellos y mueren&nbsp;m&aacute;s peatones que en v&iacute;a interurbana</strong>, no obstante, <strong>proporcionalmente fallecen&nbsp;m&aacute;s peatones por accidente de tr&aacute;fico en v&iacute;as interurbanas</strong> que en urbanas debido&nbsp;a la mayor velocidad de circulaci&oacute;n de los veh&iacute;culos. Es decir, <strong>a mayor velocidad&nbsp;la posibilidad de fallecimiento del peat&oacute;n es mayor</strong>, por ello, los accidentes m&aacute;s&nbsp;graves se producen en v&iacute;as convencionales.</p>\r\n<p><br>En funci&oacute;n de la luminosidad, uno de los escenarios m&aacute;s frecuentes sucede de d&iacute;a&nbsp;y con buen tiempo en autopistas y autov&iacute;as, con el peat&oacute;n reparando un veh&iacute;culo&nbsp;averiado o trabajando como servicio de auxilio en carretera o de obras y haciendo uso&nbsp;del chaleco reflectante. Entre los factores concurrentes, predomina la distracci&oacute;n del&nbsp;conductor.</p>\r\n<p><br>Atendiendo al tipo de veh&iacute;culo, la mayor parte de fallecidos peatones se producen&nbsp;por atropellos de turismos, y en segundo lugar por atropellos de camiones de m&aacute;s&nbsp;de 3500kg.</p>",
+      "style": "",
+      "readable": "Pregunta: La mayor parte de los accidentes de tráfico con atropello mortal a peatones tienen lugar en... Respuesta A: vías urbanas. Respuesta B: carreteras convencionales. Respuesta C: autopistas y autovías.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 85208589,
+      "pregunta": "La <span title='espacio, separación.'>distancia</span> de reacción...",
+      "foto": 1194755,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-1.3.1 (7-2.1)",
+      "refLibroRed": "7-2.1",
+      "video_Preg": "tntp1903",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304637",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "es <span title='en todos los casos o situaciones.'>siempre</span> la misma para todos los conductores.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "depende únicamente del <span title='situación, circunstancia.'>estado</span> psicofísico del conductor.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "depende, entre otros factores, de la <span title='rapidez, celeridad.'>velocidad</span> a la que se circule.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304637/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=30668e3ca83ba39881ea9f7151e05249543a8e371c7c0c55abb823a40ba781cd",
+      "daily_Preg": "k5VLFZGSPZm6g4DZ9NS",
+      "bunny_Preg": "b613d6eb-cfce-475e-930d-eef9e4f03d8a",
+      "texts": "<p>La <strong> distancia de reacci&oacute;n</strong>, es la <strong> distancia que recorre </strong> el veh&iacute;culo<strong> durante el tiempo de reacci&oacute;n</strong>, es decir, la distancia recorrida desde que se ve un peligro hasta que se act&uacute;a sobre los mandos del veh&iacute;culo. Esta distancia <strong> depende del tiempo de reacci&oacute;n</strong> del conductor <strong> y de la velocidad a la que circule</strong>.<br><br><strong><em>Cuando aumenta la velocidad, aumenta la distancia de reacci&oacute;n, ya que el veh&iacute;culo recorrer&aacute; m&aacute;s distancia durante el tiempo de reacci&oacute;n.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: La distancia de reacción... Respuesta A: es siempre la misma para todos los conductores. Respuesta B: depende únicamente del estado psicofísico del conductor. Respuesta C: depende, entre otros factores, de la velocidad a la que se circule.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 85209447,
+      "pregunta": "¿Cuándo termina la <span title='límite máximo o mínimo, prohibición.'>limitación</span> de <span title='rapidez, celeridad.'>velocidad</span> que impone esta señal?",
+      "foto": 1191121,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "09",
+      "mm_punto": "17",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 8,
+      "refLibro": "TC 3.8-1.3 (3-6.3)",
+      "refLibroRed": "3-6.3",
+      "video_Preg": "tntp1401",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600074",
+      "refLibroPubli": "tc-3-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando encuentre una <span title='signo.'>señal</span> de <span title='terminación, final.'>fin</span> de prohibiciones.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Al <span title='pasar, poner delante de, sobrepasar, superar.'>rebasar</span> el siguiente cruce.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando salga de la travesía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600074/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b765706a4aa199919bcd29f7e4d9473bbee2e6ffc6c83d9de22f331d3d2d1a60",
+      "daily_Preg": "k5lOTc0n8F4XTSDZ9BW",
+      "bunny_Preg": "fc5021d7-4847-4653-ae59-17d7e8b2d8f0",
+      "texts": "<p><strong>Limitaci&oacute;n de velocidad</strong></p>\r\n\r\n<p>Indica la velocidad, expresada en km/h, que ning&uacute;n veh&iacute;culo debe sobrepasar.</p>\r\n\r\n<p>Si la marca est&aacute; situada en un carril delimitado por marcas longitudinales, la obligaci&oacute;n descrita se refiere exclusivamente a los veh&iacute;culos que circulen por ese carril.</p>\r\n\r\n<p>La limitaci&oacute;n establecida se aplica hasta la siguiente se&ntilde;al de &laquo;Fin de limitaci&oacute;n&raquo;, &laquo;Fin de limitaci&oacute;n de velocidad&raquo; u otra se&ntilde;al de velocidad m&aacute;xima de valor diferente.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuándo termina la limitación de velocidad que impone esta señal? Respuesta A: Cuando encuentre una señal de fin de prohibiciones. Respuesta B: Al rebasar el siguiente cruce. Respuesta C: Cuando salga de la travesía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-8/?v=5_1788346704"
+    },
+    {
+      "preguntaCodigo": 85209476,
+      "pregunta": "Entre los momentos de <span title='riesgo.'>peligro</span> en el uso del teléfono <span title='en movimiento, que se puede mover.'>móvil</span> se encuentran...",
+      "foto": 1193148,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "21",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-5.1 (7-2.5)",
+      "refLibroRed": "7-2.5",
+      "video_Preg": "tntp1917",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304587",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "no <span title='aplicar, usar.'>utilizar</span> el teléfono móvil.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "colgar y <span title='ocultar.'>guardar</span> el móvil.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "recibir una llamada y detenerse en un <span title='sitio, espacio, paraje.'>lugar</span> <span title='contrato con aseguradora.'>seguro</span> para hablar.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304587/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=1c7a17e4d14b17754115d463decc4d1031969030de1df331e22c16fc758b96e6",
+      "daily_Preg": "k2Zh2opckAgU4hDZ9Nc",
+      "bunny_Preg": "dadfd6db-bc7e-4fca-b396-e8f3e76cd1ab",
+      "texts": "<p>Utilizar el tel&eacute;fono m&oacute;vil mientras se conduce <strong>es comparable a conducir con una tasa de alcohol de 1 g/l</strong>, adem&aacute;s hace que <strong>el riesgo de accidente sea de cuatro a nueve veces mayor</strong> que si no se utiliza. Este aumento del riesgo se debe principalmente a las siguientes razones...</p>\r\n\r\n<ul>\r\n<li><strong>Disminuye la atenci&oacute;n del conductor</strong>.<strong>&nbsp;</strong>Buscar o manipular el tel&eacute;fono y la propia conversaci&oacute;n,<strong> </strong> requieren demasiada atenci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se cometen m&aacute;s infracciones&nbsp;</strong>especialmente a partir de los 2 minutos de conversaci&oacute;n, durante la cual se dejan de percibir hasta un 50% de las se&ntilde;ales. Adem&aacute;s, aumenta el tiempo de reacci&oacute;n y tambi&eacute;n es probable que disminuya la distancia de seguridad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Control de la velocidad.</strong>&nbsp;Resulta dif&iacute;cil mantener una velocidad adecuada y se suelen producir cambios bruscos e inesperados para los otros conductores, aunque con tendencia a ir m&aacute;s despacio.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Desviaciones de trayectoria.&nbsp;</strong>Son frecuentes las desviaciones de la trayectoria del veh&iacute;culo, pudiendo salir del carril por el que circulamos o incluso de la v&iacute;a.</li>\r\n</ul>\r\n\r\n\r\n<p><strong><em>El accidente m&aacute;s frecuente por el uso del tel&eacute;fono m&oacute;vil, es la salida de la v&iacute;a.</em></strong></p>\r\n\r\n\r\n<ul>\r\n<li><strong>Problemas de maniobrabilidad.</strong>&nbsp;Sujetar el tel&eacute;fono con las manos o con el hombro, impide manejar de forma adecuada el volante, los intermitentes o el cambio de marchas.&nbsp;Mientras se escribe pueden surgir circunstancias que provoquen un accidente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Desorientaci&oacute;n.&nbsp;</strong>Podemos perder la noci&oacute;n del tiempo o desorientarnos, por lo que es posible que tomemos decisiones err&oacute;neas y peligrosas.</li>\r\n</ul>\r\n\r\n\r\n<p><em><strong>Momentos m&aacute;s peligrosos:</strong></em></p>\r\n\r\n<ul>\r\n<li><em><strong>Al recibir la llamada.</strong></em></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><em><strong>Al marcar o mandar mensajes.</strong></em></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><em><strong>Mientras se habla.</strong></em></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><em><strong>Al colgar y dejar el tel&eacute;fono.</strong></em></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Entre los momentos de peligro en el uso del teléfono móvil se encuentran... Respuesta A: no utilizar el teléfono móvil. Respuesta B: colgar y guardar el móvil. Respuesta C: recibir una llamada y detenerse en un lugar seguro para hablar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100041163,
+      "pregunta": "Los <span title='escobillas de goma para limpiar el parabrisas o la luneta trasera.'>limpiaparabrisas</span> deben mantenerse en buen <span title='situación, circunstancia.'>estado</span> para <span title='redondo.'>circular</span> con seguridad. Para ello se debe...",
+      "foto": 1192421,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "03",
+      "mm_punto": "23",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 3,
+      "refLibro": "TC 7.3-3.3 (7-3.3.3)",
+      "refLibroRed": "7-3.3.3",
+      "video_Preg": "tntp2023",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "150763778",
+      "refLibroPubli": "tc-7-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "comprobar que el <span title='recipiente.'>depósito</span> que contiene el <span title='fluido.'>líquido</span> <span title='escobillas de goma para limpiar el parabrisas o la luneta trasera.'>limpiaparabrisas</span> esté <span title='en todos los casos o situaciones.'>siempre</span> al máximo nivel.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "realizar la <span title='examen.'>revisión</span> de las escobillas con el <span title='terminación, final.'>fin</span> de <span title='contratar el seguro.'>asegurar</span> su máxima eficacia.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "aplicar <span title='encima.'>sobre</span> el <span title='luna delantera.'>parabrisas</span> el <span title='fluido.'>líquido</span> que recomienda el <span title='el que fabrica el vehículo.'>fabricante</span> para <span title='ayudar, simplificar.'>facilitar</span> el <span title='movimiento, traslado.'>desplazamiento</span> de las escobillas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/150763778/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b2c27c722d3a14f5dae9a0a06015da2d8b87c126a2517d8b72fbdf3262f57d33",
+      "daily_Preg": "k5ZXaaWc9vYDI2DZ9BU",
+      "bunny_Preg": "2d954510-955a-430a-a5d3-5945aaf6ffb2",
+      "texts": "<p>Son los que <strong>no se pueden considerar</strong> elementos de <strong>seguridad activa o pasiva</strong> pero <strong>ayudan al conductor</strong> a mantener la atenci&oacute;n o facilitan su respuesta.</p>\r\n\r\n<p>Ejemplos...</p>\r\n\r\n<ul>\r\n<li>La <strong>climatizaci&oacute;n</strong> del habit&aacute;culo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El <strong>confort</strong> y la <strong>ergonom&iacute;a</strong>. Con fr&iacute;o o lluvia,&nbsp;<strong>el carenado</strong> (estructura aerodin&aacute;mica) en una motocicleta <strong>proporciona una conducci&oacute;n m&aacute;s c&oacute;moda</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Elementos que <strong>proporcionan visibilidad</strong>...\r\n<ul>\r\n<li>Espejos <strong>retrovisores y superficie acristalada</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li><strong>Limpiaparabrisas y limpialunetas.</strong>&nbsp;Son los dispositivos utilizados para facilitar la visi&oacute;n a trav&eacute;s del parabrisas y de la luneta en los casos de lluvia, niebla, nieve, barro, etc. Su funcionamiento consiste en el barrido que realizan unas bandas de goma contra el cristal. Las bandas de goma, llamadas escobillas, con el paso del tiempo se endurecen y cuartean, debiendo sustituirse para que limpien adecuadamente (sin dejar espacios sin limpiar y sin que produzcan ruidos en su barrido). El limpiaparabrisas tiene varias velocidades de funcionamiento, siendo recomendable utilizar la m&aacute;s lenta posible y as&iacute; evitar la molestia visual que produce y su desgaste prematuro. Adem&aacute;s, estos dispositivos no se pueden accionar cuando el cristal est&aacute; seco, ya que la escobilla arrastrar&iacute;a el polvo acumulado y lo rayar&iacute;a.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li><strong>Lavaparabrisas y lavalunetas</strong>.&nbsp;Estos dispositivos mandan unos chorros de l&iacute;quido al cristal para mejorar su limpieza e impedir que se rayen por el polvo acumulado. El l&iacute;quido que utiliza debe ser una mezcla de agua destilada con un agente limpiador y un aditivo anticongelante para el invierno. No se debe utilizar agua normal, ya que la cal puede obstruir los orificios por los que sale el agua y adem&aacute;s puede congelarse. Su mantenimiento consiste en revisar el nivel de l&iacute;quido que hay en el dep&oacute;sito, normalmente situado en el compartimento del motor, y mantener limpios y bien orientados los orificios por los que sale el l&iacute;quido (el chorro de l&iacute;quido debe llegar a la parte m&aacute;s alta del arco definido por las escobillas).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li><strong>Dispositivos antihielo y antivaho</strong> (ventilaci&oacute;n/climatizador y luneta t&eacute;rmica).</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Los limpiaparabrisas deben mantenerse en buen estado para circular con seguridad. Para ello se debe... Respuesta A: comprobar que el depósito que contiene el líquido limpiaparabrisas esté siempre al máximo nivel. Respuesta B: realizar la revisión de las escobillas con el fin de asegurar su máxima eficacia. Respuesta C: aplicar sobre el parabrisas el líquido que recomienda el fabricante para facilitar el desplazamiento de las escobillas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-3/?v=5_1788347217"
+    },
+    {
+      "preguntaCodigo": 85209359,
+      "pregunta": "Los frenos, ¿son un <span title='mecanismo, elemento.'>dispositivo</span> de <span title='control, protección.'>seguridad</span> activa?",
+      "foto": 18250,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "03",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 3,
+      "refLibro": "TC 7.3-3.1 (7-3.3)",
+      "refLibroRed": "7-3.3",
+      "video_Preg": "tntp2005",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "150763781",
+      "refLibroPubli": "tc-7-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, son un <span title='parte, componente.'>elemento</span> de <span title='control, protección.'>seguridad</span> pasiva.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, es un <span title='mecanismo.'>sistema</span> <span title='relativo al funcionamiento del vehículo.'>mecánico</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/150763781/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9c18c3a7ce415bf767ff06092020d754d185711a355ba5283ccaf0b7a5a36fb7",
+      "daily_Preg": "k3DyoK74AREwAxDZ9Bc",
+      "bunny_Preg": "4708266b-3e81-4f47-a739-f7c5c650693b",
+      "texts": "<p>Aquellos dispositivos destinados a evitar la posibilidad de sufrir un accidente.</p>",
+      "style": "",
+      "readable": "Pregunta: Los frenos, ¿son un dispositivo de seguridad activa? Respuesta A: Sí. Respuesta B: No, son un elemento de seguridad pasiva. Respuesta C: No, es un sistema mecánico del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-3/?v=5_1788347217"
+    },
+    {
+      "preguntaCodigo": 321421,
+      "pregunta": "Una <span title='motivo, causa.'>razón</span> que explica los atropellos a los menores de 10 años es que tienen un campo <span title='de la vista.'>visual</span> limitado, más si transitan entre coches aparcados, siendo esto debido <span title='encima.'>sobre</span> todo a...",
+      "foto": "",
+      "explicacion": null,
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.5.2 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "TNTP1817",
+      "video_RespA": null,
+      "conservarOrdenRespuestas": 0,
+      "vimeo_Preg": "146377400",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "su <span title='infracción.'>falta</span> de atención.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "que confunden el “ver” con el “ser visto”.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "su baja estatura.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "foto64": "NO Existe el fichero /var/www/html/vhost_apache/aeolcloud/public/assets/images/preguntas/.jpg",
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146377400/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=633f567c37667de495cf81dca6724e06e9e048dde986b611851fb837a7d22275",
+      "daily_Preg": "k6cajBXrz92JgUDZ9EK",
+      "bunny_Preg": "70ba7548-9e67-4f9e-8c2a-0173b19ad7ef",
+      "texts": "<p>Las <strong> principales causas </strong> de los atropellos a ni&ntilde;os son las <strong> imprudencias, el desconocimiento de la normativa y sus limitaciones</strong> perceptivas y cognitivas, entre las cuales destacan las siguientes:<br>&nbsp;</p>\r\n\r\n<ul>\r\n<li><strong>Su campo visual es limitado. </strong> Debido a su <strong> baja estatura</strong>, los ni&ntilde;os tiene un campo visual <strong> menor que el de los adultos</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Problemas en la audici&oacute;n. </strong> Los menores de siete a&ntilde;os no son totalmente capaces de localizar la direcci&oacute;n de un veh&iacute;culo que se aproxima s&oacute;lo por el sonido.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Bajo control de la atenci&oacute;n. </strong> Los menores de diez a&ntilde;os no suelen prestar la atenci&oacute;n suficiente para ir seguros, por lo que pueden distraerse con facilidad.<strong> </strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Suelen confundir \"ver\" con \"ser visto\". </strong> Cuando ven un coche, pueden pensar autom&aacute;ticamente que el conductor tambi&eacute;n les ha visto a ellos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Desconocen la normativa de tr&aacute;fico. </strong> No suelen conocer todas las <strong> se&ntilde;ales</strong> <strong> y los comportamientos adecuados para circular</strong>.</li>\r\n</ul>\r\n<p><br>&nbsp;</p>\r\n\r\n<p><strong><em>La mayor&iacute;a de los atropellos a ni&ntilde;os se produce al t&eacute;rmino de la jornada escolar.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: Una razón que explica los atropellos a los menores de 10 años es que tienen un campo visual limitado, más si transitan entre coches aparcados, siendo esto debido sobre todo a... Respuesta A: su falta de atención. Respuesta B: que confunden el “ver” con el “ser visto”. Respuesta C: su baja estatura.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 8520724,
+      "pregunta": "Una incorrecta <span title='fuerza de empuje.'>presión</span> de inflado...",
+      "foto": 1191123,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "03",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 3,
+      "refLibro": "TC 7.3-3.1.1 (7-3.3.1)",
+      "refLibroRed": "7-3.3.1",
+      "video_Preg": "tntp2007",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "150763783",
+      "refLibroPubli": "tc-7-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "puede <span title='acrecentar, ir a más.'>aumentar</span> el <span title='gasto.'>consumo</span> de carburante.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "reduce el <span title='peligro.'>riesgo</span> de <span title='rotura del neumático.'>reventón</span> del neumático.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "hace que el <span title='parte exterior de la rueda.'>neumático</span> se <span title='gastado.'>desgaste</span> de <span title='figura, imagen.'>forma</span> regular.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/150763783/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=061e379ffb8848faa18b31ab1a90a0028a4714cd782950c462d797f71c584814",
+      "daily_Preg": "k7sajvjAlxC3kEDZ9Bk",
+      "bunny_Preg": "d11c7889-794b-44e5-bbd9-4fd9d98925c5",
+      "texts": "<p>Cuando la <strong> presi&oacute;n de inflado</strong><strong> </strong> de los neum&aacute;ticos<strong> </strong> es <strong> inferior</strong> a la necesaria:</p>\r\n\r\n<ul>\r\n<li><strong>Se deforman m&aacute;s los flancos</strong>, <strong> y se calientan</strong> excesivamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se<strong> desgastan m&aacute;s</strong> y m&aacute;s deprisa por<strong> los bordes</strong> de la banda de rodadura (hombros).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Aumenta el <strong> riesgo de revent&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Disminuye la adherencia</strong> lo que es especialmente peligroso con pavimento deslizante. Adem&aacute;s aumenta el riesgo de aquaplaning.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El veh&iacute;culo <strong> pierde estabilidad</strong> y <strong> aumenta el consumo</strong> de carburante (la rueda desinflada ofrece m&aacute;s resistencia a la rodadura).</li>\r\n</ul>\r\n\r\n\r\n<p>Si la <strong> presi&oacute;n</strong> de inflado de los neum&aacute;ticos es <strong> superior</strong> a la necesaria:</p>\r\n\r\n<ul>\r\n<li><strong>Disminuye la zona de contacto</strong> con el pavimento y con ello la adherencia.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se <strong> desgastan m&aacute;s</strong> y m&aacute;s deprisa <strong> por el centro</strong> de la banda de rodadura.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No absorben</strong> bien las <strong> irregularidades</strong> del terreno, por lo que el veh&iacute;culo <strong> vibra m&aacute;s</strong> y se <strong> deterioran</strong> los &oacute;rganos de la <strong> suspensi&oacute;n</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Si la <strong> presi&oacute;n</strong> entre ruedas del mismo eje est&aacute; <strong> descompensada (m&aacute;s peligroso)</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Cada rueda</strong> tendr&aacute; un <strong> agarre y</strong> un <strong> rozamiento distinto</strong> al previsto.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El veh&iacute;culo tender&aacute; a irse <strong> hacia el lado de la rueda m&aacute;s desinflada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La <strong> frenada</strong><strong> </strong> ser&aacute; m&aacute;s<strong> irregular </strong> (<strong>se acent&uacute;a la desviaci&oacute;n</strong><strong> </strong> indicada).</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Una incorrecta presión de inflado... Respuesta A: puede aumentar el consumo de carburante. Respuesta B: reduce el riesgo de reventón del neumático. Respuesta C: hace que el neumático se desgaste de forma regular.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-3/?v=5_1788347217"
+    },
+    {
+      "preguntaCodigo": 90006688,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica el <span title='inicio, comienzo.'>principio</span> de...",
+      "foto": 1192215,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "03",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "una autopista.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "una autovía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> reservada a la <span title='movimiento.'>circulación</span> de automóviles.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-3<br><strong>V&Iacute;A RESERVADA PARA AUTOM&Oacute;VILES </strong><br><br>Indica el principio de una v&iacute;a reservada a la circulaci&oacute;n de autom&oacute;viles.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica el principio de... Respuesta A: una autopista. Respuesta B: una autovía. Respuesta C: una vía reservada a la circulación de automóviles.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 8510060,
+      "pregunta": "Todo <span title='el que conduce el vehículo.'>conductor</span> está obligado a...",
+      "foto": 1193472,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "01",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 1,
+      "refLibro": "TC 1.1-2 (1-1)",
+      "refLibroRed": "1-1",
+      "video_Preg": "tntp0103",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147089431",
+      "refLibroPubli": "tc-1-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "comportarse de <span title='figura, imagen.'>forma</span> que no entorpezca indebidamente la circulación.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "circular <span title='en todos los casos o situaciones.'>siempre</span> por <span title='abajo.'>debajo</span> de la <span title='rapidez, celeridad.'>velocidad</span> máxima de la vía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "circular <span title='en todos los casos o situaciones.'>siempre</span> a la <span title='rapidez, celeridad.'>velocidad</span> máxima de la vía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147089431/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=546c5717dc0151b1e4ff313ffe4390ebff6d12536074249e32c226d8b622ee7c",
+      "daily_Preg": "k2C79AcxY1WIPNDZ9EY",
+      "bunny_Preg": "4dba6baf-a217-4692-8137-8dba594d4e04",
+      "texts": "<p>Los usuarios de la v&iacute;a est&aacute;n obligados a comportarse de forma que <strong> no entorpezcan</strong><strong> </strong> indebidamente la circulaci&oacute;n, <strong> ni causen peligros, perjuicios o molestias</strong><strong> </strong> innecesarias <strong> a</strong><strong> </strong> las <strong> personas o</strong><strong> </strong> da&ntilde;os a los <strong> bienes o al medioambiente</strong>. Adem&aacute;s, tienen <strong> prohibido</strong><strong> </strong> arrojar, depositar o abandonar sobre la v&iacute;a o en sus inmediaciones, objetos o materias que puedan:</p>\r\n\r\n<ul>\r\n<li>Producir incendios o contaminaci&oacute;n (colillas, cristal, aceite, combustible, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Poner en peligro la seguridad de los dem&aacute;s usuarios (lavar el veh&iacute;culo en la v&iacute;a, tirar por la ventana c&aacute;scaras de pipas, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Entorpecer o hacer peligrosa la circulaci&oacute;n</strong>, la parada o el estacionamiento.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Deteriorar la v&iacute;a o sus instalaciones, o producir en la misma o en sus inmediaciones efectos que <strong> modifiquen las condiciones apropiadas</strong><strong> </strong> para circular, parar o estacionar.</li>\r\n</ul>\r\n\r\n\r\n<p>Salvo por causa justificada, nadie debe instalar, retirar, trasladar, ocultar o modificar la se&ntilde;alizaci&oacute;n de una v&iacute;a sin permiso del titular de la misma o, en su caso, de la autoridad encargada de la regulaci&oacute;n, ordenaci&oacute;n y gesti&oacute;n del tr&aacute;fico o de la responsable de las instalaciones.</p>\r\n\r\n<p>Est&aacute; prohibido modificar el contenido de las se&ntilde;ales o colocar placas, carteles, marcas u otros objetos que puedan inducir a confusi&oacute;n, reducir su visibilidad o su eficacia, deslumbrar a los usuarios de la v&iacute;a o distraer su atenci&oacute;n.</p>\r\n\r\n<p>Los usuarios que creen alg&uacute;n obst&aacute;culo o peligro sobre la v&iacute;a deber&aacute;n retirarlo lo antes posible, adoptando entre tanto las medidas necesarias para que pueda ser advertido por los dem&aacute;s y para que no dificulte la circulaci&oacute;n.</p>\r\n\r\n<p>Los <strong> resaltos</strong> en los pasos para peatones, no se consideran obst&aacute;culos en la calzada, siempre que se garantice la seguridad de los usuarios y especialmente de los ciclistas.</p>",
+      "style": "",
+      "readable": "Pregunta: Todo conductor está obligado a... Respuesta A: comportarse de forma que no entorpezca indebidamente la circulación. Respuesta B: circular siempre por debajo de la velocidad máxima de la vía. Respuesta C: circular siempre a la velocidad máxima de la vía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-1/?v=5_1788332713"
+    },
+    {
+      "preguntaCodigo": 852117257,
+      "pregunta": "Está prohibido adelantar; ¿puede <span title='efectuar, realizar.'>hacer</span> un cambio de sentido?",
+      "foto": 1193732,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "06",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 6,
+      "refLibro": "TC 2.6-3 (2-6.2)",
+      "refLibroRed": "2-6.2",
+      "video_Preg": "tntp0807",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146888875",
+      "refLibroPubli": "tc-2-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, si no se acercan vehículos en <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque la <span title='signo.'>señal</span> <span title='además.'>también</span> prohíbe <span title='efectuar, realizar.'>hacer</span> un cambio de sentido.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, porque la <span title='signo.'>señal</span> no lo prohíbe.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146888875/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=0d982044985d7696ce154f61cef40cbce6203ffa0ba4dfef7db76e38b719d540",
+      "daily_Preg": "k6tTp1USag7S49DZ9EI",
+      "bunny_Preg": "fe17d479-b0df-4e97-8e14-68a6d4a72379",
+      "texts": "<p>Como norma general, donde est&aacute; <strong> prohibido adelantar</strong> tambi&eacute;n se <strong> proh&iacute;be cambiar </strong> el <strong> sentido </strong> de la marcha.</p>\r\n\r\n<p>Otros lugares prohibidos:</p>\r\n\r\n<p>1. Cuando <strong> no</strong> exista una<strong>&nbsp;visibilidad suficiente</strong>&nbsp;para poder realizar la maniobra con seguridad (curvas y cambios de rasante de visibilidad reducida, cuando las condiciones meteorol&oacute;gicas o ambientales disminuyen la visibilidad, etc.).</p>\r\n\r\n<p>2. En <strong> t&uacute;neles</strong>, <strong> pasos inferiores </strong> y dem&aacute;s <strong> tramos</strong> se&ntilde;alizados con la se&ntilde;al t&uacute;nel (S-5).</p>\r\n\r\n<p>3. En los <strong> pasos a nivel</strong>.</p>\r\n\r\n<p>4. En los <strong> pasos para peatones</strong>, en las<strong>&nbsp;intersecciones</strong> con <strong> v&iacute;as ciclistas</strong> y en las proximidades de ambos.</p>\r\n\r\n<p>5. En las <strong> intersecciones y</strong> en sus <strong> proximidades</strong>, salvo:</p>\r\n<ul>\r\n<li>En <strong> glorietas y plazas de circulaci&oacute;n giratoria</strong>.&nbsp;&nbsp;&nbsp;</li>\r\n<li><strong>Intersecciones</strong> en las que se <strong>tenga&nbsp;prioridad </strong> y haya se&ntilde;al que lo indique.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Está prohibido adelantar; ¿puede hacer un cambio de sentido? Respuesta A: Sí, si no se acercan vehículos en sentido contrario. Respuesta B: No, porque la señal también prohíbe hacer un cambio de sentido. Respuesta C: Sí, porque la señal no lo prohíbe.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-6/?v=5_1788333107"
+    },
+    {
+      "preguntaCodigo": 320639,
+      "pregunta": "En <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='de la ciudad o poblado.'>urbana</span> con <span title='algunos, unos cuantos.'>varios</span> carriles para cada sentido, ¿por cuál de ellos circulará como <span title='ley.'>norma</span> general?",
+      "foto": 1193102,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3.3 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0209",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596306",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por el que más <span title='sea necesario'>convenga</span> a su destino, estén o no delimitados los carriles.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Por el <span title='parte de la calzada.'>carril</span> de la derecha, siempre.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Por el que más <span title='sea necesario'>convenga</span> a su destino, cuando los carriles estén delimitados por marcas longitudinales.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596306/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=047797faae51b50da5467092420100cff9aa856e7aedcc8cd176302c622d4409",
+      "daily_Preg": "k6YFpkaytAjjVQDZ9AM",
+      "bunny_Preg": "58ac0e43-ebb2-4068-80b4-ea7ddb68a170",
+      "texts": "<p>Dentro de poblado (v&iacute;as urbanas y traves&iacute;as), en calzadas con <strong> dos o m&aacute;s carriles para el mismo sentido</strong>, el conductor de <strong> un autom&oacute;vil o de cualquier veh&iacute;culo especial</strong>&nbsp;circular&aacute; por:<br>&nbsp;</p>\r\n<ul>\r\n<li><strong>El carril que m&aacute;s convenga a su destino,</strong> <strong> si</strong> <strong>est&aacute;n delimitados</strong> por marcas longitudinales y&nbsp;siempre que no obstaculice la circulaci&oacute;n de los dem&aacute;s veh&iacute;culos. En tal caso, <strong>no </strong>deber&aacute; <strong>abandonar </strong>el <strong>carril</strong> por el que circula <strong>salvo para</strong> prepararse a <strong>cambiar de direcci&oacute;n, adelantar, parar o estacionar</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>El carril de la derecha</strong>, <strong> si</strong> los carriles <strong> no est&aacute;n delimitados</strong> por marcas longitudinales.</li>\r\n</ul>\r\n\r\n\r\n<p>La circulaci&oacute;n de toda clase de veh&iacute;culos, <strong>en ning&uacute;n caso deber&aacute; efectuarse por las aceras y dem&aacute;s zonas peatonales</strong>. No obstante, <strong>se determinar&aacute;n</strong> reglamentariamente <strong>excepciones para los veh&iacute;culos de movilidad personal, bicicletas y ciclos</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En vía urbana con varios carriles para cada sentido, ¿por cuál de ellos circulará como norma general? Respuesta A: Por el que más convenga a su destino, estén o no delimitados los carriles. Respuesta B: Por el carril de la derecha, siempre. Respuesta C: Por el que más convenga a su destino, cuando los carriles estén delimitados por marcas longitudinales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 320219,
+      "pregunta": "Cuando <span title='distinto.'>otro</span> <span title='automóvil, turismo, camión...'>vehículo</span> que circula <span title='posterior, trasera.'>detrás</span> de su <span title='coche.'>turismo</span> está muy próximo, se recomienda...",
+      "foto": 1192652,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "10",
+      "mm_subMenu": "04",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 10,
+      "capitulo": 1,
+      "refLibro": "TC 10-1.3.1 (10-1.3)",
+      "refLibroRed": "10-1.3",
+      "video_Preg": "tntp2401",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568581",
+      "refLibroPubli": "tc-10",
+      "opciones": [
+        {
+          "respuesta": "echarse a un <span title='costado.'>lado</span> <span title='en el momento.'>inmediatamente</span> para que pueda adelantar.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "frenar bruscamente para alejar al <span title='vehículo, turismo.'>coche</span> que circula detrás.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "aumentar la <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> por <span title='adelante.'>delante</span> <span title='en todos los casos o situaciones.'>siempre</span> que sea posible.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568581/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a276963de897390c345e881ff5c85b8d10e1bd7431abc7fe5e67e137c56f7b4e",
+      "daily_Preg": "k67IzJyRTkp5DNDZ9Jk",
+      "bunny_Preg": "85ec1bd5-f463-462c-9895-3de4931a4a7f",
+      "texts": "<p><strong>Para evitar accidentes por alcance</strong>, cuando circulamos, debemos mantener con el veh&iacute;culo que nos precede una distancia de seguridad frontal de <strong> al menos 2 segundos en zona urbana y de 3 segundos en carretera</strong>. No obstante, en determinadas circunstancias debemos aumentar esta distancia <strong> al menos un segundo m&aacute;s</strong>.</p>\r\n\r\n<p>Ejemplos:</p>\r\n\r\n<ul>\r\n<li>Conduciendo bajo <strong> condiciones ambientales adversas</strong><strong> </strong> (de noche, lluvia, etc).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando el <strong> estado del conductor</strong><strong> </strong> no sea adecuado (fatiga, somnolencia, etc).<strong> </strong></li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando otro veh&iacute;culo <strong> nos sigue demasiado cerca</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Para saber si circula con una buena distancia de seguridad puedes seguir estos pasos:</p>\r\n\r\n<ul>\r\n<li>Tome un punto de referencia de la v&iacute;a fijo (por ejemplo, un edificio, una se&ntilde;al, un poste, sem&aacute;foro, etc).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando las ruedas traseras del veh&iacute;culo que circula delante pasen por &eacute;l, diga mentalmente&nbsp;&ldquo;mil ciento uno, mil ciento dos, mil ciento tres&rdquo;.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si en el mismo momento en que termine, su veh&iacute;culo pasa por el punto de referencia, circula a unos tres segundos del veh&iacute;culo que le precede.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Cuando otro vehículo que circula detrás de su turismo está muy próximo, se recomienda... Respuesta A: echarse a un lado inmediatamente para que pueda adelantar. Respuesta B: frenar bruscamente para alejar al coche que circula detrás. Respuesta C: aumentar la distancia de seguridad por delante siempre que sea posible.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-10/?v=5_1788348836"
+    },
+    {
+      "preguntaCodigo": 100057271,
+      "pregunta": "¿Dónde está prohibido depositar la mercancía durante las operaciones de <span title='mercancías, cosas que se transportan.'>carga</span> y descarga?",
+      "foto": 191484,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.1 (5-2.1)",
+      "refLibroRed": "5-2.1",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "En las zonas peatonales, pero si esta <span title='que se pueda hacer, autorizado.'>permitido</span> depositarla en la <span title='zona por donde circulan los vehículos.'>calzada</span> y en el arcén.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En la calzada, en el arcén y en las zonas peatonales.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En la calzada, pero esta <span title='que se pueda hacer, autorizado.'>permitido</span> depositarla en el arcén y en las zonas peatonales.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>Como <strong>norma general</strong> las operaciones de <strong>carga o descarga</strong> deber&aacute;n realizarse <strong>fuera de la v&iacute;a</strong>. Excepcionalmente, cuando sea imprescindible realizarlas en la v&iacute;a, <strong>se deben tener en cuenta</strong> las siguientes normas:</p>\r\n\r\n<ul>\r\n<li>Si es posible <strong>se realizar&aacute;n por el lado</strong> del veh&iacute;culo <strong>m&aacute;s pr&oacute;ximo al borde de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se respetar&aacute;n las normas</strong> sobre las paradas y estacionamientos, <strong>y</strong> en poblado adem&aacute;s, <strong>las que dicte la autoridad municipal</strong> sobre horas y lugares.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar</strong> el veh&iacute;culo adecuadamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Queda <strong>prohibido depositar mercanc&iacute;a en la calzada, arc&eacute;n y zonas peatonales</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se deber&aacute;n utilizar los medios necesarios para hacerlo r&aacute;pidamente evitando peligros, ruidos y molestias innecesarias a los dem&aacute;s usuarios.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Dónde está prohibido depositar la mercancía durante las operaciones de carga y descarga? Respuesta A: En las zonas peatonales, pero si esta permitido depositarla en la calzada y en el arcén. Respuesta B: En la calzada, en el arcén y en las zonas peatonales. Respuesta C: En la calzada, pero esta permitido depositarla en el arcén y en las zonas peatonales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100010831,
+      "pregunta": "Si mientras circula se le pincha una rueda, ¿qué debe hacer?",
+      "foto": 1192476,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 8,
+      "refLibro": "TC 2.8-1.1 (2-8.1)",
+      "refLibroRed": "2-8.1",
+      "video_Preg": "tntp0901",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Continuar circulando <span title='indica límite o tope.'>hasta</span> <span title='acercarse, entrar.'>llegar</span> al <span title='lugar de reparación.'>taller</span> más próximo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Inmovilizar rápidamente el <span title='automóvil, turismo, camión...'>vehículo</span> fuera de la <span title='zona por donde circulan los vehículos.'>calzada</span> o en <span title='sitio, espacio, paraje.'>lugar</span> seguro.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detener el <span title='automóvil, turismo, camión...'>vehículo</span> rápidamente en cualquier <span title='sitio, espacio, paraje.'>lugar</span> y abandonarlo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si por causa de&nbsp;<strong>accidente o</strong>&nbsp;<strong>aver&iacute;a, el veh&iacute;culo o su&nbsp;carga&nbsp;</strong><strong>obstaculizan la calzada</strong>, <strong>el conductor</strong>, <strong>tras se&ntilde;alizar convenientemente el veh&iacute;culo o el obst&aacute;culo creado,</strong>&nbsp;adoptar&aacute; las medidas necesarias para que sea retirado en el menor tiempo posible. Deber&aacute;&nbsp;<strong>colocarlo&nbsp;fuera de la calzada</strong> y situarlo&nbsp;<strong>cumpliendo</strong> las <strong>normas de estacionamiento</strong>&nbsp;siempre que sea posible.</p>\r\n\r\n<p>Aquellos veh&iacute;culos que <strong>puedan continuar su marcha</strong>, lo har&aacute;n <strong>de forma inmediata</strong>, asegur&aacute;ndose de circular con seguridad. Si precisaran de un servicio de auxilio, deber&aacute;n abandonar lo antes posible los carriles de circulaci&oacute;n y dirigirse hacia la primera salida disponible utilizando para ello el arc&eacute;n derecho de la v&iacute;a. Si ello no fuera posible, deber&aacute;n detenerse en dicho arc&eacute;n o en el lugar donde cause menor obst&aacute;culo a la circulaci&oacute;n como un apartadero, si existe.</p>\r\n\r\n<p><strong>En el caso de accidente o aver&iacute;a</strong>, como norma general, si el veh&iacute;culo est&aacute; inmovilizado sin posibilidad de reemprender la marcha,&nbsp;<strong>los ocupantes deber&aacute;n abandonar el veh&iacute;culo</strong>&nbsp;con seguridad, siempre que exista un lugar seguro fuera de la plataforma de circulaci&oacute;n y, en todo caso, deber&aacute;n salir de &eacute;l por el lado contrario al flujo de tr&aacute;fico&nbsp;<strong>sin transitar o permanecer</strong>&nbsp;en los carriles y arcenes que conforman dicha plataforma.&nbsp;<strong>Si las condiciones de circulaci&oacute;n no lo permitieran, permanecer&aacute;n en el habit&aacute;culo con el cintur&oacute;n abrochado.</strong></p>\r\n\r\n<p>Los conductores de motocicletas, turismos, autobuses, autom&oacute;viles destinados al transporte de mercanc&iacute;as, veh&iacute;culos mixtos, conjuntos de veh&iacute;culos no agr&iacute;colas, as&iacute; como los conductores y personal auxiliar de los veh&iacute;culos piloto de protecci&oacute;n y acompa&ntilde;amiento deber&aacute;n utilizar un <strong>chaleco reflectante de alta visibilidad</strong>, de acuerdo con los requisitos de los equipos de protecci&oacute;n individual, que figura entre la dotaci&oacute;n obligatoria del veh&iacute;culo, cuando salgan de &eacute;ste y <strong>ocupen la calzada o el arc&eacute;n de las v&iacute;as interurbanas</strong>. No obstante, es recomendable disponer de tantos chalecos como plazas tenga el veh&iacute;culo, con el objetivo de que, en caso de necesitarlo, todos los ocupantes puedan hacer uso de &eacute;l.</p>\r\n\r\n<p>Se proh&iacute;be cumplimentar el parte de accidente en la v&iacute;a; debe hacerse en&nbsp;un lugar seguro fuera de ella.</p>",
+      "style": "",
+      "readable": "Pregunta: Si mientras circula se le pincha una rueda, ¿qué debe hacer? Respuesta A: Continuar circulando hasta llegar al taller más próximo. Respuesta B: Inmovilizar rápidamente el vehículo fuera de la calzada o en lugar seguro. Respuesta C: Detener el vehículo rápidamente en cualquier lugar y abandonarlo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-8/?v=5_1788333158"
+    },
+    {
+      "preguntaCodigo": 100057919,
+      "pregunta": "Si <span title='existencia, estancia.'>presencia</span> un <span title='siniestro, golpe.'>accidente</span> de <span title='movimiento.'>circulación</span>, ¿tiene <span title='deber.'>obligación</span> de <span title='indicar, advertir.'>avisar</span> a la Autoridad o a sus agentes si solo <span title='existe.'>hay</span> heridos leves y la <span title='control, protección.'>seguridad</span> de la <span title='movimiento.'>circulación</span> está restablecida?",
+      "foto": 1193811,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "04",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.2 (8-2.2)",
+      "refLibroRed": "8-2.2",
+      "video_Preg": "tntp2207",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568537",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Solo si alguna de las personas implicadas en el <span title='siniestro, golpe.'>accidente</span> lo solicita.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, siempre.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568537/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5fbd4641b839c60f9307b43231ef011bcd9686036b6b23aa58af40805f0fa341",
+      "daily_Preg": "k2d7GHOdaUuT20DZ9Ic",
+      "bunny_Preg": "2666aa93-7bf7-42b5-b4bd-566a08eda08a",
+      "texts": "<p><strong>&iquest;Qu&eacute; informaci&oacute;n debe dar cuando llama al 112?</strong></p>\r\n\r\n<ul>\r\n<li>Localizaci&oacute;n del <strong>lugar del accidente</strong> (v&iacute;a, n&uacute;mero, punto kilom&eacute;trico, localidad, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>N&uacute;mero y estado de los heridos, veh&iacute;culos</strong> implicados y toda la informaci&oacute;n que se pueda dar sobre ellos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Caracter&iacute;sticas del accidente</strong> (personas atrapadas, peligro de ca&iacute;da, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Su identidad</strong>;&nbsp;nombre, tel&eacute;fono, DNI, para que puedan verificar los datos y pedir m&aacute;s informaci&oacute;n si fuera necesario (no cuelgue hasta que le den la conformidad).</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, <strong>deber&aacute;</strong> avisar a la Autoridad o a sus agentes y <strong>permanecer o volver al lugar del accidente</strong> hasta su llegada, a menos que &eacute;stos le autoricen a abandonar el lugar, debiera prestar auxilio a los heridos o ser &eacute;l mismo atendido:</p>\r\n\r\n<ul>\r\n<li>Si <strong>aparentemente hubiera resultado herida o muerta alguna persona</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cuando sea <strong>necesario para restablecer la seguridad</strong> de la circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Cuando alguna de las personas</strong> implicadas en el accidente <strong>lo solicite</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>No ser&aacute; necesario</strong> avisarles, ni permanecer en el lugar del hecho, <strong>si s&oacute;lo se han producido heridas claramente leves</strong>, la seguridad de la circulaci&oacute;n est&aacute; restablecida <strong>y ninguna de las personas implicadas en el accidente lo solicita</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si presencia un accidente de circulación, ¿tiene obligación de avisar a la Autoridad o a sus agentes si solo hay heridos leves y la seguridad de la circulación está restablecida? Respuesta A: Solo si alguna de las personas implicadas en el accidente lo solicita. Respuesta B: Sí, siempre. Respuesta C: No, en ningún caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85209349,
+      "pregunta": "¿Qué le permiten los espejos retrovisores?",
+      "foto": 18062,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 1,
+      "refLibro": "TC 2.1-2.1 (7-3.3.3)",
+      "refLibroRed": "7-3.3.3",
+      "video_Preg": "tntp0601",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146614063",
+      "refLibroPubli": "tc-2-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Observar únicamente lo que está <span title='posterior, trasera.'>detrás</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Observar en todo momento lo que rodea al vehículo.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Evitar los ángulos muertos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146614063/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=e705d6cb95ce722f12170a5ec8a58a6af8f0d300b014437de50009fa0eceba50",
+      "daily_Preg": "k3I24hfn424er1DZ9F8",
+      "bunny_Preg": "8c5520ac-a93a-4479-b030-5734d418e07f",
+      "texts": "<p>La <strong> observaci&oacute;n</strong> por los <strong> espejos</strong> nos ofrece la <strong> informaci&oacute;n</strong> de lo que ocurre por la <strong> parte trasera del veh&iacute;culo y por los laterales</strong>. Esta informaci&oacute;n es <strong> IMPRESCINDIBLE para</strong> circular y poder realizar las diferentes maniobras con la <strong> seguridad necesaria</strong>. Por ello, deben observarse con<strong>&nbsp;frecuencia&nbsp;pero con brevedad</strong>, de tal manera que no se deje de ver lo que ocurre en la parte delantera del veh&iacute;culo.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué le permiten los espejos retrovisores? Respuesta A: Observar únicamente lo que está detrás del vehículo. Respuesta B: Observar en todo momento lo que rodea al vehículo. Respuesta C: Evitar los ángulos muertos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-1/?v=5_1788332968"
+    },
+    {
+      "preguntaCodigo": 893123,
+      "pregunta": "¿Cómo debe <span title='redondo.'>circular</span> para <span title='ejecutar, hacer.'>realizar</span> una conducción eficiente?",
+      "foto": 1194788,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "10",
+      "mm_subMenu": "09",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 10,
+      "capitulo": 1,
+      "refLibro": "TC 10-2.4 (10-2.4)",
+      "refLibroRed": "10-2.4",
+      "video_Preg": "tntp2405",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568553",
+      "refLibroPubli": "tc-10",
+      "opciones": [
+        {
+          "respuesta": "Circulando con la <span title='correspondencia.'>relación</span> de marchas más <span title='pequeña.'>corta</span> posible.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cambiando constantemente de <span title='rapidez, celeridad.'>velocidad</span> para no fatigar el motor.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A una <span title='rapidez, celeridad.'>velocidad</span> uniforme, evitando los frenazos y los acelerones.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568553/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=25393060f3dc45d9e890645f7b60bf28f6a8df03ab44e26101508a4bdc0fb6ec",
+      "daily_Preg": "k8Kp5z24B7lolVDZ9JE",
+      "bunny_Preg": "45aae2d3-746b-41f7-b025-311cb17cca02",
+      "texts": "<p>Tanto <strong>el consumo de combustible</strong> como <strong>las emisiones contaminantes aumentan con la velocidad</strong> (al aumentar la velocidad aumenta la resistencia a la rodadura y la resistencia al aire). Por ello, se recomienda circular a una velocidad moderada y adecuada a las circunstancias.</p>\r\n\r\n<p>Adem&aacute;s, para conseguir una conducci&oacute;n eficiente <strong>debe mantenerse la velocidad lo m&aacute;s uniforme posible, evitando acelerones y frenazos innecesarios</strong> (hay que mantener una media de <strong>velocidad constante</strong> durante el mayor tiempo posible).</p>\r\n\r\n<p>Esto se consigue con las <strong> t&eacute;cnicas de visi&oacute;n, anticipaci&oacute;n y espacio</strong><strong> </strong> de la conducci&oacute;n preventiva.</p>\r\n\r\n\r\n<p><strong><em>Si se aleja del veh&iacute;culo de delante podr&aacute; mantener una velocidad m&aacute;s constante.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cómo debe circular para realizar una conducción eficiente? Respuesta A: Circulando con la relación de marchas más corta posible. Respuesta B: Cambiando constantemente de velocidad para no fatigar el motor. Respuesta C: A una velocidad uniforme, evitando los frenazos y los acelerones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-10/?v=5_1788348836"
+    },
+    {
+      "preguntaCodigo": 852117165,
+      "pregunta": "¿Puede <span title='extraviar.'>perder</span> puntos de su saldo si circula con una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> sin <span title='trasladar, transportar.'>llevar</span> el <span title='protector de la cabeza.'>casco</span> de <span title='defensa.'>protección</span> correctamente abrochado?",
+      "foto": 1194808,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "14",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.2 (6-3.2)",
+      "refLibroRed": "6-3.2",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "No; es una <span title='falta, delito.'>infracción</span> que no conlleva la <span title='disminución.'>pérdida</span> de puntos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí; es una <span title='falta, delito.'>infracción</span> que supone la <span title='disminución.'>pérdida</span> de 4 puntos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí; es una <span title='falta, delito.'>infracción</span> que supone la <span title='disminución.'>pérdida</span> de 6 puntos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Infracciones <strong> graves</strong><strong> </strong> o <strong> muy graves</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Conducir un veh&iacute;culo con un permiso o licencia que no le habilite para ello</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Incumplir</strong> las <strong>disposiciones</strong> legales sobre <strong>prioridad de paso</strong>, y la obligaci&oacute;n de detenerse en la se&ntilde;al de <strong>stop, ceda el paso y en los sem&aacute;foros con luz roja</strong> encendida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Incumplir</strong> las <strong>disposiciones</strong> legales sobre <strong>adelantamiento poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong> y adelantar en lugares o circunstancias de visibilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Realizar la maniobra de <strong>marcha atr&aacute;s en autopistas y autov&iacute;as</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No respetar las se&ntilde;ales o las &oacute;rdenes de la autoridad</strong> encargada de la regulaci&oacute;n, ordenaci&oacute;n, gesti&oacute;n, vigilancia y disciplina del tr&aacute;fico, o de sus agentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No mantener la distancia de seguridad</strong> con el veh&iacute;culo que le precede.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir</strong> un veh&iacute;culo <strong>teniendo suspendida la autorizaci&oacute;n administrativa para conducir</strong> o teniendo prohibido el uso del veh&iacute;culo que se conduce.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No hacer uso, o no hacerlo de forma adecuada, del <strong>cintur&oacute;n de seguridad, sistemas de retenci&oacute;n infantil, casco y dem&aacute;s elementos de protecci&oacute;n obligatorios</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conducir con una <strong>tasa de alcohol superior a la establecida</strong> (en aire espirado m&aacute;s de 0,25 hasta 0,50 mg/l, y los conductores profesionales y titulares del permiso con menos de dos a&ntilde;os de antig&uuml;edad m&aacute;s de 0,15 hasta 0,30 mg/l).</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Puede perder puntos de su saldo si circula con una motocicleta sin llevar el casco de protección correctamente abrochado? Respuesta A: No; es una infracción que no conlleva la pérdida de puntos. Respuesta B: Sí; es una infracción que supone la pérdida de 4 puntos. Respuesta C: Sí; es una infracción que supone la pérdida de 6 puntos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100010785,
+      "pregunta": "Para <span title='impedir, eludir.'>evitar</span> atropellos a peatones <span title='existe.'>hay</span> que <span title='poseer.'>tener</span> <span title='excepcional, no común, diferente.'>especial</span> cuidado...",
+      "foto": 17821,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.5.3 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "tntp1817",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146377400",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "cuando se circula por una <span title='tipo de carretera con dos calzadas.'>autopista</span> o autovía.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "siempre que se realiza una maniobra.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "al <span title='redondo.'>circular</span> <span title='velocidad, la, 2a, 3a'>marcha</span> atrás.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146377400/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=633f567c37667de495cf81dca6724e06e9e048dde986b611851fb837a7d22275",
+      "daily_Preg": "k6cajBXrz92JgUDZ9EK",
+      "bunny_Preg": "70ba7548-9e67-4f9e-8c2a-0173b19ad7ef",
+      "texts": "<ul>\r\n<li><strong>Extremar la atenci&oacute;n y disminuir&nbsp;la velocidad</strong>, si procede:\r\n<ul>\r\n<li>Al aproximarse a un <strong> autob&uacute;s parado</strong>, sobre todo si es de transporte escolar, ya que se <strong> pueden cruzar peatones ocultos</strong> por el propio autob&uacute;s.</li>\r\n<li>Al acercarse a <strong> pasos para peatones</strong>, zonas escolares o <strong> aglomeraciones.</strong></li>\r\n<li>Al <strong> salir de un garaje</strong>, especialmente en las rampas.</li>\r\n<li>Cuando un <strong> veh&iacute;culo se detenga delante</strong>. Los ocupantes pueden abrir la puerta y bajar sin fijarse.</li>\r\n<li>Cuando los peatones van <strong> hablando </strong> por el <strong> m&oacute;vil</strong>. En ocasiones no est&aacute;n atentos y debemos <strong> prestarles m&aacute;s atenci&oacute;n</strong>.</li>\r\n<li>Cuando se circula&nbsp;por <strong> carreteras pr&oacute;ximas a poblaciones y lugares de ocio</strong>, <strong> especialmente en </strong> los meses de <strong> verano</strong>.</li>\r\n<li>Cuando las <strong> condiciones meteorol&oacute;gicas </strong> son <strong> adversas</strong>, como por ejemplo los d&iacute;as de <strong> lluvia</strong>. Los peatones suelen realizar <strong> mayores conductas de riesgo </strong> en esos d&iacute;as.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No hacer&nbsp;se&ntilde;ales para que crucen la calzada</strong>. Los dem&aacute;s conductores pueden no haberse dado cuenta de su presencia y el peat&oacute;n, confiado, puede ser atropellado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Tener cuidado con la marcha atr&aacute;s</strong>. Muchos atropellos se producen porque el conductor no ha visto al peat&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No aparcar encima de la acera </strong> ya que obliga al peat&oacute;n a invadir la calzada.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Para evitar atropellos a peatones hay que tener especial cuidado... Respuesta A: cuando se circula por una autopista o autovía. Respuesta B: siempre que se realiza una maniobra. Respuesta C: al circular marcha atrás.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 321682,
+      "pregunta": "En esta <span title='espacio, lugar.'>zona</span> de la <span title='zona por donde circulan los vehículos.'>calzada</span> con marcas azules...",
+      "foto": 1193382,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "09",
+      "mm_punto": "28",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 8,
+      "refLibro": "TC 3.8-2.2 (3-6.5)",
+      "refLibroRed": "3-6.5",
+      "video_Preg": "tntp1401",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600074",
+      "refLibroPubli": "tc-3-8",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "está prohibido el estacionamiento, pero no la parada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "está <span title='que se pueda hacer, autorizado.'>permitido</span> el estacionamiento, pero por <span title='estado del clima.'>tiempo</span> limitado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "está prohibido tanto la <span title='inmovilización.'>parada</span> como el estacionamiento.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600074/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b765706a4aa199919bcd29f7e4d9473bbee2e6ffc6c83d9de22f331d3d2d1a60",
+      "daily_Preg": "k5lOTc0n8F4XTSDZ9BW",
+      "bunny_Preg": "fc5021d7-4847-4653-ae59-17d7e8b2d8f0",
+      "texts": "<p>Cuando las marcas que delimitan los lugares en los que est&aacute; permitido estacionar son de otro color (generalmente azul o verde) en lugar de color blanco, indica ciertas limitaciones temporales, o que, en ciertos per&iacute;odos del d&iacute;a, la duraci&oacute;n del estacionamiento autorizado est&aacute; limitada.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta zona de la calzada con marcas azules... Respuesta A: está prohibido el estacionamiento, pero no la parada. Respuesta B: está permitido el estacionamiento, pero por tiempo limitado. Respuesta C: está prohibido tanto la parada como el estacionamiento.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-8/?v=5_1788346704"
+    },
+    {
+      "preguntaCodigo": 100010834,
+      "pregunta": "De las siguientes situaciones de tráfico, ¿cuál favorece la aparición de la <span title='sueño, adormecimiento, pesadez, sopor.'>somnolencia</span> en la conducción?",
+      "foto": 1193752,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "13",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-2.2 (7-2.2)",
+      "refLibroRed": "7-2.2",
+      "video_Preg": "tntp1905",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304648",
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Las situaciones monótonas, como <span title='manejar, llevar, guiar.'>conducir</span> por una <span title='tipo de carretera con dos calzadas.'>autovía</span> sin <span title='circulación.'>tráfico</span> durante muchos kilómetros.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La conducción por vías en las que se producen cambios frecuentes en el entorno.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La conducción en <span title='espacio, lugar.'>zona</span> urbana, cuando el <span title='circulación.'>tráfico</span> es <span title='apiñado, espeso, concentrado, saturado.'>denso</span> pero la <span title='movimiento.'>circulación</span> fluida.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304648/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=fff40a8944515d50173d9d518448de222d6e45a39dc4df8e7670f470f6a37def",
+      "daily_Preg": "k1BmCZf1WSFTwwDZ9Ng",
+      "bunny_Preg": "096d1186-8edb-44bf-9590-9b096ff1ed76",
+      "texts": "<ul>\r\n<li><strong>El momento del d&iacute;a</strong>.\r\n<ul>\r\n<li>Las <strong> horas m&aacute;s propicias</strong> para la aparici&oacute;n del sue&ntilde;o son las de la <strong> madrugada </strong> (especialmente, entre las 3h y las 5h) y las <strong> primeras horas de la tarde </strong> (entre las 14h y las 16h).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Dormir menos horas de las habituales</strong>.\r\n<ul>\r\n<li>Dormir poco puede hacerte sentir muy somnoliento al d&iacute;a siguiente. Adem&aacute;s, si reduces el descanso 1 o 2 horas cada noche, en pocos d&iacute;as experimentar&aacute;s una fuerte somnolencia. Intenta dormir entre 7 y 9 horas para estar bien descansado.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Alterar las horas habituales de sue&ntilde;o</strong>.\r\n<ul>\r\n<li>Evitar&nbsp;conducir durante las horas en las que suele estar dormido y extremar&nbsp;la precauci&oacute;n si trabaja a turnos cambiantes.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>La calidad del sue&ntilde;o</strong>.\r\n<ul>\r\n<li>Puede sentirse somnolencia si la calidad del descanso no ha sido buena aun durmiendo las horas necesarias, por ejemplo, si el sue&ntilde;o se interrumpe constantemente o si no alcanza las fases m&aacute;s profundas.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Las situaciones de tr&aacute;fico mon&oacute;tonas</strong>.\r\n<ul>\r\n<li>Por ejemplo, conducir de noche por una <strong> autopista o autov&iacute;a</strong> sin tr&aacute;fico, favorece la aparici&oacute;n de la somnolencia.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Las sustancias sedantes y estimulantes</strong>.\r\n<ul>\r\n<li>El <strong> alcohol y algunos medicamentos</strong> pueden favorecer la aparici&oacute;n del sue&ntilde;o. Tambi&eacute;n es importante <strong> evitar las comidas copiosas</strong>, ya que pueden tener un efecto sedante.</li>\r\n<li>Respecto al consumo de <strong> sustancias estimulantes </strong> para prevenir el sue&ntilde;o, como el caf&eacute;, el t&eacute; o las bebidas energ&eacute;ticas, debemos tener en cuenta que <strong> pueden resultar &uacute;tiles a corto plazo</strong>, pero <strong> cuando pasan sus efectos</strong>, se puede producir un <strong> efecto rebote </strong> en el que el sue&ntilde;o aparece repentinamente.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Las diferencias individuales</strong>.\r\n<ul>\r\n<li>La cantidad y la calidad del sue&ntilde;o, el consumo de medicamentos o la monoton&iacute;a al volante, <strong> no afectan por igual a todos </strong> los conductores.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Los trastornos del sue&ntilde;o</strong>.\r\n<ul>\r\n<li>Algunos trastornos del sue&ntilde;o muy habituales, como el <strong> insomnio</strong>, pueden provocar una fuerte somnolencia diurna. Adem&aacute;s, hay enfermedades,<strong> </strong> como la <strong> narcolepsia</strong>, que impiden legalmente la obtenci&oacute;n de un permiso o licencia de conducci&oacute;n.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n<p><br>&nbsp;</p>\r\n<p><strong><em>Si existen&nbsp;problemas de sue&ntilde;o,&nbsp;se debe tener en cuenta que no se est&aacute;&nbsp;en perfectas condiciones para conducir.</em></strong></p>",
+      "style": "",
+      "readable": "Pregunta: De las siguientes situaciones de tráfico, ¿cuál favorece la aparición de la somnolencia en la conducción? Respuesta A: Las situaciones monótonas, como conducir por una autovía sin tráfico durante muchos kilómetros. Respuesta B: La conducción por vías en las que se producen cambios frecuentes en el entorno. Respuesta C: La conducción en zona urbana, cuando el tráfico es denso pero la circulación fluida.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 893862,
+      "pregunta": "¿Qué <span title='norma.'>regla</span> básica de conducción eficiente permite a un <span title='el que conduce el vehículo.'>conductor</span> <span title='avisar, indicar, decir.'>advertir</span> con <span title='bastante.'>suficiente</span> <span title='anterioridad, anticipación, adelantarse.'>antelación</span> los imprevistos que puedan surgir en la carretera?",
+      "foto": 17050,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "10",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 10,
+      "capitulo": 1,
+      "refLibro": "TC 10-1.2 (10-1.2)",
+      "refLibroRed": "10-1.2",
+      "video_Preg": "tntp2401",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568581",
+      "refLibroPubli": "tc-10",
+      "opciones": [
+        {
+          "respuesta": "Levantar el pie del <span title='pedal o mando para acelerar.'>acelerador</span> y <span title='abandonar, desistir.'>dejar</span> rodar el <span title='automóvil, turismo, camión...'>vehículo</span> en <span title='sitio, lugar.'>punto</span> muerto.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Mantener una <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> adecuada con el <span title='automóvil, turismo, camión...'>vehículo</span> de delante.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Saltarse marchas, por ejemplo, <span title='entrar.'>pasar</span> de la 3ª a la 5ª <span title='rapidez, celeridad.'>velocidad</span> sin <span title='entrar.'>pasar</span> por 4ª.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568581/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=a276963de897390c345e881ff5c85b8d10e1bd7431abc7fe5e67e137c56f7b4e",
+      "daily_Preg": "k67IzJyRTkp5DNDZ9Jk",
+      "bunny_Preg": "85ec1bd5-f463-462c-9895-3de4931a4a7f",
+      "texts": "<p>Para disponer de <strong> tiempo suficiente</strong><strong> </strong> para evitar riesgos, y <strong> reducir la distancia</strong><strong> </strong> que se recorre antes de reaccionar ante posibles imprevistos, se recomienda...</p>\r\n\r\n<ul>\r\n<li><strong>Desconfiar de los dem&aacute;s y prepararse para actuar.</strong>&nbsp;Se <strong> puede reducir</strong><strong> </strong> sensiblemente<strong> el tiempo de reacci&oacute;n</strong> si imaginamos qu&eacute; ser&iacute;a lo peor<strong> </strong> que podr&iacute;a ocurrir y nos preparamos para ello (por ejemplo, colocando el pie sobre el pedal de freno, sin llegar a presionar).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Adaptar la velocidad a las circunstancias.</strong><strong>&nbsp;</strong>Para anticiparse a los riesgos y detener el veh&iacute;culo con seguridad, es necesario circular siempre a una velocidad adecuada a las circunstancias.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Hacerse ver y entender.</strong><strong>&nbsp;</strong>Los dem&aacute;s conductores tambi&eacute;n deben poder anticiparse a nuestro comportamiento. Por ello, debe <strong> se&ntilde;alizar</strong><strong> </strong> con antelaci&oacute;n <strong> las maniobras</strong><strong> </strong> que quiera realizar y mantener la se&ntilde;alizaci&oacute;n hasta terminarla. Tambi&eacute;n debe hacer un uso adecuado del sistema de <strong> iluminaci&oacute;n</strong>, sobre todo cuando las condiciones de luminosidad son desfavorables. Adem&aacute;s, se <strong> debe</strong> <strong> evitar</strong> <strong> caer en los &aacute;ngulos muertos</strong><strong> </strong> de los retrovisores de otros veh&iacute;culos, especialmente si son veh&iacute;culos pesados.</li>\r\n</ul>\r\n\r\n\r\n<p><em><strong>Un conductor preventivo es consciente de que todos cometemos errores y se anticipa al riesgo.</strong></em></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué regla básica de conducción eficiente permite a un conductor advertir con suficiente antelación los imprevistos que puedan surgir en la carretera? Respuesta A: Levantar el pie del acelerador y dejar rodar el vehículo en punto muerto. Respuesta B: Mantener una distancia de seguridad adecuada con el vehículo de delante. Respuesta C: Saltarse marchas, por ejemplo, pasar de la 3ª a la 5ª velocidad sin pasar por 4ª.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-10/?v=5_1788348836"
+    },
+    {
+      "preguntaCodigo": 100057008,
+      "pregunta": "¿Cuántos espejos retrovisores debe <span title='trasladar, transportar.'>llevar</span> una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> que puede alcanzar una <span title='rapidez, celeridad.'>velocidad</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 100 <span title='mil metros.'>kilómetros</span> por hora?",
+      "foto": 1193161,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "01",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 1,
+      "refLibro": "TC 2.1-2.1 (7-3.3.3)",
+      "refLibroRed": "7-3.3.3",
+      "video_Preg": "tntp0601",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146614063",
+      "refLibroPubli": "tc-2-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Un <span title='refleja las imágenes.'>espejo</span> <span title='espejo del vehículo.'>retrovisor</span> en el <span title='costado.'>lado</span> izquierdo, solamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Dos espejos retrovisores, uno a cada lado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Un <span title='refleja las imágenes.'>espejo</span> retrovisor, en el <span title='costado.'>lado</span> derecho solamente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146614063/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=e705d6cb95ce722f12170a5ec8a58a6af8f0d300b014437de50009fa0eceba50",
+      "daily_Preg": "k3I24hfn424er1DZ9F8",
+      "bunny_Preg": "8c5520ac-a93a-4479-b030-5734d418e07f",
+      "texts": "<p>Los espejos <strong>retrovisores obligatorios </strong>en los <strong>turismos </strong>(M1) y en los <strong>camiones </strong>y <strong>furgones </strong>con una MMA de hasta 2 t son:</p>\r\n\r\n<ul>\r\n<li>Un espejo <strong>exterior izquierdo</strong> (clase III).</li>\r\n<li>Un espejo <strong>interior </strong>(clase I) que permita ver al menos, una parte de la carretera plana y horizontal desde el horizonte hasta 60 m por detr&aacute;s del veh&iacute;culo y en una anchura de 20 m.</li>\r\n<li>Si el espejo interior no permite la visi&oacute;n de la carretera indicada (al arrastrar un remolque, llevar cortinillas contra el sol, etc), ser&aacute; obligatorio un espejo exterior derecho (en el resto de casos ser&aacute; opcional).</li>\r\n</ul>\r\n\r\n\r\n<p>Las motocicletas, con o sin sidecar, llevar&aacute;n espejos retrovisores (clase L):</p>\r\n\r\n<ul>\r\n<li>Al menos <strong>uno</strong> en la <strong>izquierda</strong>, si su velocidad m&aacute;xima <strong> no es superior a 100 km/h</strong>.</li>\r\n<li>Uno en la <strong>izquierda </strong>y otro en la <strong>derecha</strong>, <strong> si superan los 100 km/h</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Los <strong>c</strong><strong>iclomotores de dos ruedas</strong>&nbsp;llevar&aacute;n al menos un espejo retrovisor <strong>en la izquierda</strong>.</p>\r\n\r\n<p>Los <strong>ciclomotores de tres ruedas, cuadriciclos ligeros, veh&iacute;culos de tres ruedas y cuadriciclos</strong>, si est&aacute;n <strong>equipados con carrocer&iacute;a</strong> que cubra total o parcialmente al conductor, estar&aacute;n <strong>obligados </strong>a llevar los <strong>mismos </strong>espejos que si se tratara de un <strong>turismo</strong>.</p>\r\n\r\n\r\n<p><strong>Veh&iacute;culos de tres ruedas y cuadriciclos</strong>, s&iacute; <strong>NO </strong>est&aacute;n <strong>equipados </strong>de <strong>carrocer&iacute;a </strong>que cubra total o parcialmente al conductor <strong>deber&aacute;n</strong> llevar el espejo retrovisor <strong>izquierdo </strong>y el <strong>derecho</strong>.</p>\r\n\r\n\r\n\r\n<p><strong>Tipos de espejos</strong></p>\r\n\r\n<ul>\r\n<li>Espejos <strong> convexos;</strong>&nbsp;nos ofrecen un mayor &aacute;ngulo visual pero empeque&ntilde;ecen la imagen y la alejan (falsa sensaci&oacute;n de lejan&iacute;a).</li>\r\n<li>Espejos <strong> planos;</strong>&nbsp;nos ofrecen una imagen real.</li>\r\n<li>Espejos&nbsp;<strong>panor&aacute;micos;</strong>&nbsp;ofrecen una imagen m&aacute;s amplia pero NO sustituyen a los espejos retrovisores exteriores.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuántos espejos retrovisores debe llevar una motocicleta que puede alcanzar una velocidad superior a 100 kilómetros por hora? Respuesta A: Un espejo retrovisor en el lado izquierdo, solamente. Respuesta B: Dos espejos retrovisores, uno a cada lado. Respuesta C: Un espejo retrovisor, en el lado derecho solamente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-1/?v=5_1788332968"
+    },
+    {
+      "preguntaCodigo": 90007729,
+      "pregunta": "Un <span title='automóvil, turismo, camión...'>vehículo</span> prioritario circula en servicio de urgencia, ¿están obligados los <span title='otros.'>demás</span> conductores a facilitarle el paso?",
+      "foto": 1192948,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "05",
+      "mm_punto": "12",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 5,
+      "refLibro": "TC 1.5-4.1 (1-5.4.1)",
+      "refLibroRed": "1-5.4.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-5",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sólo si el <span title='automóvil, turismo, camión...'>vehículo</span> prioritario utiliza las señales acústicas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, incluso tendrán que detenerse si fuera preciso.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En el caso de que estos veh&iacute;culos <strong> circulen realizando un servicio de urgencia y lo se&ntilde;alicen </strong> de la forma comentada, <strong> tendr&aacute;n prioridad de paso sobre los dem&aacute;s </strong> veh&iacute;culos y usuarios de la v&iacute;a. As&iacute; mismo, tendr&aacute;n prioridad de paso los equipos de mantenimiento de las instalaciones y de la infraestructura de la v&iacute;a y los veh&iacute;culos que acudan a realizar un servicio de auxilio en carretera.</p>\r\n\r\n<p>Adem&aacute;s, podr&aacute;n circular por encima de los l&iacute;mites de velocidad y <strong> estar&aacute;n exentos de cumplir</strong> otras <strong>normas o se&ntilde;ales</strong>,<strong> </strong> bajo su exclusiva responsabilidad, excepto la de los Agentes.</p>\r\n\r\n<p>No obstante, <strong>cuidar&aacute;n de no vulnerar la prioridad de paso en las intersecciones o las se&ntilde;ales de los sem&aacute;foros</strong>, sin antes asegurarse de que no existe riesgo de atropello y que los dem&aacute;s conductores han detenido su marcha o se disponen a facilitar la suya.</p>\r\n\r\n<p>En <strong>autopista y autov&iacute;a</strong>, cuando circulen en servicio urgente y no comprometan la seguridad, <strong>excepcionalmente podr&aacute;n dar media vuelta o marchar hacia atr&aacute;s, circular en sentido contrario, siempre que lo hagan por el arc&eacute;n</strong>, o penetrar en la mediana o en sus pasos transversales.</p>\r\n\r\n<p>Tambi&eacute;n se les permite pasar por las v&iacute;as que est&eacute;n siendo reparadas siempre que puedan hacerlo sin peligro y sin crear da&ntilde;os a la obra.</p>\r\n\r\n<p>Los veh&iacute;culos de&nbsp;<strong>auxilio en v&iacute;as p&uacute;blicas</strong>&nbsp;que acudan a realizar un servicio&nbsp;<strong>tendr&aacute;n preferencia de paso</strong>&nbsp;cuando desarrollen una operaci&oacute;n de auxilio y as&iacute; lo hayan comunicado a la autoridad competente en materia de regulaci&oacute;n, ordenaci&oacute;n y gesti&oacute;n del tr&aacute;fico.&nbsp;<strong>Cuando el veh&iacute;culo est&eacute; en misi&oacute;n de acceso o llegada al escenario har&aacute; uso de la se&ntilde;al luminosa</strong> (V-2 amarillo auto) y, en caso de disponer de ella, de la ac&uacute;stica tritonal (bip-bip-bip). Cuando se encuentre realizando las tareas de auxilio, &uacute;nicamente har&aacute; uso de la se&ntilde;al luminosa.&nbsp;<strong>No podr&aacute;n realizar ninguna operaci&oacute;n que tenga por objeto la reparaci&oacute;n del veh&iacute;culo en la propia v&iacute;a, salvo que requiera menos tiempo</strong>&nbsp;que la retirada del veh&iacute;culo inmovilizado <strong>o</strong> sea&nbsp;<strong>imprescindible para poder retirarlo.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Un vehículo prioritario circula en servicio de urgencia, ¿están obligados los demás conductores a facilitarle el paso? Respuesta A: Sólo si el vehículo prioritario utiliza las señales acústicas. Respuesta B: Sí, incluso tendrán que detenerse si fuera preciso. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-5/?v=5_1788332931"
+    },
+    {
+      "preguntaCodigo": 90006810,
+      "pregunta": "En esta situación, ¿qué debe hacer?",
+      "foto": 190490,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 4,
+      "refLibro": "TC 1.4-3.1 (1-4.3)",
+      "refLibroRed": "1-4.3",
+      "video_Preg": "tntp0417",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "149040413",
+      "refLibroPubli": "tc-1-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No <span title='menguar, reducir, aminorar.'>disminuir</span> la <span title='rapidez, celeridad.'>velocidad</span> porque la <span title='conjunto de señales.'>señalización</span> me da preferencia.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Moderar la velocidad, incluso detenerme si fuera preciso.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerme, porque el <span title='persona caminante.'>peatón</span> tiene preferencia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/149040413/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=cca03b3af6e3e69bdd9727af94b3e1356144dc001079e1f9805e0a169ad03e75",
+      "daily_Preg": "k4gWVwgDv2aDx8DZ9Ba",
+      "bunny_Preg": "87199c6c-c91b-4962-ae16-52f63857a28c",
+      "texts": "<p>Se circular&aacute; a <strong> velocidad moderada y</strong> si fuera preciso se<strong> detendr&aacute; el veh&iacute;culo</strong>:</p>\r\n\r\n<ol>\r\n<li>Cuando haya <strong> peatones o animales</strong> <strong> en</strong> la parte de <strong> v&iacute;a</strong> que se est&eacute; utilizando o pueda preverse su invasi&oacute;n en ella, principalmente si se trata de ni&ntilde;os, ancianos, invidentes u otras personas manifiestamente impedidas.</li>\r\n<li>Al <strong> acercarse a mercados</strong>, centros docentes, <strong> o</strong> a <strong> lugares </strong> que sea <strong> previsible la presencia de ni&ntilde;os</strong>.</li>\r\n<li>Al <strong> aproximarse a un autob&uacute;s en situaci&oacute;n de parada</strong>, principalmente si se trata de un autob&uacute;s de transporte escolar.</li>\r\n<li>En <strong> tramos con edificios de inmediato acceso a la v&iacute;a</strong>.</li>\r\n<li>Al <strong> aproximarse a ciclos</strong> circulando en la calzada o en el arc&eacute;n de cualquier v&iacute;a.</li>\r\n</ol>",
+      "style": "",
+      "readable": "Pregunta: En esta situación, ¿qué debe hacer? Respuesta A: No disminuir la velocidad porque la señalización me da preferencia. Respuesta B: Moderar la velocidad, incluso detenerme si fuera preciso. Respuesta C: Detenerme, porque el peatón tiene preferencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-4/?v=5_1788332883"
+    },
+    {
+      "preguntaCodigo": 6809,
+      "pregunta": "Reducir los accidentes de tráfico, ¿es <span title='obligación.'>responsabilidad</span> de todos los agentes sociales implicados (fabricantes de vehículos, administraciones públicas, conductores??...",
+      "foto": 1195054,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-2 (7-1.2)",
+      "refLibroRed": "7-1.2",
+      "video_Preg": "tntp1803",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "146227526",
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, los únicos responsables son los conductores.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, es un problema que deben <span title='solucionar.'>resolver</span> en solitario las administraciones públicas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/146227526/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=892885cc2703803e65345b9cf4d562a0671528a4f67fc0dd54cedec14cc97e73",
+      "daily_Preg": "k4EPY25tJY7KgaDZ9Fm",
+      "bunny_Preg": "4227f989-c429-4ad4-96da-9f0bf545d4ad",
+      "texts": "<p>Por lo tanto, la clave para reducir la probabilidad de sufrir un accidente, es evitar los factores de riesgo, especialmente los que dependen del propio conductor, como por ejemplo, la velocidad inadecuada, las distracciones, la fatiga, el sue&ntilde;o, las enfermedades, los f&aacute;rmacos, el alcohol y las drogas.</p>\r\n\r\n<p><em><strong>Los excesos de velocidad junto con las distracciones, son responsables de la mayor&iacute;a de los accidentes en todo tipo de v&iacute;as</strong></em>.</p>\r\n\r\n<p>Pero <strong>adem&aacute;s</strong>, tambi&eacute;n es necesario que el conductor haga todo lo que est&eacute; en su mano para <strong>evitar los factores de riesgo que dependen del veh&iacute;culo o de la v&iacute;a y su entorno</strong>:</p>\r\n\r\n<ul>\r\n<li>Se pueden evitar la mayor parte de los <strong>accidentes producidos por fallo mec&aacute;nico</strong>, con una revisi&oacute;n y un mantenimiento preventivo adecuado del veh&iacute;culo, <strong>invirtiendo en su seguridad</strong> y siguiendo el plan establecido por el fabricante.</li>\r\n</ul>\r\n\r\n<p><em><strong>Los veh&iacute;culos con m&aacute;s de diez a&ntilde;os de antig&uuml;edad suelen sufrir m&aacute;s accidentes.</strong></em></p>\r\n\r\n<ul>\r\n<li>Los <strong>accidentes debidos al factor v&iacute;a</strong>, se pueden evitar adaptando la conducci&oacute;n a las condiciones del medio (<strong>adecuando la velocidad y aumentando la distancia de seguridad</strong>, teniendo en cuenta las condiciones meteorol&oacute;gicas, obras).</li>\r\n</ul>\r\n\r\n<p><em><strong>Podemos evitar los accidentes conduciendo con la m&aacute;xima seguridad en todo momento, lo que depende del conductor y del buen estado del veh&iacute;culo.</strong></em></p>\r\n\r\n<p>Para reducir las elevadas cifras de muertos y heridos en siniestros viales es necesaria la colaboraci&oacute;n de todos los agentes sociales. <strong>Podemos colaborar haciendo que la prevenci&oacute;n de la accidentalidad sea una de nuestras mayores preocupaciones</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Reducir los accidentes de tráfico, ¿es responsabilidad de todos los agentes sociales implicados (fabricantes de vehículos, administraciones públicas, conductores??... Respuesta A: Sí. Respuesta B: No, los únicos responsables son los conductores. Respuesta C: No, es un problema que deben resolver en solitario las administraciones públicas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    }
+  ],
+  "next_tests": [
+    38,
+    39,
+    40
+  ],
+  "numTest": "37"
+}

@@ -1,38 +1,49 @@
-/** Trozo de texto: "texto", [estilo, "texto"] o [estilo, "texto", "definición"]. Estilo: 1 negrita, 2 cursiva. */
-export type Run = string | [style: number, text: string, definition?: string];
-
-/** Bloque de una explicación del manual: párrafo, punto de lista o tabla. */
-export type Block = { p: Run[] } | { li: Run[]; n: number; m: string } | { tabla: Run[][][] };
+export interface QuestionOption {
+  label: string;
+  textHtml: string;
+  isCorrect: boolean;
+}
 
 export interface Question {
+  index: number;
   id: number;
-  text: Run[];
-  options: { label: string; text: Run[]; isCorrect: boolean }[];
+  questionHtml: string;
   image: string | null;
-  ref: string;
+  refLibro: string;
   tema: number | null;
-  hasManual: boolean;
+  capitulo: number | null;
+  explanationHtml: string;
+  options: QuestionOption[];
 }
 
 export interface TestItem {
   id: number;
+  title: string;
   tema?: string;
   subtema?: string;
-  questionIds: number[];
+  questions: Question[];
 }
 
-export interface Family {
+export interface FamilySummary {
   id: number;
   name: string;
   description: string;
   isThematic: boolean;
+  testsCount: number;
+  questionsCount: number;
+  /** Ids de los tests en orden, para pintar el progreso sin cargar las preguntas */
+  testIds: number[];
+}
+
+export interface TestsDataset {
+  familyId: number;
+  familyName: string;
+  isThematic?: boolean;
   tests: TestItem[];
 }
 
 export type TestMode = 'estudio' | 'examen' | 'repaso' | 'aleatorio' | 'errores' | 'mas_fallados' | 'reto';
-export type SpecialMode = Extract<TestMode, 'examen' | 'aleatorio' | 'errores' | 'mas_fallados' | 'reto'>;
 
-// Desde aquí, los mismos campos que la web y la app de Windows: así las copias JSON valen para todas.
 export interface TestAttempt {
   date: string;
   mode: TestMode;
@@ -51,13 +62,11 @@ export interface InProgressSession {
   answers: Record<number, number>;
   questionIds: number[];
   startedAt: number;
-  /** Solo en Android: segundos gastados al dejarlo a medias. Las otras versiones lo ignoran. */
-  elapsedSec?: number;
 }
 
 export interface UserProgress {
-  attemptsByTest: Record<string, TestAttempt[]>; // clave: `${familyId}:${testId}`
-  questionErrors: Record<number, number>; // id de pregunta -> veces fallada
+  attemptsByTest: Record<string, TestAttempt[]>; // key: `${familyId}:${testId}`
+  questionErrors: Record<number, number>; // questionId -> failure count
   flaggedQuestions: number[];
   lastSession: InProgressSession | null;
   bestRetoStreak: number;

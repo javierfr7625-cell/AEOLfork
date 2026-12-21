@@ -1,0 +1,415 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "70301"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100057131,
+      "pregunta": "Si el resultado de una <span title='evaluación, ensayo, examen.'>prueba</span> de detección de alcoholemia es negativo, los agentes de tráfico, ¿pueden <span title='dominar, controlar.'>someter</span> al <span title='el que conduce el vehículo.'>conductor</span> a una segunda <span title='evaluación, ensayo, examen.'>prueba</span> de alcoholemia?",
+      "foto": 1193219,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "28",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-8 (7-2.8)",
+      "refLibroRed": "7-2.8",
+      "video_Preg": "tntp1927",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, si el <span title='el que conduce el vehículo.'>conductor</span> muestra síntomas evidentes de <span title='hallarse.'>estar</span> bajo la influencia del alcohol.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo si el <span title='el que conduce el vehículo.'>conductor</span> está involucrado en un <span title='siniestro, golpe.'>accidente</span> de tráfico.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Si el resultado</strong> de la prueba de alcoholemia <strong> supera la tasa m&aacute;xima</strong> permitida <strong>o</strong>, aun <strong>sin alcanzar estos l&iacute;mites</strong>, el conductor <strong> presenta s&iacute;ntomas evidentes </strong> de encontrarse bajo los efectos del alcohol, <strong> el Agente someter&aacute; al interesado a una segunda prueba</strong> mediante un procedimiento similar al usado en la primera <strong> y le informar&aacute;</strong> de que tiene derecho a:</p>\r\n\r\n<ul>\r\n<li>Controlar que entre la primera y la segunda prueba <strong> pase un tiempo m&iacute;nimo de 10 minutos</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Formular las alegaciones u observaciones que crea conveniente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Contrastar los resultados obtenidos mediante an&aacute;lisis de sangre, orina u otros.</li>\r\n</ul>\r\n\r\n\r\n<p>Si aun presentando s&iacute;ntomas evidentes de embriaguez la prueba da negativo, los agentes podr&aacute;n recoger los datos sintomatol&oacute;gicos y comunicarlos al juzgado.</p>",
+      "style": "",
+      "readable": "Pregunta: Si el resultado de una prueba de detección de alcoholemia es negativo, los agentes de tráfico, ¿pueden someter al conductor a una segunda prueba de alcoholemia? Respuesta A: Sí, si el conductor muestra síntomas evidentes de estar bajo la influencia del alcohol. Respuesta B: Solo si el conductor está involucrado en un accidente de tráfico. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 847530,
+      "pregunta": "Si el resultado de las pruebas de alcoholemia es positivo, el Agente podrá <span title='parar, detener, estacionar.'>inmovilizar</span> <span title='en el momento.'>inmediatamente</span> el vehículo, a no <span title='formar parte de.'>ser</span> que...",
+      "foto": 1193384,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "28",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-8 (7-2.8)",
+      "refLibroRed": "7-2.8",
+      "video_Preg": "tntp1927",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "el <span title='el que conduce el vehículo.'>conductor</span> pague al momento la <span title='castigo.'>multa</span> impuesta.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "otra <span title='conductor, peatón, viajero.'>persona</span> <span title='correctamente.'>debidamente</span> habilitada pueda conducirlo.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "viajen niños menores de <span title='años, tiempo pasado.'>edad</span> o ancianos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los agentes podr&aacute;n <strong> inmovilizar </strong> el <strong> veh&iacute;culo </strong> mediante su precinto u otro procedimiento:</p>\r\n\r\n<ul>\r\n<li>Cuando el resultado de las pruebas realizadas fuera <strong> positivo</strong>, a no ser que pueda conducirlo otra persona debidamente habilitada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el caso de que el conductor <strong> se niegue a realizar las pruebas</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Salvo por Orden Judicial, la inmovilizaci&oacute;n ser&aacute; dejada sin efecto cuando desaparezca la causa que la motiv&oacute; o pueda sustituirse al conductor por otro requerido por &eacute;l.</p>\r\n\r\n<p>Los gastos que pudieran ocasionarse por la inmovilizaci&oacute;n, traslado y dep&oacute;sito ser&aacute;n a cuenta del conductor o qui&eacute;n legalmente deba responder por &eacute;l.</p>",
+      "style": "",
+      "readable": "Pregunta: Si el resultado de las pruebas de alcoholemia es positivo, el Agente podrá inmovilizar inmediatamente el vehículo, a no ser que... Respuesta A: el conductor pague al momento la multa impuesta. Respuesta B: otra persona debidamente habilitada pueda conducirlo. Respuesta C: viajen niños menores de edad o ancianos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 278483,
+      "pregunta": "Los agentes de <span title='circulación.'>tráfico</span> inmovilizan un <span title='automóvil, turismo, camión...'>vehículo</span> porque el resultado de las pruebas de alcoholemia realizadas a su <span title='el que conduce el vehículo.'>conductor</span> es positivo. ¿Cuándo se dejará sin <span title='consecuencia.'>efecto</span> dicha inmovilización?",
+      "foto": 1193384,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "28",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-8 (7-2.8)",
+      "refLibroRed": "7-2.8",
+      "video_Preg": "tntp1927",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando el <span title='policía, guardia.'>agente</span> de <span title='circulación.'>tráfico</span> entregue al <span title='el que conduce el vehículo.'>conductor</span> el boletín de denuncia.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cuando desaparezca la <span title='motivo, porqué, razón.'>causa</span> que motivó la inmovilización.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando el <span title='el que conduce el vehículo.'>conductor</span> pague la multa.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los agentes podr&aacute;n <strong> inmovilizar </strong> el <strong> veh&iacute;culo </strong> mediante su precinto u otro procedimiento:</p>\r\n\r\n<ul>\r\n<li>Cuando el resultado de las pruebas realizadas fuera <strong> positivo</strong>, a no ser que pueda conducirlo otra persona debidamente habilitada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el caso de que el conductor <strong> se niegue a realizar las pruebas</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Salvo por Orden Judicial, la inmovilizaci&oacute;n ser&aacute; dejada sin efecto cuando desaparezca la causa que la motiv&oacute; o pueda sustituirse al conductor por otro requerido por &eacute;l.</p>\r\n\r\n<p>Los gastos que pudieran ocasionarse por la inmovilizaci&oacute;n, traslado y dep&oacute;sito ser&aacute;n a cuenta del conductor o qui&eacute;n legalmente deba responder por &eacute;l.</p>",
+      "style": "",
+      "readable": "Pregunta: Los agentes de tráfico inmovilizan un vehículo porque el resultado de las pruebas de alcoholemia realizadas a su conductor es positivo. ¿Cuándo se dejará sin efecto dicha inmovilización? Respuesta A: Cuando el agente de tráfico entregue al conductor el boletín de denuncia. Respuesta B: Cuando desaparezca la causa que motivó la inmovilización. Respuesta C: Cuando el conductor pague la multa.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100057220,
+      "pregunta": "Si un <span title='el que conduce el vehículo.'>conductor</span> se niega a <span title='ejecutar, hacer.'>realizar</span> las pruebas de detección alcohólica, los agentes de tráfico, ¿pueden <span title='parar, detener, estacionar.'>inmovilizar</span> su vehículo?",
+      "foto": 1193219,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "28",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-8 (7-2.8)",
+      "refLibroRed": "7-2.8",
+      "video_Preg": "tntp1927",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, y <span title='también.'>además</span> está cometiendo un delito.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo si presenta síntomas evidentes de haber consumido alcohol.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los agentes podr&aacute;n <strong> inmovilizar </strong> el <strong> veh&iacute;culo </strong> mediante su precinto u otro procedimiento:</p>\r\n\r\n<ul>\r\n<li>Cuando el resultado de las pruebas realizadas fuera <strong> positivo</strong>, a no ser que pueda conducirlo otra persona debidamente habilitada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el caso de que el conductor <strong> se niegue a realizar las pruebas</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Salvo por Orden Judicial, la inmovilizaci&oacute;n ser&aacute; dejada sin efecto cuando desaparezca la causa que la motiv&oacute; o pueda sustituirse al conductor por otro requerido por &eacute;l.</p>\r\n\r\n<p>Los gastos que pudieran ocasionarse por la inmovilizaci&oacute;n, traslado y dep&oacute;sito ser&aacute;n a cuenta del conductor o qui&eacute;n legalmente deba responder por &eacute;l.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un conductor se niega a realizar las pruebas de detección alcohólica, los agentes de tráfico, ¿pueden inmovilizar su vehículo? Respuesta A: Sí, y además está cometiendo un delito. Respuesta B: Solo si presenta síntomas evidentes de haber consumido alcohol. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100057479,
+      "pregunta": "Los Agentes podrán <span title='parar, detener, estacionar.'>inmovilizar</span> un <span title='automóvil, turismo, camión...'>vehículo</span> <span title='en todos los casos o situaciones.'>siempre</span> que su conductor...",
+      "foto": 1193219,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "28",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-8 (7-2.8)",
+      "refLibroRed": "7-2.8",
+      "video_Preg": "tntp1927",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "se niegue a <span title='hacer.'>efectuar</span> la <span title='evaluación, ensayo, examen.'>prueba</span> de alcoholemia.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "realice la <span title='evaluación, ensayo, examen.'>prueba</span> de alcoholemia con resultado negativo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "tenga una <span title='valor, tasación, límite, nivel.'>tasa</span> de <span title='bebidas alcohólicas.'>alcohol</span> de 0,15 miligramos por litro en aire espirado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los agentes podr&aacute;n <strong> inmovilizar </strong> el <strong> veh&iacute;culo </strong> mediante su precinto u otro procedimiento:</p>\r\n\r\n<ul>\r\n<li>Cuando el resultado de las pruebas realizadas fuera <strong> positivo</strong>, a no ser que pueda conducirlo otra persona debidamente habilitada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el caso de que el conductor <strong> se niegue a realizar las pruebas</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Salvo por Orden Judicial, la inmovilizaci&oacute;n ser&aacute; dejada sin efecto cuando desaparezca la causa que la motiv&oacute; o pueda sustituirse al conductor por otro requerido por &eacute;l.</p>\r\n\r\n<p>Los gastos que pudieran ocasionarse por la inmovilizaci&oacute;n, traslado y dep&oacute;sito ser&aacute;n a cuenta del conductor o qui&eacute;n legalmente deba responder por &eacute;l.</p>",
+      "style": "",
+      "readable": "Pregunta: Los Agentes podrán inmovilizar un vehículo siempre que su conductor... Respuesta A: se niegue a efectuar la prueba de alcoholemia. Respuesta B: realice la prueba de alcoholemia con resultado negativo. Respuesta C: tenga una tasa de alcohol de 0,15 miligramos por litro en aire espirado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 6418,
+      "pregunta": "Cuando no sea delito, <span title='manejar, llevar, guiar.'>conducir</span> un <span title='automóvil, turismo, camión...'>vehículo</span> con <span title='existencia, estancia.'>presencia</span> de drogas en el organismo es una infracción...",
+      "foto": 1195282,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "28",
+      "mm_subPunto": "",
+      "mm_separador": "5",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-8 (7-2.8)",
+      "refLibroRed": "7-2.8",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "muy <span title='importante.'>grave</span> con <span title='disminución.'>pérdida</span> de 6 puntos del <span title='autorización, carné.'>permiso</span> de conducción.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "grave con <span title='disminución.'>pérdida</span> de 4 puntos del <span title='autorización, carné.'>permiso</span> de conducción.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "muy <span title='importante.'>grave</span> con <span title='disminución.'>pérdida</span> de 8 puntos del <span title='autorización, carné.'>permiso</span> de conducción.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Si el <strong>resultado de la prueba</strong> de alcoholemia <strong>es positivo</strong>, <strong>se sancionar&aacute;</strong> al conductor <strong>con una multa de 500 o 1.000 euros y la retirada de 4 o 6 puntos</strong> de su permiso o licencia de conducci&oacute;n. La sanci&oacute;n de 1.000 euros se impondr&aacute; al conductor que ya hubiera sido sancionado en el a&ntilde;o inmediatamente anterior por exceder la tasa de alcohol permitida, as&iacute; como al que circule con una tasa que supere el doble de la permitida.</p>\r\n\r\n<p><strong>La</strong> conducci&oacute;n con <strong>presencia de drogas</strong> en el organismo <strong>ser&aacute; sancionada con 1.000 euros</strong> de multa <strong>y la retirada de 6 puntos</strong> de su permiso o licencia de conducci&oacute;n.</p>\r\n\r\n<p>Tambi&eacute;n se sancionar&aacute; con multa de 1.000 euros, cuando se incumpla la obligaci&oacute;n de todos los conductores de veh&iacute;culos, y de los dem&aacute;s usuarios de la v&iacute;a cuando se hallen implicados en alg&uacute;n accidente de tr&aacute;fico o hayan cometido una infracci&oacute;n, de someterse a las pruebas que se establezcan para la detecci&oacute;n de alcohol o de la presencia de drogas en el organismo.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando no sea delito, conducir un vehículo con presencia de drogas en el organismo es una infracción... Respuesta A: muy grave con pérdida de 6 puntos del permiso de conducción. Respuesta B: grave con pérdida de 4 puntos del permiso de conducción. Respuesta C: muy grave con pérdida de 8 puntos del permiso de conducción.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100010774,
+      "pregunta": "Un conductor, ¿puede <span title='formar parte de.'>ser</span> condenado a penas de prisión por <span title='manejar, llevar, guiar.'>conducir</span> bajo los efectos del alcohol?",
+      "foto": 1193386,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "29",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-9 (7-2.8)",
+      "refLibroRed": "7-2.8",
+      "video_Preg": "tntp1927",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, el <span title='gasto.'>consumo</span> de <span title='bebidas alcohólicas.'>alcohol</span> no está regulado en el Código Penal.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo si el <span title='el que conduce el vehículo.'>conductor</span> es el responsable de un <span title='siniestro, golpe.'>accidente</span> con víctimas mortales.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='manejar, llevar, guiar.'>conducir</span> bajo los efectos del <span title='bebidas alcohólicas.'>alcohol</span> puede <span title='formar parte de.'>ser</span> un delito contra la <span title='control, protección.'>seguridad</span> vial.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Seg&uacute;n el C&oacute;digo Penal, podr&aacute; <strong>ser condenado por</strong> cometer <strong>un delito contra la seguridad vial</strong>...</p>\r\n\r\n<p><strong>Quien conduzca</strong> un veh&iacute;culo a&nbsp;motor o un ciclomotor:</p>\r\n\r\n<ul>\r\n<li><strong>A una velocidad superior</strong> a la permitida reglamentariamente <strong>en 60 km/h por v&iacute;a urbana o en 80 km/h por v&iacute;a interurbana</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Bajo la influencia de drogas</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Con una <strong>tasa de alcohol superior a 0,60 mg/l en aire espirado o 1,2 g/l en sangre</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>&hellip;ser&aacute; <strong>castigado con las penas</strong> de...</p>\r\n\r\n<ul>\r\n<li><strong>prisi&oacute;n</strong> de 3 a 6 meses <strong>o multa</strong> de 6 a 12 meses <strong>o trabajos en beneficio de la comunidad</strong>&nbsp;de 31 a 90 d&iacute;as,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>y</strong> en cualquier caso, con <strong>privaci&oacute;n del derecho a&nbsp;conducir</strong> de 1 hasta 4 a&ntilde;os.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>La conducci&oacute;n cumpliendo los tres casos a la vez ser&aacute; considerada manifiestamente temeraria.</strong></p>\r\n\r\n\r\n<p><strong>Quien conduzca</strong> un veh&iacute;culo de motor o un ciclomotor <strong>con temeridad manifiesta</strong>&nbsp;(conducci&oacute;n temeraria) y pusiere en concreto&nbsp;peligro la vida o la integridad de las personas, <strong>ser&aacute; castigado con </strong>las penas de <strong>prisi&oacute;n</strong>&nbsp;de 6 meses a 2 a&ntilde;os y <strong>multa</strong>&nbsp;superior a 1 y hasta 6 a&ntilde;os.</p>\r\n\r\n<p><strong>Quien</strong> llevando a cabo la conducta descrita en el p&aacute;rrafo&nbsp;anterior, <strong>lo haga con manifiesto desprecio por la vida</strong> de los dem&aacute;s, <strong>ser&aacute; castigado con</strong> las penas de <strong>prisi&oacute;n</strong>&nbsp;de 2 a 5 a&ntilde;os, <strong>multa</strong>&nbsp;de 12 a 24 meses y <strong>privaci&oacute;n del derecho a conducir</strong>&nbsp;de 6 a 10 a&ntilde;os.</p>\r\n\r\n<p><strong>En los casos de p&eacute;rdida de vigencia del permiso</strong> o licencia por p&eacute;rdida total de los puntos, retirada cautelar o definitiva del permiso o licencia <strong>por decisi&oacute;n judicial</strong>,<strong> o sin haber obtenido nunca permiso</strong> o licencia <strong>ser&aacute; castigado con</strong> las penas de <strong>prisi&oacute;n</strong>&nbsp;de 3 a 6 meses, <strong>multa</strong>&nbsp;de 12&nbsp;a 24&nbsp;meses <strong>y trabajos en beneficio de la comunidad&nbsp;</strong>de 31 a 90 d&iacute;as.</p>",
+      "style": "",
+      "readable": "Pregunta: Un conductor, ¿puede ser condenado a penas de prisión por conducir bajo los efectos del alcohol? Respuesta A: No, el consumo de alcohol no está regulado en el Código Penal. Respuesta B: Solo si el conductor es el responsable de un accidente con víctimas mortales. Respuesta C: Sí, conducir bajo los efectos del alcohol puede ser un delito contra la seguridad vial.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 100010484,
+      "pregunta": "Conducir un <span title='automóvil, turismo, camión...'>vehículo</span> a <span title='el que genera la fuerza del vehículo.'>motor</span> o ciclomotor cuando se ha declarado la <span title='disminución.'>pérdida</span> de vigencia del <span title='autorización, carné.'>permiso</span> o <span title='autorización.'>licencia</span> de conducción por la <span title='disminución.'>pérdida</span> <span title='completo.'>total</span> de los puntos asignados legalmente, ¿podrá <span title='formar parte de.'>ser</span> castigado con pena de prisión?",
+      "foto": 0,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "29",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-9 (7-2.9)",
+      "refLibroRed": "7-2.9",
+      "video_Preg": "tntp1927",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, únicamente se impondrá una <span title='multa, castigo.'>sanción</span> administrativa.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, por un período de 3 a 6 meses.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, por un período de 12 a 24 meses, <span title='también.'>además</span> de <span title='ejecutar, hacer.'>realizar</span> trabajos en beneficio de la comunidad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "foto64": "0",
+      "texts": "<p>Seg&uacute;n el C&oacute;digo Penal, podr&aacute; <strong>ser condenado por</strong> cometer <strong>un delito contra la seguridad vial</strong>...</p>\r\n\r\n<p><strong>Quien conduzca</strong> un veh&iacute;culo a&nbsp;motor o un ciclomotor:</p>\r\n\r\n<ul>\r\n<li><strong>A una velocidad superior</strong> a la permitida reglamentariamente <strong>en 60 km/h por v&iacute;a urbana o en 80 km/h por v&iacute;a interurbana</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Bajo la influencia de drogas</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Con una <strong>tasa de alcohol superior a 0,60 mg/l en aire espirado o 1,2 g/l en sangre</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>&hellip;ser&aacute; <strong>castigado con las penas</strong> de...</p>\r\n\r\n<ul>\r\n<li><strong>prisi&oacute;n</strong> de 3 a 6 meses <strong>o multa</strong> de 6 a 12 meses <strong>o trabajos en beneficio de la comunidad</strong>&nbsp;de 31 a 90 d&iacute;as,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>y</strong> en cualquier caso, con <strong>privaci&oacute;n del derecho a&nbsp;conducir</strong> de 1 hasta 4 a&ntilde;os.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>La conducci&oacute;n cumpliendo los tres casos a la vez ser&aacute; considerada manifiestamente temeraria.</strong></p>\r\n\r\n\r\n<p><strong>Quien conduzca</strong> un veh&iacute;culo de motor o un ciclomotor <strong>con temeridad manifiesta</strong>&nbsp;(conducci&oacute;n temeraria) y pusiere en concreto&nbsp;peligro la vida o la integridad de las personas, <strong>ser&aacute; castigado con </strong>las penas de <strong>prisi&oacute;n</strong>&nbsp;de 6 meses a 2 a&ntilde;os y <strong>multa</strong>&nbsp;superior a 1 y hasta 6 a&ntilde;os.</p>\r\n\r\n<p><strong>Quien</strong> llevando a cabo la conducta descrita en el p&aacute;rrafo&nbsp;anterior, <strong>lo haga con manifiesto desprecio por la vida</strong> de los dem&aacute;s, <strong>ser&aacute; castigado con</strong> las penas de <strong>prisi&oacute;n</strong>&nbsp;de 2 a 5 a&ntilde;os, <strong>multa</strong>&nbsp;de 12 a 24 meses y <strong>privaci&oacute;n del derecho a conducir</strong>&nbsp;de 6 a 10 a&ntilde;os.</p>\r\n\r\n<p><strong>En los casos de p&eacute;rdida de vigencia del permiso</strong> o licencia por p&eacute;rdida total de los puntos, retirada cautelar o definitiva del permiso o licencia <strong>por decisi&oacute;n judicial</strong>,<strong> o sin haber obtenido nunca permiso</strong> o licencia <strong>ser&aacute; castigado con</strong> las penas de <strong>prisi&oacute;n</strong>&nbsp;de 3 a 6 meses, <strong>multa</strong>&nbsp;de 12&nbsp;a 24&nbsp;meses <strong>y trabajos en beneficio de la comunidad&nbsp;</strong>de 31 a 90 d&iacute;as.</p>",
+      "style": "",
+      "readable": "Pregunta: Conducir un vehículo a motor o ciclomotor cuando se ha declarado la pérdida de vigencia del permiso o licencia de conducción por la pérdida total de los puntos asignados legalmente, ¿podrá ser castigado con pena de prisión? Respuesta A: No, únicamente se impondrá una sanción administrativa. Respuesta B: Sí, por un período de 3 a 6 meses. Respuesta C: Sí, por un período de 12 a 24 meses, además de realizar trabajos en beneficio de la comunidad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    },
+    {
+      "preguntaCodigo": 667676,
+      "pregunta": "Los conductores, ¿están obligados a <span title='ejecutar, hacer.'>realizar</span> las pruebas para la detección de drogas tóxicas, cuando sean requeridos para ello por la <span title='agente.'>policía</span> de tráfico?",
+      "foto": 1195055,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "02",
+      "mm_punto": "29",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 2,
+      "refLibro": "TC 7.2-9 (7-2.8)",
+      "refLibroRed": "7-2.8",
+      "video_Preg": "tntp1927",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sólo cuando el <span title='el que conduce el vehículo.'>conductor</span> está <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en un accidente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí; negarse a realizarlas es un delito incluido en el Código Penal.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No; solo son obligatorias las pruebas para <span title='ver, mirar con atención.'>comprobar</span> la <span title='valor, tasación, límite, nivel.'>tasa</span> de alcoholemia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>El conductor que se niegue a realizar las pruebas para la comprobaci&oacute;n de las tasas de alcoholemia y la presencia de drogas ser&aacute; castigado con</strong> las penas de <strong>prisi&oacute;n</strong>&nbsp;de 6 meses a 1 a&ntilde;o <strong>y privaci&oacute;n del derecho a conducir&nbsp;</strong>superior a 1 y hasta 4 a&ntilde;os.</p>",
+      "style": "",
+      "readable": "Pregunta: Los conductores, ¿están obligados a realizar las pruebas para la detección de drogas tóxicas, cuando sean requeridos para ello por la policía de tráfico? Respuesta A: Sólo cuando el conductor está implicado en un accidente. Respuesta B: Sí; negarse a realizarlas es un delito incluido en el Código Penal. Respuesta C: No; solo son obligatorias las pruebas para comprobar la tasa de alcoholemia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-2/?v=5_1788347175"
+    }
+  ],
+  "next_tests": [
+    70301,
+    70302,
+    70303
+  ],
+  "numTest": "70214"
+}

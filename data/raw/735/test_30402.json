@@ -1,0 +1,66 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "30501"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 6500,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe el <span title='cruce.'>paso</span> de vehículos cuya <span title='cantidad de materia (peso).'>masa</span> soportada por alguno de sus ejes sea...",
+      "foto": 16200,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "06",
+      "mm_subPunto": "03",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 4,
+      "refLibro": "TC 3.6-4 (3-5.2.3)",
+      "refLibroRed": "3-5.2.3",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "inferior a la indicada en la señal.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "superior a la indicada en la señal.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "igual a la indicada en la señal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-202<br />\r\n<strong>LIMITACI&Oacute;N DE MASA POR EJE </strong><br />\r\n<br />\r\n<strong>Prohibici&oacute;n de paso</strong> a los veh&iacute;culos cuya <strong>masa por eje</strong> transmitida por la totalidad de las ruedas acopladas a alg&uacute;n eje supere a la indicada en la se&ntilde;al.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe el paso de vehículos cuya masa soportada por alguno de sus ejes sea... Respuesta A: inferior a la indicada en la señal. Respuesta B: superior a la indicada en la señal. Respuesta C: igual a la indicada en la señal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    }
+  ],
+  "next_tests": [
+    30501,
+    30502,
+    30601
+  ],
+  "numTest": "30402"
+}

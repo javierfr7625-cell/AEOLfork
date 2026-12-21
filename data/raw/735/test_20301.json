@@ -1,0 +1,66 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "20401"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 893342,
+      "pregunta": "Si el <span title='el que conduce el vehículo.'>conductor</span> de un <span title='automóvil, turismo, camión...'>vehículo</span> va a desplazarse lateralmente invadiendo <span title='distinto.'>otro</span> carril...",
+      "foto": 1194080,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "03",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 3,
+      "refLibro": "TC 2.3-3 (2-3.1)",
+      "refLibroRed": "2-3.1",
+      "video_Preg": "tntp0701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357703",
+      "refLibroPubli": "tc-2-3",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "dispone de la <span title='preferencia.'>prioridad</span> <span title='encima.'>sobre</span> los vehículos que circulan por el <span title='distinto.'>otro</span> carril.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "debe respetar la <span title='preferencia.'>prioridad</span> de los vehículos que circulan por el <span title='distinto.'>otro</span> carril.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "tendrá <span title='preferencia.'>prioridad</span> <span title='encima.'>sobre</span> otros vehículos si existe <span title='parte de la calzada.'>carril</span> de aceleración.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357703/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=b69e83388f96428f9dc874f7727e81ba548a7e5a458049c89b76bd5ebb3e9ef3",
+      "daily_Preg": "k5KUbMICck2WmvDZ9Ie",
+      "bunny_Preg": "327b20de-0a29-4446-bdf7-ee98246c735e",
+      "texts": "<p>Como en todas las maniobras los pasos a seguir son:</p>\r\n<p><br>1. <strong>Observar</strong> minuciosamente que puede hacerlo sin entorpecer ni poner en peligro a los dem&aacute;s usuarios.</p>\r\n\r\n<p>2. <strong>Se&ntilde;alizar </strong>despu&eacute;s de comprobar que se puede realizar la maniobra, con el intermitente o el brazo en la posici&oacute;n correspondiente. Debe dejar de se&ntilde;alizar cuando el veh&iacute;culo se encuentre en la posici&oacute;n adecuada.</p>\r\n\r\n<p>3. <strong>Realizar </strong>la maniobra:</p>\r\n\r\n<ul>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Teniendo en cuenta que los veh&iacute;culos que circulan por el carril al que se quiera desplazar, tienen preferencia y <strong>debe cederles el paso</strong>.</li>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li>Empezando el desplazamiento <strong>con </strong>suficiente&nbsp;<strong>antelaci&oacute;n y sin volantazos</strong> (progresivamente).</li>\r\n<li>&nbsp;&nbsp;&nbsp;</li>\r\n<li><strong>Sin entorpecer la marcha</strong> del resto de veh&iacute;culos.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si el conductor de un vehículo va a desplazarse lateralmente invadiendo otro carril... Respuesta A: dispone de la prioridad sobre los vehículos que circulan por el otro carril. Respuesta B: debe respetar la prioridad de los vehículos que circulan por el otro carril. Respuesta C: tendrá prioridad sobre otros vehículos si existe carril de aceleración.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-3/?v=5_1788333005"
+    }
+  ],
+  "next_tests": [
+    20401,
+    20402,
+    20403
+  ],
+  "numTest": "20301"
+}

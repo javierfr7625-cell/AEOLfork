@@ -1,0 +1,1396 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "50104"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100056635,
+      "pregunta": "Si conduce un cuadriciclo equipado con cinturones de seguridad, ¿quiénes deben utilizarlos y en que <span title='clase, modelo.'>tipo</span> de vías?",
+      "foto": 1193337,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "06",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-1.1.3 (5-1.1.3)",
+      "refLibroRed": "5-1.1.3",
+      "video_Preg": "tntp1607",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "Tanto el <span title='el que conduce el vehículo.'>conductor</span> como el pasajero, en todo <span title='clase, modelo.'>tipo</span> de vías.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo el conductor, tanto en vías urbanas como en interurbanas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Tanto el <span title='el que conduce el vehículo.'>conductor</span> como el pasajero, solo en vías interurbanas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong>conductores y pasajeros de motocicletas</strong> o motocicletas con sidecar, de<strong> veh&iacute;culos de tres ruedas y cuadriciclos, de ciclomotores y</strong> de veh&iacute;culos especiales tipo &laquo;<strong>quad</strong>&raquo;, deber&aacute;n utilizar los siguientes elementos de protecci&oacute;n:&nbsp;</p>\r\n\r\n<ul>\r\n<li><strong>Cascos </strong>de protecci&oacute;n homologados conforme al Reglamento UNECE R22, adecuadamente abrochados, cuando circulen en todo tipo de v&iacute;as.</li>\r\n<li><strong>Guantes </strong>de protecci&oacute;n cuando circulen por v&iacute;as <strong>interurbanas</strong>. Las especificaciones t&eacute;cnicas de dichos guantes ser&aacute;n las que establezca el Ministerio del Interior.</li>\r\n<li><strong>Calzado cerrado</strong>, que cubra todo el pie, cuando circulen en todo tipo de v&iacute;as.&nbsp;</li>\r\n</ul>\r\n<p><br>Cuando estos veh&iacute;culos cuenten con <strong>estructuras de autoprotecci&oacute;n y est&eacute;n dotados de cinturones de seguridad</strong> y as&iacute; conste en la correspondiente tarjeta de inspecci&oacute;n t&eacute;cnica o en el certificado de caracter&iacute;sticas del ciclomotor, sus conductores y pasajeros quedar&aacute;n <strong>exentos</strong> de utilizar el casco de protecci&oacute;n, los guantes de protecci&oacute;n y el calzado cerrado, viniendo <strong>obligados a usar el </strong>referido <strong>cintur&oacute;n </strong>de seguridad cuando circulen en todo tipo de v&iacute;as.&nbsp;</p>\r\n<p><br>Los agentes encargados de la vigilancia del tr&aacute;fico, podr&aacute;n inmovilizar el veh&iacute;culo cuando el conductor o pasajero no haga uso del casco de protecci&oacute;n.</p>\r\n<p><br>Si el casco no tiene visera de protecci&oacute;n, es aconsejable utilizar <strong>gafas </strong>de protecci&oacute;n para evitar problemas oculares.</p>",
+      "style": "",
+      "readable": "Pregunta: Si conduce un cuadriciclo equipado con cinturones de seguridad, ¿quiénes deben utilizarlos y en que tipo de vías? Respuesta A: Tanto el conductor como el pasajero, en todo tipo de vías. Respuesta B: Solo el conductor, tanto en vías urbanas como en interurbanas. Respuesta C: Tanto el conductor como el pasajero, solo en vías interurbanas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 321054,
+      "pregunta": "¿Tiene <span title='deber.'>obligación</span> de <span title='aplicar, usar.'>utilizar</span> el <span title='protector de la cabeza.'>casco</span> si conduce el <span title='automóvil, turismo, camión...'>vehículo</span> de la imagen?",
+      "foto": 18516,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "06",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-1.1.3 (5-1.1.3)",
+      "refLibroRed": "5-1.1.3",
+      "video_Preg": "tntp1607",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solamente cuando circule por vías interurbanas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, cuando circule tanto en vías urbanas como interurbanas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong>conductores y pasajeros de motocicletas</strong> o motocicletas con sidecar, de<strong> veh&iacute;culos de tres ruedas y cuadriciclos, de ciclomotores y</strong> de veh&iacute;culos especiales tipo &laquo;<strong>quad</strong>&raquo;, deber&aacute;n utilizar los siguientes elementos de protecci&oacute;n:&nbsp;</p>\r\n\r\n<ul>\r\n<li><strong>Cascos </strong>de protecci&oacute;n homologados conforme al Reglamento UNECE R22, adecuadamente abrochados, cuando circulen en todo tipo de v&iacute;as.</li>\r\n<li><strong>Guantes </strong>de protecci&oacute;n cuando circulen por v&iacute;as <strong>interurbanas</strong>. Las especificaciones t&eacute;cnicas de dichos guantes ser&aacute;n las que establezca el Ministerio del Interior.</li>\r\n<li><strong>Calzado cerrado</strong>, que cubra todo el pie, cuando circulen en todo tipo de v&iacute;as.&nbsp;</li>\r\n</ul>\r\n<p><br>Cuando estos veh&iacute;culos cuenten con <strong>estructuras de autoprotecci&oacute;n y est&eacute;n dotados de cinturones de seguridad</strong> y as&iacute; conste en la correspondiente tarjeta de inspecci&oacute;n t&eacute;cnica o en el certificado de caracter&iacute;sticas del ciclomotor, sus conductores y pasajeros quedar&aacute;n <strong>exentos</strong> de utilizar el casco de protecci&oacute;n, los guantes de protecci&oacute;n y el calzado cerrado, viniendo <strong>obligados a usar el </strong>referido <strong>cintur&oacute;n </strong>de seguridad cuando circulen en todo tipo de v&iacute;as.&nbsp;</p>\r\n<p><br>Los agentes encargados de la vigilancia del tr&aacute;fico, podr&aacute;n inmovilizar el veh&iacute;culo cuando el conductor o pasajero no haga uso del casco de protecci&oacute;n.</p>\r\n<p><br>Si el casco no tiene visera de protecci&oacute;n, es aconsejable utilizar <strong>gafas </strong>de protecci&oacute;n para evitar problemas oculares.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Tiene obligación de utilizar el casco si conduce el vehículo de la imagen? Respuesta A: No, en ningún caso. Respuesta B: Solamente cuando circule por vías interurbanas. Respuesta C: Sí, cuando circule tanto en vías urbanas como interurbanas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100057972,
+      "pregunta": "Este ciclomotor de cuatro ruedas tiene cinturones de seguridad. ¿Es obligatorio <span title='aplicar, usar.'>utilizar</span> el casco?",
+      "foto": 1193593,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "06",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-1.1.3 (5-1.1.3)",
+      "refLibroRed": "5-1.1.3",
+      "video_Preg": "tntp1607",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero solamente fuera de poblado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, porque el <span title='automóvil, turismo, camión...'>vehículo</span> no tiene capota.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong>conductores y pasajeros de motocicletas</strong> o motocicletas con sidecar, de<strong> veh&iacute;culos de tres ruedas y cuadriciclos, de ciclomotores y</strong> de veh&iacute;culos especiales tipo &laquo;<strong>quad</strong>&raquo;, deber&aacute;n utilizar los siguientes elementos de protecci&oacute;n:&nbsp;</p>\r\n\r\n<ul>\r\n<li><strong>Cascos </strong>de protecci&oacute;n homologados conforme al Reglamento UNECE R22, adecuadamente abrochados, cuando circulen en todo tipo de v&iacute;as.</li>\r\n<li><strong>Guantes </strong>de protecci&oacute;n cuando circulen por v&iacute;as <strong>interurbanas</strong>. Las especificaciones t&eacute;cnicas de dichos guantes ser&aacute;n las que establezca el Ministerio del Interior.</li>\r\n<li><strong>Calzado cerrado</strong>, que cubra todo el pie, cuando circulen en todo tipo de v&iacute;as.&nbsp;</li>\r\n</ul>\r\n<p><br>Cuando estos veh&iacute;culos cuenten con <strong>estructuras de autoprotecci&oacute;n y est&eacute;n dotados de cinturones de seguridad</strong> y as&iacute; conste en la correspondiente tarjeta de inspecci&oacute;n t&eacute;cnica o en el certificado de caracter&iacute;sticas del ciclomotor, sus conductores y pasajeros quedar&aacute;n <strong>exentos</strong> de utilizar el casco de protecci&oacute;n, los guantes de protecci&oacute;n y el calzado cerrado, viniendo <strong>obligados a usar el </strong>referido <strong>cintur&oacute;n </strong>de seguridad cuando circulen en todo tipo de v&iacute;as.&nbsp;</p>\r\n<p><br>Los agentes encargados de la vigilancia del tr&aacute;fico, podr&aacute;n inmovilizar el veh&iacute;culo cuando el conductor o pasajero no haga uso del casco de protecci&oacute;n.</p>\r\n<p><br>Si el casco no tiene visera de protecci&oacute;n, es aconsejable utilizar <strong>gafas </strong>de protecci&oacute;n para evitar problemas oculares.</p>",
+      "style": "",
+      "readable": "Pregunta: Este ciclomotor de cuatro ruedas tiene cinturones de seguridad. ¿Es obligatorio utilizar el casco? Respuesta A: No. Respuesta B: Sí, pero solamente fuera de poblado. Respuesta C: Sí, porque el vehículo no tiene capota.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100057399,
+      "pregunta": "En esta <span title='vehículo de motor de dos ruedas.'>motocicleta</span> dotada de <span title='cinta de seguridad de los asientos del vehículo.'>cinturón</span> de seguridad, ¿debe <span title='trasladar, transportar.'>llevar</span> casco?",
+      "foto": 1191429,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "06",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-1.1.3 (5-1.1.3)",
+      "refLibroRed": "5-1.1.3",
+      "video_Preg": "tntp1607",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "Sí, es obligatorio su uso aunque se lleve abrochado el <span title='cinta de seguridad de los asientos del vehículo.'>cinturón</span> de seguridad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, en esta <span title='vehículo de motor de dos ruedas.'>motocicleta</span> no es obligatorio el uso de elementos de seguridad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, no es obligatorio si se lleva abrochado el <span title='cinta de seguridad de los asientos del vehículo.'>cinturón</span> de seguridad.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong>conductores y pasajeros de motocicletas</strong> o motocicletas con sidecar, de<strong> veh&iacute;culos de tres ruedas y cuadriciclos, de ciclomotores y</strong> de veh&iacute;culos especiales tipo &laquo;<strong>quad</strong>&raquo;, deber&aacute;n utilizar los siguientes elementos de protecci&oacute;n:&nbsp;</p>\r\n\r\n<ul>\r\n<li><strong>Cascos </strong>de protecci&oacute;n homologados conforme al Reglamento UNECE R22, adecuadamente abrochados, cuando circulen en todo tipo de v&iacute;as.</li>\r\n<li><strong>Guantes </strong>de protecci&oacute;n cuando circulen por v&iacute;as <strong>interurbanas</strong>. Las especificaciones t&eacute;cnicas de dichos guantes ser&aacute;n las que establezca el Ministerio del Interior.</li>\r\n<li><strong>Calzado cerrado</strong>, que cubra todo el pie, cuando circulen en todo tipo de v&iacute;as.&nbsp;</li>\r\n</ul>\r\n<p><br>Cuando estos veh&iacute;culos cuenten con <strong>estructuras de autoprotecci&oacute;n y est&eacute;n dotados de cinturones de seguridad</strong> y as&iacute; conste en la correspondiente tarjeta de inspecci&oacute;n t&eacute;cnica o en el certificado de caracter&iacute;sticas del ciclomotor, sus conductores y pasajeros quedar&aacute;n <strong>exentos</strong> de utilizar el casco de protecci&oacute;n, los guantes de protecci&oacute;n y el calzado cerrado, viniendo <strong>obligados a usar el </strong>referido <strong>cintur&oacute;n </strong>de seguridad cuando circulen en todo tipo de v&iacute;as.&nbsp;</p>\r\n<p><br>Los agentes encargados de la vigilancia del tr&aacute;fico, podr&aacute;n inmovilizar el veh&iacute;culo cuando el conductor o pasajero no haga uso del casco de protecci&oacute;n.</p>\r\n<p><br>Si el casco no tiene visera de protecci&oacute;n, es aconsejable utilizar <strong>gafas </strong>de protecci&oacute;n para evitar problemas oculares.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta motocicleta dotada de cinturón de seguridad, ¿debe llevar casco? Respuesta A: Sí, es obligatorio su uso aunque se lleve abrochado el cinturón de seguridad. Respuesta B: No, en esta motocicleta no es obligatorio el uso de elementos de seguridad. Respuesta C: No, no es obligatorio si se lleva abrochado el cinturón de seguridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100010786,
+      "pregunta": "Los ocupantes de un cuadriciclo que no cuente con <span title='armazón.'>estructura</span> de autoprotección, ¿deben <span title='trasladar, transportar.'>llevar</span> casco?",
+      "foto": 18516,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "06",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-1.1.3 (5-1.1.3)",
+      "refLibroRed": "5-1.1.3",
+      "video_Preg": "tntp1607",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "El <span title='el que conduce el vehículo.'>conductor</span> siempre, para el <span title='viajero, ocupante.'>pasajero</span> su uso no es obligatorio.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, tanto el <span title='el que conduce el vehículo.'>conductor</span> como el <span title='viajero, ocupante.'>pasajero</span> deben <span title='trasladar, transportar.'>llevar</span> casco.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, no es obligatorio ni para el <span title='el que conduce el vehículo.'>conductor</span> ni para el pasajero.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong>conductores y pasajeros de motocicletas</strong> o motocicletas con sidecar, de<strong> veh&iacute;culos de tres ruedas y cuadriciclos, de ciclomotores y</strong> de veh&iacute;culos especiales tipo &laquo;<strong>quad</strong>&raquo;, deber&aacute;n utilizar los siguientes elementos de protecci&oacute;n:&nbsp;</p>\r\n\r\n<ul>\r\n<li><strong>Cascos </strong>de protecci&oacute;n homologados conforme al Reglamento UNECE R22, adecuadamente abrochados, cuando circulen en todo tipo de v&iacute;as.</li>\r\n<li><strong>Guantes </strong>de protecci&oacute;n cuando circulen por v&iacute;as <strong>interurbanas</strong>. Las especificaciones t&eacute;cnicas de dichos guantes ser&aacute;n las que establezca el Ministerio del Interior.</li>\r\n<li><strong>Calzado cerrado</strong>, que cubra todo el pie, cuando circulen en todo tipo de v&iacute;as.&nbsp;</li>\r\n</ul>\r\n<p><br>Cuando estos veh&iacute;culos cuenten con <strong>estructuras de autoprotecci&oacute;n y est&eacute;n dotados de cinturones de seguridad</strong> y as&iacute; conste en la correspondiente tarjeta de inspecci&oacute;n t&eacute;cnica o en el certificado de caracter&iacute;sticas del ciclomotor, sus conductores y pasajeros quedar&aacute;n <strong>exentos</strong> de utilizar el casco de protecci&oacute;n, los guantes de protecci&oacute;n y el calzado cerrado, viniendo <strong>obligados a usar el </strong>referido <strong>cintur&oacute;n </strong>de seguridad cuando circulen en todo tipo de v&iacute;as.&nbsp;</p>\r\n<p><br>Los agentes encargados de la vigilancia del tr&aacute;fico, podr&aacute;n inmovilizar el veh&iacute;culo cuando el conductor o pasajero no haga uso del casco de protecci&oacute;n.</p>\r\n<p><br>Si el casco no tiene visera de protecci&oacute;n, es aconsejable utilizar <strong>gafas </strong>de protecci&oacute;n para evitar problemas oculares.</p>",
+      "style": "",
+      "readable": "Pregunta: Los ocupantes de un cuadriciclo que no cuente con estructura de autoprotección, ¿deben llevar casco? Respuesta A: El conductor siempre, para el pasajero su uso no es obligatorio. Respuesta B: Sí, tanto el conductor como el pasajero deben llevar casco. Respuesta C: No, no es obligatorio ni para el conductor ni para el pasajero.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 8515075,
+      "pregunta": "El <span title='protector de la cabeza.'>casco</span> de este <span title='el que conduce la motocicleta.'>motorista</span> no lleva pantalla de protección. ¿Es aconsejable el uso de <span title='anteojos.'>gafas</span> protectoras durante la conducción?",
+      "foto": 1194099,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "06",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-1.1.3 (5-1.1.3)",
+      "refLibroRed": "5-1.1.3",
+      "video_Preg": "tntp1607",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque protegen los ojos durante la conducción.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, es un <span title='parte, componente.'>elemento</span> decorativo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si va a <span title='redondo.'>circular</span> por vías interurbanas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong>conductores y pasajeros de motocicletas</strong> o motocicletas con sidecar, de<strong> veh&iacute;culos de tres ruedas y cuadriciclos, de ciclomotores y</strong> de veh&iacute;culos especiales tipo &laquo;<strong>quad</strong>&raquo;, deber&aacute;n utilizar los siguientes elementos de protecci&oacute;n:&nbsp;</p>\r\n\r\n<ul>\r\n<li><strong>Cascos </strong>de protecci&oacute;n homologados conforme al Reglamento UNECE R22, adecuadamente abrochados, cuando circulen en todo tipo de v&iacute;as.</li>\r\n<li><strong>Guantes </strong>de protecci&oacute;n cuando circulen por v&iacute;as <strong>interurbanas</strong>. Las especificaciones t&eacute;cnicas de dichos guantes ser&aacute;n las que establezca el Ministerio del Interior.</li>\r\n<li><strong>Calzado cerrado</strong>, que cubra todo el pie, cuando circulen en todo tipo de v&iacute;as.&nbsp;</li>\r\n</ul>\r\n<p><br>Cuando estos veh&iacute;culos cuenten con <strong>estructuras de autoprotecci&oacute;n y est&eacute;n dotados de cinturones de seguridad</strong> y as&iacute; conste en la correspondiente tarjeta de inspecci&oacute;n t&eacute;cnica o en el certificado de caracter&iacute;sticas del ciclomotor, sus conductores y pasajeros quedar&aacute;n <strong>exentos</strong> de utilizar el casco de protecci&oacute;n, los guantes de protecci&oacute;n y el calzado cerrado, viniendo <strong>obligados a usar el </strong>referido <strong>cintur&oacute;n </strong>de seguridad cuando circulen en todo tipo de v&iacute;as.&nbsp;</p>\r\n<p><br>Los agentes encargados de la vigilancia del tr&aacute;fico, podr&aacute;n inmovilizar el veh&iacute;culo cuando el conductor o pasajero no haga uso del casco de protecci&oacute;n.</p>\r\n<p><br>Si el casco no tiene visera de protecci&oacute;n, es aconsejable utilizar <strong>gafas </strong>de protecci&oacute;n para evitar problemas oculares.</p>",
+      "style": "",
+      "readable": "Pregunta: El casco de este motorista no lleva pantalla de protección. ¿Es aconsejable el uso de gafas protectoras durante la conducción? Respuesta A: Sí, porque protegen los ojos durante la conducción. Respuesta B: No, es un elemento decorativo. Respuesta C: Sólo si va a circular por vías interurbanas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 90003074,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> de un ciclomotor no está obligado a <span title='aplicar, usar.'>utilizar</span> el <span title='protector de la cabeza.'>casco</span> de protección...",
+      "foto": 1191490,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "06",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-1.1.3 (5-1.1.3)",
+      "refLibroRed": "5-1.1.3",
+      "video_Preg": "tntp1607",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "en vías urbanas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "cuando el ciclomotor disponga de <span title='armazón.'>estructura</span> de <span title='defensa.'>protección</span> y <span title='cinta de seguridad de los asientos del vehículo.'>cinturón</span> de seguridad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "en verano.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong>conductores y pasajeros de motocicletas</strong> o motocicletas con sidecar, de<strong> veh&iacute;culos de tres ruedas y cuadriciclos, de ciclomotores y</strong> de veh&iacute;culos especiales tipo &laquo;<strong>quad</strong>&raquo;, deber&aacute;n utilizar los siguientes elementos de protecci&oacute;n:&nbsp;</p>\r\n\r\n<ul>\r\n<li><strong>Cascos </strong>de protecci&oacute;n homologados conforme al Reglamento UNECE R22, adecuadamente abrochados, cuando circulen en todo tipo de v&iacute;as.</li>\r\n<li><strong>Guantes </strong>de protecci&oacute;n cuando circulen por v&iacute;as <strong>interurbanas</strong>. Las especificaciones t&eacute;cnicas de dichos guantes ser&aacute;n las que establezca el Ministerio del Interior.</li>\r\n<li><strong>Calzado cerrado</strong>, que cubra todo el pie, cuando circulen en todo tipo de v&iacute;as.&nbsp;</li>\r\n</ul>\r\n<p><br>Cuando estos veh&iacute;culos cuenten con <strong>estructuras de autoprotecci&oacute;n y est&eacute;n dotados de cinturones de seguridad</strong> y as&iacute; conste en la correspondiente tarjeta de inspecci&oacute;n t&eacute;cnica o en el certificado de caracter&iacute;sticas del ciclomotor, sus conductores y pasajeros quedar&aacute;n <strong>exentos</strong> de utilizar el casco de protecci&oacute;n, los guantes de protecci&oacute;n y el calzado cerrado, viniendo <strong>obligados a usar el </strong>referido <strong>cintur&oacute;n </strong>de seguridad cuando circulen en todo tipo de v&iacute;as.&nbsp;</p>\r\n<p><br>Los agentes encargados de la vigilancia del tr&aacute;fico, podr&aacute;n inmovilizar el veh&iacute;culo cuando el conductor o pasajero no haga uso del casco de protecci&oacute;n.</p>\r\n<p><br>Si el casco no tiene visera de protecci&oacute;n, es aconsejable utilizar <strong>gafas </strong>de protecci&oacute;n para evitar problemas oculares.</p>",
+      "style": "",
+      "readable": "Pregunta: El conductor de un ciclomotor no está obligado a utilizar el casco de protección... Respuesta A: en vías urbanas. Respuesta B: cuando el ciclomotor disponga de estructura de protección y cinturón de seguridad. Respuesta C: en verano.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 90008206,
+      "pregunta": "Las operaciones de <span title='mercancías, cosas que se transportan.'>carga</span> y descarga se deben realizar...",
+      "foto": 190433,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.1 (5-2.1)",
+      "refLibroRed": "5-2.1",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "respetando <span title='en todos los casos o situaciones.'>siempre</span> las normas de <span title='inmovilización.'>parada</span> y estacionamiento.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "depositando la mercancía en la <span title='zona por donde circulan los vehículos.'>calzada</span> para agilizar el trabajo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "únicamente por el <span title='costado.'>lado</span> derecho de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>Como <strong>norma general</strong> las operaciones de <strong>carga o descarga</strong> deber&aacute;n realizarse <strong>fuera de la v&iacute;a</strong>. Excepcionalmente, cuando sea imprescindible realizarlas en la v&iacute;a, <strong>se deben tener en cuenta</strong> las siguientes normas:</p>\r\n\r\n<ul>\r\n<li>Si es posible <strong>se realizar&aacute;n por el lado</strong> del veh&iacute;culo <strong>m&aacute;s pr&oacute;ximo al borde de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se respetar&aacute;n las normas</strong> sobre las paradas y estacionamientos, <strong>y</strong> en poblado adem&aacute;s, <strong>las que dicte la autoridad municipal</strong> sobre horas y lugares.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar</strong> el veh&iacute;culo adecuadamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Queda <strong>prohibido depositar mercanc&iacute;a en la calzada, arc&eacute;n y zonas peatonales</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se deber&aacute;n utilizar los medios necesarios para hacerlo r&aacute;pidamente evitando peligros, ruidos y molestias innecesarias a los dem&aacute;s usuarios.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Las operaciones de carga y descarga se deben realizar... Respuesta A: respetando siempre las normas de parada y estacionamiento. Respuesta B: depositando la mercancía en la calzada para agilizar el trabajo. Respuesta C: únicamente por el lado derecho de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100057211,
+      "pregunta": "La <span title='mercancías, cosas que se transportan.'>carga</span> y descarga de un <span title='automóvil, turismo, camión...'>vehículo</span> deberá realizarse...",
+      "foto": 191505,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.1 (5-2.1)",
+      "refLibroRed": "5-2.1",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "fuera de la vía, como <span title='ley.'>norma</span> general.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "depositando la mercancía en zonas peatonales.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "por el <span title='costado.'>lado</span> del <span title='automóvil, turismo, camión...'>vehículo</span> más alejado del <span title='límite, filo.'>borde</span> de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>Como <strong>norma general</strong> las operaciones de <strong>carga o descarga</strong> deber&aacute;n realizarse <strong>fuera de la v&iacute;a</strong>. Excepcionalmente, cuando sea imprescindible realizarlas en la v&iacute;a, <strong>se deben tener en cuenta</strong> las siguientes normas:</p>\r\n\r\n<ul>\r\n<li>Si es posible <strong>se realizar&aacute;n por el lado</strong> del veh&iacute;culo <strong>m&aacute;s pr&oacute;ximo al borde de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se respetar&aacute;n las normas</strong> sobre las paradas y estacionamientos, <strong>y</strong> en poblado adem&aacute;s, <strong>las que dicte la autoridad municipal</strong> sobre horas y lugares.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar</strong> el veh&iacute;culo adecuadamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Queda <strong>prohibido depositar mercanc&iacute;a en la calzada, arc&eacute;n y zonas peatonales</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se deber&aacute;n utilizar los medios necesarios para hacerlo r&aacute;pidamente evitando peligros, ruidos y molestias innecesarias a los dem&aacute;s usuarios.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: La carga y descarga de un vehículo deberá realizarse... Respuesta A: fuera de la vía, como norma general. Respuesta B: depositando la mercancía en zonas peatonales. Respuesta C: por el lado del vehículo más alejado del borde de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100057115,
+      "pregunta": "En una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> urbana, las operaciones de <span title='mercancías, cosas que se transportan.'>carga</span> y descarga se realizarán...",
+      "foto": 190433,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.1 (5-2.1)",
+      "refLibroRed": "5-2.1",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "depositando la mercancía en la <span title='zona por donde circulan los vehículos.'>calzada</span> o en zonas peatonales.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "respetando las disposiciones que dicten las autoridades municipales.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "por el <span title='costado.'>lado</span> del <span title='automóvil, turismo, camión...'>vehículo</span> más alejado del <span title='límite, filo.'>borde</span> de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>Como <strong>norma general</strong> las operaciones de <strong>carga o descarga</strong> deber&aacute;n realizarse <strong>fuera de la v&iacute;a</strong>. Excepcionalmente, cuando sea imprescindible realizarlas en la v&iacute;a, <strong>se deben tener en cuenta</strong> las siguientes normas:</p>\r\n\r\n<ul>\r\n<li>Si es posible <strong>se realizar&aacute;n por el lado</strong> del veh&iacute;culo <strong>m&aacute;s pr&oacute;ximo al borde de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se respetar&aacute;n las normas</strong> sobre las paradas y estacionamientos, <strong>y</strong> en poblado adem&aacute;s, <strong>las que dicte la autoridad municipal</strong> sobre horas y lugares.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar</strong> el veh&iacute;culo adecuadamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Queda <strong>prohibido depositar mercanc&iacute;a en la calzada, arc&eacute;n y zonas peatonales</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se deber&aacute;n utilizar los medios necesarios para hacerlo r&aacute;pidamente evitando peligros, ruidos y molestias innecesarias a los dem&aacute;s usuarios.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En una vía urbana, las operaciones de carga y descarga se realizarán... Respuesta A: depositando la mercancía en la calzada o en zonas peatonales. Respuesta B: respetando las disposiciones que dicten las autoridades municipales. Respuesta C: por el lado del vehículo más alejado del borde de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100057271,
+      "pregunta": "¿Dónde está prohibido depositar la mercancía durante las operaciones de <span title='mercancías, cosas que se transportan.'>carga</span> y descarga?",
+      "foto": 191484,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.1 (5-2.1)",
+      "refLibroRed": "5-2.1",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "En las zonas peatonales, pero si esta <span title='que se pueda hacer, autorizado.'>permitido</span> depositarla en la <span title='zona por donde circulan los vehículos.'>calzada</span> y en el arcén.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En la calzada, en el arcén y en las zonas peatonales.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En la calzada, pero esta <span title='que se pueda hacer, autorizado.'>permitido</span> depositarla en el arcén y en las zonas peatonales.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>Como <strong>norma general</strong> las operaciones de <strong>carga o descarga</strong> deber&aacute;n realizarse <strong>fuera de la v&iacute;a</strong>. Excepcionalmente, cuando sea imprescindible realizarlas en la v&iacute;a, <strong>se deben tener en cuenta</strong> las siguientes normas:</p>\r\n\r\n<ul>\r\n<li>Si es posible <strong>se realizar&aacute;n por el lado</strong> del veh&iacute;culo <strong>m&aacute;s pr&oacute;ximo al borde de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se respetar&aacute;n las normas</strong> sobre las paradas y estacionamientos, <strong>y</strong> en poblado adem&aacute;s, <strong>las que dicte la autoridad municipal</strong> sobre horas y lugares.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar</strong> el veh&iacute;culo adecuadamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Queda <strong>prohibido depositar mercanc&iacute;a en la calzada, arc&eacute;n y zonas peatonales</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se deber&aacute;n utilizar los medios necesarios para hacerlo r&aacute;pidamente evitando peligros, ruidos y molestias innecesarias a los dem&aacute;s usuarios.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Dónde está prohibido depositar la mercancía durante las operaciones de carga y descarga? Respuesta A: En las zonas peatonales, pero si esta permitido depositarla en la calzada y en el arcén. Respuesta B: En la calzada, en el arcén y en las zonas peatonales. Respuesta C: En la calzada, pero esta permitido depositarla en el arcén y en las zonas peatonales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100056209,
+      "pregunta": "Si tiene que <span title='bajar la carga, vaciar.'>descargar</span> su <span title='automóvil, turismo, camión...'>vehículo</span> <span title='adentro, en el interior.'>dentro</span> de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> pública, debe hacerlo...",
+      "foto": 18061,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.1 (5-2.1)",
+      "refLibroRed": "5-2.1",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "depositando la mercancía en la <span title='espacio, lugar.'>zona</span> <span title='para los peatones.'>peatonal</span> más próxima.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "lo más rápidamente posible, evitando ruidos y molestias innecesarias.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "sin que sea <span title='hace falta.'>necesario</span> respetar las normas <span title='encima.'>sobre</span> paradas o estacionamientos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>Como <strong>norma general</strong> las operaciones de <strong>carga o descarga</strong> deber&aacute;n realizarse <strong>fuera de la v&iacute;a</strong>. Excepcionalmente, cuando sea imprescindible realizarlas en la v&iacute;a, <strong>se deben tener en cuenta</strong> las siguientes normas:</p>\r\n\r\n<ul>\r\n<li>Si es posible <strong>se realizar&aacute;n por el lado</strong> del veh&iacute;culo <strong>m&aacute;s pr&oacute;ximo al borde de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se respetar&aacute;n las normas</strong> sobre las paradas y estacionamientos, <strong>y</strong> en poblado adem&aacute;s, <strong>las que dicte la autoridad municipal</strong> sobre horas y lugares.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar</strong> el veh&iacute;culo adecuadamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Queda <strong>prohibido depositar mercanc&iacute;a en la calzada, arc&eacute;n y zonas peatonales</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se deber&aacute;n utilizar los medios necesarios para hacerlo r&aacute;pidamente evitando peligros, ruidos y molestias innecesarias a los dem&aacute;s usuarios.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si tiene que descargar su vehículo dentro de la vía pública, debe hacerlo... Respuesta A: depositando la mercancía en la zona peatonal más próxima. Respuesta B: lo más rápidamente posible, evitando ruidos y molestias innecesarias. Respuesta C: sin que sea necesario respetar las normas sobre paradas o estacionamientos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100057335,
+      "pregunta": "Todo <span title='el que conduce el vehículo.'>conductor</span> que abandone su puesto para <span title='bajar la carga, vaciar.'>descargar</span> mercancía del vehículo, deberá <span title='abandonar, desistir.'>dejar</span> siempre...",
+      "foto": 1192208,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.1 (5-2.1)",
+      "refLibroRed": "5-2.1",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "el <span title='el que genera la fuerza del vehículo.'>motor</span> arrancado y las luces de <span title='urgencia, peligro.'>emergencia</span> encendidas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "el <span title='el que genera la fuerza del vehículo.'>motor</span> parado y el <span title='automóvil, turismo, camión...'>vehículo</span> <span title='correctamente.'>debidamente</span> calzado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "el <span title='el que genera la fuerza del vehículo.'>motor</span> parado y el <span title='mecanismo.'>sistema</span> de arranque desconectado.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>Como <strong>norma general</strong> las operaciones de <strong>carga o descarga</strong> deber&aacute;n realizarse <strong>fuera de la v&iacute;a</strong>. Excepcionalmente, cuando sea imprescindible realizarlas en la v&iacute;a, <strong>se deben tener en cuenta</strong> las siguientes normas:</p>\r\n\r\n<ul>\r\n<li>Si es posible <strong>se realizar&aacute;n por el lado</strong> del veh&iacute;culo <strong>m&aacute;s pr&oacute;ximo al borde de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se respetar&aacute;n las normas</strong> sobre las paradas y estacionamientos, <strong>y</strong> en poblado adem&aacute;s, <strong>las que dicte la autoridad municipal</strong> sobre horas y lugares.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar</strong> el veh&iacute;culo adecuadamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Queda <strong>prohibido depositar mercanc&iacute;a en la calzada, arc&eacute;n y zonas peatonales</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se deber&aacute;n utilizar los medios necesarios para hacerlo r&aacute;pidamente evitando peligros, ruidos y molestias innecesarias a los dem&aacute;s usuarios.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Todo conductor que abandone su puesto para descargar mercancía del vehículo, deberá dejar siempre... Respuesta A: el motor arrancado y las luces de emergencia encendidas. Respuesta B: el motor parado y el vehículo debidamente calzado. Respuesta C: el motor parado y el sistema de arranque desconectado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100010891,
+      "pregunta": "¿Está <span title='que se pueda hacer, autorizado.'>permitido</span> depositar la mercancía en la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> mientras se realizan operaciones de <span title='mercancías, cosas que se transportan.'>carga</span> o descarga?",
+      "foto": 191484,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.1 (5-2.1)",
+      "refLibroRed": "5-2.1",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "No; está prohibido depositar la mercancía en la calzada, arcén o aceras.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí; se puede depositar la mercancía en la <span title='zona por donde circulan los vehículos.'>calzada</span> o en el arcén, pero no en la acera.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo cuando la <span title='mercancías, cosas que se transportan.'>carga</span> o descarga se realice fuera de poblado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>Como <strong>norma general</strong> las operaciones de <strong>carga o descarga</strong> deber&aacute;n realizarse <strong>fuera de la v&iacute;a</strong>. Excepcionalmente, cuando sea imprescindible realizarlas en la v&iacute;a, <strong>se deben tener en cuenta</strong> las siguientes normas:</p>\r\n\r\n<ul>\r\n<li>Si es posible <strong>se realizar&aacute;n por el lado</strong> del veh&iacute;culo <strong>m&aacute;s pr&oacute;ximo al borde de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se respetar&aacute;n las normas</strong> sobre las paradas y estacionamientos, <strong>y</strong> en poblado adem&aacute;s, <strong>las que dicte la autoridad municipal</strong> sobre horas y lugares.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar</strong> el veh&iacute;culo adecuadamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Queda <strong>prohibido depositar mercanc&iacute;a en la calzada, arc&eacute;n y zonas peatonales</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se deber&aacute;n utilizar los medios necesarios para hacerlo r&aacute;pidamente evitando peligros, ruidos y molestias innecesarias a los dem&aacute;s usuarios.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Está permitido depositar la mercancía en la vía mientras se realizan operaciones de carga o descarga? Respuesta A: No; está prohibido depositar la mercancía en la calzada, arcén o aceras. Respuesta B: Sí; se puede depositar la mercancía en la calzada o en el arcén, pero no en la acera. Respuesta C: Solo cuando la carga o descarga se realice fuera de poblado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100056227,
+      "pregunta": "Las operaciones de <span title='mercancías, cosas que se transportan.'>carga</span> y descarga se llevarán a cabo...",
+      "foto": 1193212,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.1 (5-2.1)",
+      "refLibroRed": "5-2.1",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "procurando <span title='impedir, eludir.'>evitar</span> ruidos y molestias innecesarias.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "depositando la mercancía en la <span title='zona por donde circulan los vehículos.'>calzada</span> y en las zonas peatonales.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "por el <span title='costado.'>lado</span> del <span title='automóvil, turismo, camión...'>vehículo</span> más próximo al <span title='medio.'>centro</span> de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>Como <strong>norma general</strong> las operaciones de <strong>carga o descarga</strong> deber&aacute;n realizarse <strong>fuera de la v&iacute;a</strong>. Excepcionalmente, cuando sea imprescindible realizarlas en la v&iacute;a, <strong>se deben tener en cuenta</strong> las siguientes normas:</p>\r\n\r\n<ul>\r\n<li>Si es posible <strong>se realizar&aacute;n por el lado</strong> del veh&iacute;culo <strong>m&aacute;s pr&oacute;ximo al borde de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Se respetar&aacute;n las normas</strong> sobre las paradas y estacionamientos, <strong>y</strong> en poblado adem&aacute;s, <strong>las que dicte la autoridad municipal</strong> sobre horas y lugares.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar</strong> el veh&iacute;culo adecuadamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Queda <strong>prohibido depositar mercanc&iacute;a en la calzada, arc&eacute;n y zonas peatonales</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se deber&aacute;n utilizar los medios necesarios para hacerlo r&aacute;pidamente evitando peligros, ruidos y molestias innecesarias a los dem&aacute;s usuarios.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Las operaciones de carga y descarga se llevarán a cabo... Respuesta A: procurando evitar ruidos y molestias innecesarias. Respuesta B: depositando la mercancía en la calzada y en las zonas peatonales. Respuesta C: por el lado del vehículo más próximo al centro de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 847501,
+      "pregunta": "Circula con un <span title='coche.'>turismo</span> que arrastra un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> de menos de 750 kg de MMA en el que transporta mercancías. En cuanto a la distribución de la carga, ¿debe <span title='coger.'>tomar</span> precauciones especiales?",
+      "foto": 1193578,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.2 (5-2.2)",
+      "refLibroRed": "5-2.2",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "Sí, la <span title='mercancías, cosas que se transportan.'>carga</span> debe <span title='hallarse.'>estar</span> <span title='correcto.'>bien</span> distribuida e <span title='circular, caminar, desplazarse.'>ir</span> <span title='correcto.'>bien</span> sujeta para <span title='impedir, eludir.'>evitar</span> que se desplace y pueda <span title='acercarse, entrar.'>llegar</span> a desestabilizar al vehículo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, salvo que supere la <span title='cantidad de materia (peso).'>masa</span> máxima autorizada del remolque.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, debe situarse en la parte <span title='posterior, detrás.'>trasera</span> del <span title='vehículo sin motor arrastrado por otro.'>remolque</span> para <span title='apearse, descender.'>bajar</span> el <span title='medio.'>centro</span> de gravedad y <span title='contratar el seguro.'>asegurar</span> la <span title='equilibrio.'>estabilidad</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>La <strong> carga transportada</strong> en el veh&iacute;culo y los accesorios utilizados para su acondicionamiento y protecci&oacute;n, deben estar colocados de forma que <strong> no puedan:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Comprometer</strong> la <strong> estabilidad,</strong></strong> as&iacute; como influir negativamente en la aceleraci&oacute;n y el frenado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Ocultar los dispositivos luminosos</strong>, las placas o distintivos y las advertencias de sus conductores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrastrar, caer o desplazarse</strong> de forma peligrosa.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Producir ruido, polvo u otras molestias </strong> que puedan ser evitadas (si produce polvo o puede caer <strong>debe cubrirse total y eficazmente</strong>).</li>\r\n</ul>\r\n\r\n\r\n<p>Est&aacute; <strong> prohibido circular </strong> con un veh&iacute;culo cuya <strong> carga ha ca&iacute;do </strong> a la v&iacute;a, por su <strong> mal acondicionamiento,</strong> creando grave peligro.<br>&nbsp;</p>\r\n\r\n<p>En los <strong> turismos</strong>, la <strong> carga</strong> debe ir en el <strong> maletero</strong>, distribuyendo su peso uniformemente. Si no es posible, debe saber que:</p>\r\n\r\n<ul>\r\n<li>No se deben colocar <strong> objetos sueltos</strong> en el habit&aacute;culo, ya que pueden salir despedidos y da&ntilde;ar a los ocupantes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si coloca objetos <strong> pesados</strong> <strong> y voluminosos en la baca</strong> pueden comprometer la estabilidad del veh&iacute;culo e incluso <strong> volcarlo. </strong> Adem&aacute;s, <strong> aumenta</strong> el consumo de <strong> combustible</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Circula con un turismo que arrastra un remolque de menos de 750 kg de MMA en el que transporta mercancías. En cuanto a la distribución de la carga, ¿debe tomar precauciones especiales? Respuesta A: Sí, la carga debe estar bien distribuida e ir bien sujeta para evitar que se desplace y pueda llegar a desestabilizar al vehículo. Respuesta B: No, salvo que supere la masa máxima autorizada del remolque. Respuesta C: Sí, debe situarse en la parte trasera del remolque para bajar el centro de gravedad y asegurar la estabilidad del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 8509338,
+      "pregunta": "¿Cómo se tiene que <span title='poner, ordenar.'>colocar</span> la <span title='mercancías, cosas que se transportan.'>carga</span> en un vehículo?",
+      "foto": 1192972,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.2 (5-2.2)",
+      "refLibroRed": "5-2.2",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "De <span title='figura, imagen.'>forma</span> que no arrastre, que no pueda caerse ni desplazarse de <span title='figura, imagen.'>forma</span> peligrosa.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sin comprometer la <span title='equilibrio.'>estabilidad</span> del <span title='automóvil, turismo, camión...'>vehículo</span> aunque para ello oculte los dispositivos de alumbrado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cubierta <span title='completo.'>total</span> o parcialmente cuando la <span title='mercancías, cosas que se transportan.'>carga</span> produzca <span title='arena fina.'>polvo</span> o se trate de sustancias nocivas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>La <strong> carga transportada</strong> en el veh&iacute;culo y los accesorios utilizados para su acondicionamiento y protecci&oacute;n, deben estar colocados de forma que <strong> no puedan:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Comprometer</strong> la <strong> estabilidad,</strong></strong> as&iacute; como influir negativamente en la aceleraci&oacute;n y el frenado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Ocultar los dispositivos luminosos</strong>, las placas o distintivos y las advertencias de sus conductores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrastrar, caer o desplazarse</strong> de forma peligrosa.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Producir ruido, polvo u otras molestias </strong> que puedan ser evitadas (si produce polvo o puede caer <strong>debe cubrirse total y eficazmente</strong>).</li>\r\n</ul>\r\n\r\n\r\n<p>Est&aacute; <strong> prohibido circular </strong> con un veh&iacute;culo cuya <strong> carga ha ca&iacute;do </strong> a la v&iacute;a, por su <strong> mal acondicionamiento,</strong> creando grave peligro.<br>&nbsp;</p>\r\n\r\n<p>En los <strong> turismos</strong>, la <strong> carga</strong> debe ir en el <strong> maletero</strong>, distribuyendo su peso uniformemente. Si no es posible, debe saber que:</p>\r\n\r\n<ul>\r\n<li>No se deben colocar <strong> objetos sueltos</strong> en el habit&aacute;culo, ya que pueden salir despedidos y da&ntilde;ar a los ocupantes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si coloca objetos <strong> pesados</strong> <strong> y voluminosos en la baca</strong> pueden comprometer la estabilidad del veh&iacute;culo e incluso <strong> volcarlo. </strong> Adem&aacute;s, <strong> aumenta</strong> el consumo de <strong> combustible</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Cómo se tiene que colocar la carga en un vehículo? Respuesta A: De forma que no arrastre, que no pueda caerse ni desplazarse de forma peligrosa. Respuesta B: Sin comprometer la estabilidad del vehículo aunque para ello oculte los dispositivos de alumbrado. Respuesta C: Cubierta total o parcialmente cuando la carga produzca polvo o se trate de sustancias nocivas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 6199,
+      "pregunta": "¿Está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='redondo.'>circular</span> con un <span title='automóvil, turismo, camión...'>vehículo</span> cuyas placas de <span title='placa de identificación.'>matrícula</span> presentan obstáculos que impiden o dificultan su lectura e identificación?",
+      "foto": 1195236,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.2 (5-2.2)",
+      "refLibroRed": "5-2.2",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "No; el <span title='el que conduce el vehículo.'>conductor</span> debe <span title='comprobar, examinar.'>verificar</span> que las placas de <span title='placa de identificación.'>matrícula</span> se pueden leer correctamente.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que la <span title='chapa, panel, distintivo.'>placa</span> de <span title='placa de identificación.'>matrícula</span> <span title='anterior.'>delantera</span> se pueda leer correctamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que el <span title='automóvil, turismo, camión...'>vehículo</span> solo circule por vías urbanas y travesías.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>La <strong> carga transportada</strong> en el veh&iacute;culo y los accesorios utilizados para su acondicionamiento y protecci&oacute;n, deben estar colocados de forma que <strong> no puedan:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Comprometer</strong> la <strong> estabilidad,</strong></strong> as&iacute; como influir negativamente en la aceleraci&oacute;n y el frenado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Ocultar los dispositivos luminosos</strong>, las placas o distintivos y las advertencias de sus conductores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrastrar, caer o desplazarse</strong> de forma peligrosa.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Producir ruido, polvo u otras molestias </strong> que puedan ser evitadas (si produce polvo o puede caer <strong>debe cubrirse total y eficazmente</strong>).</li>\r\n</ul>\r\n\r\n\r\n<p>Est&aacute; <strong> prohibido circular </strong> con un veh&iacute;culo cuya <strong> carga ha ca&iacute;do </strong> a la v&iacute;a, por su <strong> mal acondicionamiento,</strong> creando grave peligro.<br>&nbsp;</p>\r\n\r\n<p>En los <strong> turismos</strong>, la <strong> carga</strong> debe ir en el <strong> maletero</strong>, distribuyendo su peso uniformemente. Si no es posible, debe saber que:</p>\r\n\r\n<ul>\r\n<li>No se deben colocar <strong> objetos sueltos</strong> en el habit&aacute;culo, ya que pueden salir despedidos y da&ntilde;ar a los ocupantes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si coloca objetos <strong> pesados</strong> <strong> y voluminosos en la baca</strong> pueden comprometer la estabilidad del veh&iacute;culo e incluso <strong> volcarlo. </strong> Adem&aacute;s, <strong> aumenta</strong> el consumo de <strong> combustible</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Está permitido circular con un vehículo cuyas placas de matrícula presentan obstáculos que impiden o dificultan su lectura e identificación? Respuesta A: No; el conductor debe verificar que las placas de matrícula se pueden leer correctamente. Respuesta B: Sí, siempre que la placa de matrícula delantera se pueda leer correctamente. Respuesta C: Sí, siempre que el vehículo solo circule por vías urbanas y travesías.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 852116768,
+      "pregunta": "En un <span title='automóvil, turismo, camión...'>vehículo</span> es obligatorio <span title='poner, ordenar.'>colocar</span> y <span title='agarrar.'>sujetar</span> la <span title='mercancías, cosas que se transportan.'>carga</span> de <span title='figura, imagen.'>forma</span> que...",
+      "foto": 1194002,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.2 (5-2.2)",
+      "refLibroRed": "5-2.2",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "no pueda arrastrar, caer o desplazarse de <span title='forma, modo.'>manera</span> peligrosa.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "oculte las advertencias manuales que realice el conductor.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "produzca ruido, para <span title='avisar, indicar, decir.'>advertir</span> del <span title='riesgo.'>peligro</span> a otros usuarios.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>La <strong> carga transportada</strong> en el veh&iacute;culo y los accesorios utilizados para su acondicionamiento y protecci&oacute;n, deben estar colocados de forma que <strong> no puedan:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Comprometer</strong> la <strong> estabilidad,</strong></strong> as&iacute; como influir negativamente en la aceleraci&oacute;n y el frenado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Ocultar los dispositivos luminosos</strong>, las placas o distintivos y las advertencias de sus conductores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrastrar, caer o desplazarse</strong> de forma peligrosa.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Producir ruido, polvo u otras molestias </strong> que puedan ser evitadas (si produce polvo o puede caer <strong>debe cubrirse total y eficazmente</strong>).</li>\r\n</ul>\r\n\r\n\r\n<p>Est&aacute; <strong> prohibido circular </strong> con un veh&iacute;culo cuya <strong> carga ha ca&iacute;do </strong> a la v&iacute;a, por su <strong> mal acondicionamiento,</strong> creando grave peligro.<br>&nbsp;</p>\r\n\r\n<p>En los <strong> turismos</strong>, la <strong> carga</strong> debe ir en el <strong> maletero</strong>, distribuyendo su peso uniformemente. Si no es posible, debe saber que:</p>\r\n\r\n<ul>\r\n<li>No se deben colocar <strong> objetos sueltos</strong> en el habit&aacute;culo, ya que pueden salir despedidos y da&ntilde;ar a los ocupantes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si coloca objetos <strong> pesados</strong> <strong> y voluminosos en la baca</strong> pueden comprometer la estabilidad del veh&iacute;culo e incluso <strong> volcarlo. </strong> Adem&aacute;s, <strong> aumenta</strong> el consumo de <strong> combustible</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En un vehículo es obligatorio colocar y sujetar la carga de forma que... Respuesta A: no pueda arrastrar, caer o desplazarse de manera peligrosa. Respuesta B: oculte las advertencias manuales que realice el conductor. Respuesta C: produzca ruido, para advertir del peligro a otros usuarios.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 825949,
+      "pregunta": "Para <span title='ejecutar, hacer.'>realizar</span> una conducción eficiente y <span title='disminuir.'>reducir</span> el <span title='gasto.'>consumo</span> de combustible, ¿dónde se debe <span title='poner, ordenar.'>colocar</span> la <span title='mercancías, cosas que se transportan.'>carga</span> en un <span title='coche.'>turismo</span> <span title='en todos los casos o situaciones.'>siempre</span> que sea posible?",
+      "foto": 1193786,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.2 (5-2.2)",
+      "refLibroRed": "5-2.2",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "En los asientos traseros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En la <span title='porta equipajes.'>baca</span> o en un cofre portaequipajes.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En el maletero.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>La <strong> carga transportada</strong> en el veh&iacute;culo y los accesorios utilizados para su acondicionamiento y protecci&oacute;n, deben estar colocados de forma que <strong> no puedan:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Comprometer</strong> la <strong> estabilidad,</strong></strong> as&iacute; como influir negativamente en la aceleraci&oacute;n y el frenado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Ocultar los dispositivos luminosos</strong>, las placas o distintivos y las advertencias de sus conductores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrastrar, caer o desplazarse</strong> de forma peligrosa.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Producir ruido, polvo u otras molestias </strong> que puedan ser evitadas (si produce polvo o puede caer <strong>debe cubrirse total y eficazmente</strong>).</li>\r\n</ul>\r\n\r\n\r\n<p>Est&aacute; <strong> prohibido circular </strong> con un veh&iacute;culo cuya <strong> carga ha ca&iacute;do </strong> a la v&iacute;a, por su <strong> mal acondicionamiento,</strong> creando grave peligro.<br>&nbsp;</p>\r\n\r\n<p>En los <strong> turismos</strong>, la <strong> carga</strong> debe ir en el <strong> maletero</strong>, distribuyendo su peso uniformemente. Si no es posible, debe saber que:</p>\r\n\r\n<ul>\r\n<li>No se deben colocar <strong> objetos sueltos</strong> en el habit&aacute;culo, ya que pueden salir despedidos y da&ntilde;ar a los ocupantes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si coloca objetos <strong> pesados</strong> <strong> y voluminosos en la baca</strong> pueden comprometer la estabilidad del veh&iacute;culo e incluso <strong> volcarlo. </strong> Adem&aacute;s, <strong> aumenta</strong> el consumo de <strong> combustible</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Para realizar una conducción eficiente y reducir el consumo de combustible, ¿dónde se debe colocar la carga en un turismo siempre que sea posible? Respuesta A: En los asientos traseros. Respuesta B: En la baca o en un cofre portaequipajes. Respuesta C: En el maletero.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 8520727,
+      "pregunta": "La <span title='mercancías, cosas que se transportan.'>carga</span> transportada en un vehículo, debe <span title='hallarse.'>estar</span> dispuesta de <span title='figura, imagen.'>forma</span> que...",
+      "foto": 18958,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.2 (5-2.2)",
+      "refLibroRed": "5-2.2",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "ocupe el mínimo <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> posible.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "no oculte los dispositivos de <span title='iluminación, luz.'>alumbrado</span> o de <span title='conjunto de señales.'>señalización</span> luminosa.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "no oculte los dispositivos de <span title='conjunto de señales.'>señalización</span>, aunque puede <span title='esconder, tapar.'>ocultar</span> la <span title='conjunto de señales.'>señalización</span> luminosa.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>La <strong> carga transportada</strong> en el veh&iacute;culo y los accesorios utilizados para su acondicionamiento y protecci&oacute;n, deben estar colocados de forma que <strong> no puedan:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Comprometer</strong> la <strong> estabilidad,</strong></strong> as&iacute; como influir negativamente en la aceleraci&oacute;n y el frenado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Ocultar los dispositivos luminosos</strong>, las placas o distintivos y las advertencias de sus conductores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrastrar, caer o desplazarse</strong> de forma peligrosa.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Producir ruido, polvo u otras molestias </strong> que puedan ser evitadas (si produce polvo o puede caer <strong>debe cubrirse total y eficazmente</strong>).</li>\r\n</ul>\r\n\r\n\r\n<p>Est&aacute; <strong> prohibido circular </strong> con un veh&iacute;culo cuya <strong> carga ha ca&iacute;do </strong> a la v&iacute;a, por su <strong> mal acondicionamiento,</strong> creando grave peligro.<br>&nbsp;</p>\r\n\r\n<p>En los <strong> turismos</strong>, la <strong> carga</strong> debe ir en el <strong> maletero</strong>, distribuyendo su peso uniformemente. Si no es posible, debe saber que:</p>\r\n\r\n<ul>\r\n<li>No se deben colocar <strong> objetos sueltos</strong> en el habit&aacute;culo, ya que pueden salir despedidos y da&ntilde;ar a los ocupantes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si coloca objetos <strong> pesados</strong> <strong> y voluminosos en la baca</strong> pueden comprometer la estabilidad del veh&iacute;culo e incluso <strong> volcarlo. </strong> Adem&aacute;s, <strong> aumenta</strong> el consumo de <strong> combustible</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: La carga transportada en un vehículo, debe estar dispuesta de forma que... Respuesta A: ocupe el mínimo espacio posible. Respuesta B: no oculte los dispositivos de alumbrado o de señalización luminosa. Respuesta C: no oculte los dispositivos de señalización, aunque puede ocultar la señalización luminosa.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 823600,
+      "pregunta": "¿Cómo debe colocarse la <span title='mercancías, cosas que se transportan.'>carga</span> que se transporta en un vehículo?",
+      "foto": 1193786,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.2 (5-2.2)",
+      "refLibroRed": "5-2.2",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "Suelta, de <span title='forma.'>modo</span> que se desplace por el <span title='interno.'>interior</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Ocultando los dispositivos de <span title='iluminación, luz.'>alumbrado</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "De <span title='figura, imagen.'>forma</span> que no comprometa la <span title='equilibrio.'>estabilidad</span> del vehículo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>La <strong> carga transportada</strong> en el veh&iacute;culo y los accesorios utilizados para su acondicionamiento y protecci&oacute;n, deben estar colocados de forma que <strong> no puedan:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Comprometer</strong> la <strong> estabilidad,</strong></strong> as&iacute; como influir negativamente en la aceleraci&oacute;n y el frenado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Ocultar los dispositivos luminosos</strong>, las placas o distintivos y las advertencias de sus conductores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrastrar, caer o desplazarse</strong> de forma peligrosa.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Producir ruido, polvo u otras molestias </strong> que puedan ser evitadas (si produce polvo o puede caer <strong>debe cubrirse total y eficazmente</strong>).</li>\r\n</ul>\r\n\r\n\r\n<p>Est&aacute; <strong> prohibido circular </strong> con un veh&iacute;culo cuya <strong> carga ha ca&iacute;do </strong> a la v&iacute;a, por su <strong> mal acondicionamiento,</strong> creando grave peligro.<br>&nbsp;</p>\r\n\r\n<p>En los <strong> turismos</strong>, la <strong> carga</strong> debe ir en el <strong> maletero</strong>, distribuyendo su peso uniformemente. Si no es posible, debe saber que:</p>\r\n\r\n<ul>\r\n<li>No se deben colocar <strong> objetos sueltos</strong> en el habit&aacute;culo, ya que pueden salir despedidos y da&ntilde;ar a los ocupantes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si coloca objetos <strong> pesados</strong> <strong> y voluminosos en la baca</strong> pueden comprometer la estabilidad del veh&iacute;culo e incluso <strong> volcarlo. </strong> Adem&aacute;s, <strong> aumenta</strong> el consumo de <strong> combustible</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Cómo debe colocarse la carga que se transporta en un vehículo? Respuesta A: Suelta, de modo que se desplace por el interior del vehículo. Respuesta B: Ocultando los dispositivos de alumbrado del vehículo. Respuesta C: De forma que no comprometa la estabilidad del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 6378,
+      "pregunta": "Para <span title='redondo.'>circular</span> con seguridad, ¿qué <span title='cuidado.'>precaución</span> debe <span title='coger.'>tomar</span> al <span title='poner las mercancías en el vehículo.'>cargar</span> un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> ligero?",
+      "foto": 1192463,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.2 (5-2.2)",
+      "refLibroRed": "5-2.2",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "Sujetar <span title='correcto.'>bien</span> la <span title='mercancías, cosas que se transportan.'>carga</span> para <span title='impedir, eludir.'>evitar</span> que se desplace o se caiga.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Ninguna, salvo no <span title='sobrepasar.'>superar</span> la <span title='cantidad de materia (peso).'>masa</span> máxima autorizada del remolque.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Colocar la <span title='mercancías, cosas que se transportan.'>carga</span> en la parte <span title='posterior, detrás.'>trasera</span> para mejorar la <span title='equilibrio.'>estabilidad</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>La <strong> carga transportada</strong> en el veh&iacute;culo y los accesorios utilizados para su acondicionamiento y protecci&oacute;n, deben estar colocados de forma que <strong> no puedan:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Comprometer</strong> la <strong> estabilidad,</strong></strong> as&iacute; como influir negativamente en la aceleraci&oacute;n y el frenado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Ocultar los dispositivos luminosos</strong>, las placas o distintivos y las advertencias de sus conductores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrastrar, caer o desplazarse</strong> de forma peligrosa.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Producir ruido, polvo u otras molestias </strong> que puedan ser evitadas (si produce polvo o puede caer <strong>debe cubrirse total y eficazmente</strong>).</li>\r\n</ul>\r\n\r\n\r\n<p>Est&aacute; <strong> prohibido circular </strong> con un veh&iacute;culo cuya <strong> carga ha ca&iacute;do </strong> a la v&iacute;a, por su <strong> mal acondicionamiento,</strong> creando grave peligro.<br>&nbsp;</p>\r\n\r\n<p>En los <strong> turismos</strong>, la <strong> carga</strong> debe ir en el <strong> maletero</strong>, distribuyendo su peso uniformemente. Si no es posible, debe saber que:</p>\r\n\r\n<ul>\r\n<li>No se deben colocar <strong> objetos sueltos</strong> en el habit&aacute;culo, ya que pueden salir despedidos y da&ntilde;ar a los ocupantes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si coloca objetos <strong> pesados</strong> <strong> y voluminosos en la baca</strong> pueden comprometer la estabilidad del veh&iacute;culo e incluso <strong> volcarlo. </strong> Adem&aacute;s, <strong> aumenta</strong> el consumo de <strong> combustible</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Para circular con seguridad, ¿qué precaución debe tomar al cargar un remolque ligero? Respuesta A: Sujetar bien la carga para evitar que se desplace o se caiga. Respuesta B: Ninguna, salvo no superar la masa máxima autorizada del remolque. Respuesta C: Colocar la carga en la parte trasera para mejorar la estabilidad del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100058297,
+      "pregunta": "Relativo a la disposición de la <span title='mercancías, cosas que se transportan.'>carga</span> en un vehículo, ¿cómo es obligatorio transportar <span title='en todos los casos o situaciones.'>siempre</span> las materias que produzcan <span title='arena fina.'>polvo</span> o puedan caer? ",
+      "foto": 1192961,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "07",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.2 (5-2.2)",
+      "refLibroRed": "5-2.2",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "En vehículos totalmente cerrados.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En pequeños contenedores.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cubriéndolas <span title='completo.'>total</span> y eficazmente.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>La <strong> carga transportada</strong> en el veh&iacute;culo y los accesorios utilizados para su acondicionamiento y protecci&oacute;n, deben estar colocados de forma que <strong> no puedan:</strong></p>\r\n\r\n<ul>\r\n<li><strong><strong>Comprometer</strong> la <strong> estabilidad,</strong></strong> as&iacute; como influir negativamente en la aceleraci&oacute;n y el frenado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Ocultar los dispositivos luminosos</strong>, las placas o distintivos y las advertencias de sus conductores.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrastrar, caer o desplazarse</strong> de forma peligrosa.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Producir ruido, polvo u otras molestias </strong> que puedan ser evitadas (si produce polvo o puede caer <strong>debe cubrirse total y eficazmente</strong>).</li>\r\n</ul>\r\n\r\n\r\n<p>Est&aacute; <strong> prohibido circular </strong> con un veh&iacute;culo cuya <strong> carga ha ca&iacute;do </strong> a la v&iacute;a, por su <strong> mal acondicionamiento,</strong> creando grave peligro.<br>&nbsp;</p>\r\n\r\n<p>En los <strong> turismos</strong>, la <strong> carga</strong> debe ir en el <strong> maletero</strong>, distribuyendo su peso uniformemente. Si no es posible, debe saber que:</p>\r\n\r\n<ul>\r\n<li>No se deben colocar <strong> objetos sueltos</strong> en el habit&aacute;culo, ya que pueden salir despedidos y da&ntilde;ar a los ocupantes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Si coloca objetos <strong> pesados</strong> <strong> y voluminosos en la baca</strong> pueden comprometer la estabilidad del veh&iacute;culo e incluso <strong> volcarlo. </strong> Adem&aacute;s, <strong> aumenta</strong> el consumo de <strong> combustible</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Relativo a la disposición de la carga en un vehículo, ¿cómo es obligatorio transportar siempre las materias que produzcan polvo o puedan caer?  Respuesta A: En vehículos totalmente cerrados. Respuesta B: En pequeños contenedores. Respuesta C: Cubriéndolas total y eficazmente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100057602,
+      "pregunta": "Como <span title='ley.'>norma</span> general, ¿cuál es la <span title='longitud a lo alto, tamaño.'>altura</span> máxima permitida incluida la carga, para que pueda <span title='redondo.'>circular</span> un turismo?",
+      "foto": 1193020,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "08",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.3 (5-2.3)",
+      "refLibroRed": "5-2.3",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "4 metros.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "3 metros.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "4,20 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>La longitud, anchura y altura de los veh&iacute;culos y su carga, en ning&uacute;n caso exceder&aacute; de las indicadas para los veh&iacute;culos o para la v&iacute;a por la que circulen.</p>\r\n\r\n\r\n<p>Las <strong> dimensiones m&aacute;ximas</strong> del veh&iacute;culo con <strong>carga incluida</strong> son...</p>\r\n\r\n<ul>\r\n<li><strong>Longitud, 12 metros</strong>: para los <strong> veh&iacute;culos a&nbsp;motor</strong> (turismos, furgones, camiones, etc.) <strong> y remolques</strong>, excepto:\r\n<ul>\r\n<li>Autobuses (2 ejes 13,50 m / 3 o + ejes 15 m).</li>\r\n<li>Semirremolques (14,04 m).</li>\r\n<li>Veh&iacute;culos articulados (16,50 m).</li>\r\n<li>Trenes de carretera (18,75 m).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Anchura, 2,55 metros,</strong>&nbsp;<strong>excepto:</strong>\r\n<ul>\r\n<li>Autobuses acondicionados para el traslado de presos (2,60 m).<strong>​</strong></li>\r\n<li>Superestructuras de <strong> veh&iacute;culos acondicionados</strong> para transportar mercanc&iacute;as a temperaturas dirigidas (isotermos) (2,60 m).</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Altura, 4 metros,&nbsp;excepto</strong>:\r\n<ul>\r\n<li>Autobuses urbanos (4,20 m).</li>\r\n<li>Portaveh&iacute;culos, veh&iacute;culos gr&uacute;a, veh&iacute;culos que transportan contenedores cerrados, transporte de paja y forrajes o animales vivos (veh&iacute;culo altura variable), y suministro de proveedores a industrias (distancias inferiores a 50 km): (4,50 m).</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, ¿cuál es la altura máxima permitida incluida la carga, para que pueda circular un turismo? Respuesta A: 4 metros. Respuesta B: 3 metros. Respuesta C: 4,20 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100057973,
+      "pregunta": "¿Le está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='redondo.'>circular</span> con un <span title='coche.'>turismo</span> si por sus ventanillas laterales sobresale la <span title='mercancías, cosas que se transportan.'>carga</span> que lleve en el <span title='interno.'>interior</span> del vehículo, como una escalera?",
+      "foto": 18061,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.4 (5-2.4)",
+      "refLibroRed": "5-2.4",
+      "video_Preg": "tntp1611",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304548",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "Sí, señalizando <span title='correctamente.'>debidamente</span> la carga.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo si la <span title='mercancías, cosas que se transportan.'>carga</span> no sobresale más de 30 centímetros.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304548/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9c7ac5d94aea99074c7c579a1ee9d8864685b1b0c6ec3aa6470fe7435f2e2d01",
+      "daily_Preg": "k4XNf0XcegQSp4DZ9NM",
+      "bunny_Preg": "7fb0a5cc-8ebe-4609-94a7-8ff0a3a4c6e2",
+      "texts": "<p>En veh&iacute;culos <strong> NO</strong> destinados exclusivamente al transporte de <strong> mercanc&iacute;as</strong> (turismos, autocaravanas, mixtos), la carga&nbsp;podr&aacute; <strong> sobresalir</strong> por la parte <strong> posterior</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Hasta</strong> un <strong> 10 %</strong> de la longitud del veh&iacute;culo, si la carga es <strong> divisible</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Hasta</strong> un <strong> 15 %</strong> de la longitud del veh&iacute;culo, si es <strong> indivisible</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos veh&iacute;culos, la carga podr&aacute; sobresalir por la parte superior siempre que cumplan con las normas indicadas en el apartado de <em>dimensiones</em>, quedando <strong>prohibido que sobresalga por delante y los laterales</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Le está permitido circular con un turismo si por sus ventanillas laterales sobresale la carga que lleve en el interior del vehículo, como una escalera? Respuesta A: Sí, señalizando debidamente la carga. Respuesta B: Solo si la carga no sobresale más de 30 centímetros. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 90006816,
+      "pregunta": "Una <span title='mercancías, cosas que se transportan.'>carga</span> colocada en la <span title='porta equipajes.'>baca</span> de un turismo, ¿puede <span title='salir por encima del límite.'>sobresalir</span> por los laterales del vehículo?",
+      "foto": 18958,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.4 (5-2.4)",
+      "refLibroRed": "5-2.4",
+      "video_Preg": "tntp1609",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304555",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='indica límite o tope.'>hasta</span> 0,50 metros por cada lateral.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='indica límite o tope.'>hasta</span> 0,25 metros por cada lateral.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, en los turismos no puede <span title='salir por encima del límite.'>sobresalir</span> la <span title='mercancías, cosas que se transportan.'>carga</span> lateralmente.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304555/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=be49cb9412c48eb938e236c0ef1646a9e19e33a61c505cceeb13b4cf5fb6e003",
+      "daily_Preg": "k2NSsqjpByGPX0DZ9O2",
+      "bunny_Preg": "5cf98dc0-f7ee-4323-b009-54d262b9a640",
+      "texts": "<p>En veh&iacute;culos <strong> NO</strong> destinados exclusivamente al transporte de <strong> mercanc&iacute;as</strong> (turismos, autocaravanas, mixtos), la carga&nbsp;podr&aacute; <strong> sobresalir</strong> por la parte <strong> posterior</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Hasta</strong> un <strong> 10 %</strong> de la longitud del veh&iacute;culo, si la carga es <strong> divisible</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Hasta</strong> un <strong> 15 %</strong> de la longitud del veh&iacute;culo, si es <strong> indivisible</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos veh&iacute;culos, la carga podr&aacute; sobresalir por la parte superior siempre que cumplan con las normas indicadas en el apartado de <em>dimensiones</em>, quedando <strong>prohibido que sobresalga por delante y los laterales</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Una carga colocada en la baca de un turismo, ¿puede sobresalir por los laterales del vehículo? Respuesta A: Sí, hasta 0,50 metros por cada lateral. Respuesta B: Sí, hasta 0,25 metros por cada lateral. Respuesta C: No, en los turismos no puede sobresalir la carga lateralmente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100111417,
+      "pregunta": "La <span title='mercancías, cosas que se transportan.'>carga</span> de un turismo, ¿puede <span title='salir por encima del límite.'>sobresalir</span> por los bordes laterales?",
+      "foto": 1190918,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.4 (5-2.4)",
+      "refLibroRed": "5-2.4",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "Solo si la <span title='mercancías, cosas que se transportan.'>carga</span> es <span title='que no se puede separar o dividir, único.'>indivisible</span> y no más de un 10% del <span title='transversal.'>ancho</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='indica límite o tope.'>hasta</span> 0,40 metros por cada lateral.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En veh&iacute;culos <strong> NO</strong> destinados exclusivamente al transporte de <strong> mercanc&iacute;as</strong> (turismos, autocaravanas, mixtos), la carga&nbsp;podr&aacute; <strong> sobresalir</strong> por la parte <strong> posterior</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Hasta</strong> un <strong> 10 %</strong> de la longitud del veh&iacute;culo, si la carga es <strong> divisible</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Hasta</strong> un <strong> 15 %</strong> de la longitud del veh&iacute;culo, si es <strong> indivisible</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos veh&iacute;culos, la carga podr&aacute; sobresalir por la parte superior siempre que cumplan con las normas indicadas en el apartado de <em>dimensiones</em>, quedando <strong>prohibido que sobresalga por delante y los laterales</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: La carga de un turismo, ¿puede sobresalir por los bordes laterales? Respuesta A: Solo si la carga es indivisible y no más de un 10% del ancho del vehículo. Respuesta B: Sí, hasta 0,40 metros por cada lateral. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 7508560,
+      "pregunta": "En los vehículos no destinados <span title='especialmente.'>exclusivamente</span> al <span title='traslado.'>transporte</span> de mercancías, ¿puede <span title='salir por encima del límite.'>sobresalir</span> una <span title='mercancías, cosas que se transportan.'>carga</span> <span title='que no se puede separar o dividir, único.'>indivisible</span> por la parte posterior?",
+      "foto": 190743,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.4 (5-2.4)",
+      "refLibroRed": "5-2.4",
+      "video_Preg": "tntp1611",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304548",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='indica límite o tope.'>hasta</span> un 10 por ciento de la longitud del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='indica límite o tope.'>hasta</span> un 15 por ciento de la longitud del vehículo.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304548/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9c7ac5d94aea99074c7c579a1ee9d8864685b1b0c6ec3aa6470fe7435f2e2d01",
+      "daily_Preg": "k4XNf0XcegQSp4DZ9NM",
+      "bunny_Preg": "7fb0a5cc-8ebe-4609-94a7-8ff0a3a4c6e2",
+      "texts": "<p>En veh&iacute;culos <strong> NO</strong> destinados exclusivamente al transporte de <strong> mercanc&iacute;as</strong> (turismos, autocaravanas, mixtos), la carga&nbsp;podr&aacute; <strong> sobresalir</strong> por la parte <strong> posterior</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Hasta</strong> un <strong> 10 %</strong> de la longitud del veh&iacute;culo, si la carga es <strong> divisible</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Hasta</strong> un <strong> 15 %</strong> de la longitud del veh&iacute;culo, si es <strong> indivisible</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos veh&iacute;culos, la carga podr&aacute; sobresalir por la parte superior siempre que cumplan con las normas indicadas en el apartado de <em>dimensiones</em>, quedando <strong>prohibido que sobresalga por delante y los laterales</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En los vehículos no destinados exclusivamente al transporte de mercancías, ¿puede sobresalir una carga indivisible por la parte posterior? Respuesta A: No. Respuesta B: Sí, hasta un 10 por ciento de la longitud del vehículo. Respuesta C: Sí, hasta un 15 por ciento de la longitud del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    },
+    {
+      "preguntaCodigo": 100058112,
+      "pregunta": "En los vehículos no destinados <span title='especialmente.'>exclusivamente</span> al <span title='traslado.'>transporte</span> de mercancías, ¿podrá <span title='salir por encima del límite.'>sobresalir</span> la <span title='mercancías, cosas que se transportan.'>carga</span> por la parte delantera?",
+      "foto": 1192972,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "05",
+      "mm_subMenu": "10",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 5,
+      "capitulo": 1,
+      "refLibro": "TC 5-2.4 (5-2.4)",
+      "refLibroRed": "5-2.4",
+      "video_Preg": "tntp1611",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "154304548",
+      "refLibroPubli": "tc-5",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='indica límite o tope.'>hasta</span> un 10% de la longitud del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='indica límite o tope.'>hasta</span> un 15% de la longitud del <span title='automóvil, turismo, camión...'>vehículo</span> si la <span title='mercancías, cosas que se transportan.'>carga</span> es indivisible.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/154304548/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=9c7ac5d94aea99074c7c579a1ee9d8864685b1b0c6ec3aa6470fe7435f2e2d01",
+      "daily_Preg": "k4XNf0XcegQSp4DZ9NM",
+      "bunny_Preg": "7fb0a5cc-8ebe-4609-94a7-8ff0a3a4c6e2",
+      "texts": "<p>En veh&iacute;culos <strong> NO</strong> destinados exclusivamente al transporte de <strong> mercanc&iacute;as</strong> (turismos, autocaravanas, mixtos), la carga&nbsp;podr&aacute; <strong> sobresalir</strong> por la parte <strong> posterior</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Hasta</strong> un <strong> 10 %</strong> de la longitud del veh&iacute;culo, si la carga es <strong> divisible</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Hasta</strong> un <strong> 15 %</strong> de la longitud del veh&iacute;culo, si es <strong> indivisible</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos veh&iacute;culos, la carga podr&aacute; sobresalir por la parte superior siempre que cumplan con las normas indicadas en el apartado de <em>dimensiones</em>, quedando <strong>prohibido que sobresalga por delante y los laterales</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En los vehículos no destinados exclusivamente al transporte de mercancías, ¿podrá sobresalir la carga por la parte delantera? Respuesta A: Sí, hasta un 10% de la longitud del vehículo. Respuesta B: No. Respuesta C: Sí, hasta un 15% de la longitud del vehículo si la carga es indivisible.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-5/?v=5_1788346866"
+    }
+  ],
+  "next_tests": [
+    50104,
+    50105,
+    60101
+  ],
+  "numTest": "50103"
+}

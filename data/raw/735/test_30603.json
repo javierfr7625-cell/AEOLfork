@@ -1,0 +1,1458 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "30604"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 320740,
+      "pregunta": "La <span title='signo.'>señal</span> prohíbe <span title='redondo.'>circular</span> a más de 40 km/h. ¿Hasta dónde está prohibido?",
+      "foto": 16408,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Hasta que finalice el <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de curvas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Hasta que finalice la <span title='raya, trazo.'>línea</span> <span title='a lo largo.'>longitudinal</span> continua.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Hasta que encuentre una <span title='signo.'>señal</span> de <span title='terminación, final.'>fin</span> de prohibido adelantar.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-301<br><strong>VELOCIDAD M&Aacute;XIMA </strong><br><br>Prohibici&oacute;n de circular a velocidad superior, expresada en kil&oacute;metros por hora, a la indicada en la se&ntilde;al.</p>\r\n\r\n<p>Obliga desde el lugar en que est&eacute; situada hasta la pr&oacute;xima se&ntilde;al &laquo;Fin de limitaci&oacute;n de velocidad&raquo;, de &laquo;Fin de prohibiciones&raquo; u otra de &laquo;Velocidad m&aacute;xima&raquo;, salvo que est&eacute; colocada en el mismo poste que una se&ntilde;al de advertencia de peligro o en el mismo panel que esta, en cuyo caso la prohibici&oacute;n finaliza cuando termine el peligro se&ntilde;alado.</p>\r\n\r\n<p>Situada en una v&iacute;a sin prioridad, deja de tener vigencia al salir de una intersecci&oacute;n con una v&iacute;a con prioridad.</p>\r\n\r\n<p>Si el l&iacute;mite indicado por la se&ntilde;al coincide con la velocidad m&aacute;xima permitida para el tipo de v&iacute;a, recuerda de forma gen&eacute;rica la prohibici&oacute;n de superarla.</p>",
+      "style": "",
+      "readable": "Pregunta: La señal prohíbe circular a más de 40 km/h. ¿Hasta dónde está prohibido? Respuesta A: Hasta que finalice el tramo de curvas. Respuesta B: Hasta que finalice la línea longitudinal continua. Respuesta C: Hasta que encuentre una señal de fin de prohibido adelantar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 893876,
+      "pregunta": "Si encuentra una <span title='signo.'>señal</span> de <span title='límite máximo o mínimo, prohibición.'>limitación</span> de <span title='rapidez, celeridad.'>velocidad</span> en el mismo <span title='mástil.'>poste</span> que una <span title='signo.'>señal</span> de peligro, ¿hasta cuándo mantendrá la <span title='límite máximo o mínimo, prohibición.'>limitación</span> de <span title='rapidez, celeridad.'>velocidad</span>, como <span title='ley.'>norma</span> general?",
+      "foto": 1195049,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Hasta que encuentre una nueva <span title='signo.'>señal</span> de <span title='límite máximo o mínimo, prohibición.'>limitación</span> de velocidad",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Hasta que termine el <span title='riesgo.'>peligro</span> señalizado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Hasta que encuentre una <span title='signo.'>señal</span> de <span title='terminación, final.'>fin</span> de <span title='límite máximo o mínimo, prohibición.'>limitación</span> de velocidad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-301<br><strong>VELOCIDAD M&Aacute;XIMA </strong><br><br>Prohibici&oacute;n de circular a velocidad superior, expresada en kil&oacute;metros por hora, a la indicada en la se&ntilde;al.</p>\r\n\r\n<p>Obliga desde el lugar en que est&eacute; situada hasta la pr&oacute;xima se&ntilde;al &laquo;Fin de limitaci&oacute;n de velocidad&raquo;, de &laquo;Fin de prohibiciones&raquo; u otra de &laquo;Velocidad m&aacute;xima&raquo;, salvo que est&eacute; colocada en el mismo poste que una se&ntilde;al de advertencia de peligro o en el mismo panel que esta, en cuyo caso la prohibici&oacute;n finaliza cuando termine el peligro se&ntilde;alado.</p>\r\n\r\n<p>Situada en una v&iacute;a sin prioridad, deja de tener vigencia al salir de una intersecci&oacute;n con una v&iacute;a con prioridad.</p>\r\n\r\n<p>Si el l&iacute;mite indicado por la se&ntilde;al coincide con la velocidad m&aacute;xima permitida para el tipo de v&iacute;a, recuerda de forma gen&eacute;rica la prohibici&oacute;n de superarla.</p>",
+      "style": "",
+      "readable": "Pregunta: Si encuentra una señal de limitación de velocidad en el mismo poste que una señal de peligro, ¿hasta cuándo mantendrá la limitación de velocidad, como norma general? Respuesta A: Hasta que encuentre una nueva señal de limitación de velocidad Respuesta B: Hasta que termine el peligro señalizado. Respuesta C: Hasta que encuentre una señal de fin de limitación de velocidad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100058469,
+      "pregunta": "¿Cuándo finaliza la prohibición de <span title='redondo.'>circular</span> a <span title='rapidez, celeridad.'>velocidad</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a la indicada?",
+      "foto": 1194879,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Al <span title='acercarse, entrar.'>llegar</span> a la intersección.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Al <span title='pasar, poner delante de, sobrepasar, superar.'>rebasar</span> la <span title='en pié, derecho, erguido.'>vertical</span> de la próxima <span title='signo.'>señal</span> de \"fin de restricciones\".",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Al <span title='pasar, poner delante de, sobrepasar, superar.'>rebasar</span> la intersección.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-301<br><strong>VELOCIDAD M&Aacute;XIMA </strong><br><br>Prohibici&oacute;n de circular a velocidad superior, expresada en kil&oacute;metros por hora, a la indicada en la se&ntilde;al.</p>\r\n\r\n<p>Obliga desde el lugar en que est&eacute; situada hasta la pr&oacute;xima se&ntilde;al &laquo;Fin de limitaci&oacute;n de velocidad&raquo;, de &laquo;Fin de prohibiciones&raquo; u otra de &laquo;Velocidad m&aacute;xima&raquo;, salvo que est&eacute; colocada en el mismo poste que una se&ntilde;al de advertencia de peligro o en el mismo panel que esta, en cuyo caso la prohibici&oacute;n finaliza cuando termine el peligro se&ntilde;alado.</p>\r\n\r\n<p>Situada en una v&iacute;a sin prioridad, deja de tener vigencia al salir de una intersecci&oacute;n con una v&iacute;a con prioridad.</p>\r\n\r\n<p>Si el l&iacute;mite indicado por la se&ntilde;al coincide con la velocidad m&aacute;xima permitida para el tipo de v&iacute;a, recuerda de forma gen&eacute;rica la prohibici&oacute;n de superarla.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuándo finaliza la prohibición de circular a velocidad superior a la indicada? Respuesta A: Al llegar a la intersección. Respuesta B: Al rebasar la vertical de la próxima señal de \"fin de restricciones\". Respuesta C: Al rebasar la intersección.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 886621,
+      "pregunta": "Estas señales indican la <span title='rapidez, celeridad.'>velocidad</span> máxima...",
+      "foto": 1191092,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "permitida en toda la vía.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "aconsejada en la curva.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "permitida en la curva.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-301<br><strong>VELOCIDAD M&Aacute;XIMA </strong><br><br>Prohibici&oacute;n de circular a velocidad superior, expresada en kil&oacute;metros por hora, a la indicada en la se&ntilde;al.</p>\r\n\r\n<p>Obliga desde el lugar en que est&eacute; situada hasta la pr&oacute;xima se&ntilde;al &laquo;Fin de limitaci&oacute;n de velocidad&raquo;, de &laquo;Fin de prohibiciones&raquo; u otra de &laquo;Velocidad m&aacute;xima&raquo;, salvo que est&eacute; colocada en el mismo poste que una se&ntilde;al de advertencia de peligro o en el mismo panel que esta, en cuyo caso la prohibici&oacute;n finaliza cuando termine el peligro se&ntilde;alado.</p>\r\n\r\n<p>Situada en una v&iacute;a sin prioridad, deja de tener vigencia al salir de una intersecci&oacute;n con una v&iacute;a con prioridad.</p>\r\n\r\n<p>Si el l&iacute;mite indicado por la se&ntilde;al coincide con la velocidad m&aacute;xima permitida para el tipo de v&iacute;a, recuerda de forma gen&eacute;rica la prohibici&oacute;n de superarla.</p>",
+      "style": "",
+      "readable": "Pregunta: Estas señales indican la velocidad máxima... Respuesta A: permitida en toda la vía. Respuesta B: aconsejada en la curva. Respuesta C: permitida en la curva.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 8509554,
+      "pregunta": "A <span title='salir, marchar.'>partir</span> de esta señal...",
+      "foto": 1192210,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "es obligatorio <span title='redondo.'>circular</span> a 40 km/h.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "está prohibido <span title='redondo.'>circular</span> a más de 40 km/h.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "es recomendable no <span title='redondo.'>circular</span> a más de 40 km/h.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-301<br><strong>VELOCIDAD M&Aacute;XIMA </strong><br><br>Prohibici&oacute;n de circular a velocidad superior, expresada en kil&oacute;metros por hora, a la indicada en la se&ntilde;al.</p>\r\n\r\n<p>Obliga desde el lugar en que est&eacute; situada hasta la pr&oacute;xima se&ntilde;al &laquo;Fin de limitaci&oacute;n de velocidad&raquo;, de &laquo;Fin de prohibiciones&raquo; u otra de &laquo;Velocidad m&aacute;xima&raquo;, salvo que est&eacute; colocada en el mismo poste que una se&ntilde;al de advertencia de peligro o en el mismo panel que esta, en cuyo caso la prohibici&oacute;n finaliza cuando termine el peligro se&ntilde;alado.</p>\r\n\r\n<p>Situada en una v&iacute;a sin prioridad, deja de tener vigencia al salir de una intersecci&oacute;n con una v&iacute;a con prioridad.</p>\r\n\r\n<p>Si el l&iacute;mite indicado por la se&ntilde;al coincide con la velocidad m&aacute;xima permitida para el tipo de v&iacute;a, recuerda de forma gen&eacute;rica la prohibici&oacute;n de superarla.</p>",
+      "style": "",
+      "readable": "Pregunta: A partir de esta señal... Respuesta A: es obligatorio circular a 40 km/h. Respuesta B: está prohibido circular a más de 40 km/h. Respuesta C: es recomendable no circular a más de 40 km/h.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 90007864,
+      "pregunta": "En este <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de vía, ¿cuál es la <span title='rapidez, celeridad.'>velocidad</span> máxima?",
+      "foto": 1194191,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La que indica la señalización.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La máxima <span title='común.'>genérica</span> de 90 km/h, para adelantar.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La que indica la señalización, más 20 km/h para adelantar.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-301<br><strong>VELOCIDAD M&Aacute;XIMA </strong><br><br>Prohibici&oacute;n de circular a velocidad superior, expresada en kil&oacute;metros por hora, a la indicada en la se&ntilde;al.</p>\r\n\r\n<p>Obliga desde el lugar en que est&eacute; situada hasta la pr&oacute;xima se&ntilde;al &laquo;Fin de limitaci&oacute;n de velocidad&raquo;, de &laquo;Fin de prohibiciones&raquo; u otra de &laquo;Velocidad m&aacute;xima&raquo;, salvo que est&eacute; colocada en el mismo poste que una se&ntilde;al de advertencia de peligro o en el mismo panel que esta, en cuyo caso la prohibici&oacute;n finaliza cuando termine el peligro se&ntilde;alado.</p>\r\n\r\n<p>Situada en una v&iacute;a sin prioridad, deja de tener vigencia al salir de una intersecci&oacute;n con una v&iacute;a con prioridad.</p>\r\n\r\n<p>Si el l&iacute;mite indicado por la se&ntilde;al coincide con la velocidad m&aacute;xima permitida para el tipo de v&iacute;a, recuerda de forma gen&eacute;rica la prohibici&oacute;n de superarla.</p>",
+      "style": "",
+      "readable": "Pregunta: En este tramo de vía, ¿cuál es la velocidad máxima? Respuesta A: La que indica la señalización. Respuesta B: La máxima genérica de 90 km/h, para adelantar. Respuesta C: La que indica la señalización, más 20 km/h para adelantar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 320266,
+      "pregunta": "Las señales de la imagen, ¿qué indican?",
+      "foto": 1193203,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "03",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Obligan a detenerse y permiten <span title='virar, torcer.'>girar</span> a la derecha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Obligan a detenerse y obligan a <span title='virar, torcer.'>girar</span> a la derecha.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Obligan a detenerse y prohíben <span title='virar, torcer.'>girar</span> a la derecha.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-302<br><strong>GIRO A LA DERECHA PROHIBIDO </strong><br><br>Prohibici&oacute;n de girar a la derecha.</p>",
+      "style": "",
+      "readable": "Pregunta: Las señales de la imagen, ¿qué indican? Respuesta A: Obligan a detenerse y permiten girar a la derecha. Respuesta B: Obligan a detenerse y obligan a girar a la derecha. Respuesta C: Obligan a detenerse y prohíben girar a la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 33500,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica que está prohibido...",
+      "foto": 16225,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "04",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "girar a la <span title='lado izquierdo.'>izquierda</span> y cambiar el sentido.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "girar a la izquierda, solamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "girar a la <span title='lado izquierdo.'>izquierda</span> y a la derecha.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-303<br><strong>GIRO A LA IZQUIERDA PROHIBIDO </strong><br><br>Prohibici&oacute;n de girar a la izquierda. <strong>Incluye</strong>, tambi&eacute;n, <strong>la prohibici&oacute;n del cambio de sentido</strong> de marcha.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica que está prohibido... Respuesta A: girar a la izquierda y cambiar el sentido. Respuesta B: girar a la izquierda, solamente. Respuesta C: girar a la izquierda y a la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 85207280,
+      "pregunta": "¿Qué dirección, de las indicadas, puede <span title='coger.'>tomar</span> el conductor?",
+      "foto": 18671,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "04",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cualquiera de las indicadas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Las direcciones A y B, solamente.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cualquiera, excepto la <span title='orientación, destino.'>dirección</span> C.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-303<br><strong>GIRO A LA IZQUIERDA PROHIBIDO </strong><br><br>Prohibici&oacute;n de girar a la izquierda. <strong>Incluye</strong>, tambi&eacute;n, <strong>la prohibici&oacute;n del cambio de sentido</strong> de marcha.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué dirección, de las indicadas, puede tomar el conductor? Respuesta A: Cualquiera de las indicadas. Respuesta B: Las direcciones A y B, solamente. Respuesta C: Cualquiera, excepto la dirección C.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 320630,
+      "pregunta": "Esta señal, ¿prohíbe cambiar de <span title='orientación, destino.'>dirección</span> a la izquierda?",
+      "foto": 16226,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "05",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, pero no prohíbe <span title='virar, torcer.'>girar</span> a la derecha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque prohíbe <span title='ejecutar, hacer.'>realizar</span> cualquier giro.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-304<br><strong>CAMBIO DE SENTIDO PROHIBIDO</strong><br><br>Prohibici&oacute;n de efectuar la maniobra de cambio de sentido de la marcha.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal, ¿prohíbe cambiar de dirección a la izquierda? Respuesta A: Sí, pero no prohíbe girar a la derecha. Respuesta B: Sí, porque prohíbe realizar cualquier giro. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 320759,
+      "pregunta": "La <span title='signo.'>señal</span> prohíbe...",
+      "foto": 16226,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "05",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "cambiar el <span title='orientación dentro de una dirección.'>sentido</span> de la marcha.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "girar a la derecha.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "girar a la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-304<br><strong>CAMBIO DE SENTIDO PROHIBIDO</strong><br><br>Prohibici&oacute;n de efectuar la maniobra de cambio de sentido de la marcha.</p>",
+      "style": "",
+      "readable": "Pregunta: La señal prohíbe... Respuesta A: cambiar el sentido de la marcha. Respuesta B: girar a la derecha. Respuesta C: girar a la izquierda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 852116434,
+      "pregunta": "A la <span title='visión.'>vista</span> de la señalización, ¿cuándo puede <span title='regresar, tornar;'>volver</span> a adelantar?",
+      "foto": 17405,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "06",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando encuentre la <span title='signo.'>señal</span> de 'Fin de prohibición de adelantamiento', únicamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cuando encuentre la <span title='signo.'>señal</span> de 'Fin de prohibición de adelantamiento' o 'Fin de prohibiciones'.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando encuentre la <span title='signo.'>señal</span> de \"Fin de restricciones\".",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-305<br><strong>ADELANTAMIENTO PROHIBIDO </strong><br><br>Por a&ntilde;adidura a los principios generales sobre adelantamiento, indica la prohibici&oacute;n a todos los veh&iacute;culos de adelantar a los veh&iacute;culos a motor que circulen por la calzada cuando dicha maniobra implique invadir la zona reservada al sentido contrario de circulaci&oacute;n.</p>\r\n\r\n<p>La prohibici&oacute;n se aplica desde el lugar en que est&eacute; situada la se&ntilde;al hasta la siguiente se&ntilde;al de &ldquo;Fin de prohibici&oacute;n de adelantamiento&rdquo; o &ldquo;Fin de prohibiciones&rdquo;.</p>\r\n\r\n<p>Colocada en aquellos lugares donde por norma est&eacute; prohibido el adelantamiento, recuerda de forma gen&eacute;rica la prohibici&oacute;n de efectuar esta maniobra.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: A la vista de la señalización, ¿cuándo puede volver a adelantar? Respuesta A: Cuando encuentre la señal de 'Fin de prohibición de adelantamiento', únicamente. Respuesta B: Cuando encuentre la señal de 'Fin de prohibición de adelantamiento' o 'Fin de prohibiciones'. Respuesta C: Cuando encuentre la señal de \"Fin de restricciones\".",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100058392,
+      "pregunta": "¿Cuándo termina la prohibición de adelantar?",
+      "foto": "1192568",
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "06",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "TNTP1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando rebase la <span title='en pié, derecho, erguido.'>vertical</span> de la <span title='signo.'>señal</span> de “fin de la prohibición de adelantamiento” o “fin de prohibiciones”.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cuando rebase la <span title='en pié, derecho, erguido.'>vertical</span> de la próxima <span title='signo.'>señal</span> de “fin de restricciones”.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando llegue al estrechamiento.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-305<br><strong>ADELANTAMIENTO PROHIBIDO </strong><br><br>Por a&ntilde;adidura a los principios generales sobre adelantamiento, indica la prohibici&oacute;n a todos los veh&iacute;culos de adelantar a los veh&iacute;culos a motor que circulen por la calzada cuando dicha maniobra implique invadir la zona reservada al sentido contrario de circulaci&oacute;n.</p>\r\n\r\n<p>La prohibici&oacute;n se aplica desde el lugar en que est&eacute; situada la se&ntilde;al hasta la siguiente se&ntilde;al de &ldquo;Fin de prohibici&oacute;n de adelantamiento&rdquo; o &ldquo;Fin de prohibiciones&rdquo;.</p>\r\n\r\n<p>Colocada en aquellos lugares donde por norma est&eacute; prohibido el adelantamiento, recuerda de forma gen&eacute;rica la prohibici&oacute;n de efectuar esta maniobra.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuándo termina la prohibición de adelantar? Respuesta A: Cuando rebase la vertical de la señal de “fin de la prohibición de adelantamiento” o “fin de prohibiciones”. Respuesta B: Cuando rebase la vertical de la próxima señal de “fin de restricciones”. Respuesta C: Cuando llegue al estrechamiento.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 116296,
+      "pregunta": "¿Cuándo termina la prohibición de adelantar?",
+      "foto": 18946,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "06",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando se sobrepasa la <span title='signo.'>señal</span> de <span title='terminación, final.'>fin</span> de prohibido adelantar.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cuando se llega a un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> con curvas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando llega a un cruce.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-305<br><strong>ADELANTAMIENTO PROHIBIDO </strong><br><br>Por a&ntilde;adidura a los principios generales sobre adelantamiento, indica la prohibici&oacute;n a todos los veh&iacute;culos de adelantar a los veh&iacute;culos a motor que circulen por la calzada cuando dicha maniobra implique invadir la zona reservada al sentido contrario de circulaci&oacute;n.</p>\r\n\r\n<p>La prohibici&oacute;n se aplica desde el lugar en que est&eacute; situada la se&ntilde;al hasta la siguiente se&ntilde;al de &ldquo;Fin de prohibici&oacute;n de adelantamiento&rdquo; o &ldquo;Fin de prohibiciones&rdquo;.</p>\r\n\r\n<p>Colocada en aquellos lugares donde por norma est&eacute; prohibido el adelantamiento, recuerda de forma gen&eacute;rica la prohibici&oacute;n de efectuar esta maniobra.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuándo termina la prohibición de adelantar? Respuesta A: Cuando se sobrepasa la señal de fin de prohibido adelantar. Respuesta B: Cuando se llega a un tramo con curvas. Respuesta C: Cuando llega a un cruce.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 90007980,
+      "pregunta": "Esta señal, ¿permite a un <span title='autocar, vehículo para transporte colectivo.'>autobús</span> <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a un <span title='vehículo para el transporte de mercancías.'>camión</span> que circula <span title='adelante.'>delante</span> de él?",
+      "foto": 1194743,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "07",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sólo si el <span title='vehículo para el transporte de mercancías.'>camión</span> no supera los 3.500 kg de MMA.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, nunca.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-306<br><strong>ADELANTAMIENTO PROHIBIDO PARA CAMIONES </strong><br><br>Prohibici&oacute;n a los camiones cuya masa m&aacute;xima autorizada exceda de 3.500 kilogramos de adelantar a los veh&iacute;culos a motor que circulen por la calzada, incluso cuando dicha maniobra no implique invadir la zona reservada al sentido contrario de circulaci&oacute;n.</p>\r\n\r\n<p>La prohibici&oacute;n se aplica desde el lugar en que est&eacute; situada la se&ntilde;al hasta la siguiente se&ntilde;al de &ldquo;Fin de prohibici&oacute;n de adelantamiento&rdquo; o &ldquo;Fin de prohibiciones&rdquo;.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal, ¿permite a un autobús adelantar a un camión que circula delante de él? Respuesta A: Sólo si el camión no supera los 3.500 kg de MMA. Respuesta B: No, nunca. Respuesta C: Sí.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 90005624,
+      "pregunta": "A <span title='salir, marchar.'>partir</span> de la señal, el <span title='el que conduce el vehículo.'>conductor</span> de un <span title='vehículo para el transporte de mercancías.'>camión</span> de menos de 3.500 kg de MMA, ¿puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a otros vehículos?",
+      "foto": 1194743,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "07",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No; la <span title='signo.'>señal</span> le prohíbe <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a todo <span title='clase, modelo.'>tipo</span> de vehículos a motor.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, la <span title='signo.'>señal</span> afecta a camiones cuya MMA supere los 3.500 kg.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a vehículos de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-306<br><strong>ADELANTAMIENTO PROHIBIDO PARA CAMIONES </strong><br><br>Prohibici&oacute;n a los camiones cuya masa m&aacute;xima autorizada exceda de 3.500 kilogramos de adelantar a los veh&iacute;culos a motor que circulen por la calzada, incluso cuando dicha maniobra no implique invadir la zona reservada al sentido contrario de circulaci&oacute;n.</p>\r\n\r\n<p>La prohibici&oacute;n se aplica desde el lugar en que est&eacute; situada la se&ntilde;al hasta la siguiente se&ntilde;al de &ldquo;Fin de prohibici&oacute;n de adelantamiento&rdquo; o &ldquo;Fin de prohibiciones&rdquo;.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: A partir de la señal, el conductor de un camión de menos de 3.500 kg de MMA, ¿puede adelantar a otros vehículos? Respuesta A: No; la señal le prohíbe adelantar a todo tipo de vehículos a motor. Respuesta B: Sí, la señal afecta a camiones cuya MMA supere los 3.500 kg. Respuesta C: Solo puede adelantar a vehículos de dos ruedas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 7508551,
+      "pregunta": "Circula con un turismo, ¿le prohíbe esta <span title='signo.'>señal</span> <span title='hacer.'>efectuar</span> un adelantamiento?",
+      "foto": 1194743,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "07",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, la <span title='signo.'>señal</span> sólo prohíbe que se adelante a los camiones por la derecha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, la <span title='signo.'>señal</span> prohíbe <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a todos los vehículos en <span title='común, regular.'>general</span> y especialmente a los camiones.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-306<br><strong>ADELANTAMIENTO PROHIBIDO PARA CAMIONES </strong><br><br>Prohibici&oacute;n a los camiones cuya masa m&aacute;xima autorizada exceda de 3.500 kilogramos de adelantar a los veh&iacute;culos a motor que circulen por la calzada, incluso cuando dicha maniobra no implique invadir la zona reservada al sentido contrario de circulaci&oacute;n.</p>\r\n\r\n<p>La prohibici&oacute;n se aplica desde el lugar en que est&eacute; situada la se&ntilde;al hasta la siguiente se&ntilde;al de &ldquo;Fin de prohibici&oacute;n de adelantamiento&rdquo; o &ldquo;Fin de prohibiciones&rdquo;.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: Circula con un turismo, ¿le prohíbe esta señal efectuar un adelantamiento? Respuesta A: No, la señal sólo prohíbe que se adelante a los camiones por la derecha. Respuesta B: No. Respuesta C: Sí, la señal prohíbe adelantar a todos los vehículos en general y especialmente a los camiones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 90006723,
+      "pregunta": "¿A qué vehículos prohíbe el adelantamiento esta señal?",
+      "foto": 1194743,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "07",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A los camiones de más de 3.500 kg de MMA.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A todos los vehículos de motor, incluidos camiones.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A todos los camiones de menos de 3.500 kg de MMA.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-306<br><strong>ADELANTAMIENTO PROHIBIDO PARA CAMIONES </strong><br><br>Prohibici&oacute;n a los camiones cuya masa m&aacute;xima autorizada exceda de 3.500 kilogramos de adelantar a los veh&iacute;culos a motor que circulen por la calzada, incluso cuando dicha maniobra no implique invadir la zona reservada al sentido contrario de circulaci&oacute;n.</p>\r\n\r\n<p>La prohibici&oacute;n se aplica desde el lugar en que est&eacute; situada la se&ntilde;al hasta la siguiente se&ntilde;al de &ldquo;Fin de prohibici&oacute;n de adelantamiento&rdquo; o &ldquo;Fin de prohibiciones&rdquo;.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿A qué vehículos prohíbe el adelantamiento esta señal? Respuesta A: A los camiones de más de 3.500 kg de MMA. Respuesta B: A todos los vehículos de motor, incluidos camiones. Respuesta C: A todos los camiones de menos de 3.500 kg de MMA.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 826433,
+      "pregunta": "¿Qué le indica la <span title='signo.'>señal</span> en esta <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de <span title='orientación dentro de una dirección.'>sentido</span> único?",
+      "foto": 191014,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "08",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que está prohibida la <span title='inmovilización.'>parada</span> y el <span title='aparcamiento.'>estacionamiento</span> en el <span title='costado.'>lado</span> derecho de la calzada.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que está prohibida la <span title='inmovilización.'>parada</span> en el <span title='costado.'>lado</span> derecho de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que está prohibida la <span title='inmovilización.'>parada</span> y el <span title='aparcamiento.'>estacionamiento</span> en <span title='los dos.'>ambos</span> lados de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-307<br><strong>PARADA Y ESTACIONAMIENTO PROHIBIDO </strong><br><br>Prohibici&oacute;n de parada y estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en el sentido de la marcha.</p>\r\n\r\n<p class=\"MsoNormal\">R-307a</p>\r\n<p class=\"MsoNormal\"><strong>PARADA Y ESTACIONAMIENTO PROHIBIDO HACIA AMBOS LADOS DE LA SE&Ntilde;AL</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de parada y estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre las intersecciones o las se&ntilde;ales R‐307b y R‐307c m&aacute;s pr&oacute;ximas hacia ambos lados de la se&ntilde;al.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-307b</p>\r\n<p class=\"MsoNormal\"><strong>PARADA Y ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de parada y estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐307c m&aacute;s pr&oacute;ximas en el sentido que indica la flecha.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-307c</p>\r\n<p class=\"MsoNormal\"><strong>PARADA Y ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de parada y estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐307b m&aacute;s pr&oacute;ximas en el sentido que indica la flecha.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué le indica la señal en esta vía de sentido único? Respuesta A: Que está prohibida la parada y el estacionamiento en el lado derecho de la calzada. Respuesta B: Que está prohibida la parada en el lado derecho de la calzada. Respuesta C: Que está prohibida la parada y el estacionamiento en ambos lados de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 321191,
+      "pregunta": "A la <span title='visión.'>vista</span> de las señales...",
+      "foto": 1195093,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "08",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "no <span title='existe.'>hay</span> que <span title='acatar, cumplir la norma o indicación.'>obedecer</span> ninguna, están colocadas de <span title='figura, imagen.'>forma</span> antirreglamentaria.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "puedo estacionar, pero no parar.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "no puedo <span title='aparcar.'>estacionar</span> ni parar.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-307<br><strong>PARADA Y ESTACIONAMIENTO PROHIBIDO </strong><br><br>Prohibici&oacute;n de parada y estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en el sentido de la marcha.</p>\r\n\r\n<p class=\"MsoNormal\">R-307a</p>\r\n<p class=\"MsoNormal\"><strong>PARADA Y ESTACIONAMIENTO PROHIBIDO HACIA AMBOS LADOS DE LA SE&Ntilde;AL</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de parada y estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre las intersecciones o las se&ntilde;ales R‐307b y R‐307c m&aacute;s pr&oacute;ximas hacia ambos lados de la se&ntilde;al.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-307b</p>\r\n<p class=\"MsoNormal\"><strong>PARADA Y ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de parada y estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐307c m&aacute;s pr&oacute;ximas en el sentido que indica la flecha.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-307c</p>\r\n<p class=\"MsoNormal\"><strong>PARADA Y ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de parada y estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐307b m&aacute;s pr&oacute;ximas en el sentido que indica la flecha.</p>",
+      "style": "",
+      "readable": "Pregunta: A la vista de las señales... Respuesta A: no hay que obedecer ninguna, están colocadas de forma antirreglamentaria. Respuesta B: puedo estacionar, pero no parar. Respuesta C: no puedo estacionar ni parar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 6747,
+      "pregunta": "¿Qué prohíbe esta <span title='signo.'>señal</span> en el <span title='costado.'>lado</span> de la <span title='zona por donde circulan los vehículos.'>calzada</span> en que esté situada?",
+      "foto": 1195392,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "08",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La <span title='inmovilización.'>parada</span> y el <span title='aparcamiento.'>estacionamiento</span> hacia <span title='los dos.'>ambos</span> lados de la señal.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='inmovilización.'>parada</span> hacia <span title='los dos.'>ambos</span> lados de la señal, pero permite el estacionamiento.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='aparcamiento.'>estacionamiento</span> hacia <span title='los dos.'>ambos</span> lados de la señal, pero permite la parada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-307<br><strong>PARADA Y ESTACIONAMIENTO PROHIBIDO </strong><br><br>Prohibici&oacute;n de parada y estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en el sentido de la marcha.</p>\r\n\r\n<p class=\"MsoNormal\">R-307a</p>\r\n<p class=\"MsoNormal\"><strong>PARADA Y ESTACIONAMIENTO PROHIBIDO HACIA AMBOS LADOS DE LA SE&Ntilde;AL</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de parada y estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre las intersecciones o las se&ntilde;ales R‐307b y R‐307c m&aacute;s pr&oacute;ximas hacia ambos lados de la se&ntilde;al.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-307b</p>\r\n<p class=\"MsoNormal\"><strong>PARADA Y ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de parada y estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐307c m&aacute;s pr&oacute;ximas en el sentido que indica la flecha.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-307c</p>\r\n<p class=\"MsoNormal\"><strong>PARADA Y ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de parada y estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐307b m&aacute;s pr&oacute;ximas en el sentido que indica la flecha.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué prohíbe esta señal en el lado de la calzada en que esté situada? Respuesta A: La parada y el estacionamiento hacia ambos lados de la señal. Respuesta B: La parada hacia ambos lados de la señal, pero permite el estacionamiento. Respuesta C: El estacionamiento hacia ambos lados de la señal, pero permite la parada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 320686,
+      "pregunta": "El lunes a las 9 de la mañana, a <span title='salir, marchar.'>partir</span> del <span title='sitio, espacio, paraje.'>lugar</span> donde se encuentra situada esta señal...",
+      "foto": 191474,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "09",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "está prohibido parar y estacionar.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "se puede parar, pero no estacionar.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "sólo se puede <span title='aparcar.'>estacionar</span> para <span title='abandonar, desistir.'>dejar</span> un paquete.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-308<br><strong>ESTACIONAMIENTO PROHIBIDO </strong><br><br>Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en el sentido de la marcha. No proh&iacute;be la parada.<br><br></p>\r\n\r\n<p class=\"MsoNormal\">R-308c</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA PRIMERA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 1 hasta las 9 horas del d&iacute;a 16. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308d</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA SEGUNDA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 16 hasta las 9 horas del d&iacute;a 1. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308f</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA AMBOS LADOS DE LA SE&Ntilde;AL</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre las intersecciones o las se&ntilde;ales R‐308g y R‐308h m&aacute;s pr&oacute;ximas hacia ambos lados de la se&ntilde;al. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308g</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308h m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308h</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308g m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>",
+      "style": "",
+      "readable": "Pregunta: El lunes a las 9 de la mañana, a partir del lugar donde se encuentra situada esta señal... Respuesta A: está prohibido parar y estacionar. Respuesta B: se puede parar, pero no estacionar. Respuesta C: sólo se puede estacionar para dejar un paquete.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 321422,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe...",
+      "foto": 1191430,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "09",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la <span title='inmovilización.'>parada</span> y estacionamiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "el <span title='aparcamiento.'>estacionamiento</span> desde las 9 horas del día 16 <span title='indica límite o tope.'>hasta</span> las 9 horas del día 1.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la <span title='inmovilización.'>parada</span> los días indicados en la señal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-308<br><strong>ESTACIONAMIENTO PROHIBIDO </strong><br><br>Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en el sentido de la marcha. No proh&iacute;be la parada.<br><br></p>\r\n\r\n<p class=\"MsoNormal\">R-308c</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA PRIMERA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 1 hasta las 9 horas del d&iacute;a 16. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308d</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA SEGUNDA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 16 hasta las 9 horas del d&iacute;a 1. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308f</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA AMBOS LADOS DE LA SE&Ntilde;AL</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre las intersecciones o las se&ntilde;ales R‐308g y R‐308h m&aacute;s pr&oacute;ximas hacia ambos lados de la se&ntilde;al. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308g</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308h m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308h</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308g m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe... Respuesta A: la parada y estacionamiento. Respuesta B: el estacionamiento desde las 9 horas del día 16 hasta las 9 horas del día 1. Respuesta C: la parada los días indicados en la señal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 6870,
+      "pregunta": "¿Qué prohíbe esta señal?",
+      "foto": 1195399,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "09",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La <span title='inmovilización.'>parada</span> hacia el <span title='costado.'>lado</span> de la <span title='signo.'>señal</span> indicado por la flecha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='inmovilización.'>parada</span> y <span title='aparcamiento.'>estacionamiento</span> hacia el <span title='costado.'>lado</span> de la <span title='signo.'>señal</span> indicado por la flecha.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='aparcamiento.'>estacionamiento</span> hacia el <span title='costado.'>lado</span> de la <span title='signo.'>señal</span> indicado por la flecha.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-308<br><strong>ESTACIONAMIENTO PROHIBIDO </strong><br><br>Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en el sentido de la marcha. No proh&iacute;be la parada.<br><br></p>\r\n\r\n<p class=\"MsoNormal\">R-308c</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA PRIMERA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 1 hasta las 9 horas del d&iacute;a 16. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308d</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA SEGUNDA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 16 hasta las 9 horas del d&iacute;a 1. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308f</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA AMBOS LADOS DE LA SE&Ntilde;AL</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre las intersecciones o las se&ntilde;ales R‐308g y R‐308h m&aacute;s pr&oacute;ximas hacia ambos lados de la se&ntilde;al. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308g</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308h m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308h</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308g m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué prohíbe esta señal? Respuesta A: La parada hacia el lado de la señal indicado por la flecha. Respuesta B: La parada y estacionamiento hacia el lado de la señal indicado por la flecha. Respuesta C: El estacionamiento hacia el lado de la señal indicado por la flecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 886037,
+      "pregunta": "La <span title='signo.'>señal</span> prohíbe...",
+      "foto": 16456,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "09",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "parar y <span title='aparcar.'>estacionar</span> la <span title='la de delante.'>primera</span> quincena del mes.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "estacionar la <span title='la de delante.'>primera</span> quincena del mes.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "estacionar durante un <span title='estado del clima.'>tiempo</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 1 <span title='sesenta minutos.'>hora</span> y 15 minutos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-308<br><strong>ESTACIONAMIENTO PROHIBIDO </strong><br><br>Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en el sentido de la marcha. No proh&iacute;be la parada.<br><br></p>\r\n\r\n<p class=\"MsoNormal\">R-308c</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA PRIMERA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 1 hasta las 9 horas del d&iacute;a 16. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308d</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA SEGUNDA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 16 hasta las 9 horas del d&iacute;a 1. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308f</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA AMBOS LADOS DE LA SE&Ntilde;AL</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre las intersecciones o las se&ntilde;ales R‐308g y R‐308h m&aacute;s pr&oacute;ximas hacia ambos lados de la se&ntilde;al. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308g</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308h m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308h</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308g m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>",
+      "style": "",
+      "readable": "Pregunta: La señal prohíbe... Respuesta A: parar y estacionar la primera quincena del mes. Respuesta B: estacionar la primera quincena del mes. Respuesta C: estacionar durante un tiempo superior a 1 hora y 15 minutos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 745154,
+      "pregunta": "¿Cuándo puede <span title='aparcar.'>estacionar</span> a la <span title='visión.'>vista</span> de esta señal?",
+      "foto": 1191430,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "09",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "A <span title='salir, marchar.'>partir</span> de las 9 horas del día 16 y <span title='indica límite o tope.'>hasta</span> las 9 horas del día 1.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A <span title='salir, marchar.'>partir</span> de las 9 horas del día 1 y <span title='indica límite o tope.'>hasta</span> las 9 horas del día 16.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Nunca, <span title='ahora.'>ya</span> que esta <span title='signo.'>señal</span> prohíbe el <span title='aparcamiento.'>estacionamiento</span> permanentemente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-308<br><strong>ESTACIONAMIENTO PROHIBIDO </strong><br><br>Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en el sentido de la marcha. No proh&iacute;be la parada.<br><br></p>\r\n\r\n<p class=\"MsoNormal\">R-308c</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA PRIMERA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 1 hasta las 9 horas del d&iacute;a 16. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308d</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA SEGUNDA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 16 hasta las 9 horas del d&iacute;a 1. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308f</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA AMBOS LADOS DE LA SE&Ntilde;AL</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre las intersecciones o las se&ntilde;ales R‐308g y R‐308h m&aacute;s pr&oacute;ximas hacia ambos lados de la se&ntilde;al. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308g</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308h m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308h</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308g m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuándo puede estacionar a la vista de esta señal? Respuesta A: A partir de las 9 horas del día 16 y hasta las 9 horas del día 1. Respuesta B: A partir de las 9 horas del día 1 y hasta las 9 horas del día 16. Respuesta C: Nunca, ya que esta señal prohíbe el estacionamiento permanentemente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 85210832,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe...",
+      "foto": 16456,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "09",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la <span title='inmovilización.'>parada</span> los días indicados en la señal.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "el <span title='aparcamiento.'>estacionamiento</span> entre la 1 y las 15 horas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "el <span title='aparcamiento.'>estacionamiento</span> desde las 9 horas del día 1 <span title='indica límite o tope.'>hasta</span> las 9 horas del día 16.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-308<br><strong>ESTACIONAMIENTO PROHIBIDO </strong><br><br>Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en el sentido de la marcha. No proh&iacute;be la parada.<br><br></p>\r\n\r\n<p class=\"MsoNormal\">R-308c</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA PRIMERA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 1 hasta las 9 horas del d&iacute;a 16. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308d</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO LA SEGUNDA QUINCENA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, desde las 9 horas del d&iacute;a 16 hasta las 9 horas del d&iacute;a 1. Salvo indicaci&oacute;n en contrario, la prohibici&oacute;n comienza en la vertical de la se&ntilde;al y termina en la intersecci&oacute;n m&aacute;s pr&oacute;xima en sentido de la marcha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308f</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA AMBOS LADOS DE LA SE&Ntilde;AL</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre las intersecciones o las se&ntilde;ales R‐308g y R‐308h m&aacute;s pr&oacute;ximas hacia ambos lados de la se&ntilde;al. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308g</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308h m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">R-308h</p>\r\n<p class=\"MsoNormal\"><strong>ESTACIONAMIENTO PROHIBIDO HACIA EL LADO DE LA SE&Ntilde;AL INDICADO POR LA FLECHA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Prohibici&oacute;n de estacionamiento en el lado de la calzada en que est&eacute; situada la se&ntilde;al, en el tramo comprendido entre la se&ntilde;al y la intersecci&oacute;n o la se&ntilde;al R‐308g m&aacute;s pr&oacute;ximas en el sentido que indica la flecha. No proh&iacute;be la parada.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe... Respuesta A: la parada los días indicados en la señal. Respuesta B: el estacionamiento entre la 1 y las 15 horas. Respuesta C: el estacionamiento desde las 9 horas del día 1 hasta las 9 horas del día 16.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 85209420,
+      "pregunta": "Delante de un vado, esta <span title='signo.'>señal</span> prohíbe...",
+      "foto": 1195271,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "10",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "TNTP1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "únicamente la parada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "solamente el estacionamiento.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la <span title='inmovilización.'>parada</span> y el estacionamiento.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-308 e<br><strong>ESTACIONAMIENTO PROHIBIDO EN VADO </strong><br><br>Proh&iacute;be el estacionamiento delante de un vado.</p>",
+      "style": "",
+      "readable": "Pregunta: Delante de un vado, esta señal prohíbe... Respuesta A: únicamente la parada. Respuesta B: solamente el estacionamiento. Respuesta C: la parada y el estacionamiento.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 826464,
+      "pregunta": "Esta señal...",
+      "foto": 191339,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "11",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "indica que el <span title='aparcamiento.'>estacionamiento</span> tiene duración limitada, y se debe <span title='decir, señalar.'>indicar</span> la <span title='sesenta minutos.'>hora</span> de inicio del <span title='aparcamiento.'>estacionamiento</span>.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "indica que no se puede <span title='aparcar.'>estacionar</span> ni parar en el <span title='costado.'>lado</span> de la <span title='zona por donde circulan los vehículos.'>calzada</span> donde se encuentre la señal.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "indica que no se puede <span title='aparcar.'>estacionar</span> en el <span title='costado.'>lado</span> de la <span title='zona por donde circulan los vehículos.'>calzada</span> donde se encuentre la señal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-309<br><strong>ZONA DE ESTACIONAMIENTO LIMITADO </strong><br><br>Zona de estacionamiento de duraci&oacute;n limitada y obligaci&oacute;n para el conductor de indicar, de forma reglamentaria, la hora del comienzo del estacionamiento. Se podr&aacute; incluir, dentro de la propia se&ntilde;al, en un cartel o en un panel complementario, el tiempo m&aacute;ximo autorizado de estacionamiento y el horario de vigencia de la limitaci&oacute;n. Tambi&eacute;n se podr&aacute; incluir si el estacionamiento est&aacute; sujeto a pago.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal... Respuesta A: indica que el estacionamiento tiene duración limitada, y se debe indicar la hora de inicio del estacionamiento. Respuesta B: indica que no se puede estacionar ni parar en el lado de la calzada donde se encuentre la señal. Respuesta C: indica que no se puede estacionar en el lado de la calzada donde se encuentre la señal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 320754,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica...",
+      "foto": 1193617,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "07",
+      "mm_subPunto": "11",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5 (3-5.2.4)",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "tntp1201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600059",
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de un vado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "que está prohibido <span title='aparcar.'>estacionar</span> en el <span title='costado.'>lado</span> de la <span title='zona por donde circulan los vehículos.'>calzada</span> en el que está situada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "una <span title='espacio, lugar.'>zona</span> de <span title='aparcamiento.'>estacionamiento</span> limitado.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600059/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=de56eca1010e1868b8cb95afe1c4819d4311567f3515e15e95084d963bfdb984",
+      "daily_Preg": "k3aWwNZDuFgYGpDZ9AG",
+      "bunny_Preg": "4b17158c-d871-48bd-b09a-4a87dee3bc5f",
+      "texts": "<p>R-309<br><strong>ZONA DE ESTACIONAMIENTO LIMITADO </strong><br><br>Zona de estacionamiento de duraci&oacute;n limitada y obligaci&oacute;n para el conductor de indicar, de forma reglamentaria, la hora del comienzo del estacionamiento. Se podr&aacute; incluir, dentro de la propia se&ntilde;al, en un cartel o en un panel complementario, el tiempo m&aacute;ximo autorizado de estacionamiento y el horario de vigencia de la limitaci&oacute;n. Tambi&eacute;n se podr&aacute; incluir si el estacionamiento est&aacute; sujeto a pago.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica... Respuesta A: la situación de un vado. Respuesta B: que está prohibido estacionar en el lado de la calzada en el que está situada. Respuesta C: una zona de estacionamiento limitado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    }
+  ],
+  "next_tests": [
+    30604,
+    30605,
+    30701
+  ],
+  "numTest": "30603"
+}

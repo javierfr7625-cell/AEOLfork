@@ -1,0 +1,106 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "70201"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 6999,
+      "pregunta": "¿Está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='redondo.'>circular</span> por una <span title='tramo de carretera que atraviesa una población.'>travesía</span> con un <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='capacidad de moverse.'>movilidad</span> personal?",
+      "foto": 1194829,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "14",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.6 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, está prohibido.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sólo si la <span title='tramo de carretera que atraviesa una población.'>travesía</span> tiene un <span title='solo.'>único</span> <span title='parte de la calzada.'>carril</span> por <span title='orientación dentro de una dirección.'>sentido</span> de circulación.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, a una <span title='rapidez, celeridad.'>velocidad</span> máxima de 25 km/h.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Se han convertido en los <strong>veh&iacute;culos de movilidad</strong> urbana de moda, sobre todo en las grandes ciudades, donde comparten en la mayor&iacute;a de los casos el espacio urbano con el resto de usuarios. Es un veh&iacute;culo especialmente vulnerable en caso de accidente por lo que <strong>el uso del casco es obligatorio</strong>. <strong>Le afectan todas las normas o prohibiciones comunes al resto de veh&iacute;culos</strong> (m&oacute;vil, auriculares, alcohol, drogas, etc.); cabe recordar que <strong>la tasa m&aacute;xima de alcoholemia permitida para menores de edad es 0,0</strong>.</p>\r\n\r\n<p>Como regla general, su <strong>velocidad m&aacute;xima</strong> no debe superar los <strong>25 km/h </strong>y tienen <strong>prohibida la circulaci&oacute;n por aceras, autopistas, autov&iacute;as, traves&iacute;as y por v&iacute;as interurbanas y por t&uacute;neles urbanos,</strong> salvo que se trate de v&iacute;as ciclistas, carriles bici, carriles bici protegidos, pistas bici, sendas ciclables y v&iacute;as en las que est&eacute; prohibida la circulaci&oacute;n de veh&iacute;culos de motor, siempre que no est&eacute; prohibido por la se&ntilde;alizaci&oacute;n.&nbsp;</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Está permitido circular por una travesía con un vehículo de movilidad personal? Respuesta A: No, está prohibido. Respuesta B: Sólo si la travesía tiene un único carril por sentido de circulación. Respuesta C: Sí, a una velocidad máxima de 25 km/h.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    },
+    {
+      "preguntaCodigo": 7067,
+      "pregunta": "Si no existe prohibición expresa, ¿por cuál de estas vías podrá <span title='redondo.'>circular</span> el <span title='el que conduce el vehículo.'>conductor</span> de un <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='capacidad de moverse.'>movilidad</span> personal?",
+      "foto": 1194902,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "07",
+      "mm_subMenu": "01",
+      "mm_punto": "14",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 7,
+      "capitulo": 1,
+      "refLibro": "TC 7.1-4.6 (7-1.4)",
+      "refLibroRed": "7-1.4",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-7-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por una travesía.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Por un <span title='paso subterráneo.'>túnel</span> urbano.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Por una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='conductor de bicicleta.'>ciclista</span> <span title='entre poblaciones.'>interurbana</span> segregada del <span title='circulación.'>tráfico</span> motorizado.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Se han convertido en los <strong>veh&iacute;culos de movilidad</strong> urbana de moda, sobre todo en las grandes ciudades, donde comparten en la mayor&iacute;a de los casos el espacio urbano con el resto de usuarios. Es un veh&iacute;culo especialmente vulnerable en caso de accidente por lo que <strong>el uso del casco es obligatorio</strong>. <strong>Le afectan todas las normas o prohibiciones comunes al resto de veh&iacute;culos</strong> (m&oacute;vil, auriculares, alcohol, drogas, etc.); cabe recordar que <strong>la tasa m&aacute;xima de alcoholemia permitida para menores de edad es 0,0</strong>.</p>\r\n\r\n<p>Como regla general, su <strong>velocidad m&aacute;xima</strong> no debe superar los <strong>25 km/h </strong>y tienen <strong>prohibida la circulaci&oacute;n por aceras, autopistas, autov&iacute;as, traves&iacute;as y por v&iacute;as interurbanas y por t&uacute;neles urbanos,</strong> salvo que se trate de v&iacute;as ciclistas, carriles bici, carriles bici protegidos, pistas bici, sendas ciclables y v&iacute;as en las que est&eacute; prohibida la circulaci&oacute;n de veh&iacute;culos de motor, siempre que no est&eacute; prohibido por la se&ntilde;alizaci&oacute;n.&nbsp;</p>",
+      "style": "",
+      "readable": "Pregunta: Si no existe prohibición expresa, ¿por cuál de estas vías podrá circular el conductor de un vehículo de movilidad personal? Respuesta A: Por una travesía. Respuesta B: Por un túnel urbano. Respuesta C: Por una vía ciclista interurbana segregada del tráfico motorizado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-7-1/?v=5_1788347015"
+    }
+  ],
+  "next_tests": [
+    70201,
+    70202,
+    70203
+  ],
+  "numTest": "70107"
+}

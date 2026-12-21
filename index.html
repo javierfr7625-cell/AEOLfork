@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>
+      try {
+        const stored = localStorage.getItem('aeol_theme');
+        // 'navy' era el antiguo tema azul oscuro, sustituido por el naranja
+        const theme = stored === 'navy' ? 'orange' : stored;
+        document.documentElement.dataset.theme = ['dark', 'orange'].includes(theme) ? theme : 'light';
+      } catch {}
+    </script>
+    <title>AEOLfork</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,1442 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "[\"c\"]",
+    "estado": "1",
+    "nexttest": "10202"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 885173,
+      "pregunta": "Cuando <span title='trayecto, desplazamiento.'>viaje</span> con su mascota, ¿en qué <span title='sitio, espacio, paraje.'>lugar</span> del <span title='automóvil, turismo, camión...'>vehículo</span> podrá situarla para <span title='impedir, eludir.'>evitar</span> que interfiera en la conducción?",
+      "foto": 1194784,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "01",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.1-2 (1-1)",
+      "refLibroRed": "1-1",
+      "video_Preg": "tntp0105",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147089434",
+      "refLibroPubli": "tc-1-1",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "En el <span title='silla, sillón, plaza.'>asiento</span> delantero <span title='ahora.'>ya</span> que si dispone de <span title='bolsa o globo que se hincha.'>airbag</span> <span title='de frente.'>frontal</span> estará doblemente protegida.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Donde no comprometa su <span title='control, protección.'>seguridad</span> ni la del <span title='lo que queda.'>resto</span> de pasajeros, <span title='también.'>además</span> de <span title='circular, caminar, desplazarse.'>ir</span> sujeta con el <span title='mecanismo, elemento.'>dispositivo</span> adecuado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En los asientos traseros sujeta con el <span title='cinta de seguridad de los asientos del vehículo.'>cinturón</span> de <span title='control, protección.'>seguridad</span> como un <span title='viajero, ocupante.'>pasajero</span> más.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147089434/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=15b51cbb8d9218eb5fd0796d67fd6f7e37632400cbbcbb1bc383ff42e2717378",
+      "daily_Preg": "kFqJ5q60Cq1lnoDZ9EQ",
+      "bunny_Preg": "755e9ad4-c2ae-453b-9462-c86b8a999444",
+      "texts": "<p>Mantener su propia <strong> libertad de movimientos</strong>, el campo necesario de <strong> visi&oacute;n </strong>(180&ordm; con el parabrisas seco y limpio) y la <strong> atenci&oacute;n permanente a la conducci&oacute;n</strong>, que garanticen su propia seguridad, la del resto de los ocupantes del veh&iacute;culo y la de los dem&aacute;s usuarios de la v&iacute;a. A estos efectos, deber&aacute; cuidar especialmente de <strong> mantener la posici&oacute;n adecuada</strong><strong> </strong> y que la mantengan el resto de los <strong> pasajeros</strong>, y la adecuada <strong> colocaci&oacute;n de los objetos o animales</strong><strong> </strong> transportados para que <strong> no haya interferencia</strong><strong> </strong> entre el conductor y cualquiera de ellos.<br><br>Se considera <strong> incompatible con la obligatoria atenci&oacute;n permanente a la conducci&oacute;n</strong> el uso por el conductor con el veh&iacute;culo en movimiento de dispositivos tales como <strong> pantallas con acceso a internet, monitores de televisi&oacute;n y reproductores de v&iacute;deo o DVD</strong>. Se except&uacute;an, a estos efectos, el uso de monitores que est&eacute;n a la vista del conductor y cuya utilizaci&oacute;n sea necesaria para la visi&oacute;n de acceso o bajada de peatones o para la visi&oacute;n en veh&iacute;culos con c&aacute;mara de maniobras traseras, as&iacute; como el dispositivo GPS (el conductor <strong> no podr&aacute; manipular el GPS</strong> mientras el veh&iacute;culo est&eacute; en <strong> movimiento</strong>).</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando viaje con su mascota, ¿en qué lugar del vehículo podrá situarla para evitar que interfiera en la conducción? Respuesta A: En el asiento delantero ya que si dispone de airbag frontal estará doblemente protegida. Respuesta B: Donde no comprometa su seguridad ni la del resto de pasajeros, además de ir sujeta con el dispositivo adecuado. Respuesta C: En los asientos traseros sujeta con el cinturón de seguridad como un pasajero más.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-1/?v=5_1788332713"
+    },
+    {
+      "preguntaCodigo": 852114238,
+      "pregunta": "¿Cuál es la parte de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='dedicada.'>destinada</span> a la <span title='movimiento.'>circulación</span> de turismos?",
+      "foto": 17081,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "01",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-1 (1-2.1)",
+      "refLibroRed": "1-2.1",
+      "video_Preg": "tntp0201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596299",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La mediana.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La calzada.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El arcén.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596299/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=78472bb9b3c85fa1dfe795f70b6045c63dc5370e157674b3276d6ba246edbd6d",
+      "daily_Preg": "k6JggTbO5BGZBRDZ9C4",
+      "bunny_Preg": "1ce875b7-58f6-454b-ad50-dfad4aa1b6eb",
+      "texts": "<ul>\r\n<li><strong>Plataforma</strong>: es el espacio que forman la calzada y los arcenes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Berma</strong>: franja longitudinal no pavimentada comprendida entre el borde exterior del arc&eacute;n y la cuneta o talud. Puede estar afirmada o no. Se utiliza, entre otras razones, para alojar sistemas de contenci&oacute;n de veh&iacute;culos y elementos de la se&ntilde;alizaci&oacute;n vertical.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Calzada</strong>: parte de la v&iacute;a destinada a la <strong> circulaci&oacute;n de veh&iacute;culos</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Cuneta</strong>: elemento lineal cuya funci&oacute;n es conducir el agua a modo de canal. Generalmente es longitudinal al trazado.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Carril</strong>: posible subdivisi&oacute;n de la calzada que <strong> permite el paso</strong> de una fila <strong> de autom&oacute;viles que no son motocicletas</strong> (independientemente de que existan o no l&iacute;neas longitudinales).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arcenes</strong>: parte <strong> no</strong> destinada a la circulaci&oacute;n de <strong> autom&oacute;viles</strong>, salvo en casos especiales.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Mediana</strong>: Franja longitudinal situada entre dos plataformas separadas, no destinada a la circulaci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Zona peatonal</strong>: parte de la calle, elevada o delimitada de otra forma, reservada al tr&aacute;nsito y estancia prioritarios de los peatones. Se incluyen en esta definici&oacute;n las aceras, plazas, bulevares, paseos, andenes y dem&aacute;s zonas similares.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Acera:</strong> Zona longitudinal de la carretera, elevada o no, <strong> destinada al tr&aacute;nsito de peatones</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Zona con plataforma &uacute;nica de calzada y acera</strong>. Zona especialmente dise&ntilde;ada y acondicionada para favorecer el tr&aacute;nsito peatonal. En ella el peat&oacute;n goza de prioridad de paso en cualquier punto de la calzada. En estas zonas se reduce al m&iacute;nimo la se&ntilde;alizaci&oacute;n horizontal y vertical.&nbsp;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Zona o &aacute;rea de prioridad residencial</strong>. &Aacute;rea delimitada y regulada por la Autoridad municipal en la que, con objeto de mantener el uso sostenible de la misma, se introducen medidas de restricci&oacute;n de acceso o de circulaci&oacute;n a veh&iacute;culos de vecinos no residentes, y otras que favorezcan el citado uso.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Camino o ruta escolar seguro</strong>. Conjunto de v&iacute;as acondicionadas por la autoridad competente para favorecer que los ni&ntilde;os y ni&ntilde;as se trasladen a los centros escolares caminando, en transporte p&uacute;blico o utilizando medios de movilidad no motorizados. Se podr&aacute;n establecer se&ntilde;ales, marcas viales o paneles de informaci&oacute;n, as&iacute; como limitaciones de velocidad espec&iacute;ficas y restricciones a los veh&iacute;culos a motor.&nbsp;</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Isleta:</strong> zona elevada o delimitada de la calzada, normalmente en las intersecciones, cuya finalidad es canalizar el tr&aacute;fico.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Refugio:</strong> zona peatonal situada en la calzada y protegida del tr&aacute;fico rodado.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuál es la parte de la vía destinada a la circulación de turismos? Respuesta A: La mediana. Respuesta B: La calzada. Respuesta C: El arcén.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 893247,
+      "pregunta": "Como <span title='ley.'>norma</span> general, ¿cómo se denomina el <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de <span title='vía interurbana.'>carretera</span> que discurre por poblado?",
+      "foto": 190669,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "03",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-2.1 (1-2.2)",
+      "refLibroRed": "1-2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Autovía.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Carretera convencional.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Travesía.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Dentro de poblado = v&iacute;a urbana o traves&iacute;a </strong></p>\r\n\r\n<ul>\r\n<li><strong>V&iacute;a urbana</strong>: todas las v&iacute;as de una poblaci&oacute;n excepto las traves&iacute;as.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Traves&iacute;a</strong>: tramo de <strong> carretera</strong> que discurre <strong> por poblado</strong>, excepto que tenga una alternativa viaria o variante a la cual tiene acceso.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, ¿cómo se denomina el tramo de carretera que discurre por poblado? Respuesta A: Autovía. Respuesta B: Carretera convencional. Respuesta C: Travesía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100087131,
+      "pregunta": "Los peatones, ¿pueden <span title='redondo.'>circular</span> por una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='conductor de bicicleta.'>ciclista</span> que se encuentra <span title='correctamente.'>debidamente</span> señalizada <span title='encima.'>sobre</span> la acera?",
+      "foto": 1194922,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "04",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-2.2 (1-2.2)",
+      "refLibroRed": "1-2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='ahora.'>ya</span> que la <span title='camino para los peatones.'>acera</span> es una <span title='espacio, lugar.'>zona</span> peatonal.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No; es una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> reservada para conductores de ciclos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo para cruzarla, incluso en lugares que no esté señalizado para ello.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li><strong>V&iacute;a ciclista*</strong>: V&iacute;a espec&iacute;ficamente acondicionada para el tr&aacute;fico de ciclos, con la se&ntilde;alizaci&oacute;n horizontal y vertical correspondiente, y cuyo ancho permite el paso seguro de estos veh&iacute;culos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Carril-bici*</strong>: Es la v&iacute;a ciclista que discurre adosada a la calzada, en un solo sentido o en doble sentido.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Carril-bici protegido*</strong>: Es el carril-bici provisto de elementos laterales que lo separan f&iacute;sicamente del resto de la calzada y&nbsp;de la acera.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Acera-bici*</strong>: V&iacute;a ciclista se&ntilde;alizada sobre la acera y reservada para conductores de ciclos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Pista-bici</strong>: V&iacute;a ciclista segregada del tr&aacute;fico motorizado, con trazado independiente de las carreteras.</li>\r\n</ul>\r\n\r\n<p>*La circulaci&oacute;n de otros veh&iacute;culos deber&aacute; estar autorizada por la autoridad competente en materia de regulaci&oacute;n, ordenaci&oacute;n y gesti&oacute;n del tr&aacute;fico, con la se&ntilde;alizaci&oacute;n que lo indique.&nbsp;</p>",
+      "style": "",
+      "readable": "Pregunta: Los peatones, ¿pueden circular por una vía ciclista que se encuentra debidamente señalizada sobre la acera? Respuesta A: Sí, ya que la acera es una zona peatonal. Respuesta B: No; es una vía reservada para conductores de ciclos. Respuesta C: Solo para cruzarla, incluso en lugares que no esté señalizado para ello.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 6185,
+      "pregunta": "¿Está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='redondo.'>circular</span> por una <span title='tipo de carretera con dos calzadas.'>autovía</span> con un <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='tirar de algo.'>tracción</span> animal?",
+      "foto": 1193675,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-2.2 (1-2.2)",
+      "refLibroRed": "1-2.2",
+      "video_Preg": "tntp0203",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596307",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que sea para acceder a las propiedades colindantes.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, sin <span title='pasar, poner delante de, sobrepasar, superar.'>rebasar</span> los límites de <span title='rapidez, celeridad.'>velocidad</span> máximos establecidos para dicha vía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596307/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=732bb64bebbc53fcaec40d537024758d10743f25e07e426b0fbd41b91080728d",
+      "daily_Preg": "k61brhfmqrkU2FDZ9C6",
+      "bunny_Preg": "5c43d77a-e4f3-4498-bd30-918d10e19f21",
+      "texts": "<p>Se permite circular por autopistas y autov&iacute;as a:</p>\r\n\r\n<ul>\r\n<li>Todos los autom&oacute;viles capaces de alcanzar en llano la velocidad de 60 km/h.</li>\r\n<li>Los veh&iacute;culos especiales:\r\n<ul>\r\n<li>si <strong>superan </strong>las masas y dimensiones establecidas, si lo <strong>indica </strong>su <strong>autorizaci&oacute;n especial</strong>.</li>\r\n<li>si <strong>no superan</strong> dichas masas o dimensiones, si pueden <strong>superar</strong> <strong>en llano </strong>los 60 km/h.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<p>Se <strong>proh&iacute;be </strong>su utilizaci&oacute;n a los ciclos*, ciclomotores y ciclos de motor, veh&iacute;culos para personas de movilidad reducida, peatones, animales, veh&iacute;culos de tracci&oacute;n animal y veh&iacute;culos de movilidad personal (VMP).</p>\r\n\r\n<p><em>* Los ciclistas <strong>mayores de 14 a&ntilde;os</strong> podr&aacute;n <strong>circular </strong>por los <strong>arcenes </strong>de las <strong>autov&iacute;as</strong>, <strong>salvo </strong>que en la entrada se encuentren con la se&ntilde;al de <strong>prohibici&oacute;n</strong>.</em></p>\r\n\r\n<p>Las&nbsp;<strong>autopistas y autov&iacute;as tambi&eacute;n pueden discurrir por poblado.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Está permitido circular por una autovía con un vehículo de tracción animal? Respuesta A: Sí, siempre que sea para acceder a las propiedades colindantes. Respuesta B: Sí, sin rebasar los límites de velocidad máximos establecidos para dicha vía. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 6773,
+      "pregunta": "Por una <span title='tipo de carretera con dos calzadas.'>autopista</span> que transcurre <span title='adentro, en el interior.'>dentro</span> de poblado, ¿está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='redondo.'>circular</span> con un <span title='automóvil, turismo, camión...'>vehículo</span> que tiene prohibida su <span title='movimiento.'>circulación</span> por autovías y autopistas?",
+      "foto": 1194103,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-2.2 (1-2.2)",
+      "refLibroRed": "1-2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No; es una <span title='falta, delito.'>infracción</span> que puede <span title='formar parte de.'>ser</span> sancionada.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, y el <span title='el que conduce el vehículo.'>conductor</span> perderá 3 puntos de su <span title='autorización, carné.'>permiso</span> de conducción.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que la <span title='tipo de carretera con dos calzadas.'>autopista</span> transcurra <span title='especialmente.'>exclusivamente</span> <span title='adentro, en el interior.'>dentro</span> de poblado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Se permite circular por autopistas y autov&iacute;as a:</p>\r\n\r\n<ul>\r\n<li>Todos los autom&oacute;viles capaces de alcanzar en llano la velocidad de 60 km/h.</li>\r\n<li>Los veh&iacute;culos especiales:\r\n<ul>\r\n<li>si <strong>superan </strong>las masas y dimensiones establecidas, si lo <strong>indica </strong>su <strong>autorizaci&oacute;n especial</strong>.</li>\r\n<li>si <strong>no superan</strong> dichas masas o dimensiones, si pueden <strong>superar</strong> <strong>en llano </strong>los 60 km/h.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<p>Se <strong>proh&iacute;be </strong>su utilizaci&oacute;n a los ciclos*, ciclomotores y ciclos de motor, veh&iacute;culos para personas de movilidad reducida, peatones, animales, veh&iacute;culos de tracci&oacute;n animal y veh&iacute;culos de movilidad personal (VMP).</p>\r\n\r\n<p><em>* Los ciclistas <strong>mayores de 14 a&ntilde;os</strong> podr&aacute;n <strong>circular </strong>por los <strong>arcenes </strong>de las <strong>autov&iacute;as</strong>, <strong>salvo </strong>que en la entrada se encuentren con la se&ntilde;al de <strong>prohibici&oacute;n</strong>.</em></p>\r\n\r\n<p>Las&nbsp;<strong>autopistas y autov&iacute;as tambi&eacute;n pueden discurrir por poblado.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Por una autopista que transcurre dentro de poblado, ¿está permitido circular con un vehículo que tiene prohibida su circulación por autovías y autopistas? Respuesta A: No; es una infracción que puede ser sancionada. Respuesta B: No, y el conductor perderá 3 puntos de su permiso de conducción. Respuesta C: Sí, siempre que la autopista transcurra exclusivamente dentro de poblado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 6017,
+      "pregunta": "Los conductores de bicicletas mayores de 14 años, ¿pueden <span title='redondo.'>circular</span> por los arcenes de las autovías?",
+      "foto": 1194420,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-2.2 (1-2.2)",
+      "refLibroRed": "1-2.2",
+      "video_Preg": "tntp0203",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596307",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, porque está prohibida en todo <span title='ocasión, situación, circunstancia.'>caso</span> la <span title='movimiento.'>circulación</span> de bicicletas por autopistas y autovías.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, salvo que se prohíba su <span title='entrada, paso, puerta.'>acceso</span> mediante la señalización.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que se trate de una <span title='vehículo de dos ruedas y pedales.'>bicicleta</span> con asistencia al pedaleo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596307/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=732bb64bebbc53fcaec40d537024758d10743f25e07e426b0fbd41b91080728d",
+      "daily_Preg": "k61brhfmqrkU2FDZ9C6",
+      "bunny_Preg": "5c43d77a-e4f3-4498-bd30-918d10e19f21",
+      "texts": "<p>Se permite circular por autopistas y autov&iacute;as a:</p>\r\n\r\n<ul>\r\n<li>Todos los autom&oacute;viles capaces de alcanzar en llano la velocidad de 60 km/h.</li>\r\n<li>Los veh&iacute;culos especiales:\r\n<ul>\r\n<li>si <strong>superan </strong>las masas y dimensiones establecidas, si lo <strong>indica </strong>su <strong>autorizaci&oacute;n especial</strong>.</li>\r\n<li>si <strong>no superan</strong> dichas masas o dimensiones, si pueden <strong>superar</strong> <strong>en llano </strong>los 60 km/h.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<p>Se <strong>proh&iacute;be </strong>su utilizaci&oacute;n a los ciclos*, ciclomotores y ciclos de motor, veh&iacute;culos para personas de movilidad reducida, peatones, animales, veh&iacute;culos de tracci&oacute;n animal y veh&iacute;culos de movilidad personal (VMP).</p>\r\n\r\n<p><em>* Los ciclistas <strong>mayores de 14 a&ntilde;os</strong> podr&aacute;n <strong>circular </strong>por los <strong>arcenes </strong>de las <strong>autov&iacute;as</strong>, <strong>salvo </strong>que en la entrada se encuentren con la se&ntilde;al de <strong>prohibici&oacute;n</strong>.</em></p>\r\n\r\n<p>Las&nbsp;<strong>autopistas y autov&iacute;as tambi&eacute;n pueden discurrir por poblado.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Los conductores de bicicletas mayores de 14 años, ¿pueden circular por los arcenes de las autovías? Respuesta A: No, porque está prohibida en todo caso la circulación de bicicletas por autopistas y autovías. Respuesta B: Sí, salvo que se prohíba su acceso mediante la señalización. Respuesta C: Sí, siempre que se trate de una bicicleta con asistencia al pedaleo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 852114163,
+      "pregunta": "¿Por qué <span title='clase, modelo.'>tipo</span> de vías tienen prohibida la <span title='movimiento.'>circulación</span> los ciclomotores?",
+      "foto": 1192203,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-2.2 (1-2.2)",
+      "refLibroRed": "1-2.2",
+      "video_Preg": "tntp0203",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596307",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por todas las vías situadas fuera de poblado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Por las autopistas y autovías.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Por las carreteras convencionales sin arcén.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596307/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=732bb64bebbc53fcaec40d537024758d10743f25e07e426b0fbd41b91080728d",
+      "daily_Preg": "k61brhfmqrkU2FDZ9C6",
+      "bunny_Preg": "5c43d77a-e4f3-4498-bd30-918d10e19f21",
+      "texts": "<p>Se permite circular por autopistas y autov&iacute;as a:</p>\r\n\r\n<ul>\r\n<li>Todos los autom&oacute;viles capaces de alcanzar en llano la velocidad de 60 km/h.</li>\r\n<li>Los veh&iacute;culos especiales:\r\n<ul>\r\n<li>si <strong>superan </strong>las masas y dimensiones establecidas, si lo <strong>indica </strong>su <strong>autorizaci&oacute;n especial</strong>.</li>\r\n<li>si <strong>no superan</strong> dichas masas o dimensiones, si pueden <strong>superar</strong> <strong>en llano </strong>los 60 km/h.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<p>Se <strong>proh&iacute;be </strong>su utilizaci&oacute;n a los ciclos*, ciclomotores y ciclos de motor, veh&iacute;culos para personas de movilidad reducida, peatones, animales, veh&iacute;culos de tracci&oacute;n animal y veh&iacute;culos de movilidad personal (VMP).</p>\r\n\r\n<p><em>* Los ciclistas <strong>mayores de 14 a&ntilde;os</strong> podr&aacute;n <strong>circular </strong>por los <strong>arcenes </strong>de las <strong>autov&iacute;as</strong>, <strong>salvo </strong>que en la entrada se encuentren con la se&ntilde;al de <strong>prohibici&oacute;n</strong>.</em></p>\r\n\r\n<p>Las&nbsp;<strong>autopistas y autov&iacute;as tambi&eacute;n pueden discurrir por poblado.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Por qué tipo de vías tienen prohibida la circulación los ciclomotores? Respuesta A: Por todas las vías situadas fuera de poblado. Respuesta B: Por las autopistas y autovías. Respuesta C: Por las carreteras convencionales sin arcén.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 884950,
+      "pregunta": "Los conductores de bicicletas, ¿pueden <span title='redondo.'>circular</span> por los arcenes de las autopistas?",
+      "foto": 17513,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-2.2 (1-2.2)",
+      "refLibroRed": "1-2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, cuando sean mayores de 14 años.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, siempre.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Se permite circular por autopistas y autov&iacute;as a:</p>\r\n\r\n<ul>\r\n<li>Todos los autom&oacute;viles capaces de alcanzar en llano la velocidad de 60 km/h.</li>\r\n<li>Los veh&iacute;culos especiales:\r\n<ul>\r\n<li>si <strong>superan </strong>las masas y dimensiones establecidas, si lo <strong>indica </strong>su <strong>autorizaci&oacute;n especial</strong>.</li>\r\n<li>si <strong>no superan</strong> dichas masas o dimensiones, si pueden <strong>superar</strong> <strong>en llano </strong>los 60 km/h.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<p>Se <strong>proh&iacute;be </strong>su utilizaci&oacute;n a los ciclos*, ciclomotores y ciclos de motor, veh&iacute;culos para personas de movilidad reducida, peatones, animales, veh&iacute;culos de tracci&oacute;n animal y veh&iacute;culos de movilidad personal (VMP).</p>\r\n\r\n<p><em>* Los ciclistas <strong>mayores de 14 a&ntilde;os</strong> podr&aacute;n <strong>circular </strong>por los <strong>arcenes </strong>de las <strong>autov&iacute;as</strong>, <strong>salvo </strong>que en la entrada se encuentren con la se&ntilde;al de <strong>prohibici&oacute;n</strong>.</em></p>\r\n\r\n<p>Las&nbsp;<strong>autopistas y autov&iacute;as tambi&eacute;n pueden discurrir por poblado.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Los conductores de bicicletas, ¿pueden circular por los arcenes de las autopistas? Respuesta A: Sí, cuando sean mayores de 14 años. Respuesta B: Sí, siempre. Respuesta C: No, en ningún caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 90006589,
+      "pregunta": "Se prohíbe <span title='redondo.'>circular</span> por autopistas a los...",
+      "foto": 5224,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-2.2 (1-2.2)",
+      "refLibroRed": "1-2.2",
+      "video_Preg": "tntp0203",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596307",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "vehículos que no sean capaces de alcanzar en <span title='plano, liso.'>llano</span> 60 km/h.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "vehículos con remolque.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "vehículos que transporten <span title='cosas.'>mercancías</span> peligrosas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596307/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=732bb64bebbc53fcaec40d537024758d10743f25e07e426b0fbd41b91080728d",
+      "daily_Preg": "k61brhfmqrkU2FDZ9C6",
+      "bunny_Preg": "5c43d77a-e4f3-4498-bd30-918d10e19f21",
+      "texts": "<p>Se permite circular por autopistas y autov&iacute;as a:</p>\r\n\r\n<ul>\r\n<li>Todos los autom&oacute;viles capaces de alcanzar en llano la velocidad de 60 km/h.</li>\r\n<li>Los veh&iacute;culos especiales:\r\n<ul>\r\n<li>si <strong>superan </strong>las masas y dimensiones establecidas, si lo <strong>indica </strong>su <strong>autorizaci&oacute;n especial</strong>.</li>\r\n<li>si <strong>no superan</strong> dichas masas o dimensiones, si pueden <strong>superar</strong> <strong>en llano </strong>los 60 km/h.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<p>Se <strong>proh&iacute;be </strong>su utilizaci&oacute;n a los ciclos*, ciclomotores y ciclos de motor, veh&iacute;culos para personas de movilidad reducida, peatones, animales, veh&iacute;culos de tracci&oacute;n animal y veh&iacute;culos de movilidad personal (VMP).</p>\r\n\r\n<p><em>* Los ciclistas <strong>mayores de 14 a&ntilde;os</strong> podr&aacute;n <strong>circular </strong>por los <strong>arcenes </strong>de las <strong>autov&iacute;as</strong>, <strong>salvo </strong>que en la entrada se encuentren con la se&ntilde;al de <strong>prohibici&oacute;n</strong>.</em></p>\r\n\r\n<p>Las&nbsp;<strong>autopistas y autov&iacute;as tambi&eacute;n pueden discurrir por poblado.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Se prohíbe circular por autopistas a los... Respuesta A: vehículos que no sean capaces de alcanzar en llano 60 km/h. Respuesta B: vehículos con remolque. Respuesta C: vehículos que transporten mercancías peligrosas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 320357,
+      "pregunta": "No pueden <span title='redondo.'>circular</span> por autopista...",
+      "foto": 1193259,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "05",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-2.2 (1-2.2)",
+      "refLibroRed": "1-2.2",
+      "video_Preg": "tntp0203",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596307",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "los camiones de más de 3.500 kg de MMA.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "las motocicletas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "los ciclomotores.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596307/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=732bb64bebbc53fcaec40d537024758d10743f25e07e426b0fbd41b91080728d",
+      "daily_Preg": "k61brhfmqrkU2FDZ9C6",
+      "bunny_Preg": "5c43d77a-e4f3-4498-bd30-918d10e19f21",
+      "texts": "<p>Se permite circular por autopistas y autov&iacute;as a:</p>\r\n\r\n<ul>\r\n<li>Todos los autom&oacute;viles capaces de alcanzar en llano la velocidad de 60 km/h.</li>\r\n<li>Los veh&iacute;culos especiales:\r\n<ul>\r\n<li>si <strong>superan </strong>las masas y dimensiones establecidas, si lo <strong>indica </strong>su <strong>autorizaci&oacute;n especial</strong>.</li>\r\n<li>si <strong>no superan</strong> dichas masas o dimensiones, si pueden <strong>superar</strong> <strong>en llano </strong>los 60 km/h.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<p>Se <strong>proh&iacute;be </strong>su utilizaci&oacute;n a los ciclos*, ciclomotores y ciclos de motor, veh&iacute;culos para personas de movilidad reducida, peatones, animales, veh&iacute;culos de tracci&oacute;n animal y veh&iacute;culos de movilidad personal (VMP).</p>\r\n\r\n<p><em>* Los ciclistas <strong>mayores de 14 a&ntilde;os</strong> podr&aacute;n <strong>circular </strong>por los <strong>arcenes </strong>de las <strong>autov&iacute;as</strong>, <strong>salvo </strong>que en la entrada se encuentren con la se&ntilde;al de <strong>prohibici&oacute;n</strong>.</em></p>\r\n\r\n<p>Las&nbsp;<strong>autopistas y autov&iacute;as tambi&eacute;n pueden discurrir por poblado.</strong></p>",
+      "style": "",
+      "readable": "Pregunta: No pueden circular por autopista... Respuesta A: los camiones de más de 3.500 kg de MMA. Respuesta B: las motocicletas. Respuesta C: los ciclomotores.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 321170,
+      "pregunta": "En una <span title='recodo.'>curva</span> de reducida visibilidad, se debe...",
+      "foto": 5211,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "frenar en toda la curva.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "circular lo más cerca <span title='realizable, alcanzable.'>posible</span> del <span title='límite, filo.'>borde</span> derecho de la calzada.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "pisar el <span title='sistema de conexión y desconexión del movimiento.'>embrague</span> en toda la curva.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Como <strong>norma general</strong>, se circular&aacute; por la <strong>calzada </strong>y <strong>no </strong>por el <strong>arc&eacute;n</strong>, <strong>salvo </strong>por razones de <strong>emergencia</strong>. Adem&aacute;s, y <strong>especialmente </strong>en <strong>curvas </strong>y <strong>cambios de rasante de visibilidad reducida</strong>, se deber&aacute; circular:</p>\r\n\r\n<ul>\r\n<li>Lo m&aacute;s cerca posible del <strong> borde derecho</strong> de la calzada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Manteniendo la <strong> separaci&oacute;n lateral</strong> adecuada con los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejando <strong> completamente</strong> <strong> libre</strong> la parte reservada al <strong> sentido contrario</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, el conductor de <strong>un veh&iacute;culo especial con MMA superior a 3.500 kg o de cualquier autom&oacute;vil</strong>, deber&aacute; cumplir las reglas que se citan en los apartados siguientes.</p>",
+      "style": "",
+      "readable": "Pregunta: En una curva de reducida visibilidad, se debe... Respuesta A: frenar en toda la curva. Respuesta B: circular lo más cerca posible del borde derecho de la calzada. Respuesta C: pisar el embrague en toda la curva.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 884574,
+      "pregunta": "En esta carretera, ¿está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='redondo.'>circular</span> por el <span title='medio.'>centro</span> de la calzada?",
+      "foto": 1193588,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque no <span title='existe.'>hay</span> <span title='signo.'>señal</span> alguna que lo prohíba.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque se debe <span title='redondo.'>circular</span> por la derecha.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, porque no vienen vehículos en <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Como <strong>norma general</strong>, se circular&aacute; por la <strong>calzada </strong>y <strong>no </strong>por el <strong>arc&eacute;n</strong>, <strong>salvo </strong>por razones de <strong>emergencia</strong>. Adem&aacute;s, y <strong>especialmente </strong>en <strong>curvas </strong>y <strong>cambios de rasante de visibilidad reducida</strong>, se deber&aacute; circular:</p>\r\n\r\n<ul>\r\n<li>Lo m&aacute;s cerca posible del <strong> borde derecho</strong> de la calzada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Manteniendo la <strong> separaci&oacute;n lateral</strong> adecuada con los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejando <strong> completamente</strong> <strong> libre</strong> la parte reservada al <strong> sentido contrario</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, el conductor de <strong>un veh&iacute;culo especial con MMA superior a 3.500 kg o de cualquier autom&oacute;vil</strong>, deber&aacute; cumplir las reglas que se citan en los apartados siguientes.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta carretera, ¿está permitido circular por el centro de la calzada? Respuesta A: Sí, porque no hay señal alguna que lo prohíba. Respuesta B: No, porque se debe circular por la derecha. Respuesta C: Sí, porque no vienen vehículos en sentido contrario.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 114270,
+      "pregunta": "En una <span title='zona por donde circulan los vehículos.'>calzada</span> de <span title='dos, par.'>doble</span> <span title='orientación dentro de una dirección.'>sentido</span> de <span title='movimiento.'>circulación</span> en la que no están delimitados los carriles, está obligado a <span title='redondo.'>circular</span> por...",
+      "foto": 1193420,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "el <span title='pieza sobre la que gira la rueda.'>eje</span> imaginario de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "el <span title='sitio, espacio, paraje.'>lugar</span> de la <span title='zona por donde circulan los vehículos.'>calzada</span> que crea más seguro.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la derecha, lo más cerca <span title='realizable, alcanzable.'>posible</span> del <span title='límite, filo.'>borde</span> de la calzada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Como <strong>norma general</strong>, se circular&aacute; por la <strong>calzada </strong>y <strong>no </strong>por el <strong>arc&eacute;n</strong>, <strong>salvo </strong>por razones de <strong>emergencia</strong>. Adem&aacute;s, y <strong>especialmente </strong>en <strong>curvas </strong>y <strong>cambios de rasante de visibilidad reducida</strong>, se deber&aacute; circular:</p>\r\n\r\n<ul>\r\n<li>Lo m&aacute;s cerca posible del <strong> borde derecho</strong> de la calzada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Manteniendo la <strong> separaci&oacute;n lateral</strong> adecuada con los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejando <strong> completamente</strong> <strong> libre</strong> la parte reservada al <strong> sentido contrario</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, el conductor de <strong>un veh&iacute;culo especial con MMA superior a 3.500 kg o de cualquier autom&oacute;vil</strong>, deber&aacute; cumplir las reglas que se citan en los apartados siguientes.</p>",
+      "style": "",
+      "readable": "Pregunta: En una calzada de doble sentido de circulación en la que no están delimitados los carriles, está obligado a circular por... Respuesta A: el eje imaginario de la calzada. Respuesta B: el lugar de la calzada que crea más seguro. Respuesta C: la derecha, lo más cerca posible del borde de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 321048,
+      "pregunta": "En una <span title='recodo.'>curva</span> de <span title='claridad.'>visibilidad</span> reducida, ¿por dónde debe circular?",
+      "foto": 1193737,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por el <span title='parte de la calzada.'>carril</span> derecho, pasando lo más cerca <span title='realizable, alcanzable.'>posible</span> del <span title='pieza sobre la que gira la rueda.'>eje</span> de la vía.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Dejando <span title='totalmente.'>completamente</span> <span title='abierto para circular, no está ocupado.'>libre</span> la mitad de la <span title='zona por donde circulan los vehículos.'>calzada</span> que corresponda al <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Ocupando parte del <span title='orientación dentro de una dirección.'>sentido</span> contrario, para <span title='formar parte de.'>ser</span> visible con más facilidad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Como <strong>norma general</strong>, se circular&aacute; por la <strong>calzada </strong>y <strong>no </strong>por el <strong>arc&eacute;n</strong>, <strong>salvo </strong>por razones de <strong>emergencia</strong>. Adem&aacute;s, y <strong>especialmente </strong>en <strong>curvas </strong>y <strong>cambios de rasante de visibilidad reducida</strong>, se deber&aacute; circular:</p>\r\n\r\n<ul>\r\n<li>Lo m&aacute;s cerca posible del <strong> borde derecho</strong> de la calzada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Manteniendo la <strong> separaci&oacute;n lateral</strong> adecuada con los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejando <strong> completamente</strong> <strong> libre</strong> la parte reservada al <strong> sentido contrario</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, el conductor de <strong>un veh&iacute;culo especial con MMA superior a 3.500 kg o de cualquier autom&oacute;vil</strong>, deber&aacute; cumplir las reglas que se citan en los apartados siguientes.</p>",
+      "style": "",
+      "readable": "Pregunta: En una curva de visibilidad reducida, ¿por dónde debe circular? Respuesta A: Por el carril derecho, pasando lo más cerca posible del eje de la vía. Respuesta B: Dejando completamente libre la mitad de la calzada que corresponda al sentido contrario. Respuesta C: Ocupando parte del sentido contrario, para ser visible con más facilidad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 320812,
+      "pregunta": "Como <span title='ley.'>norma</span> general, y muy especialmente en las curvas y cambios de <span title='nivel, inclinación.'>rasante</span> de reducida visibilidad, los vehículos circularán por...",
+      "foto": 17066,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "el <span title='medio.'>centro</span> de la calzada, por <span title='formar parte de.'>ser</span> más seguro.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='diestra.'>derecha</span> y lo más cerca <span title='realizable, alcanzable.'>posible</span> del <span title='medio.'>centro</span> de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la <span title='diestra.'>derecha</span> y lo más cerca <span title='realizable, alcanzable.'>posible</span> del <span title='límite, filo.'>borde</span> de la calzada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Como <strong>norma general</strong>, se circular&aacute; por la <strong>calzada </strong>y <strong>no </strong>por el <strong>arc&eacute;n</strong>, <strong>salvo </strong>por razones de <strong>emergencia</strong>. Adem&aacute;s, y <strong>especialmente </strong>en <strong>curvas </strong>y <strong>cambios de rasante de visibilidad reducida</strong>, se deber&aacute; circular:</p>\r\n\r\n<ul>\r\n<li>Lo m&aacute;s cerca posible del <strong> borde derecho</strong> de la calzada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Manteniendo la <strong> separaci&oacute;n lateral</strong> adecuada con los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejando <strong> completamente</strong> <strong> libre</strong> la parte reservada al <strong> sentido contrario</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, el conductor de <strong>un veh&iacute;culo especial con MMA superior a 3.500 kg o de cualquier autom&oacute;vil</strong>, deber&aacute; cumplir las reglas que se citan en los apartados siguientes.</p>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, y muy especialmente en las curvas y cambios de rasante de reducida visibilidad, los vehículos circularán por... Respuesta A: el centro de la calzada, por ser más seguro. Respuesta B: la derecha y lo más cerca posible del centro de la calzada. Respuesta C: la derecha y lo más cerca posible del borde de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 667723,
+      "pregunta": "Fuera de poblado, deben <span title='redondo.'>circular</span> por la <span title='zona por donde circulan los vehículos.'>calzada</span> y no por el arcén todos los automóviles y...",
+      "foto": 17313,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "todos los vehículos especiales.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "los vehículos especiales con MMA <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 3.500 kilogramos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "los vehículos especiales con MMA no <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 3.500 kilogramos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Como <strong>norma general</strong>, se circular&aacute; por la <strong>calzada </strong>y <strong>no </strong>por el <strong>arc&eacute;n</strong>, <strong>salvo </strong>por razones de <strong>emergencia</strong>. Adem&aacute;s, y <strong>especialmente </strong>en <strong>curvas </strong>y <strong>cambios de rasante de visibilidad reducida</strong>, se deber&aacute; circular:</p>\r\n\r\n<ul>\r\n<li>Lo m&aacute;s cerca posible del <strong> borde derecho</strong> de la calzada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Manteniendo la <strong> separaci&oacute;n lateral</strong> adecuada con los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejando <strong> completamente</strong> <strong> libre</strong> la parte reservada al <strong> sentido contrario</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, el conductor de <strong>un veh&iacute;culo especial con MMA superior a 3.500 kg o de cualquier autom&oacute;vil</strong>, deber&aacute; cumplir las reglas que se citan en los apartados siguientes.</p>",
+      "style": "",
+      "readable": "Pregunta: Fuera de poblado, deben circular por la calzada y no por el arcén todos los automóviles y... Respuesta A: todos los vehículos especiales. Respuesta B: los vehículos especiales con MMA superior a 3.500 kilogramos. Respuesta C: los vehículos especiales con MMA no superior a 3.500 kilogramos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 90003085,
+      "pregunta": "Se debe <span title='conservar, sostener.'>mantener</span> una <span title='distancia, espacio.'>separación</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> adecuada...",
+      "foto": 1193306,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "sólo al cruzarse con otros usuarios.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "sólo al <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a los vehículos que circulen delante.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "siempre, tanto al <span title='rebasar, pasar, sobrepasar.'>adelantar</span> como al cruzarse con otros usuarios.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Como <strong>norma general</strong>, se circular&aacute; por la <strong>calzada </strong>y <strong>no </strong>por el <strong>arc&eacute;n</strong>, <strong>salvo </strong>por razones de <strong>emergencia</strong>. Adem&aacute;s, y <strong>especialmente </strong>en <strong>curvas </strong>y <strong>cambios de rasante de visibilidad reducida</strong>, se deber&aacute; circular:</p>\r\n\r\n<ul>\r\n<li>Lo m&aacute;s cerca posible del <strong> borde derecho</strong> de la calzada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Manteniendo la <strong> separaci&oacute;n lateral</strong> adecuada con los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejando <strong> completamente</strong> <strong> libre</strong> la parte reservada al <strong> sentido contrario</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, el conductor de <strong>un veh&iacute;culo especial con MMA superior a 3.500 kg o de cualquier autom&oacute;vil</strong>, deber&aacute; cumplir las reglas que se citan en los apartados siguientes.</p>",
+      "style": "",
+      "readable": "Pregunta: Se debe mantener una separación lateral adecuada... Respuesta A: sólo al cruzarse con otros usuarios. Respuesta B: sólo al adelantar a los vehículos que circulen delante. Respuesta C: siempre, tanto al adelantar como al cruzarse con otros usuarios.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 85207986,
+      "pregunta": "¿Por dónde se debe <span title='redondo.'>circular</span> en un cambio de <span title='nivel, inclinación.'>rasante</span> de reducida visibilidad?",
+      "foto": 1191476,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por donde más <span title='sea necesario'>convenga</span> a mi destino.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Por la izquierda, aunque se invada parte del <span title='medio.'>centro</span> de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Dejando <span title='totalmente.'>completamente</span> <span title='abierto para circular, no está ocupado.'>libre</span> la mitad de la <span title='zona por donde circulan los vehículos.'>calzada</span> que corresponda a los que puedan <span title='redondo.'>circular</span> en <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Como <strong>norma general</strong>, se circular&aacute; por la <strong>calzada </strong>y <strong>no </strong>por el <strong>arc&eacute;n</strong>, <strong>salvo </strong>por razones de <strong>emergencia</strong>. Adem&aacute;s, y <strong>especialmente </strong>en <strong>curvas </strong>y <strong>cambios de rasante de visibilidad reducida</strong>, se deber&aacute; circular:</p>\r\n\r\n<ul>\r\n<li>Lo m&aacute;s cerca posible del <strong> borde derecho</strong> de la calzada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Manteniendo la <strong> separaci&oacute;n lateral</strong> adecuada con los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejando <strong> completamente</strong> <strong> libre</strong> la parte reservada al <strong> sentido contrario</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, el conductor de <strong>un veh&iacute;culo especial con MMA superior a 3.500 kg o de cualquier autom&oacute;vil</strong>, deber&aacute; cumplir las reglas que se citan en los apartados siguientes.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Por dónde se debe circular en un cambio de rasante de reducida visibilidad? Respuesta A: Por donde más convenga a mi destino. Respuesta B: Por la izquierda, aunque se invada parte del centro de la calzada. Respuesta C: Dejando completamente libre la mitad de la calzada que corresponda a los que puedan circular en sentido contrario.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 90007889,
+      "pregunta": "En esta vía, ¿es <span title='que lo hago bien.'>correcto</span> <span title='redondo.'>circular</span> por el <span title='medio.'>centro</span> de la calzada?",
+      "foto": 1193420,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0207",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596305",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, se circulará por la <span title='diestra.'>derecha</span> de la calzada, lo más cerca <span title='realizable, alcanzable.'>posible</span> del <span title='límite, filo.'>borde</span> derecho.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque no <span title='existe.'>hay</span> marcas que delimiten los carriles.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, porque la <span title='zona por donde circulan los vehículos.'>calzada</span> es muy estrecha.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596305/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=30ac61642d647a3853a439608e879c3f544e3ce1d50af44ed71ee2a7fceaed6f",
+      "daily_Preg": "k5qDVhgg805TudDZ9AS",
+      "bunny_Preg": "cfdb7693-de2b-4fdb-adde-9661c6838e3f",
+      "texts": "<p>Como <strong>norma general</strong>, se circular&aacute; por la <strong>calzada </strong>y <strong>no </strong>por el <strong>arc&eacute;n</strong>, <strong>salvo </strong>por razones de <strong>emergencia</strong>. Adem&aacute;s, y <strong>especialmente </strong>en <strong>curvas </strong>y <strong>cambios de rasante de visibilidad reducida</strong>, se deber&aacute; circular:</p>\r\n\r\n<ul>\r\n<li>Lo m&aacute;s cerca posible del <strong> borde derecho</strong> de la calzada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Manteniendo la <strong> separaci&oacute;n lateral</strong> adecuada con los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejando <strong> completamente</strong> <strong> libre</strong> la parte reservada al <strong> sentido contrario</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, el conductor de <strong>un veh&iacute;culo especial con MMA superior a 3.500 kg o de cualquier autom&oacute;vil</strong>, deber&aacute; cumplir las reglas que se citan en los apartados siguientes.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta vía, ¿es correcto circular por el centro de la calzada? Respuesta A: No, se circulará por la derecha de la calzada, lo más cerca posible del borde derecho. Respuesta B: Sí, porque no hay marcas que delimiten los carriles. Respuesta C: Sí, porque la calzada es muy estrecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100056173,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> de una <span title='vehículo de motor de dos ruedas.'>motocicleta</span>, ¿puede <span title='redondo.'>circular</span> en el mismo <span title='parte de la calzada.'>carril</span> que la otra <span title='vehículo de motor de dos ruedas.'>motocicleta</span> que está circulando en paralelo?",
+      "foto": 16842,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, en <span title='soporte.'>columna</span> de a dos orillándose todo lo <span title='realizable, alcanzable.'>posible</span> al <span title='límite, filo.'>borde</span> derecho de la vía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo para adelantar.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Como <strong>norma general</strong>, se circular&aacute; por la <strong>calzada </strong>y <strong>no </strong>por el <strong>arc&eacute;n</strong>, <strong>salvo </strong>por razones de <strong>emergencia</strong>. Adem&aacute;s, y <strong>especialmente </strong>en <strong>curvas </strong>y <strong>cambios de rasante de visibilidad reducida</strong>, se deber&aacute; circular:</p>\r\n\r\n<ul>\r\n<li>Lo m&aacute;s cerca posible del <strong> borde derecho</strong> de la calzada.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Manteniendo la <strong> separaci&oacute;n lateral</strong> adecuada con los dem&aacute;s.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejando <strong> completamente</strong> <strong> libre</strong> la parte reservada al <strong> sentido contrario</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Adem&aacute;s, el conductor de <strong>un veh&iacute;culo especial con MMA superior a 3.500 kg o de cualquier autom&oacute;vil</strong>, deber&aacute; cumplir las reglas que se citan en los apartados siguientes.</p>",
+      "style": "",
+      "readable": "Pregunta: El conductor de una motocicleta, ¿puede circular en el mismo carril que la otra motocicleta que está circulando en paralelo? Respuesta A: No. Respuesta B: Sí, en columna de a dos orillándose todo lo posible al borde derecho de la vía. Respuesta C: Solo para adelantar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100058340,
+      "pregunta": "En una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='de la ciudad o poblado.'>urbana</span> con un <span title='parte de la calzada.'>carril</span> en cada sentido, deberá circular...",
+      "foto": 17035,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0209",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596306",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "lo más cerca <span title='realizable, alcanzable.'>posible</span> del <span title='límite, filo.'>borde</span> derecho de la calzada.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "por la <span title='espacio, lugar.'>zona</span> que mejor convenga.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "por el <span title='medio.'>centro</span> de la calzada, en tramos rectos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596306/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=047797faae51b50da5467092420100cff9aa856e7aedcc8cd176302c622d4409",
+      "daily_Preg": "k6YFpkaytAjjVQDZ9AM",
+      "bunny_Preg": "58ac0e43-ebb2-4068-80b4-ea7ddb68a170",
+      "texts": "<p>Si existen <strong>dos carriles</strong>, <strong>separados o no</strong> por marcas viales, <strong>circular&aacute; </strong>por el carril <strong>derecho</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En una vía urbana con un carril en cada sentido, deberá circular... Respuesta A: lo más cerca posible del borde derecho de la calzada. Respuesta B: por la zona que mejor convenga. Respuesta C: por el centro de la calzada, en tramos rectos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 321145,
+      "pregunta": "En calzadas con <span title='dos, par.'>doble</span> <span title='orientación dentro de una dirección.'>sentido</span> de circulación, y dos carriles, sin <span title='marcar el límite de algo.'>delimitar</span> por marcas viales. ¿Por dónde se debe de circular?",
+      "foto": 1193424,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3.1 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por el <span title='parte de la calzada.'>carril</span> derecho.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Por el <span title='medio.'>centro</span> de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Por cualquiera de los dos carriles si no vienen vehículos en <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Si existen <strong>dos carriles</strong>, <strong>separados o no</strong> por marcas viales, <strong>circular&aacute; </strong>por el carril <strong>derecho</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En calzadas con doble sentido de circulación, y dos carriles, sin delimitar por marcas viales. ¿Por dónde se debe de circular? Respuesta A: Por el carril derecho. Respuesta B: Por el centro de la calzada. Respuesta C: Por cualquiera de los dos carriles si no vienen vehículos en sentido contrario.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 826484,
+      "pregunta": "En una <span title='vía interurbana.'>carretera</span> de tres carriles de <span title='movimiento.'>circulación</span> y <span title='dos, par.'>doble</span> sentido, ¿para qué se utiliza el <span title='parte de la calzada.'>carril</span> central?",
+      "foto": 1192606,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3.1 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Como un <span title='parte de la calzada.'>carril</span> de <span title='orientación dentro de una dirección.'>sentido</span> <span title='opuesto.'>contrario</span> a la circulación.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Para <span title='ejecutar, hacer.'>realizar</span> adelantamientos y giros a la izquierda.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Para la <span title='movimiento.'>circulación</span> en cualquier sentido.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Si existen <strong>tres carriles </strong>separados por <strong>marcas </strong>longitudinales <strong>discontinuas</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Circular&aacute; </strong>por el carril <strong>derecho </strong>(<strong>nunca </strong>por el <strong>izquierdo</strong>).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Podr&aacute; <strong>utilizar </strong>el carril <strong>central</strong>, <strong>solo </strong>para <strong>adelantar </strong>o <strong>cambiar </strong>de <strong>direcci&oacute;n </strong>a la <strong>izquierda</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En una carretera de tres carriles de circulación y doble sentido, ¿para qué se utiliza el carril central? Respuesta A: Como un carril de sentido contrario a la circulación. Respuesta B: Para realizar adelantamientos y giros a la izquierda. Respuesta C: Para la circulación en cualquier sentido.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 90012969,
+      "pregunta": "¿Por qué <span title='parte de la calzada.'>carril</span> deberá <span title='redondo.'>circular</span> en una <span title='zona por donde circulan los vehículos.'>calzada</span> con <span title='dos, par.'>doble</span> <span title='orientación dentro de una dirección.'>sentido</span> de <span title='movimiento.'>circulación</span> y tres carriles separados por marcas longitudinales discontinuas?",
+      "foto": 1193235,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3.1 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por el de la <span title='diestra.'>derecha</span> o el central, pudiendo <span title='aplicar, usar.'>utilizar</span> el situado más a la <span title='lado izquierdo.'>izquierda</span> para adelantar.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Por el de la derecha, y en ningún <span title='ocasión, situación, circunstancia.'>caso</span> por el situado más a la izquierda.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Por el de la derecha, pudiendo <span title='aplicar, usar.'>utilizar</span> el <span title='en el centro.'>central</span> o el situado más a la <span title='lado izquierdo.'>izquierda</span> para adelantar.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Si existen <strong>tres carriles </strong>separados por <strong>marcas </strong>longitudinales <strong>discontinuas</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Circular&aacute; </strong>por el carril <strong>derecho </strong>(<strong>nunca </strong>por el <strong>izquierdo</strong>).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Podr&aacute; <strong>utilizar </strong>el carril <strong>central</strong>, <strong>solo </strong>para <strong>adelantar </strong>o <strong>cambiar </strong>de <strong>direcci&oacute;n </strong>a la <strong>izquierda</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Por qué carril deberá circular en una calzada con doble sentido de circulación y tres carriles separados por marcas longitudinales discontinuas? Respuesta A: Por el de la derecha o el central, pudiendo utilizar el situado más a la izquierda para adelantar. Respuesta B: Por el de la derecha, y en ningún caso por el situado más a la izquierda. Respuesta C: Por el de la derecha, pudiendo utilizar el central o el situado más a la izquierda para adelantar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 90005514,
+      "pregunta": "En calzadas con <span title='dos, par.'>doble</span> <span title='orientación dentro de una dirección.'>sentido</span> de <span title='movimiento.'>circulación</span> y tres carriles separados por marcas longitudinales discontinuas, ¿se podrá <span title='redondo.'>circular</span> por el situado más a la izquierda?",
+      "foto": 1193307,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3.1 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, cuando no se aproxime <span title='distinto.'>otro</span> vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo para <span title='virar, torcer.'>girar</span> a la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Si existen <strong>tres carriles </strong>separados por <strong>marcas </strong>longitudinales <strong>discontinuas</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Circular&aacute; </strong>por el carril <strong>derecho </strong>(<strong>nunca </strong>por el <strong>izquierdo</strong>).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Podr&aacute; <strong>utilizar </strong>el carril <strong>central</strong>, <strong>solo </strong>para <strong>adelantar </strong>o <strong>cambiar </strong>de <strong>direcci&oacute;n </strong>a la <strong>izquierda</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En calzadas con doble sentido de circulación y tres carriles separados por marcas longitudinales discontinuas, ¿se podrá circular por el situado más a la izquierda? Respuesta A: Sí, cuando no se aproxime otro vehículo. Respuesta B: No. Respuesta C: Sólo para girar a la izquierda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 6508,
+      "pregunta": "En una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de <span title='dos, par.'>doble</span> <span title='orientación dentro de una dirección.'>sentido</span> de <span title='movimiento.'>circulación</span> y tres carriles separados por líneas longitudinales discontinuas, ¿dónde debe colocarse para cambiar de <span title='orientación, destino.'>dirección</span> a la izquierda?",
+      "foto": 1193367,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3.1 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596304",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "En el <span title='parte de la calzada.'>carril</span> más situado a la derecha.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En el <span title='parte de la calzada.'>carril</span> central.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En el <span title='parte de la calzada.'>carril</span> más situado a la izquierda, si no está ocupado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596304/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=ab330875fca8ef84f490ee1cade13f4ca165c8d0868e1114f765554edc10593a",
+      "daily_Preg": "k4oDe4Hl3luD7PDZ9B4",
+      "bunny_Preg": "a3750119-190c-4e8a-9459-a30b2e14b144",
+      "texts": "<p>Si existen <strong>tres carriles </strong>separados por <strong>marcas </strong>longitudinales <strong>discontinuas</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Circular&aacute; </strong>por el carril <strong>derecho </strong>(<strong>nunca </strong>por el <strong>izquierdo</strong>).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Podr&aacute; <strong>utilizar </strong>el carril <strong>central</strong>, <strong>solo </strong>para <strong>adelantar </strong>o <strong>cambiar </strong>de <strong>direcci&oacute;n </strong>a la <strong>izquierda</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En una vía de doble sentido de circulación y tres carriles separados por líneas longitudinales discontinuas, ¿dónde debe colocarse para cambiar de dirección a la izquierda? Respuesta A: En el carril más situado a la derecha. Respuesta B: En el carril central. Respuesta C: En el carril más situado a la izquierda, si no está ocupado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 321685,
+      "pregunta": "En esta autopista, el <span title='automóvil, turismo, camión...'>vehículo</span> que circula por el <span title='parte de la calzada.'>carril</span> izquierdo y no está adelantando, ¿circula correctamente?",
+      "foto": 190996,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3.2 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0207",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596305",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque no impide el <span title='cruce.'>paso</span> a otros vehículos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque debe <span title='redondo.'>circular</span> por el <span title='parte de la calzada.'>carril</span> de la derecha.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, porque puede <span title='aplicar, usar.'>utilizar</span> cualquier carril.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596305/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=30ac61642d647a3853a439608e879c3f544e3ce1d50af44ed71ee2a7fceaed6f",
+      "daily_Preg": "k5qDVhgg805TudDZ9AS",
+      "bunny_Preg": "cfdb7693-de2b-4fdb-adde-9661c6838e3f",
+      "texts": "<p>Con <strong> dos carriles</strong> para el <strong> mismo sentido</strong>, los veh&iacute;culos autom&oacute;viles y los veh&iacute;culos especiales con MMA superior a 3.500 kg circular&aacute;n por <strong> el carril de su derecha</strong>.</p>\r\n\r\n<p>No obstante, podr&aacute;n utilizar <strong> el</strong> carril <strong> inmediato</strong> (el de al lado) <strong> cuando las circunstancias</strong> del tr&aacute;fico o la v&iacute;a <strong> lo aconsejen</strong> con la<strong> </strong> condici&oacute;n de que <strong> no entorpezcan</strong> la marcha de los veh&iacute;culos que le sigan.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta autopista, el vehículo que circula por el carril izquierdo y no está adelantando, ¿circula correctamente? Respuesta A: Sí, porque no impide el paso a otros vehículos. Respuesta B: No, porque debe circular por el carril de la derecha. Respuesta C: Sí, porque puede utilizar cualquier carril.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 825664,
+      "pregunta": "En esta <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de dos carriles en el mismo sentido, al <span title='automóvil, turismo, camión...'>vehículo</span> de la imagen, como <span title='ley.'>norma</span> general, ¿le está <span title='que se pueda hacer, autorizado.'>permitido</span> mantenerse en el <span title='parte de la calzada.'>carril</span> de la <span title='lado izquierdo.'>izquierda</span> una vez finalizado el adelantamiento?",
+      "foto": 190318,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3.2 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0207",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596305",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> no está saturada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo si no entorpece la <span title='velocidad, la, 2a, 3a'>marcha</span> de otros vehículos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, debe <span title='redondo.'>circular</span> por el <span title='parte de la calzada.'>carril</span> de la derecha.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596305/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=30ac61642d647a3853a439608e879c3f544e3ce1d50af44ed71ee2a7fceaed6f",
+      "daily_Preg": "k5qDVhgg805TudDZ9AS",
+      "bunny_Preg": "cfdb7693-de2b-4fdb-adde-9661c6838e3f",
+      "texts": "<p>Con <strong> dos carriles</strong> para el <strong> mismo sentido</strong>, los veh&iacute;culos autom&oacute;viles y los veh&iacute;culos especiales con MMA superior a 3.500 kg circular&aacute;n por <strong> el carril de su derecha</strong>.</p>\r\n\r\n<p>No obstante, podr&aacute;n utilizar <strong> el</strong> carril <strong> inmediato</strong> (el de al lado) <strong> cuando las circunstancias</strong> del tr&aacute;fico o la v&iacute;a <strong> lo aconsejen</strong> con la<strong> </strong> condici&oacute;n de que <strong> no entorpezcan</strong> la marcha de los veh&iacute;culos que le sigan.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta vía de dos carriles en el mismo sentido, al vehículo de la imagen, como norma general, ¿le está permitido mantenerse en el carril de la izquierda una vez finalizado el adelantamiento? Respuesta A: Sí, porque la vía no está saturada. Respuesta B: Solo si no entorpece la marcha de otros vehículos. Respuesta C: No, debe circular por el carril de la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 85207971,
+      "pregunta": "Un <span title='grupo.'>conjunto</span> de vehículos de más de 7 metros de longitud que circula por una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> con tres carriles para el mismo sentido, ¿qué carriles puede utilizar, <span title='también.'>además</span> del derecho?",
+      "foto": 17122,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-3.2 (1-2.3)",
+      "refLibroRed": "1-2.3",
+      "video_Preg": "tntp0207",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596305",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El inmediato cuando las circunstancias del <span title='circulación.'>tráfico</span> o de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> lo aconsejen.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Ninguno, sólo puede <span title='redondo.'>circular</span> por el <span title='parte de la calzada.'>carril</span> de la derecha.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cualquier carril.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596305/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=30ac61642d647a3853a439608e879c3f544e3ce1d50af44ed71ee2a7fceaed6f",
+      "daily_Preg": "k5qDVhgg805TudDZ9AS",
+      "bunny_Preg": "cfdb7693-de2b-4fdb-adde-9661c6838e3f",
+      "texts": "<p>Con&nbsp;<strong>tres o m&aacute;s carriles</strong> en el mismo sentido, los <strong>camiones,</strong>&nbsp;los&nbsp;<strong>furgones,</strong>&nbsp;los&nbsp;<strong>veh&iacute;culos especiales&nbsp;</strong>con MMA&nbsp;superior a 3.500 kg, y los <strong>conjuntos de veh&iacute;culos</strong> de <strong>m&aacute;s de siete metros</strong> de longitud, circular&aacute;n por el situado m&aacute;s a su derecha, pudiendo utilizar excepcionalmente el carril inmediato, pero nunca los restantes.</p>\r\n<p><br>Estos veh&iacute;culos podr&aacute;n abandonar el carril derecho <strong> cuando las circunstancias</strong> del tr&aacute;fico o la v&iacute;a <strong> lo aconsejen</strong> y a<strong> </strong> condici&oacute;n de que <strong> no entorpezcan</strong> la marcha de los veh&iacute;culos que le sigan.</p>\r\n\r\n<p>Los <strong> dem&aacute;s autom&oacute;viles</strong> circular&aacute;n por la derecha y <strong> podr&aacute;n utilizar el resto</strong> de carriles<strong>. </strong></p>",
+      "style": "",
+      "readable": "Pregunta: Un conjunto de vehículos de más de 7 metros de longitud que circula por una vía con tres carriles para el mismo sentido, ¿qué carriles puede utilizar, además del derecho? Respuesta A: El inmediato cuando las circunstancias del tráfico o de la vía lo aconsejen. Respuesta B: Ninguno, sólo puede circular por el carril de la derecha. Respuesta C: Cualquier carril.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    }
+  ],
+  "next_tests": [
+    10202,
+    10203,
+    10204
+  ],
+  "numTest": "10201"
+}

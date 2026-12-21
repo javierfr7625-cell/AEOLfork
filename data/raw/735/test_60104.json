@@ -1,0 +1,621 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "60301"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 320018,
+      "pregunta": "¿Cuál es el crédito inicial de puntos asignados a un <span title='el que conduce el vehículo.'>conductor</span> que obtiene su primer <span title='autorización, carné.'>permiso</span> de conducción?",
+      "foto": 1193973,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "13",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.1 (6-3.1)",
+      "refLibroRed": "6-3.1",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "12 puntos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "8 puntos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "15 puntos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Al titular de un permiso o licencia de conducci&oacute;n se le asignar&aacute; un <strong> cr&eacute;dito inicial de doce puntos.</strong></p>\r\n\r\n<p><strong>Excepcionalmente</strong> se asignar&aacute; un cr&eacute;dito inicial de <strong> ocho puntos</strong> en los siguientes casos:</p>\r\n\r\n<ul>\r\n<li>Los que <strong>obtengan por primera vez un permiso o licencia</strong> de conducci&oacute;n.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Los titulares de un permiso o licencia de conducci&oacute;n que, <strong>tras perder su asignaci&oacute;n total de puntos, obtengan nuevamente el permiso o licencia</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos, los titulares de un permiso o licencia de conducci&oacute;n transcurrido el plazo de <strong> dos a&ntilde;os sin haber sido sancionados</strong> en firme en v&iacute;a administrativa por la comisi&oacute;n de infracciones que impliquen la p&eacute;rdida de puntos, pasar&aacute;n a disponer de un total de <strong> doce puntos.</strong></p>\r\n\r\n<p>Los conductores que mantengan la totalidad de puntos al no haber sido sancionados en firme en v&iacute;a administrativa por cometer infracciones, recibir&aacute;n como <strong> bonificaci&oacute;n 2 puntos</strong><strong> </strong> durante los <strong> 3 primeros a&ntilde;os y, 1 punto</strong><strong> </strong> por los <strong> 3 siguientes</strong>, pudiendo llegar a acumular <strong> hasta</strong><strong> </strong> un m&aacute;ximo de <strong> 15</strong><strong> </strong> en lugar de los 12 iniciales.</p>\r\n\r\n\r\n<p><em><strong>El cr&eacute;dito de puntos es &uacute;nico para todas las autorizaciones administrativas de las que sea titular el conductor.</strong></em></p>\r\n\r\n\r\n<p><strong>La superaci&oacute;n de cursos de conducci&oacute;n segura y eficiente</strong>, siempre que se cumplan los requisitos establecidos y se tenga saldo positivo, <strong>compensar&aacute; con dos puntos adicionales hasta un m&aacute;ximo de quince puntos</strong> y con una <strong>frecuencia m&aacute;xima de un curso</strong> de cada tipo <strong>cada dos a&ntilde;os</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuál es el crédito inicial de puntos asignados a un conductor que obtiene su primer permiso de conducción? Respuesta A: 12 puntos. Respuesta B: 8 puntos. Respuesta C: 15 puntos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100023097,
+      "pregunta": "Si comete una <span title='falta, delito.'>infracción</span> con un vehículo, ¿puede <span title='extraviar.'>perder</span> parte de los puntos asignados?",
+      "foto": 1195043,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "13",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.1.1 (6-3.1.1)",
+      "refLibroRed": "6-3.1.1",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, siempre.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque con algunas infracciones <span title='además.'>también</span> se puede <span title='extraviar.'>perder</span> parte de los puntos asignados.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, si no soy el <span title='dueño, propietario.'>titular</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>El n&uacute;mero de puntos se ver&aacute; reducido por cada sanci&oacute;n firme en v&iacute;a administrativa que se le imponga, por cometer infracciones graves o muy graves que lleven aparejada la p&eacute;rdida de puntos.<br><br>Los conductores <strong> no perder&aacute;n m&aacute;s de ocho puntos</strong><strong> </strong> por acumulaci&oacute;n de infracciones en un solo d&iacute;a, <strong> salvo</strong><strong> </strong> que cometan alguna de las <strong> infracciones muy graves</strong><strong> </strong> por exceso de velocidad o las indicadas en las filas de la 1 a la&nbsp;6 de la tabla&nbsp;de infracciones con p&eacute;rdida de 6 puntos, en cuyo caso perder&aacute;n el n&uacute;mero total de puntos que correspondan.<br><br>La p&eacute;rdida de puntos &uacute;nicamente se producir&aacute; cuando el hecho del que se deriva la detracci&oacute;n de puntos se produce con ocasi&oacute;n de la conducci&oacute;n de un veh&iacute;culo para el que se exija autorizaci&oacute;n administrativa para conducir.</p>",
+      "style": "",
+      "readable": "Pregunta: Si comete una infracción con un vehículo, ¿puede perder parte de los puntos asignados? Respuesta A: Sí, siempre. Respuesta B: Sí, porque con algunas infracciones también se puede perder parte de los puntos asignados. Respuesta C: No, si no soy el titular del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100057958,
+      "pregunta": "Como <span title='ley.'>norma</span> general, ¿cuántos puntos de su saldo, como máximo, podrá <span title='extraviar.'>perder</span> un <span title='el que conduce el vehículo.'>conductor</span> por acumulación de infracciones en un solo día?",
+      "foto": 1193973,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "13",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.1.1 (6-3.1.1)",
+      "refLibroRed": "6-3.1.1",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "8 puntos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No <span title='existe.'>hay</span> límite, el <span title='dígito.'>número</span> <span title='completo.'>total</span> de puntos que correspondan a las infracciones cometidas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "10 puntos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>El n&uacute;mero de puntos se ver&aacute; reducido por cada sanci&oacute;n firme en v&iacute;a administrativa que se le imponga, por cometer infracciones graves o muy graves que lleven aparejada la p&eacute;rdida de puntos.<br><br>Los conductores <strong> no perder&aacute;n m&aacute;s de ocho puntos</strong><strong> </strong> por acumulaci&oacute;n de infracciones en un solo d&iacute;a, <strong> salvo</strong><strong> </strong> que cometan alguna de las <strong> infracciones muy graves</strong><strong> </strong> por exceso de velocidad o las indicadas en las filas de la 1 a la&nbsp;6 de la tabla&nbsp;de infracciones con p&eacute;rdida de 6 puntos, en cuyo caso perder&aacute;n el n&uacute;mero total de puntos que correspondan.<br><br>La p&eacute;rdida de puntos &uacute;nicamente se producir&aacute; cuando el hecho del que se deriva la detracci&oacute;n de puntos se produce con ocasi&oacute;n de la conducci&oacute;n de un veh&iacute;culo para el que se exija autorizaci&oacute;n administrativa para conducir.</p>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, ¿cuántos puntos de su saldo, como máximo, podrá perder un conductor por acumulación de infracciones en un solo día? Respuesta A: 8 puntos. Respuesta B: No hay límite, el número total de puntos que correspondan a las infracciones cometidas. Respuesta C: 10 puntos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 892056,
+      "pregunta": "Al <span title='el que conduce el vehículo.'>conductor</span> de una motocicleta, ¿le está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='aplicar, usar.'>utilizar</span> el teléfono <span title='en movimiento, que se puede mover.'>móvil</span> mientras conduce manteniéndolo ajustado entre la <span title='parte superior, delantera.'>cabeza</span> y el casco?",
+      "foto": 1194711,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "14",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.2 (6-3.2)",
+      "refLibroRed": "6-3.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "No; es una <span title='falta, delito.'>infracción</span> <span title='importante.'>grave</span> que supone la <span title='disminución.'>pérdida</span> de 3 puntos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, mientras no utilice las manos para <span title='agarrar.'>sujetar</span> el teléfono.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, es un delito contra la <span title='control, protección.'>seguridad</span> <span title='viaria, de la vía.'>vial</span> contemplado en el Código Penal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Infracciones graves</strong>:</p>\r\n\r\n<ul>\r\n<li>Efectuar el <strong>cambio de sentido</strong> incumpliendo las disposiciones recogidas en la Ley de Tr&aacute;fico y en los t&eacute;rminos establecidos reglamentariamente.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conducir utilizando cualquier tipo de <strong>casco de audio o auricular conectado a aparatos receptores o reproductores de sonido u otros dispositivos que disminuyan la atenci&oacute;n permanente</strong> a la conducci&oacute;n, o manteniendo ajustado <strong>entre el casco y la cabeza del usuario dispositivos de telefon&iacute;a m&oacute;vil</strong> mientras se conduce, o <strong>utilizando manualmente navegadores o cualquier otro medio o sistema de comunicaci&oacute;n</strong>, as&iacute; como <strong>dispositivos de telefon&iacute;a m&oacute;vil</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conducir veh&iacute;culos que lleven mecanismos de <strong>detecci&oacute;n de radares o cinem&oacute;metros</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Al conductor de una motocicleta, ¿le está permitido utilizar el teléfono móvil mientras conduce manteniéndolo ajustado entre la cabeza y el casco? Respuesta A: No; es una infracción grave que supone la pérdida de 3 puntos. Respuesta B: Sí, mientras no utilice las manos para sujetar el teléfono. Respuesta C: No, es un delito contra la seguridad vial contemplado en el Código Penal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 895343,
+      "pregunta": "¿Puede <span title='extraviar.'>perder</span> puntos de su saldo si conduce un <span title='coche.'>turismo</span> con un menor, de 1,20 metros de estatura, con el <span title='mecanismo.'>sistema</span> de retención infantil sin abrochar o <span title='incorrecto.'>mal</span> abrochado?",
+      "foto": 1195123,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "14",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.2 (6-3.2)",
+      "refLibroRed": "6-3.2",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, es una <span title='falta, delito.'>infracción</span> que supone la <span title='disminución.'>pérdida</span> de 4 puntos del saldo del conductor.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, es una <span title='falta, delito.'>infracción</span> que supone la <span title='disminución.'>pérdida</span> de 2 puntos del saldo del conductor.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No; aunque es una infracción, no supone la <span title='disminución.'>pérdida</span> de puntos para el conductor.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Infracciones <strong> graves</strong><strong> </strong> o <strong> muy graves</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Conducir un veh&iacute;culo con un permiso o licencia que no le habilite para ello</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Incumplir</strong> las <strong>disposiciones</strong> legales sobre <strong>prioridad de paso</strong>, y la obligaci&oacute;n de detenerse en la se&ntilde;al de <strong>stop, ceda el paso y en los sem&aacute;foros con luz roja</strong> encendida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Incumplir</strong> las <strong>disposiciones</strong> legales sobre <strong>adelantamiento poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong> y adelantar en lugares o circunstancias de visibilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Realizar la maniobra de <strong>marcha atr&aacute;s en autopistas y autov&iacute;as</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No respetar las se&ntilde;ales o las &oacute;rdenes de la autoridad</strong> encargada de la regulaci&oacute;n, ordenaci&oacute;n, gesti&oacute;n, vigilancia y disciplina del tr&aacute;fico, o de sus agentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No mantener la distancia de seguridad</strong> con el veh&iacute;culo que le precede.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir</strong> un veh&iacute;culo <strong>teniendo suspendida la autorizaci&oacute;n administrativa para conducir</strong> o teniendo prohibido el uso del veh&iacute;culo que se conduce.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No hacer uso, o no hacerlo de forma adecuada, del <strong>cintur&oacute;n de seguridad, sistemas de retenci&oacute;n infantil, casco y dem&aacute;s elementos de protecci&oacute;n obligatorios</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conducir con una <strong>tasa de alcohol superior a la establecida</strong> (en aire espirado m&aacute;s de 0,25 hasta 0,50 mg/l, y los conductores profesionales y titulares del permiso con menos de dos a&ntilde;os de antig&uuml;edad m&aacute;s de 0,15 hasta 0,30 mg/l).</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Puede perder puntos de su saldo si conduce un turismo con un menor, de 1,20 metros de estatura, con el sistema de retención infantil sin abrochar o mal abrochado? Respuesta A: Sí, es una infracción que supone la pérdida de 4 puntos del saldo del conductor. Respuesta B: Sí, es una infracción que supone la pérdida de 2 puntos del saldo del conductor. Respuesta C: No; aunque es una infracción, no supone la pérdida de puntos para el conductor.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 852117165,
+      "pregunta": "¿Puede <span title='extraviar.'>perder</span> puntos de su saldo si circula con una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> sin <span title='trasladar, transportar.'>llevar</span> el <span title='protector de la cabeza.'>casco</span> de <span title='defensa.'>protección</span> correctamente abrochado?",
+      "foto": 1194808,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "14",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.2 (6-3.2)",
+      "refLibroRed": "6-3.2",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "No; es una <span title='falta, delito.'>infracción</span> que no conlleva la <span title='disminución.'>pérdida</span> de puntos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí; es una <span title='falta, delito.'>infracción</span> que supone la <span title='disminución.'>pérdida</span> de 4 puntos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí; es una <span title='falta, delito.'>infracción</span> que supone la <span title='disminución.'>pérdida</span> de 6 puntos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Infracciones <strong> graves</strong><strong> </strong> o <strong> muy graves</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Conducir un veh&iacute;culo con un permiso o licencia que no le habilite para ello</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Incumplir</strong> las <strong>disposiciones</strong> legales sobre <strong>prioridad de paso</strong>, y la obligaci&oacute;n de detenerse en la se&ntilde;al de <strong>stop, ceda el paso y en los sem&aacute;foros con luz roja</strong> encendida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Incumplir</strong> las <strong>disposiciones</strong> legales sobre <strong>adelantamiento poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong> y adelantar en lugares o circunstancias de visibilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Realizar la maniobra de <strong>marcha atr&aacute;s en autopistas y autov&iacute;as</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No respetar las se&ntilde;ales o las &oacute;rdenes de la autoridad</strong> encargada de la regulaci&oacute;n, ordenaci&oacute;n, gesti&oacute;n, vigilancia y disciplina del tr&aacute;fico, o de sus agentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No mantener la distancia de seguridad</strong> con el veh&iacute;culo que le precede.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir</strong> un veh&iacute;culo <strong>teniendo suspendida la autorizaci&oacute;n administrativa para conducir</strong> o teniendo prohibido el uso del veh&iacute;culo que se conduce.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No hacer uso, o no hacerlo de forma adecuada, del <strong>cintur&oacute;n de seguridad, sistemas de retenci&oacute;n infantil, casco y dem&aacute;s elementos de protecci&oacute;n obligatorios</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conducir con una <strong>tasa de alcohol superior a la establecida</strong> (en aire espirado m&aacute;s de 0,25 hasta 0,50 mg/l, y los conductores profesionales y titulares del permiso con menos de dos a&ntilde;os de antig&uuml;edad m&aacute;s de 0,15 hasta 0,30 mg/l).</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Puede perder puntos de su saldo si circula con una motocicleta sin llevar el casco de protección correctamente abrochado? Respuesta A: No; es una infracción que no conlleva la pérdida de puntos. Respuesta B: Sí; es una infracción que supone la pérdida de 4 puntos. Respuesta C: Sí; es una infracción que supone la pérdida de 6 puntos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 880825,
+      "pregunta": "¿Está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='manejar, llevar, guiar.'>conducir</span> un <span title='automóvil, turismo, camión...'>vehículo</span> mientras utiliza, sujetándolo con la mano, un teléfono móvil?",
+      "foto": 190587,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "14",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.2 (6-3.2)",
+      "refLibroRed": "6-3.2",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que se utilice el altavoz del teléfono.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, es una <span title='falta, delito.'>infracción</span> <span title='importante.'>grave</span> que supone la <span title='disminución.'>pérdida</span> de 6 puntos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que quede una mano <span title='abierto para circular, no está ocupado.'>libre</span> para <span title='dirigir, conducir, manipular.'>manejar</span> los mandos del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Infraciones <strong> muy graves</strong>:</p>\r\n\r\n<ul>\r\n<li>Conducir con una <strong>tasa de alcohol superior al doble de lo permitido</strong> (en aire espirado m&aacute;s de 0,50 mg/l, y los conductores profesionales y titulares del permiso con menos de dos a&ntilde;os de antig&uuml;edad m&aacute;s de 0,30 mg/l).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conducir con <strong>presencia de drogas</strong> en el organismo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Incumplir la obligaci&oacute;n de someterse a las pruebas de detecci&oacute;n</strong> de alcohol o de la presencia de drogas en el organismo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir de forma temeraria</strong>, circular en sentido contrario al establecido o participar en carreras o competiciones no autorizadas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir veh&iacute;culos que tengan instalados inhibidores de radares o cinem&oacute;metros o cualesquiera otros mecanismos encaminados a interferir</strong> en el correcto funcionamiento de los sistemas de vigilancia del tr&aacute;fico.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El exceso en m&aacute;s del 50 por ciento en los tiempos de conducci&oacute;n o la minoraci&oacute;n en m&aacute;s del 50 por ciento en los tiempos de descanso establecidos en la legislaci&oacute;n sobre transporte terrestre.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La participaci&oacute;n o colaboraci&oacute;n necesaria de los conductores en la colocaci&oacute;n o puesta en funcionamiento de elementos que alteren el normal funcionamiento del uso del tac&oacute;grafo o del limitador de velocidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Utilizar</strong>, sujetando con la mano, <strong>dispositivos de telefon&iacute;a m&oacute;vil mientras se conduce</strong>.<em> (Infracci&oacute;n grave).</em></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrojar</strong> a la v&iacute;a o en sus inmediaciones <strong>objetos que puedan producir incendios o accidentes</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Adelantar poniendo en peligro o entorpeciendo a ciclistas o sin dejar la separaci&oacute;n m&iacute;nima de 1,5 metros</strong>.<em> (Infracci&oacute;n grave).</em></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Está permitido conducir un vehículo mientras utiliza, sujetándolo con la mano, un teléfono móvil? Respuesta A: Sí, siempre que se utilice el altavoz del teléfono. Respuesta B: No, es una infracción grave que supone la pérdida de 6 puntos. Respuesta C: Sí, siempre que quede una mano libre para manejar los mandos del vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 85209461,
+      "pregunta": "Conducir bajo los efectos de las drogas, ¿puede <span title='trasladar, transportar.'>llevar</span> aparejada la <span title='disminución.'>pérdida</span> de puntos del <span title='autorización, carné.'>permiso</span> de <span title='manejar, llevar, guiar.'>conducir</span>?",
+      "foto": 191394,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "14",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.2 (6-3.2)",
+      "refLibroRed": "6-3.2",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sólo cuando se circule en vías fuera de poblado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, puesto que no es una <span title='falta, delito.'>infracción</span> grave.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, en todo caso.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Infraciones <strong> muy graves</strong>:</p>\r\n\r\n<ul>\r\n<li>Conducir con una <strong>tasa de alcohol superior al doble de lo permitido</strong> (en aire espirado m&aacute;s de 0,50 mg/l, y los conductores profesionales y titulares del permiso con menos de dos a&ntilde;os de antig&uuml;edad m&aacute;s de 0,30 mg/l).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conducir con <strong>presencia de drogas</strong> en el organismo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Incumplir la obligaci&oacute;n de someterse a las pruebas de detecci&oacute;n</strong> de alcohol o de la presencia de drogas en el organismo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir de forma temeraria</strong>, circular en sentido contrario al establecido o participar en carreras o competiciones no autorizadas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir veh&iacute;culos que tengan instalados inhibidores de radares o cinem&oacute;metros o cualesquiera otros mecanismos encaminados a interferir</strong> en el correcto funcionamiento de los sistemas de vigilancia del tr&aacute;fico.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El exceso en m&aacute;s del 50 por ciento en los tiempos de conducci&oacute;n o la minoraci&oacute;n en m&aacute;s del 50 por ciento en los tiempos de descanso establecidos en la legislaci&oacute;n sobre transporte terrestre.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La participaci&oacute;n o colaboraci&oacute;n necesaria de los conductores en la colocaci&oacute;n o puesta en funcionamiento de elementos que alteren el normal funcionamiento del uso del tac&oacute;grafo o del limitador de velocidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Utilizar</strong>, sujetando con la mano, <strong>dispositivos de telefon&iacute;a m&oacute;vil mientras se conduce</strong>.<em> (Infracci&oacute;n grave).</em></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrojar</strong> a la v&iacute;a o en sus inmediaciones <strong>objetos que puedan producir incendios o accidentes</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Adelantar poniendo en peligro o entorpeciendo a ciclistas o sin dejar la separaci&oacute;n m&iacute;nima de 1,5 metros</strong>.<em> (Infracci&oacute;n grave).</em></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Conducir bajo los efectos de las drogas, ¿puede llevar aparejada la pérdida de puntos del permiso de conducir? Respuesta A: Sólo cuando se circule en vías fuera de poblado. Respuesta B: No, puesto que no es una infracción grave. Respuesta C: Sí, en todo caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100040951,
+      "pregunta": "Arrojar un cigarro por la <span title='ventana.'>ventanilla</span> de un turismo, ¿es una infracción?",
+      "foto": 190583,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "14",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.2 (6-3.2)",
+      "refLibroRed": "6-3.2",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, y <span title='también.'>además</span> conlleva la <span title='disminución.'>pérdida</span> de puntos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero no conlleva la <span title='disminución.'>pérdida</span> de puntos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No es una infracción, pero no se debe hacer.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Infraciones <strong> muy graves</strong>:</p>\r\n\r\n<ul>\r\n<li>Conducir con una <strong>tasa de alcohol superior al doble de lo permitido</strong> (en aire espirado m&aacute;s de 0,50 mg/l, y los conductores profesionales y titulares del permiso con menos de dos a&ntilde;os de antig&uuml;edad m&aacute;s de 0,30 mg/l).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conducir con <strong>presencia de drogas</strong> en el organismo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Incumplir la obligaci&oacute;n de someterse a las pruebas de detecci&oacute;n</strong> de alcohol o de la presencia de drogas en el organismo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir de forma temeraria</strong>, circular en sentido contrario al establecido o participar en carreras o competiciones no autorizadas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir veh&iacute;culos que tengan instalados inhibidores de radares o cinem&oacute;metros o cualesquiera otros mecanismos encaminados a interferir</strong> en el correcto funcionamiento de los sistemas de vigilancia del tr&aacute;fico.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El exceso en m&aacute;s del 50 por ciento en los tiempos de conducci&oacute;n o la minoraci&oacute;n en m&aacute;s del 50 por ciento en los tiempos de descanso establecidos en la legislaci&oacute;n sobre transporte terrestre.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La participaci&oacute;n o colaboraci&oacute;n necesaria de los conductores en la colocaci&oacute;n o puesta en funcionamiento de elementos que alteren el normal funcionamiento del uso del tac&oacute;grafo o del limitador de velocidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Utilizar</strong>, sujetando con la mano, <strong>dispositivos de telefon&iacute;a m&oacute;vil mientras se conduce</strong>.<em> (Infracci&oacute;n grave).</em></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrojar</strong> a la v&iacute;a o en sus inmediaciones <strong>objetos que puedan producir incendios o accidentes</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Adelantar poniendo en peligro o entorpeciendo a ciclistas o sin dejar la separaci&oacute;n m&iacute;nima de 1,5 metros</strong>.<em> (Infracci&oacute;n grave).</em></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Arrojar un cigarro por la ventanilla de un turismo, ¿es una infracción? Respuesta A: Sí, y además conlleva la pérdida de puntos. Respuesta B: Sí, pero no conlleva la pérdida de puntos. Respuesta C: No es una infracción, pero no se debe hacer.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 85208873,
+      "pregunta": "Realizar por las vías públicas carreras y competiciones no autorizadas, ¿puede acarrear la <span title='disminución.'>pérdida</span> de puntos del <span title='autorización, carné.'>permiso</span> de conducción?",
+      "foto": 17334,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "14",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.2 (6-3.2)",
+      "refLibroRed": "6-3.2",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='también.'>además</span> están prohibidas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, solamente tendrían una <span title='multa, castigo.'>sanción</span> económica.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, puesto que se trata de competiciones deportivas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Infraciones <strong> muy graves</strong>:</p>\r\n\r\n<ul>\r\n<li>Conducir con una <strong>tasa de alcohol superior al doble de lo permitido</strong> (en aire espirado m&aacute;s de 0,50 mg/l, y los conductores profesionales y titulares del permiso con menos de dos a&ntilde;os de antig&uuml;edad m&aacute;s de 0,30 mg/l).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conducir con <strong>presencia de drogas</strong> en el organismo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Incumplir la obligaci&oacute;n de someterse a las pruebas de detecci&oacute;n</strong> de alcohol o de la presencia de drogas en el organismo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir de forma temeraria</strong>, circular en sentido contrario al establecido o participar en carreras o competiciones no autorizadas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir veh&iacute;culos que tengan instalados inhibidores de radares o cinem&oacute;metros o cualesquiera otros mecanismos encaminados a interferir</strong> en el correcto funcionamiento de los sistemas de vigilancia del tr&aacute;fico.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El exceso en m&aacute;s del 50 por ciento en los tiempos de conducci&oacute;n o la minoraci&oacute;n en m&aacute;s del 50 por ciento en los tiempos de descanso establecidos en la legislaci&oacute;n sobre transporte terrestre.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La participaci&oacute;n o colaboraci&oacute;n necesaria de los conductores en la colocaci&oacute;n o puesta en funcionamiento de elementos que alteren el normal funcionamiento del uso del tac&oacute;grafo o del limitador de velocidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Utilizar</strong>, sujetando con la mano, <strong>dispositivos de telefon&iacute;a m&oacute;vil mientras se conduce</strong>.<em> (Infracci&oacute;n grave).</em></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrojar</strong> a la v&iacute;a o en sus inmediaciones <strong>objetos que puedan producir incendios o accidentes</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Adelantar poniendo en peligro o entorpeciendo a ciclistas o sin dejar la separaci&oacute;n m&iacute;nima de 1,5 metros</strong>.<em> (Infracci&oacute;n grave).</em></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Realizar por las vías públicas carreras y competiciones no autorizadas, ¿puede acarrear la pérdida de puntos del permiso de conducción? Respuesta A: Sí, además están prohibidas. Respuesta B: No, solamente tendrían una sanción económica. Respuesta C: No, puesto que se trata de competiciones deportivas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 824968,
+      "pregunta": "¿Cuántos puntos de su <span title='autorización, carné.'>permiso</span> perderá un <span title='el que conduce el vehículo.'>conductor</span> sancionado en firme en <span title='calzada, camino, carretera, calle, ruta.'>vía</span> administrativa por <span title='manejar, llevar, guiar.'>conducir</span> con una <span title='valor, tasación, límite, nivel.'>tasa</span> de <span title='bebidas alcohólicas.'>alcohol</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a la reglamentariamente establecida?",
+      "foto": 0,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "14",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-3.2 (6-3.2)",
+      "refLibroRed": "6-3.2",
+      "video_Preg": "tntp1711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Entre 2 y 4 puntos, en función de la <span title='valor, tasación, límite, nivel.'>tasa</span> de alcoholemia.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Entre 4 y 6  puntos, en función de la <span title='valor, tasación, límite, nivel.'>tasa</span> de alcoholemia.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "6 puntos, en todo caso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "foto64": "0",
+      "texts": "<p>Infraciones <strong> muy graves</strong>:</p>\r\n\r\n<ul>\r\n<li>Conducir con una <strong>tasa de alcohol superior al doble de lo permitido</strong> (en aire espirado m&aacute;s de 0,50 mg/l, y los conductores profesionales y titulares del permiso con menos de dos a&ntilde;os de antig&uuml;edad m&aacute;s de 0,30 mg/l).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Conducir con <strong>presencia de drogas</strong> en el organismo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Incumplir la obligaci&oacute;n de someterse a las pruebas de detecci&oacute;n</strong> de alcohol o de la presencia de drogas en el organismo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir de forma temeraria</strong>, circular en sentido contrario al establecido o participar en carreras o competiciones no autorizadas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Conducir veh&iacute;culos que tengan instalados inhibidores de radares o cinem&oacute;metros o cualesquiera otros mecanismos encaminados a interferir</strong> en el correcto funcionamiento de los sistemas de vigilancia del tr&aacute;fico.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El exceso en m&aacute;s del 50 por ciento en los tiempos de conducci&oacute;n o la minoraci&oacute;n en m&aacute;s del 50 por ciento en los tiempos de descanso establecidos en la legislaci&oacute;n sobre transporte terrestre.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>La participaci&oacute;n o colaboraci&oacute;n necesaria de los conductores en la colocaci&oacute;n o puesta en funcionamiento de elementos que alteren el normal funcionamiento del uso del tac&oacute;grafo o del limitador de velocidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Utilizar</strong>, sujetando con la mano, <strong>dispositivos de telefon&iacute;a m&oacute;vil mientras se conduce</strong>.<em> (Infracci&oacute;n grave).</em></li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Arrojar</strong> a la v&iacute;a o en sus inmediaciones <strong>objetos que puedan producir incendios o accidentes</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Adelantar poniendo en peligro o entorpeciendo a ciclistas o sin dejar la separaci&oacute;n m&iacute;nima de 1,5 metros</strong>.<em> (Infracci&oacute;n grave).</em></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuántos puntos de su permiso perderá un conductor sancionado en firme en vía administrativa por conducir con una tasa de alcohol superior a la reglamentariamente establecida? Respuesta A: Entre 2 y 4 puntos, en función de la tasa de alcoholemia. Respuesta B: Entre 4 y 6  puntos, en función de la tasa de alcoholemia. Respuesta C: 6 puntos, en todo caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 90010046,
+      "pregunta": "¿Quién es el responsable de las infracciones cometidas durante la conducción?",
+      "foto": 190285,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "16",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-4 (6-4)",
+      "refLibroRed": "6-4",
+      "video_Preg": "tntp1713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Siempre el <span title='dueño, propietario.'>titular</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El autor del <span title='acontecimiento, acto.'>hecho</span> en que consista la infracción.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='el que firma o contrata un seguro.'>tomador</span> del seguro.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "</span><span class=\"tcolor1\"> La responsabilidad por las infracciones a lo dispuesto en la Ley sobre tr&aacute;fico, circulaci&oacute;n de veh&iacute;culos a motor y seguridad vial, recaer&aacute; directamente en el </span><span class=\"tcolor2\"><b> autor del hecho</span><span class=\"tcolor1\"></b>.     \r\n</span><br> \r\n\u0000</b></i></span>",
+      "style": "",
+      "readable": "Pregunta: ¿Quién es el responsable de las infracciones cometidas durante la conducción? Respuesta A: Siempre el titular del vehículo. Respuesta B: El autor del hecho en que consista la infracción. Respuesta C: El tomador del seguro.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 893681,
+      "pregunta": "Como <span title='ley.'>norma</span> general, ¿quién es el responsable por las infracciones cometidas <span title='encima.'>sobre</span> las normas de circulación?",
+      "foto": 1195043,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "16",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-4 (6-4)",
+      "refLibroRed": "6-4",
+      "video_Preg": "tntp1713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "El <span title='el que conduce el vehículo.'>conductor</span> del vehículo, en todo caso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El autor de la <span title='falta, delito.'>infracción</span> y si fuese menor, responderán <span title='además.'>también</span> los padres o tutores.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='dueño, propietario.'>titular</span> del <span title='automóvil, turismo, camión...'>vehículo</span> y el conductor, de <span title='figura, imagen.'>forma</span> solidaria.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "</span><span class=\"tcolor1\"> Cuando la autor&iacute;a de los hechos cometidos corresponda a un </span><span class=\"tcolor2\"><b> menor de dieciocho a&ntilde;os</b>, <b> responder&aacute;n solidariamente con &eacute;l sus padres, tutores, acogedores y guardadores legales o de hecho</span><span class=\"tcolor1\"></b>, por este orden, en raz&oacute;n al incumplimiento de la obligaci&oacute;n impuesta a &eacute;stos que conlleva un deber de prevenir la infracci&oacute;n administrativa que se impute a los menores.\r\n</span><br> \r\n</span><br> La responsabilidad solidaria quedar&aacute; referida estrictamente a la pecuniaria derivada de la multa impuesta.\r\n</span><br>     \r\n</span><br> \r\n\u0000</b></i></span>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, ¿quién es el responsable por las infracciones cometidas sobre las normas de circulación? Respuesta A: El conductor del vehículo, en todo caso. Respuesta B: El autor de la infracción y si fuese menor, responderán también los padres o tutores. Respuesta C: El titular del vehículo y el conductor, de forma solidaria.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 320347,
+      "pregunta": "¿Quién es responsable de las infracciones relativas a la <span title='papel.'>documentación</span> y el <span title='situación, circunstancia.'>estado</span> del vehículo?",
+      "foto": 1193447,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "16",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-4 (6-4)",
+      "refLibroRed": "6-4",
+      "video_Preg": "tntp1713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "El <span title='el que conduce el vehículo.'>conductor</span> en el momento en el que se detecta la infracción.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='dueño, propietario.'>titular</span> del vehículo.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='el que firma o contrata un seguro.'>tomador</span> del seguro.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>El&nbsp;<strong>titular</strong>, o el arrendatario a largo plazo, en el supuesto de que constase en el Registro de Veh&iacute;culos, ser&aacute; en todo caso <strong> responsable</strong><strong> </strong> de las <strong> infracciones relativas a la documentaci&oacute;n</strong><strong> </strong> del veh&iacute;culo, a los <strong> reconocimientos peri&oacute;dicos y a su estado de conservaci&oacute;n</strong>, cuando las deficiencias afecten a las condiciones de seguridad del veh&iacute;culo.<br><br>El titular o el arrendatario, en el supuesto de que constase en el Registro de Veh&iacute;culos, ser&aacute; responsable de las infracciones por estacionamiento, salvo en los supuestos en que el veh&iacute;culo tuviese designado un conductor habitual o se indique un conductor responsable del hecho.</p>\r\n\r\n<p>El titular o el arrendatario del veh&iacute;culo con el que se haya cometido una infracci&oacute;n, debidamente requerido para ello, tiene el deber de identificar al conductor responsable de la infracci&oacute;n. El incumplimiento de esta obligaci&oacute;n tendr&aacute; la consideraci&oacute;n de infracci&oacute;n muy grave y se sancionar&aacute; con el doble de la multa prevista para la infracci&oacute;n originaria, si es infracci&oacute;n leve, y el triple, si es infracci&oacute;n grave o muy grave.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Quién es responsable de las infracciones relativas a la documentación y el estado del vehículo? Respuesta A: El conductor en el momento en el que se detecta la infracción. Respuesta B: El titular del vehículo. Respuesta C: El tomador del seguro.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    }
+  ],
+  "next_tests": [
+    60301,
+    70101,
+    70102
+  ],
+  "numTest": "60104"
+}

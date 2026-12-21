@@ -1,55 +1,70 @@
-# AEOLfork para Android
+# AEOLfork
 
-Tests para preparar el examen del permiso B. Es la versión para móvil y tablet de AEOLfork 2.1.0,
-hecha con React Native y Expo. Funciona sin internet, desde Android 7.
+Tests para preparar el examen del permiso B. Funciona como página web, como app de Windows y como app de Android.
 
-## Crear el APK
+## Seguir trabajando en otro ordenador
 
-### En Windows
+1. Instala [Node.js](https://nodejs.org) (versión LTS). Para subir cambios a GitHub, también [Git](https://git-scm.com).
+2. Descomprime el proyecto y abre una terminal dentro de la carpeta.
+3. Instala las dependencias. Solo hace falta la primera vez y necesita internet:
 
-1. Instala [Node.js](https://nodejs.org) (LTS) y [Android Studio](https://developer.android.com/studio). Abre Android Studio una vez y deja que descargue el SDK.
-2. Descomprime el proyecto en `C:\AEOLfork-Android`. Tiene que ser una ruta corta y sin espacios: Windows falla con las rutas largas que genera la compilación.
-3. Doble clic en `Crear APK.bat`. La primera vez descarga bastante y puede tardar media hora.
-4. Pasa `AEOLfork-1.0.0.apk` al móvil y ábrelo para instalarlo.
-
-### En GitHub, sin instalar nada
-
-Cada subida a la rama `app-android` crea el APK sola. Se descarga en la pestaña **Actions**, dentro de la
-última ejecución de «Crear APK», en el apartado **Artifacts**.
-
-### Con Android Studio
-
-Ejecuta antes `npm ci` en la carpeta del proyecto y abre la carpeta `android`.
+   ```
+   npm install
+   ```
 
 ## Comandos
 
 | Comando | Qué hace |
 |---|---|
-| `npm run apk` | Crea el APK |
-| `npm run android` | Instala la app en un móvil conectado o en el emulador y refleja los cambios al guardar |
-| `npm run web` | La abre en el navegador para probar cambios rápido |
-| `npm run comprobar` | Revisa los tipos de TypeScript |
-| `npm run datos -- "C:\ruta\AEOLfork"` | Vuelve a traer preguntas e imágenes del proyecto web |
+| `npm run dev` | Abre la web en modo desarrollo: los cambios se ven al guardar |
+| `npm run app` | Abre la app de escritorio con el código actual |
+| `npm run app:portable` | Crea `release/AEOLfork (portable).exe`, que se abre sin instalar |
+| `npm run app:windows` | Crea el instalador en `release/` |
+| `npm run android:sync` | Pasa los cambios de la web al proyecto de Android (`android/`) |
+| `npm run android` | Lo mismo y además abre el proyecto en Android Studio |
 
-Para sacar una versión nueva, sube `version` en `package.json` y en `app.json`, y `versionName` y `versionCode` en `android/app/build.gradle`.
+Los dos últimos hay que ejecutarlos en Windows. Antes de publicar una versión, sube el número `version` de `package.json`: la portable lo usa para saber si tiene que actualizar sus archivos.
 
 ## Dónde está cada cosa
 
 | Archivo | Contenido |
 |---|---|
-| `src/App.tsx` | Navegación, progreso e inicio de los tests |
-| `src/screens/` | Portada, categorías, tests, hacer un test, resultado, elegir modo y ajustes |
-| `src/components/` | Botones, paneles, iconos, texto con definiciones y ampliar imagen |
-| `src/lib/grading.ts`, `src/lib/status.ts` | Corrección y reglas de color según los fallos |
-| `src/lib/storage.ts` | Guardar el progreso, exportar e importar |
-| `src/theme.tsx` | Colores de los temas claro, oscuro y naranja |
-| `src/datos/`, `assets/preguntas/` | Preguntas e imágenes (generado con `npm run datos`) |
-| `android/` | Proyecto nativo. No lo regeneres con `expo prebuild --clean`: perdería sus ajustes |
+| `src/App.tsx` | Navegación entre pantallas, carga de datos y progreso |
+| `src/components/Welcome.tsx` | Portada |
+| `src/components/Categories.tsx` | Lista de categorías con sus carreteras |
+| `src/components/Dashboard.tsx` | Tests de una categoría, filtros y prácticas |
+| `src/components/TestLaunchModal.tsx` | Elegir modo antes de empezar un test |
+| `src/components/TestRunner.tsx` | Hacer el test y ver el resultado |
+| `src/components/SettingsDialog.tsx` | Ajustes: apariencia, exportar, importar y borrar |
+| `src/utils/status.ts` | Reglas de color según los fallos |
+| `src/index.css` | Colores de los temas claro, oscuro y naranja |
+| `electron/main.js` | Ventana de la app de Windows |
+| `capacitor.config.ts`, `android/` | App de Android (Capacitor) |
+| `src/utils/native.ts` | Lo que solo hace la app de Android: botón Atrás, barra de estado y exportar |
+| `build/`, `scripts/portable.mjs` | Icono y creación de la versión portable |
+| `public/data/`, `public/images/` | Preguntas e imágenes |
+
+## Colores de los tests
+
+Según el último intento: sin hacer, sin color; 0 fallos, verde; de 1 a 3, gris; más de 3, rojo.
 
 ## Progreso
 
-Se guarda en el móvil. Las copias JSON son las mismas que en la web y en Windows, así que sirven para pasar el progreso de una versión a otra en **Ajustes**.
+Se guarda en cada ordenador, en `%APPDATA%\AEOL Permiso B` (el nombre antiguo de la app, que se mantiene para no perder datos). Para llevarlo a otro equipo: **Ajustes > Exportar JSON** en el primero e **Importar JSON** en el segundo.
 
-## Firma
+## App de Android
 
-El APK va firmado con la clave de pruebas de React Native (`android/app/debug.keystore`), que vale para instalarlo a mano. Para publicarlo en Google Play haría falta una clave propia.
+**Para instalarla en el móvil no hace falta nada de esto:** descarga el `.apk` de la página de [Releases](https://github.com/javierfr7625-cell/AEOLfork/releases) y ábrelo en el móvil (Android 8 o superior). Si el móvil avisa de «orígenes desconocidos», hay que permitir la instalación desde el navegador o el gestor de archivos.
+
+El código de la app de Android está en la rama `app-android`. Usa Capacitor: la app es la misma web de `dist/` dentro de una ventana de Android, igual que la de Windows usa Electron. El proyecto de Android Studio está en la carpeta `android/`.
+
+Para compilarla tú mismo (necesita [Node.js](https://nodejs.org) 24 o superior y Android Studio):
+
+1. `npm install`
+2. `npm run android:sync` (compila la web y la copia dentro de `android/`)
+3. En Android Studio, *File > Open* y elegir la carpeta `android`.
+4. *Build > Generate App Bundles or APKs > Generate APKs*. El APK sale en `android/app/build/outputs/apk/debug/`.
+
+Después de cambiar algo en `src/` hay que repetir el paso 2.
+
+En el móvil, **Exportar JSON** guarda la copia en `Documentos/AEOLfork`. Si el móvil no deja, se abre el menú de compartir para guardarla en Drive, Archivos, etc. **Importar JSON** abre el selector de archivos de Android.

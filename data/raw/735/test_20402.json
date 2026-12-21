@@ -1,0 +1,1390 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "20403"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 320338,
+      "pregunta": "El <span title='automóvil, turismo, camión...'>vehículo</span> rojo, ¿debe apartarse a la <span title='diestra.'>derecha</span> cuando termine el adelantamiento?",
+      "foto": 1193974,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357696",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, para no <span title='dificultar, obstruir.'>obstaculizar</span> al <span title='automóvil, turismo, camión...'>vehículo</span> que le sigue.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque existe un <span title='parte de la calzada.'>carril</span> a la <span title='lado izquierdo.'>izquierda</span> que está libre.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, puede <span title='continuar.'>seguir</span> circulando por el <span title='parte de la calzada.'>carril</span> central.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357696/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d3c0fe6b24c9b6bf9f452a2bbd80a1f8cab41dea9898b7b37ea96159b3a4a5b1",
+      "daily_Preg": "k1QLqyFyZKHy9cDZ9I8",
+      "bunny_Preg": "d8c6e1b1-a248-476e-8a50-446f8e522b21",
+      "texts": "<p>En las calzadas que tengan<strong> por lo menos dos carriles</strong> en el <strong>sentido de su marcha</strong>, el conductor que vaya a realizar un nuevo adelantamiento,<strong>&nbsp;podr&aacute; permanecer en el carril</strong> que haya utilizado para el anterior, a condici&oacute;n de asegurarse de que puede hacerlo <strong>sin molestar</strong> indebidamente <strong>a los conductores que circulen detr&aacute;s</strong> de su veh&iacute;culo m&aacute;s velozmente.</p>",
+      "style": "",
+      "readable": "Pregunta: El vehículo rojo, ¿debe apartarse a la derecha cuando termine el adelantamiento? Respuesta A: Sí, para no obstaculizar al vehículo que le sigue. Respuesta B: No, porque existe un carril a la izquierda que está libre. Respuesta C: No, puede seguir circulando por el carril central.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 852116468,
+      "pregunta": "Después de <span title='rebasar, pasar, sobrepasar.'>adelantar</span> al camión, ¿debe <span title='volver.'>regresar</span> <span title='en el momento.'>inmediatamente</span> al <span title='parte de la calzada.'>carril</span> de la <span title='diestra.'>derecha</span> si pretende <span title='continuar.'>seguir</span> adelantando?",
+      "foto": 191335,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "06",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sólo si <span title='adelante.'>delante</span> circula <span title='alguno, uno o más.'>algún</span> <span title='distinto.'>otro</span> <span title='automóvil, turismo, camión...'>vehículo</span> por el <span title='parte de la calzada.'>carril</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, en cualquier caso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, salvo que circule <span title='posterior, trasera.'>detrás</span> <span title='distinto.'>otro</span> <span title='automóvil, turismo, camión...'>vehículo</span> a <span title='más grande.'>mayor</span> velocidad.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>En las calzadas que tengan<strong> por lo menos dos carriles</strong> en el <strong>sentido de su marcha</strong>, el conductor que vaya a realizar un nuevo adelantamiento,<strong>&nbsp;podr&aacute; permanecer en el carril</strong> que haya utilizado para el anterior, a condici&oacute;n de asegurarse de que puede hacerlo <strong>sin molestar</strong> indebidamente <strong>a los conductores que circulen detr&aacute;s</strong> de su veh&iacute;culo m&aacute;s velozmente.</p>",
+      "style": "",
+      "readable": "Pregunta: Después de adelantar al camión, ¿debe regresar inmediatamente al carril de la derecha si pretende seguir adelantando? Respuesta A: Sólo si delante circula algún otro vehículo por el carril contrario. Respuesta B: Sí, en cualquier caso. Respuesta C: No, salvo que circule detrás otro vehículo a mayor velocidad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 85209003,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> que efectúe un adelantamiento...",
+      "foto": 18568,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0709",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158357696",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "puede <span title='pasar, poner delante de, sobrepasar, superar.'>rebasar</span> la <span title='rapidez, celeridad.'>velocidad</span> máxima fijada para las autopistas y autovías en 20 km/h.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "debe <span title='conservar, sostener.'>mantener</span> una <span title='rapidez, celeridad.'>velocidad</span> moderada, sin importar el <span title='estado del clima.'>tiempo</span> que emplee en el adelantamiento.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "debe <span title='redondo.'>circular</span> a una <span title='rapidez, celeridad.'>velocidad</span> notoriamente <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a la del <span title='automóvil, turismo, camión...'>vehículo</span> que pretende adelantar.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158357696/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d3c0fe6b24c9b6bf9f452a2bbd80a1f8cab41dea9898b7b37ea96159b3a4a5b1",
+      "daily_Preg": "k1QLqyFyZKHy9cDZ9I8",
+      "bunny_Preg": "d8c6e1b1-a248-476e-8a50-446f8e522b21",
+      "texts": "<p><strong>Durante la ejecuci&oacute;n</strong> del adelantamiento, el conductor deber&aacute; llevar su veh&iacute;culo a una <strong>velocidad notoriamente superior</strong> a la del veh&iacute;culo que pretende adelantar.</p>\r\n<p><br>Si <strong>despu&eacute;s de iniciar</strong> el adelantamiento se produce alguna situaci&oacute;n de peligro, se deber&aacute; <strong>reducir </strong>r&aacute;pidamente<strong> la velocidad y regresar </strong>al carril de la derecha, utilizando para ello la se&ntilde;alizaci&oacute;n que en cada caso corresponda.</p>",
+      "style": "",
+      "readable": "Pregunta: El conductor que efectúe un adelantamiento... Respuesta A: puede rebasar la velocidad máxima fijada para las autopistas y autovías en 20 km/h. Respuesta B: debe mantener una velocidad moderada, sin importar el tiempo que emplee en el adelantamiento. Respuesta C: debe circular a una velocidad notoriamente superior a la del vehículo que pretende adelantar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100010384,
+      "pregunta": "Una vez iniciado el adelantamiento, se producen circunstancias que hacen <span title='complicado.'>difícil</span> su <span title='terminación, acabado.'>finalización</span> sin <span title='causar, inducir.'>provocar</span> riesgos; ¿qué está obligado a <span title='efectuar, realizar.'>hacer</span> el conductor?",
+      "foto": 1194802,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "07",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.3 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Aumentar la <span title='rapidez, celeridad.'>velocidad</span> para finalizar el adelantamiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Advertir del <span title='peligro.'>riesgo</span> al <span title='automóvil, turismo, camión...'>vehículo</span> al que pretende <span title='rebasar, pasar, sobrepasar.'>adelantar</span> para que detenga su marcha.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Reducir la <span title='rapidez, celeridad.'>velocidad</span> y <span title='volver.'>regresar</span> a su <span title='parte de la calzada.'>carril</span> sin obstaculizar.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Durante la ejecuci&oacute;n</strong> del adelantamiento, el conductor deber&aacute; llevar su veh&iacute;culo a una <strong>velocidad notoriamente superior</strong> a la del veh&iacute;culo que pretende adelantar.</p>\r\n<p><br>Si <strong>despu&eacute;s de iniciar</strong> el adelantamiento se produce alguna situaci&oacute;n de peligro, se deber&aacute; <strong>reducir </strong>r&aacute;pidamente<strong> la velocidad y regresar </strong>al carril de la derecha, utilizando para ello la se&ntilde;alizaci&oacute;n que en cada caso corresponda.</p>",
+      "style": "",
+      "readable": "Pregunta: Una vez iniciado el adelantamiento, se producen circunstancias que hacen difícil su finalización sin provocar riesgos; ¿qué está obligado a hacer el conductor? Respuesta A: Aumentar la velocidad para finalizar el adelantamiento. Respuesta B: Advertir del riesgo al vehículo al que pretende adelantar para que detenga su marcha. Respuesta C: Reducir la velocidad y regresar a su carril sin obstaculizar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 852113910,
+      "pregunta": "Si se dan las condiciones de <span title='control, protección.'>seguridad</span> precisas y va a <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a un <span title='conductor de bicicleta.'>ciclista</span> en esta vía, ¿qué <span title='distancia, espacio.'>separación</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> debe dejar?",
+      "foto": 1193113,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.4 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Depende de la <span title='rapidez, celeridad.'>velocidad</span> a la que circule el vehículo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Igual o <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 1,50 metros.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Al menos 1 metro.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Cuando se adelante <strong>a peatones, animales, veh&iacute;culos de tracci&oacute;n animal, ciclomotores, veh&iacute;culos de movilidad personal, ciclistas o conjunto de ciclistas</strong>, el conductor que adelanta deber&aacute; tener especial cuidado con la maniobra, con objeto de evitar crear cualquier situaci&oacute;n de peligro para &eacute;stos. Adem&aacute;s, <strong>deber&aacute; ocupar parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y guardar una<strong> anchura de seguridad de, al menos, 1,5 metros</strong>, salvo cuando la calzada cuente <strong>con m&aacute;s de un carril por sentido</strong>, en cuyo caso ser&aacute; obligatorio el <strong>cambio completo de carril</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li>Queda&nbsp;<strong>prohibido adelantar poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong>, incluso si circulan por el arc&eacute;n.</li>\r\n<li>Adem&aacute;s, si el adelantamiento se efect&uacute;a&nbsp;<strong>fuera de poblado</strong>, antes de iniciar la maniobra, y durante toda su ejecuci&oacute;n, el conductor que adelanta deber&aacute; <strong>reducir la velocidad </strong>respecto al l&iacute;mite existente en la v&iacute;a en <strong>al menos 20 km/h</strong>, a fin de garantizar que los usuarios adelantados no vean comprometida su estabilidad y seguridad.</li>\r\n<li>Cuando los conductores de bicicletas circulen en grupo, se considerar&aacute;n como una &uacute;nica unidad m&oacute;vil.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Los</strong> conductores de <strong> veh&iacute;culos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo har&aacute;n de forma que entre aqu&eacute;l y la parte m&aacute;s saliente del veh&iacute;culo al que adelantan, quede una <strong> separaci&oacute;n </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si se dan las condiciones de seguridad precisas y va a adelantar a un ciclista en esta vía, ¿qué separación lateral debe dejar? Respuesta A: Depende de la velocidad a la que circule el vehículo. Respuesta B: Igual o superior a 1,50 metros. Respuesta C: Al menos 1 metro.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 1222,
+      "pregunta": "Durante la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> de adelantamiento a ciclistas, ¿cuándo es obligatorio ocupar la totalidad del <span title='parte de la calzada.'>carril</span> contiguo, cambiando <span title='totalmente.'>completamente</span> de <span title='parte de la calzada.'>carril</span>?",
+      "foto": 18996,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.4 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "TNTP0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Siempre.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cuando la <span title='zona por donde circulan los vehículos.'>calzada</span> cuente con más de un <span title='parte de la calzada.'>carril</span> por sentido.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando la <span title='zona por donde circulan los vehículos.'>calzada</span> cuente con un <span title='parte de la calzada.'>carril</span> por <span title='orientación dentro de una dirección.'>sentido</span> de circulación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Cuando se adelante <strong>a peatones, animales, veh&iacute;culos de tracci&oacute;n animal, ciclomotores, veh&iacute;culos de movilidad personal, ciclistas o conjunto de ciclistas</strong>, el conductor que adelanta deber&aacute; tener especial cuidado con la maniobra, con objeto de evitar crear cualquier situaci&oacute;n de peligro para &eacute;stos. Adem&aacute;s, <strong>deber&aacute; ocupar parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y guardar una<strong> anchura de seguridad de, al menos, 1,5 metros</strong>, salvo cuando la calzada cuente <strong>con m&aacute;s de un carril por sentido</strong>, en cuyo caso ser&aacute; obligatorio el <strong>cambio completo de carril</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li>Queda&nbsp;<strong>prohibido adelantar poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong>, incluso si circulan por el arc&eacute;n.</li>\r\n<li>Adem&aacute;s, si el adelantamiento se efect&uacute;a&nbsp;<strong>fuera de poblado</strong>, antes de iniciar la maniobra, y durante toda su ejecuci&oacute;n, el conductor que adelanta deber&aacute; <strong>reducir la velocidad </strong>respecto al l&iacute;mite existente en la v&iacute;a en <strong>al menos 20 km/h</strong>, a fin de garantizar que los usuarios adelantados no vean comprometida su estabilidad y seguridad.</li>\r\n<li>Cuando los conductores de bicicletas circulen en grupo, se considerar&aacute;n como una &uacute;nica unidad m&oacute;vil.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Los</strong> conductores de <strong> veh&iacute;culos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo har&aacute;n de forma que entre aqu&eacute;l y la parte m&aacute;s saliente del veh&iacute;culo al que adelantan, quede una <strong> separaci&oacute;n </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Durante la maniobra de adelantamiento a ciclistas, ¿cuándo es obligatorio ocupar la totalidad del carril contiguo, cambiando completamente de carril? Respuesta A: Siempre. Respuesta B: Cuando la calzada cuente con más de un carril por sentido. Respuesta C: Cuando la calzada cuente con un carril por sentido de circulación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 6766,
+      "pregunta": "En una <span title='vía interurbana.'>carretera</span> con un <span title='parte de la calzada.'>carril</span> por sentido, ¿está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a un <span title='conductor de bicicleta.'>ciclista</span> si, pese a que los carriles estén separados por una <span title='raya, trazo.'>línea</span> continua, se puede <span title='ejecutar, hacer.'>realizar</span> la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> con seguridad?",
+      "foto": 16848,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.4 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, <span title='ahora.'>ya</span> que la <span title='raya, trazo.'>línea</span> continua prohíbe el adelantamiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, ocupando parte o la totalidad del <span title='parte de la calzada.'>carril</span> de <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que no adelante sin <span title='entrar en un lugar, irrumpir, inundar, meterse, saturar.'>invadir</span> el <span title='parte de la calzada.'>carril</span> de <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Cuando se adelante <strong>a peatones, animales, veh&iacute;culos de tracci&oacute;n animal, ciclomotores, veh&iacute;culos de movilidad personal, ciclistas o conjunto de ciclistas</strong>, el conductor que adelanta deber&aacute; tener especial cuidado con la maniobra, con objeto de evitar crear cualquier situaci&oacute;n de peligro para &eacute;stos. Adem&aacute;s, <strong>deber&aacute; ocupar parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y guardar una<strong> anchura de seguridad de, al menos, 1,5 metros</strong>, salvo cuando la calzada cuente <strong>con m&aacute;s de un carril por sentido</strong>, en cuyo caso ser&aacute; obligatorio el <strong>cambio completo de carril</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li>Queda&nbsp;<strong>prohibido adelantar poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong>, incluso si circulan por el arc&eacute;n.</li>\r\n<li>Adem&aacute;s, si el adelantamiento se efect&uacute;a&nbsp;<strong>fuera de poblado</strong>, antes de iniciar la maniobra, y durante toda su ejecuci&oacute;n, el conductor que adelanta deber&aacute; <strong>reducir la velocidad </strong>respecto al l&iacute;mite existente en la v&iacute;a en <strong>al menos 20 km/h</strong>, a fin de garantizar que los usuarios adelantados no vean comprometida su estabilidad y seguridad.</li>\r\n<li>Cuando los conductores de bicicletas circulen en grupo, se considerar&aacute;n como una &uacute;nica unidad m&oacute;vil.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Los</strong> conductores de <strong> veh&iacute;culos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo har&aacute;n de forma que entre aqu&eacute;l y la parte m&aacute;s saliente del veh&iacute;culo al que adelantan, quede una <strong> separaci&oacute;n </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En una carretera con un carril por sentido, ¿está permitido adelantar a un ciclista si, pese a que los carriles estén separados por una línea continua, se puede realizar la maniobra con seguridad? Respuesta A: No, ya que la línea continua prohíbe el adelantamiento. Respuesta B: Sí, ocupando parte o la totalidad del carril de sentido contrario. Respuesta C: Sí, siempre que no adelante sin invadir el carril de sentido contrario.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 852113923,
+      "pregunta": "Los conductores de vehículos, ¿en qué vías están obligados a <span title='ejecutar, hacer.'>realizar</span> un cambio completo de <span title='parte de la calzada.'>carril</span> durante los adelantamientos a ciclistas?",
+      "foto": 1195177,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.4 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "En vías interurbanas con un <span title='parte de la calzada.'>carril</span> para cada <span title='orientación dentro de una dirección.'>sentido</span> de la circulación.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En todas las vías, con independencia del <span title='dígito.'>número</span> de carriles por <span title='orientación dentro de una dirección.'>sentido</span> que tengan.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En todas las vías con más de un <span title='parte de la calzada.'>carril</span> para el mismo <span title='orientación dentro de una dirección.'>sentido</span> de circulación.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Cuando se adelante <strong>a peatones, animales, veh&iacute;culos de tracci&oacute;n animal, ciclomotores, veh&iacute;culos de movilidad personal, ciclistas o conjunto de ciclistas</strong>, el conductor que adelanta deber&aacute; tener especial cuidado con la maniobra, con objeto de evitar crear cualquier situaci&oacute;n de peligro para &eacute;stos. Adem&aacute;s, <strong>deber&aacute; ocupar parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y guardar una<strong> anchura de seguridad de, al menos, 1,5 metros</strong>, salvo cuando la calzada cuente <strong>con m&aacute;s de un carril por sentido</strong>, en cuyo caso ser&aacute; obligatorio el <strong>cambio completo de carril</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li>Queda&nbsp;<strong>prohibido adelantar poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong>, incluso si circulan por el arc&eacute;n.</li>\r\n<li>Adem&aacute;s, si el adelantamiento se efect&uacute;a&nbsp;<strong>fuera de poblado</strong>, antes de iniciar la maniobra, y durante toda su ejecuci&oacute;n, el conductor que adelanta deber&aacute; <strong>reducir la velocidad </strong>respecto al l&iacute;mite existente en la v&iacute;a en <strong>al menos 20 km/h</strong>, a fin de garantizar que los usuarios adelantados no vean comprometida su estabilidad y seguridad.</li>\r\n<li>Cuando los conductores de bicicletas circulen en grupo, se considerar&aacute;n como una &uacute;nica unidad m&oacute;vil.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Los</strong> conductores de <strong> veh&iacute;culos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo har&aacute;n de forma que entre aqu&eacute;l y la parte m&aacute;s saliente del veh&iacute;culo al que adelantan, quede una <strong> separaci&oacute;n </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Los conductores de vehículos, ¿en qué vías están obligados a realizar un cambio completo de carril durante los adelantamientos a ciclistas? Respuesta A: En vías interurbanas con un carril para cada sentido de la circulación. Respuesta B: En todas las vías, con independencia del número de carriles por sentido que tengan. Respuesta C: En todas las vías con más de un carril para el mismo sentido de circulación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 6297,
+      "pregunta": "En esta <span title='calzada, camino, carretera, calle, ruta.'>vía</span> con un <span title='parte de la calzada.'>carril</span> para cada sentido, al <span title='el que conduce el vehículo.'>conductor</span> de un turismo, ¿le está <span title='que se pueda hacer, autorizado.'>permitido</span> ocupar parte o la totalidad del <span title='parte de la calzada.'>carril</span> <span title='seguido, inmediato, cercano, próximo, colindante, fronterizo.'>contiguo</span> para <span title='rebasar, pasar, sobrepasar.'>adelantar</span> al ciclomotor?",
+      "foto": 190454,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.4 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, debe <span title='rebasar, pasar, sobrepasar.'>adelantar</span> sin ocupar el <span title='parte de la calzada.'>carril</span> del <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, y debe <span title='abandonar, desistir.'>dejar</span> una <span title='espacio, separación.'>distancia</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> con el ciclomotor <span title='lo mismo, idéntico.'>igual</span> o <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 1 metro.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, tras <span title='ver, mirar con atención.'>comprobar</span> que no circula ningún <span title='automóvil, turismo, camión...'>vehículo</span> en <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Cuando se adelante <strong>a peatones, animales, veh&iacute;culos de tracci&oacute;n animal, ciclomotores, veh&iacute;culos de movilidad personal, ciclistas o conjunto de ciclistas</strong>, el conductor que adelanta deber&aacute; tener especial cuidado con la maniobra, con objeto de evitar crear cualquier situaci&oacute;n de peligro para &eacute;stos. Adem&aacute;s, <strong>deber&aacute; ocupar parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y guardar una<strong> anchura de seguridad de, al menos, 1,5 metros</strong>, salvo cuando la calzada cuente <strong>con m&aacute;s de un carril por sentido</strong>, en cuyo caso ser&aacute; obligatorio el <strong>cambio completo de carril</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li>Queda&nbsp;<strong>prohibido adelantar poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong>, incluso si circulan por el arc&eacute;n.</li>\r\n<li>Adem&aacute;s, si el adelantamiento se efect&uacute;a&nbsp;<strong>fuera de poblado</strong>, antes de iniciar la maniobra, y durante toda su ejecuci&oacute;n, el conductor que adelanta deber&aacute; <strong>reducir la velocidad </strong>respecto al l&iacute;mite existente en la v&iacute;a en <strong>al menos 20 km/h</strong>, a fin de garantizar que los usuarios adelantados no vean comprometida su estabilidad y seguridad.</li>\r\n<li>Cuando los conductores de bicicletas circulen en grupo, se considerar&aacute;n como una &uacute;nica unidad m&oacute;vil.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Los</strong> conductores de <strong> veh&iacute;culos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo har&aacute;n de forma que entre aqu&eacute;l y la parte m&aacute;s saliente del veh&iacute;culo al que adelantan, quede una <strong> separaci&oacute;n </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En esta vía con un carril para cada sentido, al conductor de un turismo, ¿le está permitido ocupar parte o la totalidad del carril contiguo para adelantar al ciclomotor? Respuesta A: No, debe adelantar sin ocupar el carril del sentido contrario. Respuesta B: Sí, y debe dejar una distancia lateral con el ciclomotor igual o superior a 1 metro. Respuesta C: Sí, tras comprobar que no circula ningún vehículo en sentido contrario.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 85209054,
+      "pregunta": "Si se encuentra con un <span title='conductor de bicicleta.'>ciclista</span> circulando en <span title='orientación dentro de una dirección.'>sentido</span> contrario, ¿qué debe hacer?",
+      "foto": 17762,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.4 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Avisar al <span title='conductor de bicicleta.'>ciclista</span> con el <span title='bocina, pito.'>claxon</span> para que se aparte al arcén.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No <span title='empezar.'>iniciar</span> ni continuar un adelantamiento.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Hacer destellos con la <span title='iluminación.'>luz</span> de largo <span title='choque por detrás.'>alcance</span> para avisarle de su presencia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Cuando se adelante <strong>a peatones, animales, veh&iacute;culos de tracci&oacute;n animal, ciclomotores, veh&iacute;culos de movilidad personal, ciclistas o conjunto de ciclistas</strong>, el conductor que adelanta deber&aacute; tener especial cuidado con la maniobra, con objeto de evitar crear cualquier situaci&oacute;n de peligro para &eacute;stos. Adem&aacute;s, <strong>deber&aacute; ocupar parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y guardar una<strong> anchura de seguridad de, al menos, 1,5 metros</strong>, salvo cuando la calzada cuente <strong>con m&aacute;s de un carril por sentido</strong>, en cuyo caso ser&aacute; obligatorio el <strong>cambio completo de carril</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li>Queda&nbsp;<strong>prohibido adelantar poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong>, incluso si circulan por el arc&eacute;n.</li>\r\n<li>Adem&aacute;s, si el adelantamiento se efect&uacute;a&nbsp;<strong>fuera de poblado</strong>, antes de iniciar la maniobra, y durante toda su ejecuci&oacute;n, el conductor que adelanta deber&aacute; <strong>reducir la velocidad </strong>respecto al l&iacute;mite existente en la v&iacute;a en <strong>al menos 20 km/h</strong>, a fin de garantizar que los usuarios adelantados no vean comprometida su estabilidad y seguridad.</li>\r\n<li>Cuando los conductores de bicicletas circulen en grupo, se considerar&aacute;n como una &uacute;nica unidad m&oacute;vil.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Los</strong> conductores de <strong> veh&iacute;culos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo har&aacute;n de forma que entre aqu&eacute;l y la parte m&aacute;s saliente del veh&iacute;culo al que adelantan, quede una <strong> separaci&oacute;n </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si se encuentra con un ciclista circulando en sentido contrario, ¿qué debe hacer? Respuesta A: Avisar al ciclista con el claxon para que se aparte al arcén. Respuesta B: No iniciar ni continuar un adelantamiento. Respuesta C: Hacer destellos con la luz de largo alcance para avisarle de su presencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100087203,
+      "pregunta": "En una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> con dos carriles para el mismo sentido, el <span title='el que conduce el vehículo.'>conductor</span> de un turismo, ¿cuándo está obligado a cambiar <span title='totalmente.'>completamente</span> de <span title='parte de la calzada.'>carril</span> y <span title='redondo.'>circular</span> por el de su izquierda?",
+      "foto": 1192442,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.4 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando adelante a ciclos o ciclomotores.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo cuando adelante a ciclos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando adelante a cualquier <span title='automóvil, turismo, camión...'>vehículo</span> que circule por el arcén.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Cuando se adelante <strong>a peatones, animales, veh&iacute;culos de tracci&oacute;n animal, ciclomotores, veh&iacute;culos de movilidad personal, ciclistas o conjunto de ciclistas</strong>, el conductor que adelanta deber&aacute; tener especial cuidado con la maniobra, con objeto de evitar crear cualquier situaci&oacute;n de peligro para &eacute;stos. Adem&aacute;s, <strong>deber&aacute; ocupar parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y guardar una<strong> anchura de seguridad de, al menos, 1,5 metros</strong>, salvo cuando la calzada cuente <strong>con m&aacute;s de un carril por sentido</strong>, en cuyo caso ser&aacute; obligatorio el <strong>cambio completo de carril</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li>Queda&nbsp;<strong>prohibido adelantar poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong>, incluso si circulan por el arc&eacute;n.</li>\r\n<li>Adem&aacute;s, si el adelantamiento se efect&uacute;a&nbsp;<strong>fuera de poblado</strong>, antes de iniciar la maniobra, y durante toda su ejecuci&oacute;n, el conductor que adelanta deber&aacute; <strong>reducir la velocidad </strong>respecto al l&iacute;mite existente en la v&iacute;a en <strong>al menos 20 km/h</strong>, a fin de garantizar que los usuarios adelantados no vean comprometida su estabilidad y seguridad.</li>\r\n<li>Cuando los conductores de bicicletas circulen en grupo, se considerar&aacute;n como una &uacute;nica unidad m&oacute;vil.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Los</strong> conductores de <strong> veh&iacute;culos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo har&aacute;n de forma que entre aqu&eacute;l y la parte m&aacute;s saliente del veh&iacute;culo al que adelantan, quede una <strong> separaci&oacute;n </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En una vía con dos carriles para el mismo sentido, el conductor de un turismo, ¿cuándo está obligado a cambiar completamente de carril y circular por el de su izquierda? Respuesta A: Cuando adelante a ciclos o ciclomotores. Respuesta B: Solo cuando adelante a ciclos. Respuesta C: Cuando adelante a cualquier vehículo que circule por el arcén.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 6279,
+      "pregunta": "En una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de un <span title='parte de la calzada.'>carril</span> por <span title='orientación dentro de una dirección.'>sentido</span> de circulación, ¿está obligado a <span title='abandonar, desistir.'>dejar</span> una <span title='espacio, separación.'>distancia</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> de, al menos, 1,5 metros con un ciclomotor al que va a <span title='rebasar, pasar, sobrepasar.'>adelantar</span> si éste circula por el arcén?",
+      "foto": 1191504,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.4 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que no se ocupe el <span title='parte de la calzada.'>carril</span> de <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, basta con <span title='abandonar, desistir.'>dejar</span> una <span title='espacio, separación.'>distancia</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> de 1 metro.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, y si fuera preciso, se ocupará parte o la totalidad del <span title='parte de la calzada.'>carril</span> de <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Cuando se adelante <strong>a peatones, animales, veh&iacute;culos de tracci&oacute;n animal, ciclomotores, veh&iacute;culos de movilidad personal, ciclistas o conjunto de ciclistas</strong>, el conductor que adelanta deber&aacute; tener especial cuidado con la maniobra, con objeto de evitar crear cualquier situaci&oacute;n de peligro para &eacute;stos. Adem&aacute;s, <strong>deber&aacute; ocupar parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y guardar una<strong> anchura de seguridad de, al menos, 1,5 metros</strong>, salvo cuando la calzada cuente <strong>con m&aacute;s de un carril por sentido</strong>, en cuyo caso ser&aacute; obligatorio el <strong>cambio completo de carril</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li>Queda&nbsp;<strong>prohibido adelantar poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong>, incluso si circulan por el arc&eacute;n.</li>\r\n<li>Adem&aacute;s, si el adelantamiento se efect&uacute;a&nbsp;<strong>fuera de poblado</strong>, antes de iniciar la maniobra, y durante toda su ejecuci&oacute;n, el conductor que adelanta deber&aacute; <strong>reducir la velocidad </strong>respecto al l&iacute;mite existente en la v&iacute;a en <strong>al menos 20 km/h</strong>, a fin de garantizar que los usuarios adelantados no vean comprometida su estabilidad y seguridad.</li>\r\n<li>Cuando los conductores de bicicletas circulen en grupo, se considerar&aacute;n como una &uacute;nica unidad m&oacute;vil.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Los</strong> conductores de <strong> veh&iacute;culos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo har&aacute;n de forma que entre aqu&eacute;l y la parte m&aacute;s saliente del veh&iacute;culo al que adelantan, quede una <strong> separaci&oacute;n </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En una vía de un carril por sentido de circulación, ¿está obligado a dejar una distancia lateral de, al menos, 1,5 metros con un ciclomotor al que va a adelantar si éste circula por el arcén? Respuesta A: Sí, siempre que no se ocupe el carril de sentido contrario. Respuesta B: No, basta con dejar una distancia lateral de 1 metro. Respuesta C: Sí, y si fuera preciso, se ocupará parte o la totalidad del carril de sentido contrario.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 6352,
+      "pregunta": "Al <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a <span title='distinto.'>otro</span> <span title='automóvil, turismo, camión...'>vehículo</span> fuera de poblado, el <span title='el que conduce el vehículo.'>conductor</span> de una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> debe <span title='abandonar, desistir.'>dejar</span> una <span title='distancia, espacio.'>separación</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> no <span title='menor, bajo.'>inferior</span> a...",
+      "foto": 1195195,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.4 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "2,50 metros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "2 metros.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "1,50 metros.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Cuando se adelante <strong>a peatones, animales, veh&iacute;culos de tracci&oacute;n animal, ciclomotores, veh&iacute;culos de movilidad personal, ciclistas o conjunto de ciclistas</strong>, el conductor que adelanta deber&aacute; tener especial cuidado con la maniobra, con objeto de evitar crear cualquier situaci&oacute;n de peligro para &eacute;stos. Adem&aacute;s, <strong>deber&aacute; ocupar parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y guardar una<strong> anchura de seguridad de, al menos, 1,5 metros</strong>, salvo cuando la calzada cuente <strong>con m&aacute;s de un carril por sentido</strong>, en cuyo caso ser&aacute; obligatorio el <strong>cambio completo de carril</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li>Queda&nbsp;<strong>prohibido adelantar poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong>, incluso si circulan por el arc&eacute;n.</li>\r\n<li>Adem&aacute;s, si el adelantamiento se efect&uacute;a&nbsp;<strong>fuera de poblado</strong>, antes de iniciar la maniobra, y durante toda su ejecuci&oacute;n, el conductor que adelanta deber&aacute; <strong>reducir la velocidad </strong>respecto al l&iacute;mite existente en la v&iacute;a en <strong>al menos 20 km/h</strong>, a fin de garantizar que los usuarios adelantados no vean comprometida su estabilidad y seguridad.</li>\r\n<li>Cuando los conductores de bicicletas circulen en grupo, se considerar&aacute;n como una &uacute;nica unidad m&oacute;vil.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Los</strong> conductores de <strong> veh&iacute;culos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo har&aacute;n de forma que entre aqu&eacute;l y la parte m&aacute;s saliente del veh&iacute;culo al que adelantan, quede una <strong> separaci&oacute;n </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Al adelantar a otro vehículo fuera de poblado, el conductor de una motocicleta debe dejar una separación lateral no inferior a... Respuesta A: 2,50 metros. Respuesta B: 2 metros. Respuesta C: 1,50 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 33613,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> de un vehículo, ¿cómo deberá <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a un <span title='conductor de bicicleta.'>ciclista</span> cuando circule por una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> con dos carriles para su <span title='orientación dentro de una dirección.'>sentido</span> de la marcha?",
+      "foto": 1193860,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.4 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Ocupando parte del <span title='parte de la calzada.'>carril</span> <span title='seguido, inmediato, cercano, próximo, colindante, fronterizo.'>contiguo</span> y dejando una <span title='espacio, separación.'>distancia</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> de, al menos, 1,5 metros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cambiando por completo de <span title='parte de la calzada.'>carril</span> y dejando una <span title='espacio, separación.'>distancia</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> de, al menos, 1,5 metros.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Ocupando parte o la totalidad del <span title='parte de la calzada.'>carril</span> <span title='seguido, inmediato, cercano, próximo, colindante, fronterizo.'>contiguo</span> y dejando una <span title='espacio, separación.'>distancia</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> de, al menos, 1,5 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Cuando se adelante <strong>a peatones, animales, veh&iacute;culos de tracci&oacute;n animal, ciclomotores, veh&iacute;culos de movilidad personal, ciclistas o conjunto de ciclistas</strong>, el conductor que adelanta deber&aacute; tener especial cuidado con la maniobra, con objeto de evitar crear cualquier situaci&oacute;n de peligro para &eacute;stos. Adem&aacute;s, <strong>deber&aacute; ocupar parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y guardar una<strong> anchura de seguridad de, al menos, 1,5 metros</strong>, salvo cuando la calzada cuente <strong>con m&aacute;s de un carril por sentido</strong>, en cuyo caso ser&aacute; obligatorio el <strong>cambio completo de carril</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li>Queda&nbsp;<strong>prohibido adelantar poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong>, incluso si circulan por el arc&eacute;n.</li>\r\n<li>Adem&aacute;s, si el adelantamiento se efect&uacute;a&nbsp;<strong>fuera de poblado</strong>, antes de iniciar la maniobra, y durante toda su ejecuci&oacute;n, el conductor que adelanta deber&aacute; <strong>reducir la velocidad </strong>respecto al l&iacute;mite existente en la v&iacute;a en <strong>al menos 20 km/h</strong>, a fin de garantizar que los usuarios adelantados no vean comprometida su estabilidad y seguridad.</li>\r\n<li>Cuando los conductores de bicicletas circulen en grupo, se considerar&aacute;n como una &uacute;nica unidad m&oacute;vil.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Los</strong> conductores de <strong> veh&iacute;culos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo har&aacute;n de forma que entre aqu&eacute;l y la parte m&aacute;s saliente del veh&iacute;culo al que adelantan, quede una <strong> separaci&oacute;n </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El conductor de un vehículo, ¿cómo deberá adelantar a un ciclista cuando circule por una vía con dos carriles para su sentido de la marcha? Respuesta A: Ocupando parte del carril contiguo y dejando una distancia lateral de, al menos, 1,5 metros. Respuesta B: Cambiando por completo de carril y dejando una distancia lateral de, al menos, 1,5 metros. Respuesta C: Ocupando parte o la totalidad del carril contiguo y dejando una distancia lateral de, al menos, 1,5 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 90006635,
+      "pregunta": "¿Qué <span title='espacio, separación.'>distancia</span> <span title='de un lado, colindante, contiguo, adjunto.'>lateral</span> debe <span title='ocultar.'>guardar</span> el <span title='el que conduce el vehículo.'>conductor</span> de una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> al <span title='hacer.'>efectuar</span> un adelantamiento en <span title='calzada, camino, carretera, calle, ruta.'>vía</span> interurbana?",
+      "foto": 1193829,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "08",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.4 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Una <span title='espacio, separación.'>distancia</span> no <span title='menor, bajo.'>inferior</span> a 1,50 metros.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Depende de la <span title='rapidez, celeridad.'>velocidad</span> y del <span title='clase, modelo.'>tipo</span> de <span title='automóvil, turismo, camión...'>vehículo</span> al que adelante.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Una <span title='espacio, separación.'>distancia</span> no <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 1,50 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<ul>\r\n<li>Cuando se adelante <strong>a peatones, animales, veh&iacute;culos de tracci&oacute;n animal, ciclomotores, veh&iacute;culos de movilidad personal, ciclistas o conjunto de ciclistas</strong>, el conductor que adelanta deber&aacute; tener especial cuidado con la maniobra, con objeto de evitar crear cualquier situaci&oacute;n de peligro para &eacute;stos. Adem&aacute;s, <strong>deber&aacute; ocupar parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y guardar una<strong> anchura de seguridad de, al menos, 1,5 metros</strong>, salvo cuando la calzada cuente <strong>con m&aacute;s de un carril por sentido</strong>, en cuyo caso ser&aacute; obligatorio el <strong>cambio completo de carril</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li style=\"list-style-type: none;\">\r\n<ul>\r\n<li>Queda&nbsp;<strong>prohibido adelantar poniendo en peligro o entorpeciendo a quienes circulen en sentido contrario</strong>, incluso si circulan por el arc&eacute;n.</li>\r\n<li>Adem&aacute;s, si el adelantamiento se efect&uacute;a&nbsp;<strong>fuera de poblado</strong>, antes de iniciar la maniobra, y durante toda su ejecuci&oacute;n, el conductor que adelanta deber&aacute; <strong>reducir la velocidad </strong>respecto al l&iacute;mite existente en la v&iacute;a en <strong>al menos 20 km/h</strong>, a fin de garantizar que los usuarios adelantados no vean comprometida su estabilidad y seguridad.</li>\r\n<li>Cuando los conductores de bicicletas circulen en grupo, se considerar&aacute;n como una &uacute;nica unidad m&oacute;vil.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Los</strong> conductores de <strong> veh&iacute;culos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo har&aacute;n de forma que entre aqu&eacute;l y la parte m&aacute;s saliente del veh&iacute;culo al que adelantan, quede una <strong> separaci&oacute;n </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué distancia lateral debe guardar el conductor de una motocicleta al efectuar un adelantamiento en vía interurbana? Respuesta A: Una distancia no inferior a 1,50 metros. Respuesta B: Depende de la velocidad y del tipo de vehículo al que adelante. Respuesta C: Una distancia no superior a 1,50 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 85213413,
+      "pregunta": "Es obligatorio finalizar un adelantamiento reincorporándose al <span title='parte de la calzada.'>carril</span> derecho...",
+      "foto": 17020,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.5 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "lo más cerca <span title='realizable, alcanzable.'>posible</span> del <span title='automóvil, turismo, camión...'>vehículo</span> adelantado.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "de <span title='figura, imagen.'>forma</span> repentina y con las luces de <span title='urgencia, peligro.'>emergencia</span> encendidas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "de <span title='figura, imagen.'>forma</span> gradual y sin obstaculizar.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Una vez <strong> terminado</strong> el adelantamiento, se debe <strong> volver</strong> al <strong> carril</strong> de la <strong> derecha</strong> tan pronto como sea posible y de forma gradual, sin obligar a otros usuarios a modificar su trayectoria o velocidad (cuando vea por los espejos al veh&iacute;culo adelantado).</p>\r\n\r\n<p>Para volver al carril de la derecha, se deben seguir los pasos comentados en el tema anterior (desplazamientos laterales).&nbsp;Recuerde: debe dejar de se&ntilde;alizar cuando termine el cambio de carril.</p>",
+      "style": "",
+      "readable": "Pregunta: Es obligatorio finalizar un adelantamiento reincorporándose al carril derecho... Respuesta A: lo más cerca posible del vehículo adelantado. Respuesta B: de forma repentina y con las luces de emergencia encendidas. Respuesta C: de forma gradual y sin obstaculizar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100057164,
+      "pregunta": "Al adelantar. ¿Cuándo debe <span title='regresar, tornar;'>volver</span> al <span title='parte de la calzada.'>carril</span> derecho?",
+      "foto": 1193156,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.5 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando el <span title='automóvil, turismo, camión...'>vehículo</span> <span title='vehículo al que se adelanta.'>adelantado</span> se encuentre, al menos, a 100 metros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Justo al <span title='pasar, poner delante de, sobrepasar, superar.'>rebasar</span> al <span title='automóvil, turismo, camión...'>vehículo</span> adelantado, aunque tenga que a <span title='disminuir.'>reducir</span> su velocidad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Tan <span title='rápido.'>pronto</span> como sea <span title='realizable, alcanzable.'>posible</span> y sin <span title='dificultar.'>molestar</span> al <span title='automóvil, turismo, camión...'>vehículo</span> adelantado.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Una vez <strong> terminado</strong> el adelantamiento, se debe <strong> volver</strong> al <strong> carril</strong> de la <strong> derecha</strong> tan pronto como sea posible y de forma gradual, sin obligar a otros usuarios a modificar su trayectoria o velocidad (cuando vea por los espejos al veh&iacute;culo adelantado).</p>\r\n\r\n<p>Para volver al carril de la derecha, se deben seguir los pasos comentados en el tema anterior (desplazamientos laterales).&nbsp;Recuerde: debe dejar de se&ntilde;alizar cuando termine el cambio de carril.</p>",
+      "style": "",
+      "readable": "Pregunta: Al adelantar. ¿Cuándo debe volver al carril derecho? Respuesta A: Cuando el vehículo adelantado se encuentre, al menos, a 100 metros. Respuesta B: Justo al rebasar al vehículo adelantado, aunque tenga que a reducir su velocidad. Respuesta C: Tan pronto como sea posible y sin molestar al vehículo adelantado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100058236,
+      "pregunta": "En una <span title='tipo de carretera con dos calzadas.'>autopista</span> un <span title='el que conduce el vehículo.'>conductor</span> circula por el <span title='parte de la calzada.'>carril</span> izquierdo porque acaba de adelantar, ¿debe <span title='volver.'>regresar</span> <span title='en el momento.'>inmediatamente</span> al <span title='parte de la calzada.'>carril</span> derecho?",
+      "foto": 190318,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "09",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-3.5 (2-4.1)",
+      "refLibroRed": "2-4.1",
+      "video_Preg": "tntp0711",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Solo si se convierte en un <span title='impedimento, dificultad, obstrucción.'>obstáculo</span> para los vehículos que le siguen.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, cuando no le siga ningún vehículo, aunque el <span title='parte de la calzada.'>carril</span> derecho esté libre.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, si el <span title='parte de la calzada.'>carril</span> derecho está <span title='abierto para circular, no está ocupado.'>libre</span> y las condiciones de la <span title='movimiento.'>circulación</span> lo permiten.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Una vez <strong> terminado</strong> el adelantamiento, se debe <strong> volver</strong> al <strong> carril</strong> de la <strong> derecha</strong> tan pronto como sea posible y de forma gradual, sin obligar a otros usuarios a modificar su trayectoria o velocidad (cuando vea por los espejos al veh&iacute;culo adelantado).</p>\r\n\r\n<p>Para volver al carril de la derecha, se deben seguir los pasos comentados en el tema anterior (desplazamientos laterales).&nbsp;Recuerde: debe dejar de se&ntilde;alizar cuando termine el cambio de carril.</p>",
+      "style": "",
+      "readable": "Pregunta: En una autopista un conductor circula por el carril izquierdo porque acaba de adelantar, ¿debe regresar inmediatamente al carril derecho? Respuesta A: Solo si se convierte en un obstáculo para los vehículos que le siguen. Respuesta B: No, cuando no le siga ningún vehículo, aunque el carril derecho esté libre. Respuesta C: Sí, si el carril derecho está libre y las condiciones de la circulación lo permiten.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 852113845,
+      "pregunta": "¿Qué <span title='deber.'>obligación</span> tiene si observa que <span title='distinto.'>otro</span> <span title='automóvil, turismo, camión...'>vehículo</span> tiene el <span title='objetivo, objeto, fin.'>propósito</span> de adelantarle utilizando el <span title='parte de la calzada.'>carril</span> izquierdo <span title='seguido, inmediato, cercano, próximo, colindante, fronterizo.'>contiguo</span> al suyo?",
+      "foto": 190603,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-4.1 (2-4.2)",
+      "refLibroRed": "2-4.2",
+      "video_Preg": "tntp0713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158358565",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Disminuir la velocidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Indicarle con el <span title='alternativo.'>intermitente</span> derecho que puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> con seguridad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Ceñirse al <span title='límite, filo.'>borde</span> derecho de la calzada.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158358565/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=97aa9e05cc3bad9d992e801f0a996b0169d88a7a5f25e7bddf891a1ad309b948",
+      "daily_Preg": "k53IrdmpASHxKiDZ9Im",
+      "bunny_Preg": "e45df078-f759-49e0-bef0-cce09106f710",
+      "texts": "<p>El conductor del veh&iacute;culo que est&aacute; siendo adelantado, <strong>debe mantener una posici&oacute;n y velocidad adecuada</strong> para que la maniobra se pueda realizar sin riesgo de accidente.</p>\r\n\r\n<p><br>La&nbsp;posici&oacute;n que debe mantener ser&aacute;:</p>\r\n\r\n<ul>\r\n<li>El conductor que advierta que otro tiene la intenci&oacute;n de adelantarle, <strong>est&aacute; obligado a ce&ntilde;irse al borde derecho de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No obstante, deber&aacute;</strong> ce&ntilde;irse <strong>a la izquierda</strong> todo lo posible, sin interferir la marcha de los veh&iacute;culos que puedan circular en sentido contrario, cuando quiera cambiar de direcci&oacute;n a la izquierda o parar en ese mismo lado.</li>\r\n</ul>\r\n\r\n<p><br>Manteniendo esta posici&oacute;n aumenta la visibilidad del conductor que quiera adelantar.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué obligación tiene si observa que otro vehículo tiene el propósito de adelantarle utilizando el carril izquierdo contiguo al suyo? Respuesta A: Disminuir la velocidad. Respuesta B: Indicarle con el intermitente derecho que puede adelantar con seguridad. Respuesta C: Ceñirse al borde derecho de la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100010141,
+      "pregunta": "Circula con su <span title='coche.'>turismo</span> por el arcén de una <span title='tipo de carretera con dos calzadas.'>autovía</span> para <span title='ayudar, simplificar.'>facilitar</span> el adelantamiento al camión. ¿Es <span title='que lo hago bien.'>correcto</span> su comportamiento?",
+      "foto": 1191331,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-4.1 (2-4.2)",
+      "refLibroRed": "2-4.2",
+      "video_Preg": "tntp0713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158358565",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si el arcén tiene una <span title='grosor, amplitud.'>anchura</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 1,5 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158358565/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=97aa9e05cc3bad9d992e801f0a996b0169d88a7a5f25e7bddf891a1ad309b948",
+      "daily_Preg": "k53IrdmpASHxKiDZ9Im",
+      "bunny_Preg": "e45df078-f759-49e0-bef0-cce09106f710",
+      "texts": "<p>El conductor del veh&iacute;culo que est&aacute; siendo adelantado, <strong>debe mantener una posici&oacute;n y velocidad adecuada</strong> para que la maniobra se pueda realizar sin riesgo de accidente.</p>\r\n\r\n<p><br>La&nbsp;posici&oacute;n que debe mantener ser&aacute;:</p>\r\n\r\n<ul>\r\n<li>El conductor que advierta que otro tiene la intenci&oacute;n de adelantarle, <strong>est&aacute; obligado a ce&ntilde;irse al borde derecho de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No obstante, deber&aacute;</strong> ce&ntilde;irse <strong>a la izquierda</strong> todo lo posible, sin interferir la marcha de los veh&iacute;culos que puedan circular en sentido contrario, cuando quiera cambiar de direcci&oacute;n a la izquierda o parar en ese mismo lado.</li>\r\n</ul>\r\n\r\n<p><br>Manteniendo esta posici&oacute;n aumenta la visibilidad del conductor que quiera adelantar.</p>",
+      "style": "",
+      "readable": "Pregunta: Circula con su turismo por el arcén de una autovía para facilitar el adelantamiento al camión. ¿Es correcto su comportamiento? Respuesta A: Sí. Respuesta B: No. Respuesta C: Solo si el arcén tiene una anchura superior a 1,5 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 852116518,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> del <span title='coche.'>turismo</span> está facilitando la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> de adelantamiento al camión, ¿es <span title='que lo hago bien.'>correcto</span> su comportamiento?",
+      "foto": 1194990,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-4.1 (2-4.2)",
+      "refLibroRed": "2-4.2",
+      "video_Preg": "tntp0713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158358565",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, porque está obligado a <span title='ayudar, simplificar.'>facilitar</span> el adelantamiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque rebasa la <span title='raya, trazo.'>línea</span> continua que delimita la <span title='zona por donde circulan los vehículos.'>calzada</span> del arcén.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si con su <span title='actuación, como hacer.'>comportamiento</span> mejora la <span title='que se circula bien, con facilidad.'>fluidez</span> de la circulación.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158358565/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=97aa9e05cc3bad9d992e801f0a996b0169d88a7a5f25e7bddf891a1ad309b948",
+      "daily_Preg": "k53IrdmpASHxKiDZ9Im",
+      "bunny_Preg": "e45df078-f759-49e0-bef0-cce09106f710",
+      "texts": "<p>El conductor del veh&iacute;culo que est&aacute; siendo adelantado, <strong>debe mantener una posici&oacute;n y velocidad adecuada</strong> para que la maniobra se pueda realizar sin riesgo de accidente.</p>\r\n\r\n<p><br>La&nbsp;posici&oacute;n que debe mantener ser&aacute;:</p>\r\n\r\n<ul>\r\n<li>El conductor que advierta que otro tiene la intenci&oacute;n de adelantarle, <strong>est&aacute; obligado a ce&ntilde;irse al borde derecho de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No obstante, deber&aacute;</strong> ce&ntilde;irse <strong>a la izquierda</strong> todo lo posible, sin interferir la marcha de los veh&iacute;culos que puedan circular en sentido contrario, cuando quiera cambiar de direcci&oacute;n a la izquierda o parar en ese mismo lado.</li>\r\n</ul>\r\n\r\n<p><br>Manteniendo esta posici&oacute;n aumenta la visibilidad del conductor que quiera adelantar.</p>",
+      "style": "",
+      "readable": "Pregunta: El conductor del turismo está facilitando la maniobra de adelantamiento al camión, ¿es correcto su comportamiento? Respuesta A: Sí, porque está obligado a facilitar el adelantamiento. Respuesta B: No, porque rebasa la línea continua que delimita la calzada del arcén. Respuesta C: Sólo si con su comportamiento mejora la fluidez de la circulación.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100057281,
+      "pregunta": "Si su <span title='automóvil, turismo, camión...'>vehículo</span> va a <span title='formar parte de.'>ser</span> adelantado, ¿tiene alguna obligación?",
+      "foto": 18568,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-4.1 (2-4.2)",
+      "refLibroRed": "2-4.2",
+      "video_Preg": "tntp0713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158358565",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, ceñirme al <span title='límite, filo.'>borde</span> derecho de la calzada, como <span title='ley.'>norma</span> general.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, solo tiene obligaciones el <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> que adelanta.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='arrancar.'>encender</span> el <span title='alternativo.'>intermitente</span> derecho para <span title='hacer señales.'>señalizar</span> que la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> es segura.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158358565/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=97aa9e05cc3bad9d992e801f0a996b0169d88a7a5f25e7bddf891a1ad309b948",
+      "daily_Preg": "k53IrdmpASHxKiDZ9Im",
+      "bunny_Preg": "e45df078-f759-49e0-bef0-cce09106f710",
+      "texts": "<p>El conductor del veh&iacute;culo que est&aacute; siendo adelantado, <strong>debe mantener una posici&oacute;n y velocidad adecuada</strong> para que la maniobra se pueda realizar sin riesgo de accidente.</p>\r\n\r\n<p><br>La&nbsp;posici&oacute;n que debe mantener ser&aacute;:</p>\r\n\r\n<ul>\r\n<li>El conductor que advierta que otro tiene la intenci&oacute;n de adelantarle, <strong>est&aacute; obligado a ce&ntilde;irse al borde derecho de la calzada</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>No obstante, deber&aacute;</strong> ce&ntilde;irse <strong>a la izquierda</strong> todo lo posible, sin interferir la marcha de los veh&iacute;culos que puedan circular en sentido contrario, cuando quiera cambiar de direcci&oacute;n a la izquierda o parar en ese mismo lado.</li>\r\n</ul>\r\n\r\n<p><br>Manteniendo esta posici&oacute;n aumenta la visibilidad del conductor que quiera adelantar.</p>",
+      "style": "",
+      "readable": "Pregunta: Si su vehículo va a ser adelantado, ¿tiene alguna obligación? Respuesta A: Sí, ceñirme al borde derecho de la calzada, como norma general. Respuesta B: No, solo tiene obligaciones el conductor del vehículo que adelanta. Respuesta C: Sí, encender el intermitente derecho para señalizar que la maniobra es segura.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100007665,
+      "pregunta": "El <span title='automóvil, turismo, camión...'>vehículo</span> verde reduce su <span title='rapidez, celeridad.'>velocidad</span> porque el adelantamiento que está haciendo el <span title='automóvil, turismo, camión...'>vehículo</span> blanco es peligroso; ¿es <span title='que lo hago bien.'>correcto</span> el <span title='actuación, como hacer.'>comportamiento</span> del <span title='automóvil, turismo, camión...'>vehículo</span> verde?",
+      "foto": 1192447,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-4.2 (2-4.2)",
+      "refLibroRed": "2-4.2",
+      "video_Preg": "tntp0713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158358565",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, el <span title='automóvil, turismo, camión...'>vehículo</span> verde no debe variar su velocidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sólo si <span title='posterior, trasera.'>detrás</span> del <span title='automóvil, turismo, camión...'>vehículo</span> verde no circula <span title='distinto.'>otro</span> vehículo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, para que el <span title='automóvil, turismo, camión...'>vehículo</span> blanco vuelva cuanto <span title='delante.'>antes</span> a la derecha.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158358565/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=97aa9e05cc3bad9d992e801f0a996b0169d88a7a5f25e7bddf891a1ad309b948",
+      "daily_Preg": "k53IrdmpASHxKiDZ9Im",
+      "bunny_Preg": "e45df078-f759-49e0-bef0-cce09106f710",
+      "texts": "<p>Como <strong>norma general</strong>, el conductor del veh&iacute;culo adelantado <strong>no</strong> debe <strong>modificar la velocidad</strong>.</p>\r\n<p>No obstante, estar&aacute; <strong>obligado a disminuirla</strong>, cuando una vez iniciado el adelantamiento se produzca alguna <strong>situaci&oacute;n </strong>que pueda poner en <strong>peligro&nbsp;</strong>a cualquier usuario, <strong>salvo </strong>que <strong>el conductor</strong> del veh&iacute;culo <strong>que adelanta reduzca la suya</strong> y con ello aumente el riesgo de accidente, aunque s&iacute; estar&aacute; obligado a facilitarle la vuelta a su mano (a su carril).</p>\r\n\r\n<p>Queda <strong>prohibido aumentar la velocidad</strong> o realizar maniobras que impidan o dificulten el adelantamiento.</p>",
+      "style": "",
+      "readable": "Pregunta: El vehículo verde reduce su velocidad porque el adelantamiento que está haciendo el vehículo blanco es peligroso; ¿es correcto el comportamiento del vehículo verde? Respuesta A: No, el vehículo verde no debe variar su velocidad. Respuesta B: Sólo si detrás del vehículo verde no circula otro vehículo. Respuesta C: Sí, para que el vehículo blanco vuelva cuanto antes a la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100021843,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> blanco quiere <span title='regresar, tornar;'>volver</span> rápidamente al <span title='parte de la calzada.'>carril</span> derecho porque ve un peligro. ¿Qué debe <span title='efectuar, realizar.'>hacer</span> el <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> verde?",
+      "foto": 18029,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-4.2 (2-4.2)",
+      "refLibroRed": "2-4.2",
+      "video_Preg": "tntp0713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158358565",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Aumentar la <span title='rapidez, celeridad.'>velocidad</span> para que desista de <span title='ejecutar, hacer.'>realizar</span> la maniobra.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Nada, porque no tiene ninguna obligación.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Reducir la <span title='rapidez, celeridad.'>velocidad</span> para facilitarle el retorno al carril.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158358565/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=97aa9e05cc3bad9d992e801f0a996b0169d88a7a5f25e7bddf891a1ad309b948",
+      "daily_Preg": "k53IrdmpASHxKiDZ9Im",
+      "bunny_Preg": "e45df078-f759-49e0-bef0-cce09106f710",
+      "texts": "<p>Como <strong>norma general</strong>, el conductor del veh&iacute;culo adelantado <strong>no</strong> debe <strong>modificar la velocidad</strong>.</p>\r\n<p>No obstante, estar&aacute; <strong>obligado a disminuirla</strong>, cuando una vez iniciado el adelantamiento se produzca alguna <strong>situaci&oacute;n </strong>que pueda poner en <strong>peligro&nbsp;</strong>a cualquier usuario, <strong>salvo </strong>que <strong>el conductor</strong> del veh&iacute;culo <strong>que adelanta reduzca la suya</strong> y con ello aumente el riesgo de accidente, aunque s&iacute; estar&aacute; obligado a facilitarle la vuelta a su mano (a su carril).</p>\r\n\r\n<p>Queda <strong>prohibido aumentar la velocidad</strong> o realizar maniobras que impidan o dificulten el adelantamiento.</p>",
+      "style": "",
+      "readable": "Pregunta: El conductor del vehículo blanco quiere volver rápidamente al carril derecho porque ve un peligro. ¿Qué debe hacer el conductor del vehículo verde? Respuesta A: Aumentar la velocidad para que desista de realizar la maniobra. Respuesta B: Nada, porque no tiene ninguna obligación. Respuesta C: Reducir la velocidad para facilitarle el retorno al carril.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 852113608,
+      "pregunta": "Iniciado el adelantamiento, si surgen circunstancias de riesgo, ¿qué debe <span title='efectuar, realizar.'>hacer</span> el conductor?",
+      "foto": 16073,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-4.2 (2-4.2)",
+      "refLibroRed": "2-4.2",
+      "video_Preg": "tntp0713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158358565",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Acelerar para finalizarlo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Advertir al que pretende <span title='rebasar, pasar, sobrepasar.'>adelantar</span> para que detenga su marcha.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Reducir la <span title='rapidez, celeridad.'>velocidad</span> y <span title='volver.'>regresar</span> al <span title='parte de la calzada.'>carril</span> sin obstaculizar.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158358565/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=97aa9e05cc3bad9d992e801f0a996b0169d88a7a5f25e7bddf891a1ad309b948",
+      "daily_Preg": "k53IrdmpASHxKiDZ9Im",
+      "bunny_Preg": "e45df078-f759-49e0-bef0-cce09106f710",
+      "texts": "<p>Como <strong>norma general</strong>, el conductor del veh&iacute;culo adelantado <strong>no</strong> debe <strong>modificar la velocidad</strong>.</p>\r\n<p>No obstante, estar&aacute; <strong>obligado a disminuirla</strong>, cuando una vez iniciado el adelantamiento se produzca alguna <strong>situaci&oacute;n </strong>que pueda poner en <strong>peligro&nbsp;</strong>a cualquier usuario, <strong>salvo </strong>que <strong>el conductor</strong> del veh&iacute;culo <strong>que adelanta reduzca la suya</strong> y con ello aumente el riesgo de accidente, aunque s&iacute; estar&aacute; obligado a facilitarle la vuelta a su mano (a su carril).</p>\r\n\r\n<p>Queda <strong>prohibido aumentar la velocidad</strong> o realizar maniobras que impidan o dificulten el adelantamiento.</p>",
+      "style": "",
+      "readable": "Pregunta: Iniciado el adelantamiento, si surgen circunstancias de riesgo, ¿qué debe hacer el conductor? Respuesta A: Acelerar para finalizarlo. Respuesta B: Advertir al que pretende adelantar para que detenga su marcha. Respuesta C: Reducir la velocidad y regresar al carril sin obstaculizar.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 85208587,
+      "pregunta": "Si un <span title='automóvil, turismo, camión...'>vehículo</span> le está adelantando y la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> va a generar una <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de peligro, ¿qué debe <span title='efectuar, realizar.'>hacer</span> usted, como <span title='ley.'>norma</span> general?",
+      "foto": 1193440,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-4.2 (2-4.2)",
+      "refLibroRed": "2-4.2",
+      "video_Preg": "tntp0713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158358565",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Aumentar la <span title='rapidez, celeridad.'>velocidad</span> para <span title='no dejar, tapar.'>impedir</span> el adelantamiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Mantener la velocidad, el problema solo afecta al <span title='automóvil, turismo, camión...'>vehículo</span> que adelanta.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Disminuir la <span title='rapidez, celeridad.'>velocidad</span> para <span title='ayudar, simplificar.'>facilitar</span> el adelantamiento.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158358565/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=97aa9e05cc3bad9d992e801f0a996b0169d88a7a5f25e7bddf891a1ad309b948",
+      "daily_Preg": "k53IrdmpASHxKiDZ9Im",
+      "bunny_Preg": "e45df078-f759-49e0-bef0-cce09106f710",
+      "texts": "<p>Como <strong>norma general</strong>, el conductor del veh&iacute;culo adelantado <strong>no</strong> debe <strong>modificar la velocidad</strong>.</p>\r\n<p>No obstante, estar&aacute; <strong>obligado a disminuirla</strong>, cuando una vez iniciado el adelantamiento se produzca alguna <strong>situaci&oacute;n </strong>que pueda poner en <strong>peligro&nbsp;</strong>a cualquier usuario, <strong>salvo </strong>que <strong>el conductor</strong> del veh&iacute;culo <strong>que adelanta reduzca la suya</strong> y con ello aumente el riesgo de accidente, aunque s&iacute; estar&aacute; obligado a facilitarle la vuelta a su mano (a su carril).</p>\r\n\r\n<p>Queda <strong>prohibido aumentar la velocidad</strong> o realizar maniobras que impidan o dificulten el adelantamiento.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un vehículo le está adelantando y la maniobra va a generar una situación de peligro, ¿qué debe hacer usted, como norma general? Respuesta A: Aumentar la velocidad para impedir el adelantamiento. Respuesta B: Mantener la velocidad, el problema solo afecta al vehículo que adelanta. Respuesta C: Disminuir la velocidad para facilitar el adelantamiento.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100058423,
+      "pregunta": "Después de <span title='empezar.'>iniciar</span> el adelantamiento comprueba que no podrá <span title='acabar, finalizar.'>terminar</span> la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> con <span title='control, protección.'>seguridad</span> porque se acerca un <span title='automóvil, turismo, camión...'>vehículo</span> de frente; ¿qué debe hacer?",
+      "foto": 1194654,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-4.2 (2-4.2)",
+      "refLibroRed": "2-4.2",
+      "video_Preg": "tntp0713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158358565",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Advertir con ráfagas al <span title='distinto.'>otro</span> <span title='el que conduce el vehículo.'>conductor</span> para que reduzca su velocidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Mantenerse en el <span title='parte de la calzada.'>carril</span> de <span title='orientación dentro de una dirección.'>sentido</span> <span title='opuesto.'>contrario</span> y <span title='acabar, finalizar.'>terminar</span> la maniobra.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Reducir la <span title='velocidad, la, 2a, 3a'>marcha</span> y <span title='regresar, tornar;'>volver</span> a mi <span title='parte de la calzada.'>carril</span> tan <span title='rápido.'>pronto</span> como sea posible.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158358565/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=97aa9e05cc3bad9d992e801f0a996b0169d88a7a5f25e7bddf891a1ad309b948",
+      "daily_Preg": "k53IrdmpASHxKiDZ9Im",
+      "bunny_Preg": "e45df078-f759-49e0-bef0-cce09106f710",
+      "texts": "<p>Como <strong>norma general</strong>, el conductor del veh&iacute;culo adelantado <strong>no</strong> debe <strong>modificar la velocidad</strong>.</p>\r\n<p>No obstante, estar&aacute; <strong>obligado a disminuirla</strong>, cuando una vez iniciado el adelantamiento se produzca alguna <strong>situaci&oacute;n </strong>que pueda poner en <strong>peligro&nbsp;</strong>a cualquier usuario, <strong>salvo </strong>que <strong>el conductor</strong> del veh&iacute;culo <strong>que adelanta reduzca la suya</strong> y con ello aumente el riesgo de accidente, aunque s&iacute; estar&aacute; obligado a facilitarle la vuelta a su mano (a su carril).</p>\r\n\r\n<p>Queda <strong>prohibido aumentar la velocidad</strong> o realizar maniobras que impidan o dificulten el adelantamiento.</p>",
+      "style": "",
+      "readable": "Pregunta: Después de iniciar el adelantamiento comprueba que no podrá terminar la maniobra con seguridad porque se acerca un vehículo de frente; ¿qué debe hacer? Respuesta A: Advertir con ráfagas al otro conductor para que reduzca su velocidad. Respuesta B: Mantenerse en el carril de sentido contrario y terminar la maniobra. Respuesta C: Reducir la marcha y volver a mi carril tan pronto como sea posible.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100058065,
+      "pregunta": "Si el <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> blanco da muestras inequívocas de querer <span title='volver.'>regresar</span> al <span title='parte de la calzada.'>carril</span> derecho sin finalizar el adelantamiento, el <span title='el que conduce el vehículo.'>conductor</span> del <span title='automóvil, turismo, camión...'>vehículo</span> verde está obligado a...",
+      "foto": 1192447,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-4.2 (2-4.2)",
+      "refLibroRed": "2-4.2",
+      "video_Preg": "tntp0713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158358565",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "reducir la velocidad, aunque con ello ponga en <span title='riesgo.'>peligro</span> la <span title='control, protección.'>seguridad</span> de la circulación.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "facilitar la <span title='retorno.'>vuelta</span> al <span title='parte de la calzada.'>carril</span> derecho del <span title='automóvil, turismo, camión...'>vehículo</span> blanco.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "circular por el arcén para posibilitar el adelantamiento.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158358565/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=97aa9e05cc3bad9d992e801f0a996b0169d88a7a5f25e7bddf891a1ad309b948",
+      "daily_Preg": "k53IrdmpASHxKiDZ9Im",
+      "bunny_Preg": "e45df078-f759-49e0-bef0-cce09106f710",
+      "texts": "<p>Como <strong>norma general</strong>, el conductor del veh&iacute;culo adelantado <strong>no</strong> debe <strong>modificar la velocidad</strong>.</p>\r\n<p>No obstante, estar&aacute; <strong>obligado a disminuirla</strong>, cuando una vez iniciado el adelantamiento se produzca alguna <strong>situaci&oacute;n </strong>que pueda poner en <strong>peligro&nbsp;</strong>a cualquier usuario, <strong>salvo </strong>que <strong>el conductor</strong> del veh&iacute;culo <strong>que adelanta reduzca la suya</strong> y con ello aumente el riesgo de accidente, aunque s&iacute; estar&aacute; obligado a facilitarle la vuelta a su mano (a su carril).</p>\r\n\r\n<p>Queda <strong>prohibido aumentar la velocidad</strong> o realizar maniobras que impidan o dificulten el adelantamiento.</p>",
+      "style": "",
+      "readable": "Pregunta: Si el conductor del vehículo blanco da muestras inequívocas de querer regresar al carril derecho sin finalizar el adelantamiento, el conductor del vehículo verde está obligado a... Respuesta A: reducir la velocidad, aunque con ello ponga en peligro la seguridad de la circulación. Respuesta B: facilitar la vuelta al carril derecho del vehículo blanco. Respuesta C: circular por el arcén para posibilitar el adelantamiento.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100041801,
+      "pregunta": "Si el <span title='vehículo para el transporte de mercancías.'>camión</span> no puede <span title='acercarse, pegarse.'>ceñirse</span> al <span title='límite, filo.'>borde</span> derecho de la calzada, ¿de qué <span title='forma, modo.'>manera</span> indicara su <span title='el que conduce el vehículo.'>conductor</span> que puede <span title='formar parte de.'>ser</span> <span title='vehículo al que se adelanta.'>adelantado</span> con seguridad?",
+      "foto": 1193087,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-4.3 (2.4.2)",
+      "refLibroRed": "2.4.2",
+      "video_Preg": "tnt0713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Encendiendo el <span title='alternativo.'>intermitente</span> izquierdo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Mediante el empleo reiterado de las luces de frenado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Moviendo el <span title='extremidad superior.'>brazo</span> <span title='repartido.'>extendido</span> de <span title='detrás posterior.'>atrás</span> hacia delante.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Cuando&nbsp;</strong>el conductor de un <strong> veh&iacute;culo</strong> <strong> pesado</strong>, de <strong> grandes dimensiones</strong> <strong> u</strong> <strong> obligado a respetar</strong> un <strong> l&iacute;mite</strong> <strong> espec&iacute;fico de velocidad</strong>, <strong> no pueda&nbsp;ce&ntilde;irse</strong> por completo <strong> al borde derecho</strong> de la calzada y, sin embargo, se le pueda&nbsp;adelantar con seguridad, <strong>deber&aacute;&nbsp;indicarlo</strong>&nbsp;extendiendo el <strong> brazo</strong>&nbsp;y movi&eacute;ndolo repetidas veces de <strong> atr&aacute;s hacia adelante</strong>, con el dorso de la mano hacia atr&aacute;s, <strong> o</strong>&nbsp;poniendo el<strong> intermitente derecho.</strong><br><br><strong>Adem&aacute;s</strong>, deber&aacute;&nbsp;<strong>aminorar</strong> la marcha <strong> o apartarse</strong> cuanto antes <strong> al arc&eacute;n</strong>&nbsp;si es practicable, <strong>cuando</strong> la <strong> densidad</strong> de la <strong> circulaci&oacute;n</strong> en sentido contrario, la <strong> anchura</strong> insuficiente de la calzada, su <strong> perfil o estado</strong> <strong> no permita</strong> <strong> adelantarlos </strong> con facilidad y<strong> sin peligro</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si el camión no puede ceñirse al borde derecho de la calzada, ¿de qué manera indicara su conductor que puede ser adelantado con seguridad? Respuesta A: Encendiendo el intermitente izquierdo. Respuesta B: Mediante el empleo reiterado de las luces de frenado. Respuesta C: Moviendo el brazo extendido de atrás hacia delante.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    },
+    {
+      "preguntaCodigo": 100057956,
+      "pregunta": "En la <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de la fotografía, el <span title='el que conduce el vehículo.'>conductor</span> del camión, ¿está obligado a apartarse al arcén para <span title='ayudar, simplificar.'>facilitar</span> el adelantamiento a otros vehículos?",
+      "foto": 17020,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "02",
+      "mm_subMenu": "04",
+      "mm_punto": "10",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 2,
+      "capitulo": 4,
+      "refLibro": "TC 2.4-4.3 (2-4.2)",
+      "refLibroRed": "2-4.2",
+      "video_Preg": "tntp0713",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "158358565",
+      "refLibroPubli": "tc-2-4",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, si circula a menos de 70 km/h.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, como <span title='ley.'>norma</span> general.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, si el <span title='vehículo para el transporte de mercancías.'>camión</span> es un <span title='automóvil, turismo, camión...'>vehículo</span> pesado.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/158358565/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=97aa9e05cc3bad9d992e801f0a996b0169d88a7a5f25e7bddf891a1ad309b948",
+      "daily_Preg": "k53IrdmpASHxKiDZ9Im",
+      "bunny_Preg": "e45df078-f759-49e0-bef0-cce09106f710",
+      "texts": "<p><strong>Cuando&nbsp;</strong>el conductor de un <strong> veh&iacute;culo</strong> <strong> pesado</strong>, de <strong> grandes dimensiones</strong> <strong> u</strong> <strong> obligado a respetar</strong> un <strong> l&iacute;mite</strong> <strong> espec&iacute;fico de velocidad</strong>, <strong> no pueda&nbsp;ce&ntilde;irse</strong> por completo <strong> al borde derecho</strong> de la calzada y, sin embargo, se le pueda&nbsp;adelantar con seguridad, <strong>deber&aacute;&nbsp;indicarlo</strong>&nbsp;extendiendo el <strong> brazo</strong>&nbsp;y movi&eacute;ndolo repetidas veces de <strong> atr&aacute;s hacia adelante</strong>, con el dorso de la mano hacia atr&aacute;s, <strong> o</strong>&nbsp;poniendo el<strong> intermitente derecho.</strong><br><br><strong>Adem&aacute;s</strong>, deber&aacute;&nbsp;<strong>aminorar</strong> la marcha <strong> o apartarse</strong> cuanto antes <strong> al arc&eacute;n</strong>&nbsp;si es practicable, <strong>cuando</strong> la <strong> densidad</strong> de la <strong> circulaci&oacute;n</strong> en sentido contrario, la <strong> anchura</strong> insuficiente de la calzada, su <strong> perfil o estado</strong> <strong> no permita</strong> <strong> adelantarlos </strong> con facilidad y<strong> sin peligro</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En la situación de la fotografía, el conductor del camión, ¿está obligado a apartarse al arcén para facilitar el adelantamiento a otros vehículos? Respuesta A: Sí, si circula a menos de 70 km/h. Respuesta B: No, como norma general. Respuesta C: Sí, si el camión es un vehículo pesado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-2-4/?v=5_1793124244"
+    }
+  ],
+  "next_tests": [
+    20403,
+    20404,
+    20501
+  ],
+  "numTest": "20402"
+}

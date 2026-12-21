@@ -1,0 +1,1308 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "5"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100122033,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195273,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "38",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "La existencia de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> para peatones, ciclos y, en su caso, VMP, separada del <span title='circulación.'>tráfico</span> motorizado.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Una <span title='espacio, lugar.'>zona</span> exclusiva para peatones donde está prohibida la <span title='movimiento.'>circulación</span> de ciclos y VMP.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Una <span title='zona por donde circulan los vehículos.'>calzada</span> compartida por peatones, vehículos a <span title='el que genera la fuerza del vehículo.'>motor</span> y ciclos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: La existencia de una vía para peatones, ciclos y, en su caso, VMP, separada del tráfico motorizado. Respuesta B: Una zona exclusiva para peatones donde está prohibida la circulación de ciclos y VMP. Respuesta C: Una calzada compartida por peatones, vehículos a motor y ciclos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122034,
+      "pregunta": "En una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='camino de tierra.'>senda</span> ciclopeatonal, cuando coinciden peatones con ciclos o VMP, ¿cómo deben <span title='hacer.'>actuar</span> cada uno para garantizar la <span title='control, protección.'>seguridad</span> y la convivencia?",
+      "foto": 1195273,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "38",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Los ciclos y VMP tienen <span title='preferencia.'>prioridad</span> y pueden <span title='conservar, sostener.'>mantener</span> su velocidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Los ciclos y VMP deben <span title='disminuir.'>reducir</span> la velocidad, y los peatones deben <span title='ayudar, simplificar.'>facilitar</span> su paso.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los peatones tienen prioridad, por lo que los ciclos y VMP deben detenerse <span title='indica límite o tope.'>hasta</span> que la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> quede libre.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: En una vía senda ciclopeatonal, cuando coinciden peatones con ciclos o VMP, ¿cómo deben actuar cada uno para garantizar la seguridad y la convivencia? Respuesta A: Los ciclos y VMP tienen prioridad y pueden mantener su velocidad. Respuesta B: Los ciclos y VMP deben reducir la velocidad, y los peatones deben facilitar su paso. Respuesta C: Los peatones tienen prioridad, por lo que los ciclos y VMP deben detenerse hasta que la vía quede libre.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122035,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica la <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de...",
+      "foto": 1195502,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "39",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "un apartadero en <span title='paso subterráneo.'>túnel</span> con teléfono de emergencia.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "una <span title='vía interurbana.'>carretera</span> 2+1.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "un apartadero.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica la situación de... Respuesta A: un apartadero en túnel con teléfono de emergencia. Respuesta B: una carretera 2+1. Respuesta C: un apartadero.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122036,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195502,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "39",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "La <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de un apartadero.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Una <span title='espacio, lugar.'>zona</span> de frenado de emergencia.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Una <span title='inmovilización.'>parada</span> de autobuses.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: La situación de un apartadero. Respuesta B: Una zona de frenado de emergencia. Respuesta C: Una parada de autobuses.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122037,
+      "pregunta": "¿Para qué sirve el apartadero indicado por la señal?",
+      "foto": 1195502,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "39",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Para <span title='capacidad de hacer.'>poder</span> descongestionar la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> en <span title='ocasión, situación, circunstancia.'>caso</span> de <span title='movimiento.'>circulación</span> saturada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Para <span title='ejecutar, hacer.'>realizar</span> una parada, con el <span title='terminación, final.'>fin</span> de no <span title='dificultar, molestar.'>entorpecer</span> el <span title='cruce.'>paso</span> a los demás.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Para <span title='capacidad de hacer.'>poder</span> <span title='separar.'>apartar</span> el <span title='automóvil, turismo, camión...'>vehículo</span> en <span title='ocasión, situación, circunstancia.'>caso</span> de emergencia.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Para qué sirve el apartadero indicado por la señal? Respuesta A: Para poder descongestionar la vía en caso de circulación saturada. Respuesta B: Para realizar una parada, con el fin de no entorpecer el paso a los demás. Respuesta C: Para poder apartar el vehículo en caso de emergencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122038,
+      "pregunta": "Esta señal...",
+      "foto": 1195504,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "55",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "obliga a las bicicletas a <span title='redondo.'>circular</span> por la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> que señaliza, y prohíbe hacerlo a los <span title='otros.'>demás</span> usuarios.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "obliga a las bicicletas a <span title='redondo.'>circular</span> por la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> que señaliza, pero no prohíbe hacerlo a los <span title='otros.'>demás</span> usuarios.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "indica la existencia de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='dedicada.'>destinada</span> a la <span title='movimiento.'>circulación</span> de ciclos y prohibición a los <span title='otros.'>demás</span> usuarios de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de utilizarla.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Esta señal... Respuesta A: obliga a las bicicletas a circular por la vía que señaliza, y prohíbe hacerlo a los demás usuarios. Respuesta B: obliga a las bicicletas a circular por la vía que señaliza, pero no prohíbe hacerlo a los demás usuarios. Respuesta C: indica la existencia de una vía destinada a la circulación de ciclos y prohibición a los demás usuarios de la vía de utilizarla.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122039,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195505,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "56",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Fin de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> reservada para ciclos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Prohibida la <span title='acceso.'>entrada</span> de ciclos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que a <span title='salir, marchar.'>partir</span> de la señal, solo pueden <span title='redondo.'>circular</span> por esa <span title='calzada, camino, carretera, calle, ruta.'>vía</span> ciclos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Fin de vía reservada para ciclos. Respuesta B: Prohibida la entrada de ciclos. Respuesta C: Que a partir de la señal, solo pueden circular por esa vía ciclos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122040,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195506,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "57",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Vía reservada para vehículos de <span title='capacidad de moverse.'>movilidad</span> <span title='particular, individual.'>personal</span> y prohibición a los <span title='otros.'>demás</span> usuarios de utilizarla.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Vía para vehículos de <span title='capacidad de moverse.'>movilidad</span> <span title='particular, individual.'>personal</span> en la que <span title='además.'>también</span> pueden <span title='ingresar, acceder, penetrar.'>entrar</span> peatones y ciclistas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Vía obligatoria para vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Vía reservada para vehículos de movilidad personal y prohibición a los demás usuarios de utilizarla. Respuesta B: Vía para vehículos de movilidad personal en la que también pueden entrar peatones y ciclistas. Respuesta C: Vía obligatoria para vehículos de movilidad personal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122041,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica...",
+      "foto": 1195507,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "58",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "vía reservada para todos los vehículos de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "vía reservada para ciclos y vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "vía reservada para ciclos, peatones y vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica... Respuesta A: vía reservada para todos los vehículos de dos ruedas. Respuesta B: vía reservada para ciclos y vehículos de movilidad personal. Respuesta C: vía reservada para ciclos, peatones y vehículos de movilidad personal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122042,
+      "pregunta": "¿Qué le indica esta señal?",
+      "foto": 1195509,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "60",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "La prohibición de que ciclos y vehículos de <span title='capacidad de moverse.'>movilidad</span> <span title='particular, individual.'>personal</span> circulen en <span title='situación, ubicación.'>posición</span> paralela.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Fin de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> reservada para ciclos y para vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La prohibición de <span title='redondo.'>circular</span> a ciclos y vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué le indica esta señal? Respuesta A: La prohibición de que ciclos y vehículos de movilidad personal circulen en posición paralela. Respuesta B: Fin de vía reservada para ciclos y para vehículos de movilidad personal. Respuesta C: La prohibición de circular a ciclos y vehículos de movilidad personal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122043,
+      "pregunta": "¿Qué le indica esta señal?",
+      "foto": 1195510,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "61",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Vía reservada para ciclos y peatones con <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> de <span title='movimiento.'>circulación</span> diferenciado entre ellos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='deber.'>obligación</span> de que los usuarios de ciclos continúen su <span title='velocidad, la, 2a, 3a'>marcha</span> a pie.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La <span title='deber.'>obligación</span> de que los usuarios de ciclos respeten la <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> con los peatones.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué le indica esta señal? Respuesta A: Vía reservada para ciclos y peatones con espacio de circulación diferenciado entre ellos. Respuesta B: La obligación de que los usuarios de ciclos continúen su marcha a pie. Respuesta C: La obligación de que los usuarios de ciclos respeten la distancia de seguridad con los peatones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122044,
+      "pregunta": "¿Qué le indica esta señal?",
+      "foto": 1195513,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "64",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Fin de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> reservada para ciclos, VMP y peatones, con <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> de <span title='movimiento.'>circulación</span> diferenciado.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Fin de la <span title='deber.'>obligación</span> de que los usuarios de ciclos y VMP continúen su <span title='velocidad, la, 2a, 3a'>marcha</span> a pie.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La prohibición de que los ciclos y VMP adelanten a los peatones.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué le indica esta señal? Respuesta A: Fin de vía reservada para ciclos, VMP y peatones, con espacio de circulación diferenciado. Respuesta B: Fin de la obligación de que los usuarios de ciclos y VMP continúen su marcha a pie. Respuesta C: La prohibición de que los ciclos y VMP adelanten a los peatones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122045,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica...",
+      "foto": 1195514,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "65",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "la <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de un <span title='cruce.'>paso</span> para peatones compartido con un <span title='cruce.'>paso</span> para ciclistas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de un <span title='cruce.'>paso</span> para ciclistas.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> reservada para ciclistas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica... Respuesta A: la situación de un paso para peatones compartido con un paso para ciclistas. Respuesta B: la situación de un paso para ciclistas. Respuesta C: una vía reservada para ciclistas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122046,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195515,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "66",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "La <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de un <span title='cruce.'>paso</span> para peatones compartido con un <span title='cruce.'>paso</span> para ciclistas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> reservada para ciclos y peatones con <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> de <span title='movimiento.'>circulación</span> diferenciado entre ellos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de una <span title='camino de tierra.'>senda</span> ciclopeatonal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: La situación de un paso para peatones compartido con un paso para ciclistas. Respuesta B: La situación de una vía reservada para ciclos y peatones con espacio de circulación diferenciado entre ellos. Respuesta C: La situación de una senda ciclopeatonal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122047,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195515,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "66",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "La <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de un <span title='cruce.'>paso</span> para peatones adosado a un <span title='cruce.'>paso</span> para ciclistas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> reservada para ciclos y peatones con <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> de <span title='movimiento.'>circulación</span> diferenciado entre ellos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de una <span title='camino de tierra.'>senda</span> ciclopeatonal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: La situación de un paso para peatones adosado a un paso para ciclistas. Respuesta B: La situación de una vía reservada para ciclos y peatones con espacio de circulación diferenciado entre ellos. Respuesta C: La situación de una senda ciclopeatonal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122048,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195248,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "67",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Zona de coexistencia.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Zona reservada para el uso peatonal.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Zona de estancia y juego.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Zona de coexistencia. Respuesta B: Zona reservada para el uso peatonal. Respuesta C: Zona de estancia y juego.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122049,
+      "pregunta": "¿Qué normas se aplican en una <span title='espacio, lugar.'>zona</span> de coexistencia?",
+      "foto": 1195248,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "67",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "La <span title='rapidez, celeridad.'>velocidad</span> máxima es de 10 km/h y los peatones solo pueden cruzar por pasos señalizados.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Los vehículos tienen <span title='preferencia.'>prioridad</span> y pueden <span title='redondo.'>circular</span> a la <span title='rapidez, celeridad.'>velocidad</span> <span title='común.'>genérica</span> de la vía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La <span title='rapidez, celeridad.'>velocidad</span> máxima es de 20 km/h y los peatones tienen <span title='preferencia.'>prioridad</span> en toda la zona.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué normas se aplican en una zona de coexistencia? Respuesta A: La velocidad máxima es de 10 km/h y los peatones solo pueden cruzar por pasos señalizados. Respuesta B: Los vehículos tienen prioridad y pueden circular a la velocidad genérica de la vía. Respuesta C: La velocidad máxima es de 20 km/h y los peatones tienen prioridad en toda la zona.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122050,
+      "pregunta": "¿Qué caracteriza a una <span title='espacio, lugar.'>zona</span> de coexistencia?",
+      "foto": 1195248,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "67",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Que los peatones y vehículos comparten la circulación, teniendo los peatones prioridad.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que la <span title='zona por donde circulan los vehículos.'>calzada</span> está <span title='dedicada.'>destinada</span> <span title='especialmente.'>exclusivamente</span> a peatones y ciclos, prohibiéndose la <span title='acceso.'>entrada</span> a vehículos a motor.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que los vehículos tienen <span title='preferencia.'>prioridad</span> y los peatones deben <span title='redondo.'>circular</span> solo por aceras señalizadas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué caracteriza a una zona de coexistencia? Respuesta A: Que los peatones y vehículos comparten la circulación, teniendo los peatones prioridad. Respuesta B: Que la calzada está destinada exclusivamente a peatones y ciclos, prohibiéndose la entrada a vehículos a motor. Respuesta C: Que los vehículos tienen prioridad y los peatones deben circular solo por aceras señalizadas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122051,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195248,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "67",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Que los peatones tienen <span title='preferencia.'>prioridad</span> y están autorizados los juegos y deportes.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que los peatones tienen prioridad, pero no están autorizados los juegos y deportes.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que la <span title='rapidez, celeridad.'>velocidad</span> máxima es de 20 km/h y los peatones solo pueden cruzar por pasos peatonales señalizados.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Que los peatones tienen prioridad y están autorizados los juegos y deportes. Respuesta B: Que los peatones tienen prioridad, pero no están autorizados los juegos y deportes. Respuesta C: Que la velocidad máxima es de 20 km/h y los peatones solo pueden cruzar por pasos peatonales señalizados.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122052,
+      "pregunta": "En una <span title='espacio, lugar.'>zona</span> de coexistencia...",
+      "foto": 1195248,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "67",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "el <span title='aparcamiento.'>estacionamiento</span> está <span title='que se pueda hacer, autorizado.'>permitido</span> en cualquier <span title='sitio, espacio, paraje.'>lugar</span> y los juegos están autorizados.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "el <span title='aparcamiento.'>estacionamiento</span> solo se permite en lugares señalizados y los juegos no están autorizados.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "el <span title='aparcamiento.'>estacionamiento</span> y los juegos están totalmente prohibidos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: En una zona de coexistencia... Respuesta A: el estacionamiento está permitido en cualquier lugar y los juegos están autorizados. Respuesta B: el estacionamiento solo se permite en lugares señalizados y los juegos no están autorizados. Respuesta C: el estacionamiento y los juegos están totalmente prohibidos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122053,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195516,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "68",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Fin de <span title='espacio, lugar.'>zona</span> de coexistencia.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Fin de <span title='espacio, lugar.'>zona</span> reservada para el uso peatonal.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Zona donde la <span title='rapidez, celeridad.'>velocidad</span> máxima es de 20 km/h y los peatones y ciclistas tienen prohibido circular.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Fin de zona de coexistencia. Respuesta B: Fin de zona reservada para el uso peatonal. Respuesta C: Zona donde la velocidad máxima es de 20 km/h y los peatones y ciclistas tienen prohibido circular.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122054,
+      "pregunta": "¿Qué indica esta <span title='signo.'>señal</span> en una <span title='cruce, nudo, encuentro, confluencia.'>intersección</span> regulada por semáforos?",
+      "foto": 1195517,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "69",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "La <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de un <span title='cruce.'>paso</span> para ciclistas y motocicletas en una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de <span title='orientación dentro de una dirección.'>sentido</span> único.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Una <span title='espacio, lugar.'>zona</span> de espera previa a la <span title='raya, trazo.'>línea</span> de <span title='inmovilización.'>detención</span> reservada a motocicletas, ciclomotores y ciclos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Un <span title='aparcamiento.'>estacionamiento</span> exclusivo para motocicletas y bicicletas <span title='al lado, unido a.'>junto</span> a la intersección.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal en una intersección regulada por semáforos? Respuesta A: La situación de un paso para ciclistas y motocicletas en una vía de sentido único. Respuesta B: Una zona de espera previa a la línea de detención reservada a motocicletas, ciclomotores y ciclos. Respuesta C: Un estacionamiento exclusivo para motocicletas y bicicletas junto a la intersección.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122055,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195517,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "69",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Avanza <span title='motocicleta.'>moto</span> y bici.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Paso para ciclistas y motocicletas. ",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Vía reservada para ciclos y motocicletas con <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> de <span title='movimiento.'>circulación</span> diferenciado entre ellos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Avanza moto y bici. Respuesta B: Paso para ciclistas y motocicletas.  Respuesta C: Vía reservada para ciclos y motocicletas con espacio de circulación diferenciado entre ellos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122056,
+      "pregunta": "¿A qué vehículos representa el pictograma de la <span title='vehículo de motor de dos ruedas.'>motocicleta</span> en esta señal?",
+      "foto": 1195517,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "2",
+      "mm_subPunto": "69",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Solo a motocicletas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A motocicletas, ciclomotores y vehículos de tres ruedas asimilados a motocicletas.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo a motocicletas y vehículos de tres ruedas asimilados a motocicletas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿A qué vehículos representa el pictograma de la motocicleta en esta señal? Respuesta A: Solo a motocicletas. Respuesta B: A motocicletas, ciclomotores y vehículos de tres ruedas asimilados a motocicletas. Respuesta C: Solo a motocicletas y vehículos de tres ruedas asimilados a motocicletas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122057,
+      "pregunta": "La <span title='signo.'>señal</span> significa...",
+      "foto": 1195274,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "3",
+      "mm_subPunto": "9",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-2",
+      "refLibroRed": "3-5.3.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "parada de autobuses.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "carril <span title='acotado, guardado, dedicado.'>reservado</span> para autobuses, motocicletas y taxis.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "vía obligatoria para los autobuses.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: La señal significa... Respuesta A: parada de autobuses. Respuesta B: carril reservado para autobuses, motocicletas y taxis. Respuesta C: vía obligatoria para los autobuses.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122058,
+      "pregunta": "¿Puede <span title='redondo.'>circular</span> con su <span title='vehículo de motor de dos ruedas.'>motocicleta</span> por un <span title='parte de la calzada.'>carril</span> <span title='autobús.'>bus</span> que tiene esta señal?",
+      "foto": 1195274,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "3",
+      "mm_subPunto": "9",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-2",
+      "refLibroRed": "3-5.3.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Sí, para <span title='ejecutar, hacer.'>realizar</span> alguna <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> que no sea parar, estacionar, cambiar de <span title='orientación dentro de una dirección.'>sentido</span> o adelantar.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, <span title='en todos los casos o situaciones.'>siempre</span> está prohibido.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Puede circular con su motocicleta por un carril bus que tiene esta señal? Respuesta A: Sí, para realizar alguna maniobra que no sea parar, estacionar, cambiar de sentido o adelantar. Respuesta B: Sí. Respuesta C: No, siempre está prohibido.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122059,
+      "pregunta": "¿Puede <span title='ingresar, acceder, penetrar.'>entrar</span> un ciclomotor en un <span title='parte de la calzada.'>carril</span> <span title='autobús.'>bus</span> que tiene esta señal?",
+      "foto": 1195274,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "3",
+      "mm_subPunto": "9",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-2",
+      "refLibroRed": "3-5.3.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Sí, cuando el <span title='parte de la calzada.'>carril</span> esté <span title='limitado, acotado.'>delimitado</span> por <span title='raya, trazo.'>línea</span> discontinua, para <span title='ejecutar, hacer.'>realizar</span> alguna <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> que no sea parar, estacionar, cambiar de <span title='orientación dentro de una dirección.'>sentido</span> o adelantar.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='ahora.'>ya</span> que puede <span title='redondo.'>circular</span> por él.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, <span title='en todos los casos o situaciones.'>siempre</span> está prohibido.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Puede entrar un ciclomotor en un carril bus que tiene esta señal? Respuesta A: Sí, cuando el carril esté delimitado por línea discontinua, para realizar alguna maniobra que no sea parar, estacionar, cambiar de sentido o adelantar. Respuesta B: Sí, ya que puede circular por él. Respuesta C: No, siempre está prohibido.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122060,
+      "pregunta": "¿Puede <span title='redondo.'>circular</span> un <span title='conductor de bicicleta.'>ciclista</span> por un <span title='parte de la calzada.'>carril</span> <span title='autobús.'>bus</span> que tiene esta señal?",
+      "foto": 1195274,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "3",
+      "mm_subPunto": "9",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-2",
+      "refLibroRed": "3-5.3.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Sí, cuando el <span title='parte de la calzada.'>carril</span> esté <span title='limitado, acotado.'>delimitado</span> por <span title='raya, trazo.'>línea</span> discontinua, para <span title='ejecutar, hacer.'>realizar</span> alguna <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> que no sea parar, estacionar, cambiar de <span title='orientación dentro de una dirección.'>sentido</span> o adelantar.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque la <span title='signo.'>señal</span> se lo permite.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Puede circular un ciclista por un carril bus que tiene esta señal? Respuesta A: Sí, cuando el carril esté delimitado por línea discontinua, para realizar alguna maniobra que no sea parar, estacionar, cambiar de sentido o adelantar. Respuesta B: Sí, porque la señal se lo permite. Respuesta C: No, en ningún caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122061,
+      "pregunta": "¿Puede <span title='redondo.'>circular</span> un <span title='coche.'>turismo</span> por un <span title='parte de la calzada.'>carril</span> señalizado con esta señal?",
+      "foto": 1195274,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "3",
+      "mm_subPunto": "9",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-2",
+      "refLibroRed": "3-5.3.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Sí, cuando la <span title='raya, trazo.'>línea</span> que lo delimite sea discontinua, para <span title='ejecutar, hacer.'>realizar</span> alguna <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> que no sea parar, estacionar, cambiar de <span title='orientación dentro de una dirección.'>sentido</span> o adelantar.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, cuando el <span title='parte de la calzada.'>carril</span> está en <span title='calzada, camino, carretera, calle, ruta.'>vía</span> urbana.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, únicamente para <span title='virar, torcer.'>girar</span> a la derecha.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Puede circular un turismo por un carril señalizado con esta señal? Respuesta A: Sí, cuando la línea que lo delimite sea discontinua, para realizar alguna maniobra que no sea parar, estacionar, cambiar de sentido o adelantar. Respuesta B: Sí, cuando el carril está en vía urbana. Respuesta C: Sí, únicamente para girar a la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100122062,
+      "pregunta": "¿Qué le indica esta señal?",
+      "foto": 1195294,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "8",
+      "mm_punto": "3",
+      "mm_subPunto": "11",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-2",
+      "refLibroRed": "3-5.3.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "opciones": [
+        {
+          "respuesta": "Carril <span title='acotado, guardado, dedicado.'>reservado</span> para vehículos con alta ocupación (VAO)",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El inicio de una <span title='vía interurbana.'>carretera</span> 2+1.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que se debe <span title='conservar, sostener.'>mantener</span> una <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> de delante, de más de 2 segundos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué le indica esta señal? Respuesta A: Carril reservado para vehículos con alta ocupación (VAO) Respuesta B: El inicio de una carretera 2+1. Respuesta C: Que se debe mantener una distancia de seguridad con el vehículo de delante, de más de 2 segundos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    }
+  ],
+  "next_tests": [
+    5,
+    6,
+    1
+  ],
+  "numTest": "4"
+}

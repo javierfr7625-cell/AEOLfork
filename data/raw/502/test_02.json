@@ -1,0 +1,1308 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "3"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100121973,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 1195340,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "6",
+      "mm_punto": "37",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "opciones": [
+        {
+          "respuesta": "Peligro por <span title='camino o vía para animales, paso para animales.'>cañada</span> con <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> para los animales.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Peligro por animales en libertad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Peligro porque la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> puede <span title='formar parte de.'>ser</span> atravesada por ganado.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Peligro por cañada con preferencia para los animales. Respuesta B: Peligro por animales en libertad. Respuesta C: Peligro porque la vía puede ser atravesada por ganado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 100121974,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 1195342,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "6",
+      "mm_punto": "54",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "opciones": [
+        {
+          "respuesta": "Peligro por <span title='camino o vía para animales, paso para animales.'>cañada</span> con <span title='prioridad, derecho a pasar primero, pasar primero.'>preferencia</span> para los animales.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de un <span title='sitio, espacio, paraje.'>lugar</span> donde se están cazando jabalíes.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Peligro por la <span title='cercanía.'>proximidad</span> de un <span title='sitio, espacio, paraje.'>lugar</span> donde es <span title='a menudo, cada poco tiempo.'>frecuente</span> que los jabalíes atraviesen la vía.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Peligro por cañada con preferencia para los animales. Respuesta B: Peligro por la proximidad de un lugar donde se están cazando jabalíes. Respuesta C: Peligro por la proximidad de un lugar donde es frecuente que los jabalíes atraviesen la vía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 100121975,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica que entra en un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de la calzada...",
+      "foto": 1195349,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "6",
+      "mm_punto": "42",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "opciones": [
+        {
+          "respuesta": "estrecho donde la <span title='movimiento.'>circulación</span> se realiza de <span title='figura, imagen.'>forma</span> más lenta.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "en el que frecuentemente la <span title='movimiento.'>circulación</span> se encuentra detenida o dificultada por <span title='acumulación de vehículos, saturación, atasco, parón, caravana.'>congestión</span> de tráfico.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "de un solo carril, en el que debe <span title='redondo.'>circular</span> en fila.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica que entra en un tramo de la calzada... Respuesta A: estrecho donde la circulación se realiza de forma más lenta. Respuesta B: en el que frecuentemente la circulación se encuentra detenida o dificultada por congestión de tráfico. Respuesta C: de un solo carril, en el que debe circular en fila.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 100121976,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica <span title='riesgo.'>peligro</span> por...",
+      "foto": 1195267,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "6",
+      "mm_punto": "46",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "opciones": [
+        {
+          "respuesta": "la <span title='cercanía.'>proximidad</span> de una <span title='espacio, lugar.'>zona</span> donde sopla frecuentemente <span title='corriente de aire.'>viento</span> fuerte de frente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='cercanía.'>proximidad</span> de un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> en el que frecuentemente la <span title='claridad.'>visibilidad</span> es reducida por niebla, <span title='cuando el agua cae de las nubes.'>lluvia</span> o nieve.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la <span title='cercanía.'>proximidad</span> de un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> en <span title='trabajos.'>obras</span> con <span title='claridad.'>visibilidad</span> reducida.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica peligro por... Respuesta A: la proximidad de una zona donde sopla frecuentemente viento fuerte de frente. Respuesta B: la proximidad de un tramo de la vía en el que frecuentemente la visibilidad es reducida por niebla, lluvia o nieve. Respuesta C: la proximidad de un tramo de la vía en obras con visibilidad reducida.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 100121977,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195267,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "6",
+      "mm_punto": "46",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "opciones": [
+        {
+          "respuesta": "La <span title='cercanía.'>proximidad</span> de una <span title='espacio, lugar.'>zona</span> donde sopla frecuentemente <span title='corriente de aire.'>viento</span> fuerte.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='cercanía.'>proximidad</span> de un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> en el que frecuentemente la <span title='movimiento.'>circulación</span> se encuentra detenida o dificultada por <span title='acumulación de vehículos, saturación, atasco, parón, caravana.'>congestión</span> del tráfico.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La <span title='cercanía.'>proximidad</span> de un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> en el que frecuentemente la <span title='claridad.'>visibilidad</span> es reducida.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: La proximidad de una zona donde sopla frecuentemente viento fuerte. Respuesta B: La proximidad de un tramo en el que frecuentemente la circulación se encuentra detenida o dificultada por congestión del tráfico. Respuesta C: La proximidad de un tramo en el que frecuentemente la visibilidad es reducida.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 100121978,
+      "pregunta": "¿Qué indica esta <span title='signo.'>señal</span> de peligro?",
+      "foto": 1195352,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "6",
+      "mm_punto": "55",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "opciones": [
+        {
+          "respuesta": "Que se aproxima un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> donde <span title='algunos, unos cuantos.'>varios</span> carriles se reducen a uno solo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> peligroso donde las trayectorias de los vehículos se cruzan.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Una <span title='espacio, lugar.'>zona</span> de la <span title='zona por donde circulan los vehículos.'>calzada</span> cuyo <span title='suelo, piso, asfalto, empedrado, firme.'>pavimento</span> puede resultar especialmente deslizante.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal de peligro? Respuesta A: Que se aproxima un tramo donde varios carriles se reducen a uno solo. Respuesta B: Un tramo peligroso donde las trayectorias de los vehículos se cruzan. Respuesta C: Una zona de la calzada cuyo pavimento puede resultar especialmente deslizante.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 100121979,
+      "pregunta": "¿Qué indica esta <span title='signo.'>señal</span> de peligro?",
+      "foto": 1195352,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "6",
+      "mm_punto": "55",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 5,
+      "refLibro": "TC 3.5-3",
+      "refLibroRed": "3-5.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-5",
+      "opciones": [
+        {
+          "respuesta": "Que se aproxima un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> con <span title='movimiento.'>circulación</span> en <span title='los dos.'>ambos</span> sentidos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> donde coinciden una confluencia y una bifurcación.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Una <span title='espacio, lugar.'>zona</span> donde una <span title='zona por donde circulan los vehículos.'>calzada</span> de <span title='dos, par.'>doble</span> <span title='orientación dentro de una dirección.'>sentido</span> pasa a <span title='formar parte de.'>ser</span> de <span title='orientación dentro de una dirección.'>sentido</span> único.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal de peligro? Respuesta A: Que se aproxima un tramo con circulación en ambos sentidos. Respuesta B: Un tramo donde coinciden una confluencia y una bifurcación. Respuesta C: Una zona donde una calzada de doble sentido pasa a ser de sentido único.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-5/?v=5_1788346485"
+    },
+    {
+      "preguntaCodigo": 100121980,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe la <span title='acceso.'>entrada</span> a...",
+      "foto": 1195363,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "4",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "turismos, solamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "vehículos automóviles, solamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "vehículos de motor, excepto motocicletas de dos ruedas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe la entrada a... Respuesta A: turismos, solamente. Respuesta B: vehículos automóviles, solamente. Respuesta C: vehículos de motor, excepto motocicletas de dos ruedas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121981,
+      "pregunta": "¿A qué vehículos prohíbe la <span title='acceso.'>entrada</span> esta señal?",
+      "foto": 1195364,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "5",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "A motocicletas y a vehículos de tres ruedas asimilados a motocicletas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A motocicletas de dos ruedas con <span title='habitáculo unido lateralmente a las motocicletas.'>sidecar</span> solamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A motocicletas, únicamente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿A qué vehículos prohíbe la entrada esta señal? Respuesta A: A motocicletas y a vehículos de tres ruedas asimilados a motocicletas. Respuesta B: A motocicletas de dos ruedas con sidecar solamente. Respuesta C: A motocicletas, únicamente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121982,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe la <span title='acceso.'>entrada</span> a:",
+      "foto": 1195261,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "6",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "Ciclomotores y ciclos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Ciclomotores y vehículos para personas de <span title='capacidad de moverse.'>movilidad</span> reducida.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Ciclomotores y vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe la entrada a: Respuesta A: Ciclomotores y ciclos. Respuesta B: Ciclomotores y vehículos para personas de movilidad reducida. Respuesta C: Ciclomotores y vehículos de movilidad personal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121983,
+      "pregunta": "Conduciendo un turismo, ¿puede <span title='ingresar, acceder, penetrar.'>entrar</span> en una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> en la que existe esta señal?",
+      "foto": 1195261,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "6",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, <span title='ahora.'>ya</span> que la <span title='signo.'>señal</span> indica que se trata de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> reservada y obligatoria para ciclomotores.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Conduciendo un turismo, ¿puede entrar en una vía en la que existe esta señal? Respuesta A: Sí. Respuesta B: No. Respuesta C: No, ya que la señal indica que se trata de una vía reservada y obligatoria para ciclomotores.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121984,
+      "pregunta": "¿A qué vehículos prohíbe la <span title='acceso.'>entrada</span> esta señal? ",
+      "foto": 1195261,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "6",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "A los vehículos para personas de <span title='capacidad de moverse.'>movilidad</span> reducida.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A los ciclomotores y a los vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A los ciclomotores y a las motocicletas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿A qué vehículos prohíbe la entrada esta señal?  Respuesta A: A los vehículos para personas de movilidad reducida. Respuesta B: A los ciclomotores y a los vehículos de movilidad personal. Respuesta C: A los ciclomotores y a las motocicletas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121985,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195258,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "8",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "Entrada prohibida a camiones, exclusivamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Vía reservada a los camiones de mercancías.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Entrada prohibida a vehículos destinados al <span title='traslado.'>transporte</span> de mercancías.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Entrada prohibida a camiones, exclusivamente. Respuesta B: Vía reservada a los camiones de mercancías. Respuesta C: Entrada prohibida a vehículos destinados al transporte de mercancías.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121986,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe el <span title='entrada, paso, puerta.'>acceso</span> a vehículos destinados al <span title='traslado.'>transporte</span> de mercancías, entendiendo como tales...",
+      "foto": 1195258,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "8",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "camiones, tractocamiones y furgones o furgonetas, dependiendo de su masa.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "camiones, tractocamiones y furgones o furgonetas, independientemente de su masa.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "camiones y furgones, exclusivamente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe el acceso a vehículos destinados al transporte de mercancías, entendiendo como tales... Respuesta A: camiones, tractocamiones y furgones o furgonetas, dependiendo de su masa. Respuesta B: camiones, tractocamiones y furgones o furgonetas, independientemente de su masa. Respuesta C: camiones y furgones, exclusivamente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121987,
+      "pregunta": "¿A qué vehículos prohíbe la <span title='acceso.'>entrada</span> esta señal?",
+      "foto": 1195258,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "8",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "A camiones y autobuses.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A camiones, furgones y tractocamiones.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo a los camiones y furgones destinados al <span title='traslado.'>transporte</span> de mercancías.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿A qué vehículos prohíbe la entrada esta señal? Respuesta A: A camiones y autobuses. Respuesta B: A camiones, furgones y tractocamiones. Respuesta C: Solo a los camiones y furgones destinados al transporte de mercancías.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121988,
+      "pregunta": "¿Puede <span title='ingresar, acceder, penetrar.'>entrar</span> un <span title='vehículo para el transporte de mercancías.'>camión</span> en una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> con esta señal?",
+      "foto": 1195265,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "9",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "No, tiene <span title='en todos los casos o situaciones.'>siempre</span> prohibido el paso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que su <span title='cantidad de materia (peso).'>masa</span> en <span title='mercancías, cosas que se transportan.'>carga</span> no supere las 5,5 toneladas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que su <span title='cantidad de materia (peso).'>masa</span> máxima autorizada no supere las 5,5 toneladas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Puede entrar un camión en una vía con esta señal? Respuesta A: No, tiene siempre prohibido el paso. Respuesta B: Sí, siempre que su masa en carga no supere las 5,5 toneladas. Respuesta C: Sí, siempre que su masa máxima autorizada no supere las 5,5 toneladas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121989,
+      "pregunta": "¿A qué vehículos de <span title='traslado.'>transporte</span> de <span title='cosas.'>mercancías</span> prohíbe <span title='entrar.'>pasar</span> esta señal?",
+      "foto": 1195286,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "9",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "A los de más de 3.500 kg de MMA solo cuando llevan carga.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A los de menos de 3.500 kg de MMA.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A los de más de 3.500 kg de MMA, aunque circulen vacíos.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿A qué vehículos de transporte de mercancías prohíbe pasar esta señal? Respuesta A: A los de más de 3.500 kg de MMA solo cuando llevan carga. Respuesta B: A los de menos de 3.500 kg de MMA. Respuesta C: A los de más de 3.500 kg de MMA, aunque circulen vacíos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121990,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195291,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "14",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "Prohíbe la <span title='acceso.'>entrada</span> solo a los tractores con una MMA <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 3.500 kilos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Prohíbe la <span title='acceso.'>entrada</span> a los vehículos <span title='de la agricultura.'>agrícolas</span> de motor.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Prohíbe la <span title='acceso.'>entrada</span> a los tractores <span title='de la agricultura.'>agrícolas</span> y a los tractores de <span title='trabajos.'>obras</span> o servicios.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Prohíbe la entrada solo a los tractores con una MMA superior a 3.500 kilos. Respuesta B: Prohíbe la entrada a los vehículos agrícolas de motor. Respuesta C: Prohíbe la entrada a los tractores agrícolas y a los tractores de obras o servicios.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121991,
+      "pregunta": "Circula con un <span title='coche.'>turismo</span> con remolque, ¿puede <span title='ingresar, acceder, penetrar.'>entrar</span> en una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> con esta señal?",
+      "foto": 1195368,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "10",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que el <span title='vehículo sin motor arrastrado por otro.'>remolque</span> tenga un solo eje.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, con ningún <span title='automóvil, turismo, camión...'>vehículo</span> que arrastre un remolque.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, porque la <span title='signo.'>señal</span> solo prohíbe la <span title='acceso.'>entrada</span> a los camiones que arrastren un remolque.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Circula con un turismo con remolque, ¿puede entrar en una vía con esta señal? Respuesta A: Sí, siempre que el remolque tenga un solo eje. Respuesta B: No, con ningún vehículo que arrastre un remolque. Respuesta C: Sí, porque la señal solo prohíbe la entrada a los camiones que arrastren un remolque.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121992,
+      "pregunta": "Conduce un <span title='coche.'>turismo</span> con un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> de un solo eje, ¿puede <span title='ingresar, acceder, penetrar.'>entrar</span> en una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> en la que existe esta señal?",
+      "foto": 1195368,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "10",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero solo si la MMA del <span title='vehículo sin motor arrastrado por otro.'>remolque</span> no supera la <span title='número.'>cifra</span> indicada en la señal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Conduce un turismo con un remolque de un solo eje, ¿puede entrar en una vía en la que existe esta señal? Respuesta A: Sí. Respuesta B: No, en ningún caso. Respuesta C: Sí, pero solo si la MMA del remolque no supera la cifra indicada en la señal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121993,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe la <span title='acceso.'>entrada</span> a...",
+      "foto": 1195250,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "7",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "ciclomotores y vehículos para personas de <span title='capacidad de moverse.'>movilidad</span> reducida.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "bicicletas.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "todos los vehículos de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe la entrada a... Respuesta A: ciclomotores y vehículos para personas de movilidad reducida. Respuesta B: bicicletas. Respuesta C: todos los vehículos de dos ruedas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121994,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe la <span title='acceso.'>entrada</span> a...",
+      "foto": 1195250,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "7",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "ciclos, ciclomotores y vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "ciclos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "vehículos de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe la entrada a... Respuesta A: ciclos, ciclomotores y vehículos de movilidad personal. Respuesta B: ciclos. Respuesta C: vehículos de dos ruedas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121995,
+      "pregunta": "¿A qué vehículos prohíbe la <span title='acceso.'>entrada</span> esta señal?",
+      "foto": 1195373,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "18",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "A todos los vehículos de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A ciclos y a vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "A vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿A qué vehículos prohíbe la entrada esta señal? Respuesta A: A todos los vehículos de dos ruedas. Respuesta B: A ciclos y a vehículos de movilidad personal. Respuesta C: A vehículos de movilidad personal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121996,
+      "pregunta": "Esta <span title='signo.'>señal</span> prohíbe la <span title='acceso.'>entrada</span> a...",
+      "foto": 1195374,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "19",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "ciclos, ciclomotores y a vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "ciclos y a vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "todos los vehículos de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Esta señal prohíbe la entrada a... Respuesta A: ciclos, ciclomotores y a vehículos de movilidad personal. Respuesta B: ciclos y a vehículos de movilidad personal. Respuesta C: todos los vehículos de dos ruedas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121997,
+      "pregunta": "¿Qué indica esta <span title='signo.'>señal</span> de <span title='acceso.'>entrada</span> prohibida?",
+      "foto": 1195375,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "5",
+      "mm_subPunto": "20",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-3",
+      "refLibroRed": "3-5.2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "Prohíbe la <span title='acceso.'>entrada</span> a todos los vehículos durante episodios de contaminación, sin excepciones.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Prohíbe el <span title='entrada, paso, puerta.'>acceso</span> únicamente a los vehículos que no tengan <span title='señal, etiqueta.'>distintivo</span> ambiental.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Prohíbe la <span title='acceso.'>entrada</span> a determinados vehículos <span title='conforme a, como.'>según</span> el <span title='señal, etiqueta.'>distintivo</span> <span title='referido al ambiente, (lluvia, niebla, humo, polvo).'>ambiental</span> que se indique en un <span title='cartel, soporte plano.'>panel</span> complementario o cartel.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal de entrada prohibida? Respuesta A: Prohíbe la entrada a todos los vehículos durante episodios de contaminación, sin excepciones. Respuesta B: Prohíbe el acceso únicamente a los vehículos que no tengan distintivo ambiental. Respuesta C: Prohíbe la entrada a determinados vehículos según el distintivo ambiental que se indique en un panel complementario o cartel.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121998,
+      "pregunta": "¿La <span title='signo.'>señal</span> permite <span title='ejecutar, hacer.'>realizar</span> la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> de adelantamiento?",
+      "foto": 1195389,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "7",
+      "mm_subPunto": "6",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, salvo que se adelante a un turismo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, salvo que se pueda <span title='efectuar, realizar.'>hacer</span> la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> sin <span title='entrar en un lugar, irrumpir, inundar, meterse, saturar.'>invadir</span> el <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿La señal permite realizar la maniobra de adelantamiento? Respuesta A: No, en ningún caso. Respuesta B: No, salvo que se adelante a un turismo. Respuesta C: No, salvo que se pueda hacer la maniobra sin invadir el sentido contrario.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100121999,
+      "pregunta": "A <span title='salir, marchar.'>partir</span> de la señal, el <span title='el que conduce el vehículo.'>conductor</span> de un <span title='vehículo para el transporte de mercancías.'>camión</span> de más de 3.500 kg de MMA, ¿puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a otros vehículos?",
+      "foto": 1195390,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "7",
+      "mm_subPunto": "7",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que se pueda <span title='efectuar, realizar.'>hacer</span> la <span title='cambio en la trayectoria normal del vehículo.'>maniobra</span> sin <span title='entrar en un lugar, irrumpir, inundar, meterse, saturar.'>invadir</span> el <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a vehículos de dos ruedas que circulen por la calzada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: A partir de la señal, el conductor de un camión de más de 3.500 kg de MMA, ¿puede adelantar a otros vehículos? Respuesta A: No. Respuesta B: Sí, siempre que se pueda hacer la maniobra sin invadir el sentido contrario. Respuesta C: Sí, puede adelantar a vehículos de dos ruedas que circulen por la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100122000,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195398,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "7",
+      "mm_subPunto": "9",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "Estacionamiento prohibido hacia <span title='los dos.'>ambos</span> lados de la señal, en el <span title='costado.'>lado</span> de la <span title='zona por donde circulan los vehículos.'>calzada</span> donde esté situada.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Parada y <span title='aparcamiento.'>estacionamiento</span> prohibido hacia <span title='los dos.'>ambos</span> lados de la señal, en el <span title='costado.'>lado</span> de la <span title='zona por donde circulan los vehículos.'>calzada</span> donde esté situada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Prohíbido parar hacia <span title='los dos.'>ambos</span> lados de la señal, en el <span title='costado.'>lado</span> de la <span title='zona por donde circulan los vehículos.'>calzada</span> donde esté situada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Estacionamiento prohibido hacia ambos lados de la señal, en el lado de la calzada donde esté situada. Respuesta B: Parada y estacionamiento prohibido hacia ambos lados de la señal, en el lado de la calzada donde esté situada. Respuesta C: Prohíbido parar hacia ambos lados de la señal, en el lado de la calzada donde esté situada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100122001,
+      "pregunta": "Delante de un vado, esta <span title='signo.'>señal</span> prohíbe...",
+      "foto": 1195271,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "7",
+      "mm_subPunto": "10",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "la parada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "el estacionamiento.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la <span title='inmovilización.'>parada</span> y el estacionamiento.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: Delante de un vado, esta señal prohíbe... Respuesta A: la parada. Respuesta B: el estacionamiento. Respuesta C: la parada y el estacionamiento.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 100122002,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195271,
+      "explicacion": "",
+      "mm_permiso": "1",
+      "mm_menu": "3",
+      "mm_subMenu": "7",
+      "mm_punto": "7",
+      "mm_subPunto": "10",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 6,
+      "refLibro": "TC 3.6-5",
+      "refLibroRed": "3-5.2.4",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "opciones": [
+        {
+          "respuesta": "La prohibición de <span title='aparcar.'>estacionar</span> <span title='adelante.'>delante</span> de un vado.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La prohibición de parar <span title='adelante.'>delante</span> de un vado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Una <span title='espacio, lugar.'>zona</span> de <span title='aparcamiento.'>estacionamiento</span> de duración limitada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: La prohibición de estacionar delante de un vado. Respuesta B: La prohibición de parar delante de un vado. Respuesta C: Una zona de estacionamiento de duración limitada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    }
+  ],
+  "next_tests": [
+    3,
+    4,
+    5
+  ],
+  "numTest": "2"
+}

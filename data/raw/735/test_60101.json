@@ -1,0 +1,1410 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "60102"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 6869,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195447,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "07",
+      "mm_punto": "09",
+      "mm_subPunto": "16",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 3.6-7 (3-5.2.6)",
+      "refLibroRed": "3-5.2.6",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-6",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='último.'>final</span> de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> obligatoria, pero no reservada, para vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='último.'>final</span> de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> reservada y obligatoria para vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='último.'>final</span> de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de <span title='entrada, paso, puerta.'>acceso</span> prohibido a vehículos de <span title='capacidad de moverse.'>movilidad</span> personal.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong>R‐515</strong></p>\r\n<p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong>FIN DE V&Iacute;A RESERVADA Y OBLIGATORIA PARA VEH&Iacute;CULOS DE MOVILIDAD PERSONAL</strong></p>\r\n<p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\">&nbsp;</p>\r\n<p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\">Se&ntilde;ala el lugar desde donde deja de ser aplicable una se&ntilde;al anterior de v&iacute;a reservada y obligatoria para veh&iacute;culos de movilidad personal.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: El final de una vía obligatoria, pero no reservada, para vehículos de movilidad personal. Respuesta B: El final de una vía reservada y obligatoria para vehículos de movilidad personal. Respuesta C: El final de una vía de acceso prohibido a vehículos de movilidad personal.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-6/?v=5_1788346513"
+    },
+    {
+      "preguntaCodigo": 878102,
+      "pregunta": "¿Se puede <span title='trasladar, transportar.'>llevar</span> una fotocopia del <span title='autorización, carné.'>permiso</span> de conducción en <span title='sitio, espacio, paraje.'>lugar</span> del original?",
+      "foto": 1195007,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "00",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1 (6-1)",
+      "refLibroRed": "6-1",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que la fotocopia esté <span title='correctamente.'>debidamente</span> cotejada.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, sólo si es a color.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p>El <strong>conductor </strong>de un veh&iacute;culo queda <strong>obligado </strong>a estar en posesi&oacute;n y <strong>llevar consigo </strong>su <strong>permiso </strong>o <strong>licencia </strong>de conducci&oacute;n <strong>o </strong>una <strong>fotocopia cotejada</strong>, as&iacute; como cualquier otro documento o autorizaci&oacute;n que, de acuerdo con la normativa vigente, necesite <strong>para poder conducir</strong>. Estos documentos deber&aacute;n ser <strong>v&aacute;lidos</strong>, estar <strong>vigentes </strong>y se deber&aacute;n <strong>exhibir </strong>ante los <strong>agentes </strong>de la autoridad que lo soliciten.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: ¿Se puede llevar una fotocopia del permiso de conducción en lugar del original? Respuesta A: No. Respuesta B: Sí, siempre que la fotocopia esté debidamente cotejada. Respuesta C: Sí, sólo si es a color.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 114232,
+      "pregunta": "Si un <span title='policía, guardia.'>agente</span> de <span title='circulación.'>tráfico</span> le solicita la documentación, ¿puede <span title='documentar, probar, demostrar, justificar, confirmar.'>acreditar</span> la titularidad de su <span title='autorización, carné.'>permiso</span> de conducción en formato digital?",
+      "foto": 1194912,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1 (6-1)",
+      "refLibroRed": "6-1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, mediante la aplicación <span title='en movimiento, que se puede mover.'>móvil</span> miDGT.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, es obligatorio presentarlo en formato físico.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero tiene que presentarlo <span title='además.'>también</span> en formato físico.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Con objeto de garantizar la aptitud de los conductores para manejar los veh&iacute;culos y la idoneidad de estos para circular con el m&iacute;nimo de riesgo posible, la circulaci&oacute;n de veh&iacute;culos a motor y de ciclomotores requerir&aacute; de la obtenci&oacute;n de la correspondiente autorizaci&oacute;n administrativa previa.</p>\r\n\r\n<p>La tenencia de la autorizaci&oacute;n administrativa podr&aacute; acreditarse mediante la presentaci&oacute;n f&iacute;sica del <strong>permiso de conducci&oacute;n</strong> o en formato digital a trav&eacute;s de la aplicaci&oacute;n m&oacute;vil &laquo;<strong>miDGT</strong>&raquo; de la Direcci&oacute;n General de Tr&aacute;fico. La acreditaci&oacute;n en formato digital &uacute;nicamente es v&aacute;lida en el territorio espa&ntilde;ol.</p>\r\n\r\n<p>Ninguna persona podr&aacute; ser titular de m&aacute;s de un permiso o licencia de conducci&oacute;n expedido por un Estado miembro de la UE. En tal caso, le ser&aacute; retirado el que proceda.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un agente de tráfico le solicita la documentación, ¿puede acreditar la titularidad de su permiso de conducción en formato digital? Respuesta A: Sí, mediante la aplicación móvil miDGT. Respuesta B: No, es obligatorio presentarlo en formato físico. Respuesta C: Sí, pero tiene que presentarlo también en formato físico.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100087213,
+      "pregunta": "Un <span title='agente.'>policía</span> de <span title='circulación.'>tráfico</span> le obliga a detenerse y le pide su <span title='autorización, carné.'>permiso</span> de conducción, ¿a <span title='atravesar.'>través</span> de qué medios lo puede presentar?",
+      "foto": 1194557,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1 (6-1)",
+      "refLibroRed": "6-1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Únicamente en formato digital a <span title='atravesar.'>través</span> de la aplicación <span title='en movimiento, que se puede mover.'>móvil</span> miDGT.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Únicamente en formato físico.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En formato <span title='del cuerpo.'>físico</span> y en formato digital a <span title='atravesar.'>través</span> de la aplicación <span title='en movimiento, que se puede mover.'>móvil</span> miDGT.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Con objeto de garantizar la aptitud de los conductores para manejar los veh&iacute;culos y la idoneidad de estos para circular con el m&iacute;nimo de riesgo posible, la circulaci&oacute;n de veh&iacute;culos a motor y de ciclomotores requerir&aacute; de la obtenci&oacute;n de la correspondiente autorizaci&oacute;n administrativa previa.</p>\r\n\r\n<p>La tenencia de la autorizaci&oacute;n administrativa podr&aacute; acreditarse mediante la presentaci&oacute;n f&iacute;sica del <strong>permiso de conducci&oacute;n</strong> o en formato digital a trav&eacute;s de la aplicaci&oacute;n m&oacute;vil &laquo;<strong>miDGT</strong>&raquo; de la Direcci&oacute;n General de Tr&aacute;fico. La acreditaci&oacute;n en formato digital &uacute;nicamente es v&aacute;lida en el territorio espa&ntilde;ol.</p>\r\n\r\n<p>Ninguna persona podr&aacute; ser titular de m&aacute;s de un permiso o licencia de conducci&oacute;n expedido por un Estado miembro de la UE. En tal caso, le ser&aacute; retirado el que proceda.</p>",
+      "style": "",
+      "readable": "Pregunta: Un policía de tráfico le obliga a detenerse y le pide su permiso de conducción, ¿a través de qué medios lo puede presentar? Respuesta A: Únicamente en formato digital a través de la aplicación móvil miDGT. Respuesta B: Únicamente en formato físico. Respuesta C: En formato físico y en formato digital a través de la aplicación móvil miDGT.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 846738,
+      "pregunta": "¿En qué territorio podrá <span title='documentar, probar, demostrar, justificar, confirmar.'>acreditar</span> <span title='delante de.'>ante</span> la <span title='agente.'>policía</span> de tráfico, que es <span title='dueño, propietario.'>titular</span> de un <span title='autorización, carné.'>permiso</span> de conducción, presentándolo en formato digital a <span title='atravesar.'>través</span> de la aplicación <span title='en movimiento, que se puede mover.'>móvil</span> miDGT?",
+      "foto": 1195171,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1 (6-1)",
+      "refLibroRed": "6-1",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "En todo el territorio de la Unión Europea.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En todo el territorio español.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En todos los países del mundo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p>Con objeto de garantizar la aptitud de los conductores para manejar los veh&iacute;culos y la idoneidad de estos para circular con el m&iacute;nimo de riesgo posible, la circulaci&oacute;n de veh&iacute;culos a motor y de ciclomotores requerir&aacute; de la obtenci&oacute;n de la correspondiente autorizaci&oacute;n administrativa previa.</p>\r\n\r\n<p>La tenencia de la autorizaci&oacute;n administrativa podr&aacute; acreditarse mediante la presentaci&oacute;n f&iacute;sica del <strong>permiso de conducci&oacute;n</strong> o en formato digital a trav&eacute;s de la aplicaci&oacute;n m&oacute;vil &laquo;<strong>miDGT</strong>&raquo; de la Direcci&oacute;n General de Tr&aacute;fico. La acreditaci&oacute;n en formato digital &uacute;nicamente es v&aacute;lida en el territorio espa&ntilde;ol.</p>\r\n\r\n<p>Ninguna persona podr&aacute; ser titular de m&aacute;s de un permiso o licencia de conducci&oacute;n expedido por un Estado miembro de la UE. En tal caso, le ser&aacute; retirado el que proceda.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿En qué territorio podrá acreditar ante la policía de tráfico, que es titular de un permiso de conducción, presentándolo en formato digital a través de la aplicación móvil miDGT? Respuesta A: En todo el territorio de la Unión Europea. Respuesta B: En todo el territorio español. Respuesta C: En todos los países del mundo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100086776,
+      "pregunta": "¿Qué <span title='multa, castigo.'>sanción</span> conlleva la <span title='aplicación.'>utilización</span> de dispositivos de intercomunicación no autorizados en las pruebas de obtención de un <span title='autorización, carné.'>permiso</span> de conducción con el <span title='terminación, final.'>fin</span> de <span title='hacer.'>cometer</span> fraude?",
+      "foto": 1194721,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1",
+      "refLibroRed": "",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Multa de 200 euros y la prohibición de presentarse a las pruebas en el plazo de seis meses.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Multa de 500 euros y la prohibición de presentarse a las pruebas en el plazo de tres meses.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Multa de 500 euros y la prohibición de presentarse a las pruebas en el plazo de seis meses.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Para obtener el permiso o licencia de conducci&oacute;n, es necesario:</p>\r\n\r\n<ul>\r\n<li><strong>Reunir</strong> las <strong> aptitudes</strong> <strong> psicof&iacute;sicas</strong> requeridas. No obstante, las personas que padezcan enfermedad o deficiencia que les incapacite para obtener la licencia o permiso ordinario, podr&aacute;n obtener uno extraordinario sujeto a restricciones que procedan (la obligaci&oacute;n de utilizar lentes o aud&iacute;fonos, no le hace perder su car&aacute;cter ordinario).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ser declarado <strong> apto por la Jefatura Provincial de Tr&aacute;fico</strong> en las pruebas de conocimientos, habilidades, aptitudes y comportamientos.&nbsp;Dicha Jefatura <strong>expedir&aacute; los permisos y licencias de conducci&oacute;n</strong>, as&iacute; como las autorizaciones temporales que provisionalmente los sustituyan.</li>\r\n</ul>\r\n\r\n<p>La utilizaci&oacute;n de&nbsp;<strong>dispositivos de intercomunicaci&oacute;n no autorizados</strong> en las pruebas&nbsp;para la obtenci&oacute;n del permiso de conducir conlleva una sanci&oacute;n con <strong>multa </strong>de 500 euros<strong>&nbsp;y la inhabilitaci&oacute;n de volver a presentarse</strong> a las pruebas en el plazo de seis meses.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué sanción conlleva la utilización de dispositivos de intercomunicación no autorizados en las pruebas de obtención de un permiso de conducción con el fin de cometer fraude? Respuesta A: Multa de 200 euros y la prohibición de presentarse a las pruebas en el plazo de seis meses. Respuesta B: Multa de 500 euros y la prohibición de presentarse a las pruebas en el plazo de tres meses. Respuesta C: Multa de 500 euros y la prohibición de presentarse a las pruebas en el plazo de seis meses.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 886653,
+      "pregunta": "¿Qué <span title='multa, castigo.'>sanción</span> se impone por copiar en el examen teórico de obtención del <span title='autorización, carné.'>permiso</span> de conducir?",
+      "foto": 0,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1",
+      "refLibroRed": "",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sólo <span title='multa, castigo.'>sanción</span> económica.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sanción <span title='de poco gasto.'>económica</span> y la prohibición de examinarse durante los seis meses siguientes.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sanción <span title='de poco gasto.'>económica</span> y la prohibición de examinarse durante los tres meses siguientes.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "foto64": "0",
+      "texts": "<p>Para obtener el permiso o licencia de conducci&oacute;n, es necesario:</p>\r\n\r\n<ul>\r\n<li><strong>Reunir</strong> las <strong> aptitudes</strong> <strong> psicof&iacute;sicas</strong> requeridas. No obstante, las personas que padezcan enfermedad o deficiencia que les incapacite para obtener la licencia o permiso ordinario, podr&aacute;n obtener uno extraordinario sujeto a restricciones que procedan (la obligaci&oacute;n de utilizar lentes o aud&iacute;fonos, no le hace perder su car&aacute;cter ordinario).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ser declarado <strong> apto por la Jefatura Provincial de Tr&aacute;fico</strong> en las pruebas de conocimientos, habilidades, aptitudes y comportamientos.&nbsp;Dicha Jefatura <strong>expedir&aacute; los permisos y licencias de conducci&oacute;n</strong>, as&iacute; como las autorizaciones temporales que provisionalmente los sustituyan.</li>\r\n</ul>\r\n\r\n<p>La utilizaci&oacute;n de&nbsp;<strong>dispositivos de intercomunicaci&oacute;n no autorizados</strong> en las pruebas&nbsp;para la obtenci&oacute;n del permiso de conducir conlleva una sanci&oacute;n con <strong>multa </strong>de 500 euros<strong>&nbsp;y la inhabilitaci&oacute;n de volver a presentarse</strong> a las pruebas en el plazo de seis meses.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué sanción se impone por copiar en el examen teórico de obtención del permiso de conducir? Respuesta A: Sólo sanción económica. Respuesta B: Sanción económica y la prohibición de examinarse durante los seis meses siguientes. Respuesta C: Sanción económica y la prohibición de examinarse durante los tres meses siguientes.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 7508514,
+      "pregunta": "¿Está obligado a <span title='informar, decir, avisar.'>comunicar</span> a la Jefatura Provincial de Tráfico el cambio en sus aptitudes físicas que suponga <span title='ejecutar, hacer.'>realizar</span> adaptaciones en su vehículo?",
+      "foto": 191584,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1 (6-1)",
+      "refLibroRed": "6-1",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "No es <span title='hace falta.'>necesario</span> mientras el <span title='autorización, carné.'>permiso</span> de conducción esté en vigor.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, es <span title='bastante.'>suficiente</span> con <span title='trasladar, transportar.'>llevar</span> un <span title='autorización.'>certificado</span> médico.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "</span><span class=\"tcolor1\"> Si por enfermedad, lesi&oacute;n o cualquier otra circunstancia se pierden las aptitudes psicof&iacute;sicas requeridas, no se podr&aacute; conducir hasta que sean recuperadas. Adem&aacute;s, en los casos en los que las condiciones f&iacute;sicas var&iacute;en y se necesite adaptar el veh&iacute;culo, se deber&aacute; comunicar a la Jefatura de Tr&aacute;fico, aunque el permiso de conducci&oacute;n est&eacute; en vigor.</span></span></span>     \r\n</span><br> \r\n\u0000</b></i></span>",
+      "style": "",
+      "readable": "Pregunta: ¿Está obligado a comunicar a la Jefatura Provincial de Tráfico el cambio en sus aptitudes físicas que suponga realizar adaptaciones en su vehículo? Respuesta A: No es necesario mientras el permiso de conducción esté en vigor. Respuesta B: Sí. Respuesta C: No, es suficiente con llevar un certificado médico.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 85208881,
+      "pregunta": "El <span title='autorización, carné.'>permiso</span> de conducción de la <span title='categoría.'>clase</span> A1, ¿autoriza a <span title='manejar, llevar, guiar.'>conducir</span> motocicletas con sidecar?",
+      "foto": 191198,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, si tiene una <span title='el tiempo que ha pasado.'>antigüedad</span> de 2 años.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>A1</strong></p>\r\n<p>M&iacute;nimo 16 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir motocicletas (incluido sidecar) con:</p>\r\n\r\n<ul>\r\n<li>Una cilindrada m&aacute;xima de 125 cc.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una potencia m&aacute;xima de 11 kW. = 14,96 cv.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una relaci&oacute;n potencia/peso m&aacute;xima 0,1 kW/kg.</li>\r\n</ul>\r\n\r\n\r\n<p>Tambi&eacute;n permite conducir:</p>\r\n\r\n<ul>\r\n<li>Triciclos de motor cuya potencia m&aacute;xima no exceda de 15 kW (20,4 cv).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Aquellos veh&iacute;culos que autoriza a conducir el permiso AM y la licencia LCM.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El permiso de conducción de la clase A1, ¿autoriza a conducir motocicletas con sidecar? Respuesta A: Sí. Respuesta B: No. Respuesta C: Sí, si tiene una antigüedad de 2 años.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100020402,
+      "pregunta": "El <span title='autorización, carné.'>permiso</span> de conducción de la <span title='categoría.'>clase</span> A1, ¿autoriza <span title='manejar, llevar, guiar.'>conducir</span> motocicletas con sidecar?",
+      "foto": 1194098,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, motocicletas de cualquier cilindrada.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, motocicletas con una <span title='medida de la potencia de un motor.'>cilindrada</span> de 125 centímetros cúbicos como máximo y una <span title='fuerza del motor.'>potencia</span> no <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 11 kilovatios.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>A1</strong></p>\r\n<p>M&iacute;nimo 16 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir motocicletas (incluido sidecar) con:</p>\r\n\r\n<ul>\r\n<li>Una cilindrada m&aacute;xima de 125 cc.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una potencia m&aacute;xima de 11 kW. = 14,96 cv.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Una relaci&oacute;n potencia/peso m&aacute;xima 0,1 kW/kg.</li>\r\n</ul>\r\n\r\n\r\n<p>Tambi&eacute;n permite conducir:</p>\r\n\r\n<ul>\r\n<li>Triciclos de motor cuya potencia m&aacute;xima no exceda de 15 kW (20,4 cv).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Aquellos veh&iacute;culos que autoriza a conducir el permiso AM y la licencia LCM.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El permiso de conducción de la clase A1, ¿autoriza conducir motocicletas con sidecar? Respuesta A: Sí, motocicletas de cualquier cilindrada. Respuesta B: Sí, motocicletas con una cilindrada de 125 centímetros cúbicos como máximo y una potencia no superior a 11 kilovatios. Respuesta C: No, en ningún caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100010791,
+      "pregunta": "El <span title='dueño, propietario.'>titular</span> de un <span title='autorización, carné.'>permiso</span> A, ¿puede <span title='manejar, llevar, guiar.'>conducir</span> motocicletas con sidecar?",
+      "foto": 1194254,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "5",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, si la <span title='vehículo de motor de dos ruedas.'>motocicleta</span> supera los 125 cm³.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>A</strong></p>\r\n\r\n<p>M&iacute;nimo 20 a&ntilde;os.</p>\r\n\r\n\r\n\r\n<p>Permite conducir:</p>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Motocicletas (incluido sidecar) y triciclos de motor.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Aquellos veh&iacute;culos que autoriza a conducir el permiso A2. (21 a&ntilde;os cumplidos para conducir triciclos de motor cuya potencia m&aacute;xima exceda de 15 kW).</li>\r\n</ul>\r\n\r\n\r\n\r\n\r\n\r\n<p>Solo podr&aacute; expedirse a conductores que ya sean titulares de un permiso de la clase A2 con al menos 2 a&ntilde;os de antig&uuml;edad.</p>\r\n",
+      "style": "",
+      "readable": "Pregunta: El titular de un permiso A, ¿puede conducir motocicletas con sidecar? Respuesta A: Sí. Respuesta B: No. Respuesta C: Sí, si la motocicleta supera los 125 cm³.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 852116868,
+      "pregunta": "Conducir un <span title='coche.'>turismo</span> que arrastra un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> ligero, con un <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> B, ¿está permitido?",
+      "foto": 1193599,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero solo si la <span title='cantidad de materia (peso).'>masa</span> máxima autorizada del <span title='grupo.'>conjunto</span> no supera los 3.500 kilogramos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, en cualquier caso.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: Conducir un turismo que arrastra un remolque ligero, con un permiso de la clase B, ¿está permitido? Respuesta A: No, en ningún caso. Respuesta B: Sí, pero solo si la masa máxima autorizada del conjunto no supera los 3.500 kilogramos. Respuesta C: Sí, en cualquier caso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 90010049,
+      "pregunta": "Con el <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> B, ¿qué otros vehículos se pueden conducir, además, de turismos?",
+      "foto": 18541,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Motocicletas de más de 125 cc.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Todos los vehículos que se puedan <span title='manejar, llevar, guiar.'>conducir</span> con el <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> A.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Ciclomotores de dos, tres y cuatro ruedas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: Con el permiso de la clase B, ¿qué otros vehículos se pueden conducir, además, de turismos? Respuesta A: Motocicletas de más de 125 cc. Respuesta B: Todos los vehículos que se puedan conducir con el permiso de la clase A. Respuesta C: Ciclomotores de dos, tres y cuatro ruedas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 6674,
+      "pregunta": "El <span title='autorización, carné.'>permiso</span> de conducción de la <span title='categoría.'>clase</span> B con una <span title='el tiempo que ha pasado.'>antigüedad</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a tres años permite <span title='manejar, llevar, guiar.'>conducir</span> por territorio <span title='del país.'>nacional</span> motocicletas de las que autoriza a <span title='manejar, llevar, guiar.'>conducir</span> el <span title='autorización, carné.'>permiso</span> de...",
+      "foto": 1191326,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "la <span title='categoría.'>clase</span> A1.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='categoría.'>clase</span> A.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la <span title='categoría.'>clase</span> A2.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: El permiso de conducción de la clase B con una antigüedad superior a tres años permite conducir por territorio nacional motocicletas de las que autoriza a conducir el permiso de... Respuesta A: la clase A1. Respuesta B: la clase A. Respuesta C: la clase A2.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 85209251,
+      "pregunta": "Con el <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> B, ¿se pueden <span title='manejar, llevar, guiar.'>conducir</span>, por territorio nacional, motocicletas de las que autoriza a <span title='manejar, llevar, guiar.'>conducir</span> el <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> A1?",
+      "foto": 17833,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, cuando la <span title='el tiempo que ha pasado.'>antigüedad</span> del <span title='autorización, carné.'>permiso</span> sea <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 2 años.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No; autoriza a <span title='manejar, llevar, guiar.'>conducir</span> motocicletas de <span title='indica límite o tope.'>hasta</span> 250 c.c. a <span title='salir, marchar.'>partir</span> del primer año de antigüedad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, cuando la <span title='el tiempo que ha pasado.'>antigüedad</span> del <span title='autorización, carné.'>permiso</span> sea <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 3 años.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: Con el permiso de la clase B, ¿se pueden conducir, por territorio nacional, motocicletas de las que autoriza a conducir el permiso de la clase A1? Respuesta A: Sí, cuando la antigüedad del permiso sea superior a 2 años. Respuesta B: No; autoriza a conducir motocicletas de hasta 250 c.c. a partir del primer año de antigüedad. Respuesta C: Sí, cuando la antigüedad del permiso sea superior a 3 años.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100057249,
+      "pregunta": "Podrán conducir, por territorio nacional, una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> de <span title='indica límite o tope.'>hasta</span> 125 cc, los titulares de un <span title='autorización, carné.'>permiso</span> de conducción de la <span title='categoría.'>clase</span> B con una <span title='el tiempo que ha pasado.'>antigüedad</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a...",
+      "foto": 1191162,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "1 año.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "3 años.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "2 años.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: Podrán conducir, por territorio nacional, una motocicleta de hasta 125 cc, los titulares de un permiso de conducción de la clase B con una antigüedad superior a... Respuesta A: 1 año. Respuesta B: 3 años. Respuesta C: 2 años.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100087147,
+      "pregunta": "Con el <span title='autorización, carné.'>permiso</span> de conducción de la <span title='categoría.'>clase</span> B, ¿se puede <span title='manejar, llevar, guiar.'>conducir</span> un <span title='vehículo de motor.'>automóvil</span> de más de 3.500 <span title='mil gamos.'>kilogramos</span> de <span title='cantidad de materia (peso).'>masa</span> máxima autorizada?",
+      "foto": 1194930,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, cuando el <span title='autorización, carné.'>permiso</span> tenga una <span title='el tiempo que ha pasado.'>antigüedad</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 3 años.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que su <span title='cantidad de materia (peso).'>masa</span> máxima autorizada no supere los 4.250 kilogramos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, como <span title='ley.'>norma</span> general.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: Con el permiso de conducción de la clase B, ¿se puede conducir un automóvil de más de 3.500 kilogramos de masa máxima autorizada? Respuesta A: Sí, cuando el permiso tenga una antigüedad superior a 3 años. Respuesta B: Sí, siempre que su masa máxima autorizada no supere los 4.250 kilogramos. Respuesta C: No, como norma general.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100007815,
+      "pregunta": "El <span title='autorización, carné.'>permiso</span> de conducción de la <span title='categoría.'>clase</span> B, ¿autoriza a <span title='manejar, llevar, guiar.'>conducir</span> una furgoneta de 3.500 <span title='mil gamos.'>kilogramos</span> de MMA?",
+      "foto": 1194814,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, es <span title='hace falta.'>necesario</span> el <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> C.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero solo cuando el <span title='autorización, carné.'>permiso</span> tenga una <span title='el tiempo que ha pasado.'>antigüedad</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 2 años.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: El permiso de conducción de la clase B, ¿autoriza a conducir una furgoneta de 3.500 kilogramos de MMA? Respuesta A: Sí. Respuesta B: No, es necesario el permiso de la clase C. Respuesta C: Sí, pero solo cuando el permiso tenga una antigüedad superior a 2 años.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100058467,
+      "pregunta": "El <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> B con más de tres años de antigüedad, ¿permite <span title='manejar, llevar, guiar.'>conducir</span> por territorio <span title='del país.'>nacional</span> una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> con sidecar?",
+      "foto": 1191182,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que la <span title='vehículo de motor de dos ruedas.'>motocicleta</span> se pueda <span title='manejar, llevar, guiar.'>conducir</span> con el <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> A1.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que la <span title='medida de la potencia de un motor.'>cilindrada</span> de la <span title='vehículo de motor de dos ruedas.'>motocicleta</span> no sea <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 250 c.c.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: El permiso de la clase B con más de tres años de antigüedad, ¿permite conducir por territorio nacional una motocicleta con sidecar? Respuesta A: Sí, siempre que la motocicleta se pueda conducir con el permiso de la clase A1. Respuesta B: No, en ningún caso. Respuesta C: Sí, siempre que la cilindrada de la motocicleta no sea superior a 250 c.c.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 827291,
+      "pregunta": "Para <span title='manejar, llevar, guiar.'>conducir</span> un <span title='coche.'>turismo</span> con un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> de menos de 750 kg de MMA, ¿qué permiso, al menos, se necesita?",
+      "foto": 1192349,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "El de la <span title='categoría.'>clase</span> C1, al <span title='formar parte de.'>ser</span> un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> ligero.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El de la <span title='categoría.'>clase</span> BE.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El de la <span title='categoría.'>clase</span> B.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: Para conducir un turismo con un remolque de menos de 750 kg de MMA, ¿qué permiso, al menos, se necesita? Respuesta A: El de la clase C1, al ser un remolque ligero. Respuesta B: El de la clase BE. Respuesta C: El de la clase B.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 321245,
+      "pregunta": "Con el <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> B, ¿puede <span title='manejar, llevar, guiar.'>conducir</span> este <span title='vehículo que remolca.'>tractor</span> agrícola?",
+      "foto": 1193074,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, porque es un <span title='automóvil, turismo, camión...'>vehículo</span> pesado.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que no lleve remolque.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: Con el permiso de la clase B, ¿puede conducir este tractor agrícola? Respuesta A: Sí. Respuesta B: No, porque es un vehículo pesado. Respuesta C: Sí, siempre que no lleve remolque.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100057966,
+      "pregunta": "El <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> B, ¿autoriza a <span title='manejar, llevar, guiar.'>conducir</span> un cuadriciclo ligero?",
+      "foto": 1193593,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero solo si no se dedica al <span title='traslado.'>transporte</span> de mercancías.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: El permiso de la clase B, ¿autoriza a conducir un cuadriciclo ligero? Respuesta A: Sí. Respuesta B: No. Respuesta C: Sí, pero solo si no se dedica al transporte de mercancías.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 320994,
+      "pregunta": "Con el <span title='autorización, carné.'>permiso</span> B, ¿puede <span title='manejar, llevar, guiar.'>conducir</span> una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> de más de 125 centímetros cúbicos?",
+      "foto": 1193683,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo si tiene una <span title='el tiempo que ha pasado.'>antigüedad</span> <span title='por encima de lo demás, más importante, mas arriba.'>superior</span> a 3 años.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, es <span title='hace falta.'>necesario</span> <span title='conseguir, lograr, adquirir.'>obtener</span> el <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> A2.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: Con el permiso B, ¿puede conducir una motocicleta de más de 125 centímetros cúbicos? Respuesta A: Sí. Respuesta B: Solo si tiene una antigüedad superior a 3 años. Respuesta C: No, es necesario obtener el permiso de la clase A2.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 90008191,
+      "pregunta": "Con el <span title='autorización, carné.'>permiso</span> B, ¿se puede <span title='manejar, llevar, guiar.'>conducir</span> un <span title='coche.'>turismo</span> con <span title='vehículo sin motor arrastrado por otro.'>remolque</span> que pesa menos de 750 kg de MMA?",
+      "foto": 1193578,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero debe obtenerse autorización especial.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: Con el permiso B, ¿se puede conducir un turismo con remolque que pesa menos de 750 kg de MMA? Respuesta A: No. Respuesta B: Sí. Respuesta C: Sí, pero debe obtenerse autorización especial.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 90011436,
+      "pregunta": "El <span title='autorización, carné.'>permiso</span> B, ¿autoriza a <span title='manejar, llevar, guiar.'>conducir</span> un <span title='vehículo para el transporte de mercancías.'>camión</span> de 3.000 kg de MMA que arrastra un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> ligero?",
+      "foto": 1193597,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero solo cuando la MMA del <span title='vehículo sin motor arrastrado por otro.'>remolque</span> supere la <span title='cantidad de materia (peso).'>masa</span> en <span title='sin ocupar.'>vacío</span> del camión.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: El permiso B, ¿autoriza a conducir un camión de 3.000 kg de MMA que arrastra un remolque ligero? Respuesta A: Sí. Respuesta B: Sí, pero solo cuando la MMA del remolque supere la masa en vacío del camión. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 100011293,
+      "pregunta": "Para <span title='manejar, llevar, guiar.'>conducir</span> un <span title='coche.'>turismo</span> de 3.000 kg de MMA que arrastra un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> de 800 kg de MMA, ¿qué <span title='autorización, carné.'>permiso</span> se necesita?",
+      "foto": 17733,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "6",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.2 (6-1.2)",
+      "refLibroRed": "6-1.2",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "El <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> E.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sólo el <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> B.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La autorización B-96.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p><strong>B</strong></p>\r\n<p>M&iacute;nimo 18 a&ntilde;os.</p>\r\n\r\n<p>Permite conducir...</p>\r\n\r\n<ul>\r\n<li>Autom&oacute;viles cuya masa m&aacute;xima autorizada <strong> no exceda </strong> de <strong> 3.500 kg</strong> que est&eacute;n dise&ntilde;ados y construidos para el transporte de <strong> no m&aacute;s de ocho pasajeros</strong><strong> </strong> adem&aacute;s del conductor.\r\n<ul>\r\n<li>Estos autom&oacute;viles <strong> podr&aacute;n arrastrar:</strong>\r\n<ul>\r\n<li>Remolques cuya MMA <strong> no supere</strong><strong> </strong> los 750 kg (remolque ligero).</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg siempre que el <strong> conjunto no supere</strong><strong> </strong> los 3.500 kg.</li>\r\n<li>Remolques cuya MMA <strong> supere</strong><strong> </strong> los 750 kg, pero si el conjunto supera los 3.500 kg y <strong> no excede</strong><strong> </strong> de 4.250 kg, ser&aacute; necesario superar una prueba de control de aptitudes y comportamientos denominada <strong> autorizaci&oacute;n B-96</strong>.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Con una antig&uuml;edad&nbsp;superior a dos a&ntilde;os,&nbsp;autom&oacute;viles sin remolque impulsados por combustibles alternativos, </strong>que <strong>transporten mercanc&iacute;as dentro del territorio nacional con MMA hasta 4.250 kg, siempre que&nbsp;el incremento de la masa se deba exclusivamente al peso del&nbsp;sistema&nbsp;de propulsi&oacute;n</strong> (bater&iacute;as, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Triciclos y cuadriciclos de motor. Para conducir triciclos de motor cuya potencia m&aacute;xima exceda de <strong> 15 kW</strong> ser&aacute; necesario tener 21 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Ciclomotores y veh&iacute;culos para personas con movilidad reducida.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Cualquier veh&iacute;culo especial y conjunto de los mismos:\r\n<ul>\r\n<li><strong>Agr&iacute;colas</strong>.</li>\r\n<li><strong>No agr&iacute;colas</strong>, cuya velocidad m&aacute;xima autorizada no exceda de 40 km/h y su masa m&aacute;xima autorizada no exceda de 3.500 kg. Si excede de cualquiera de estos l&iacute;mites, se requerir&aacute; el permiso de conducci&oacute;n que corresponda a su masa m&aacute;xima autorizada. El n&uacute;mero de personas transportadas, incluido el conductor, no exceder&aacute; de nueve.</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n\r\n<p>Este permiso <strong> no autoriza </strong> a conducir motocicletas con o sin sidecar.</p>\r\n\r\n<p>No obstante, las personas que est&eacute;n en posesi&oacute;n del permiso de la clase B en vigor con una <strong> antig&uuml;edad superior</strong><strong> a tres a&ntilde;os </strong> podr&aacute;n conducir dentro del territorio nacional motocicletas de las que <strong> autoriza</strong><strong> </strong> a conducir el permiso de la clase A1.</p>",
+      "style": "",
+      "readable": "Pregunta: Para conducir un turismo de 3.000 kg de MMA que arrastra un remolque de 800 kg de MMA, ¿qué permiso se necesita? Respuesta A: El permiso de la clase E. Respuesta B: Sólo el permiso de la clase B. Respuesta C: La autorización B-96.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 90006670,
+      "pregunta": "Una <span title='conductor, peatón, viajero.'>persona</span> que obtiene el <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> B a los 18 años, ¿debe renovarlo posteriormente?",
+      "foto": 1195007,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.4 (6-1.4)",
+      "refLibroRed": "6-1.4",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "No, porque este <span title='autorización, carné.'>permiso</span> no pierde <span title='jamás.'>nunca</span> su validez.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, a los diez años de su expedición, como <span title='ley.'>norma</span> general.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si obtiene cualquier <span title='distinto.'>otro</span> <span title='autorización, carné.'>permiso</span> o <span title='autorización.'>licencia</span> de conducción.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p>Para las <strong> licencias</strong> y <strong> permisos</strong> <strong> AM, A1, A2, A, B y B+E</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>10 a&ntilde;os</strong>: hasta que el titular cumpla 65 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>5 a&ntilde;os</strong>: si supera la edad de 65 a&ntilde;os.</li>\r\n</ul>\r\n\r\n\r\n<p>Estos plazos, indicados en el permiso de conducci&oacute;n, <strong> podr&aacute;n ser reducidos</strong><strong> </strong> si se comprueba que el titular padece alguna <strong> enfermedad o deficiencia</strong>, que si bien de momento no impide su concesi&oacute;n o pr&oacute;rroga, es posible que se agrave.</p>\r\n\r\n<p>Los permisos y licencias de conducci&oacute;n <strong> se podr&aacute;n prorrogar</strong>, siempre que su titular mantenga los requisitos exigidos para su otorgamiento y no haya perdido la asignaci&oacute;n total de puntos. Si su <strong> plazo de vigencia</strong><strong> </strong> hubiese <strong> vencido, no autorizan a conducir, y su utilizaci&oacute;n dar&aacute; lugar a su intervenci&oacute;n inmediata</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Una persona que obtiene el permiso de la clase B a los 18 años, ¿debe renovarlo posteriormente? Respuesta A: No, porque este permiso no pierde nunca su validez. Respuesta B: Sí, a los diez años de su expedición, como norma general. Respuesta C: Sólo si obtiene cualquier otro permiso o licencia de conducción.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 320742,
+      "pregunta": "Un <span title='autorización, carné.'>permiso</span> de conducción caducado, ¿autoriza a su <span title='dueño, propietario.'>titular</span> a conducir?",
+      "foto": 1195007,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.4 (6-1.4)",
+      "refLibroRed": "6-1.4",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque aunque haya caducado tiene permiso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si no ha transcurrido más de un año desde la <span title='día mes y año.'>fecha</span> de caducidad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p>Para las <strong> licencias</strong> y <strong> permisos</strong> <strong> AM, A1, A2, A, B y B+E</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>10 a&ntilde;os</strong>: hasta que el titular cumpla 65 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>5 a&ntilde;os</strong>: si supera la edad de 65 a&ntilde;os.</li>\r\n</ul>\r\n\r\n\r\n<p>Estos plazos, indicados en el permiso de conducci&oacute;n, <strong> podr&aacute;n ser reducidos</strong><strong> </strong> si se comprueba que el titular padece alguna <strong> enfermedad o deficiencia</strong>, que si bien de momento no impide su concesi&oacute;n o pr&oacute;rroga, es posible que se agrave.</p>\r\n\r\n<p>Los permisos y licencias de conducci&oacute;n <strong> se podr&aacute;n prorrogar</strong>, siempre que su titular mantenga los requisitos exigidos para su otorgamiento y no haya perdido la asignaci&oacute;n total de puntos. Si su <strong> plazo de vigencia</strong><strong> </strong> hubiese <strong> vencido, no autorizan a conducir, y su utilizaci&oacute;n dar&aacute; lugar a su intervenci&oacute;n inmediata</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Un permiso de conducción caducado, ¿autoriza a su titular a conducir? Respuesta A: No. Respuesta B: Sí, porque aunque haya caducado tiene permiso. Respuesta C: Sólo si no ha transcurrido más de un año desde la fecha de caducidad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 852116878,
+      "pregunta": "Como <span title='ley.'>norma</span> general, ¿qué plazo de vigencia tiene el <span title='autorización, carné.'>permiso</span> de la <span title='categoría.'>clase</span> B?",
+      "foto": 1193599,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.4 (6-1.4)",
+      "refLibroRed": "6-1.4",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "5 años, <span title='indica límite o tope.'>hasta</span> que el <span title='dueño, propietario.'>titular</span> cumpla los 45 años de edad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "10 años, <span title='indica límite o tope.'>hasta</span> que el <span title='dueño, propietario.'>titular</span> cumpla los 65 años de edad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "10 años, <span title='indica límite o tope.'>hasta</span> que el <span title='dueño, propietario.'>titular</span> cumpla los 70 años de edad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p>Para las <strong> licencias</strong> y <strong> permisos</strong> <strong> AM, A1, A2, A, B y B+E</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>10 a&ntilde;os</strong>: hasta que el titular cumpla 65 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>5 a&ntilde;os</strong>: si supera la edad de 65 a&ntilde;os.</li>\r\n</ul>\r\n\r\n\r\n<p>Estos plazos, indicados en el permiso de conducci&oacute;n, <strong> podr&aacute;n ser reducidos</strong><strong> </strong> si se comprueba que el titular padece alguna <strong> enfermedad o deficiencia</strong>, que si bien de momento no impide su concesi&oacute;n o pr&oacute;rroga, es posible que se agrave.</p>\r\n\r\n<p>Los permisos y licencias de conducci&oacute;n <strong> se podr&aacute;n prorrogar</strong>, siempre que su titular mantenga los requisitos exigidos para su otorgamiento y no haya perdido la asignaci&oacute;n total de puntos. Si su <strong> plazo de vigencia</strong><strong> </strong> hubiese <strong> vencido, no autorizan a conducir, y su utilizaci&oacute;n dar&aacute; lugar a su intervenci&oacute;n inmediata</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, ¿qué plazo de vigencia tiene el permiso de la clase B? Respuesta A: 5 años, hasta que el titular cumpla los 45 años de edad. Respuesta B: 10 años, hasta que el titular cumpla los 65 años de edad. Respuesta C: 10 años, hasta que el titular cumpla los 70 años de edad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    },
+    {
+      "preguntaCodigo": 90008151,
+      "pregunta": "¿Qué tiene que <span title='efectuar, realizar.'>hacer</span> si ha caducado la vigencia de su <span title='autorización, carné.'>permiso</span> y quiere <span title='continuar.'>seguir</span> conduciendo?",
+      "foto": 1195007,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "06",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 6,
+      "capitulo": 1,
+      "refLibro": "TC 6-1.4 (6-1.4)",
+      "refLibroRed": "6-1.4",
+      "video_Preg": "tntp1701",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "152291718",
+      "refLibroPubli": "tc-6",
+      "opciones": [
+        {
+          "respuesta": "Solicitar la prórroga aportando la <span title='papel.'>documentación</span> necesaria.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Volver a examinarse de las pruebas prácticas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Presentarse a un nuevo examen teórico.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/152291718/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=c99dab85d6da98d850e6206e08498e613d1df26deecd8081e66e3770314db831",
+      "daily_Preg": "k2d9xq5wFmBnJwDZ9Ii",
+      "bunny_Preg": "809bbb24-76c9-4369-a82b-c124fee39bad",
+      "texts": "<p>Para las <strong> licencias</strong> y <strong> permisos</strong> <strong> AM, A1, A2, A, B y B+E</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>10 a&ntilde;os</strong>: hasta que el titular cumpla 65 a&ntilde;os.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>5 a&ntilde;os</strong>: si supera la edad de 65 a&ntilde;os.</li>\r\n</ul>\r\n\r\n\r\n<p>Estos plazos, indicados en el permiso de conducci&oacute;n, <strong> podr&aacute;n ser reducidos</strong><strong> </strong> si se comprueba que el titular padece alguna <strong> enfermedad o deficiencia</strong>, que si bien de momento no impide su concesi&oacute;n o pr&oacute;rroga, es posible que se agrave.</p>\r\n\r\n<p>Los permisos y licencias de conducci&oacute;n <strong> se podr&aacute;n prorrogar</strong>, siempre que su titular mantenga los requisitos exigidos para su otorgamiento y no haya perdido la asignaci&oacute;n total de puntos. Si su <strong> plazo de vigencia</strong><strong> </strong> hubiese <strong> vencido, no autorizan a conducir, y su utilizaci&oacute;n dar&aacute; lugar a su intervenci&oacute;n inmediata</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué tiene que hacer si ha caducado la vigencia de su permiso y quiere seguir conduciendo? Respuesta A: Solicitar la prórroga aportando la documentación necesaria. Respuesta B: Volver a examinarse de las pruebas prácticas. Respuesta C: Presentarse a un nuevo examen teórico.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-6/?v=5_1788346908"
+    }
+  ],
+  "next_tests": [
+    60102,
+    60103,
+    60104
+  ],
+  "numTest": "60101"
+}

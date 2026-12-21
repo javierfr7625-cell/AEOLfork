@@ -1,0 +1,1313 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "80102"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100058105,
+      "pregunta": "Si un <span title='el que conduce el vehículo.'>conductor</span> <span title='existencia, estancia.'>presencia</span> un <span title='siniestro, golpe.'>accidente</span> con víctimas en el que no está implicado, ¿está obligado a detenerse para prestar auxilio a los heridos?",
+      "foto": 1193183,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-1 (8-1)",
+      "refLibroRed": "8-1",
+      "video_Preg": "tntp2201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Sí, excepto si, claramente, no es necesaria su colaboración.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, solo están obligados los conductores implicados.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, siempre, aunque la Autoridad o sus agentes <span title='ahora.'>ya</span> tengan organizada la ayuda.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los usuarios</strong> de las v&iacute;as que se vean <strong>implicados en un accidente</strong> de tr&aacute;fico, o que, no estando implicados <strong>lo presencien o tengan conocimiento</strong> de &eacute;l, est&aacute;n <strong>obligados a</strong> adoptar las medidas necesarias para:</p>\r\n\r\n<ul>\r\n<li><strong>Auxiliar o solicitar auxilio</strong> para atender a las v&iacute;ctimas, si las hubiese.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Prestar su colaboraci&oacute;n</strong> para evitar peligros, <strong>restablecer</strong> en lo posible <strong>la seguridad de la circulaci&oacute;n</strong>, esclarecer los hechos y colaborar con la Autoridad o sus agentes.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Si</strong> en el accidente <strong>hubiera resultado muerta o gravemente herida alguna persona</strong>, o se hubiera avisado a la Autoridad o sus agentes, <strong>se evitar&aacute; la modificaci&oacute;n del estado de las cosas</strong> y de las huellas u otras pruebas que puedan ser &uacute;tiles para determinar la responsabilidad, <strong>salvo que de no hacerlo se perjudique la seguridad</strong> de los heridos o de la circulaci&oacute;n.</p>\r\n\r\n<p><strong>Los</strong> usuarios <strong>no implicados, no est&aacute;n obligados</strong> a cumplir estas medidas <strong>cuando</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Se haya personado</strong> ya en el lugar del hecho <strong>la Autoridad</strong> o sus agentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Claramente no sea necesaria</strong> su colaboraci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos conviene continuar y alejarse del lugar, evitando que la curiosidad pueda dificultar la circulaci&oacute;n y las medidas de auxilio. Si existen agentes se deben seguir sus indicaciones.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un conductor presencia un accidente con víctimas en el que no está implicado, ¿está obligado a detenerse para prestar auxilio a los heridos? Respuesta A: Sí, excepto si, claramente, no es necesaria su colaboración. Respuesta B: No, solo están obligados los conductores implicados. Respuesta C: Sí, siempre, aunque la Autoridad o sus agentes ya tengan organizada la ayuda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 320860,
+      "pregunta": "Si un <span title='el que conduce el vehículo.'>conductor</span> <span title='existencia, estancia.'>presencia</span> un <span title='siniestro, golpe.'>accidente</span> de tráfico, ¿está obligado a prestar auxilio a los accidentados?",
+      "foto": 1192449,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-1 (8-1)",
+      "refLibroRed": "8-1",
+      "video_Preg": "tntp2201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Solo si alguien solicita su colaboración.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, solamente si está <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en el accidente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, como <span title='ley.'>norma</span> general.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los usuarios</strong> de las v&iacute;as que se vean <strong>implicados en un accidente</strong> de tr&aacute;fico, o que, no estando implicados <strong>lo presencien o tengan conocimiento</strong> de &eacute;l, est&aacute;n <strong>obligados a</strong> adoptar las medidas necesarias para:</p>\r\n\r\n<ul>\r\n<li><strong>Auxiliar o solicitar auxilio</strong> para atender a las v&iacute;ctimas, si las hubiese.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Prestar su colaboraci&oacute;n</strong> para evitar peligros, <strong>restablecer</strong> en lo posible <strong>la seguridad de la circulaci&oacute;n</strong>, esclarecer los hechos y colaborar con la Autoridad o sus agentes.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Si</strong> en el accidente <strong>hubiera resultado muerta o gravemente herida alguna persona</strong>, o se hubiera avisado a la Autoridad o sus agentes, <strong>se evitar&aacute; la modificaci&oacute;n del estado de las cosas</strong> y de las huellas u otras pruebas que puedan ser &uacute;tiles para determinar la responsabilidad, <strong>salvo que de no hacerlo se perjudique la seguridad</strong> de los heridos o de la circulaci&oacute;n.</p>\r\n\r\n<p><strong>Los</strong> usuarios <strong>no implicados, no est&aacute;n obligados</strong> a cumplir estas medidas <strong>cuando</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Se haya personado</strong> ya en el lugar del hecho <strong>la Autoridad</strong> o sus agentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Claramente no sea necesaria</strong> su colaboraci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos conviene continuar y alejarse del lugar, evitando que la curiosidad pueda dificultar la circulaci&oacute;n y las medidas de auxilio. Si existen agentes se deben seguir sus indicaciones.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un conductor presencia un accidente de tráfico, ¿está obligado a prestar auxilio a los accidentados? Respuesta A: Solo si alguien solicita su colaboración. Respuesta B: No, solamente si está implicado en el accidente. Respuesta C: Sí, como norma general.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100057619,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de <span title='hallarse.'>estar</span> <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en un accidente, ¿debe detenerse para ayudar a restablecer la <span title='control, protección.'>seguridad</span> de la circulación?",
+      "foto": 1192379,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-1 (8-1)",
+      "refLibroRed": "8-1",
+      "video_Preg": "tntp2201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "No, esta tarea corresponde a la policia de tráfico.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, en la <span title='dimensión.'>medida</span> de lo posible.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si <span title='existe.'>hay</span> fallecidos o heridos graves.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los usuarios</strong> de las v&iacute;as que se vean <strong>implicados en un accidente</strong> de tr&aacute;fico, o que, no estando implicados <strong>lo presencien o tengan conocimiento</strong> de &eacute;l, est&aacute;n <strong>obligados a</strong> adoptar las medidas necesarias para:</p>\r\n\r\n<ul>\r\n<li><strong>Auxiliar o solicitar auxilio</strong> para atender a las v&iacute;ctimas, si las hubiese.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Prestar su colaboraci&oacute;n</strong> para evitar peligros, <strong>restablecer</strong> en lo posible <strong>la seguridad de la circulaci&oacute;n</strong>, esclarecer los hechos y colaborar con la Autoridad o sus agentes.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Si</strong> en el accidente <strong>hubiera resultado muerta o gravemente herida alguna persona</strong>, o se hubiera avisado a la Autoridad o sus agentes, <strong>se evitar&aacute; la modificaci&oacute;n del estado de las cosas</strong> y de las huellas u otras pruebas que puedan ser &uacute;tiles para determinar la responsabilidad, <strong>salvo que de no hacerlo se perjudique la seguridad</strong> de los heridos o de la circulaci&oacute;n.</p>\r\n\r\n<p><strong>Los</strong> usuarios <strong>no implicados, no est&aacute;n obligados</strong> a cumplir estas medidas <strong>cuando</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Se haya personado</strong> ya en el lugar del hecho <strong>la Autoridad</strong> o sus agentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Claramente no sea necesaria</strong> su colaboraci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos conviene continuar y alejarse del lugar, evitando que la curiosidad pueda dificultar la circulaci&oacute;n y las medidas de auxilio. Si existen agentes se deben seguir sus indicaciones.</p>",
+      "style": "",
+      "readable": "Pregunta: En caso de estar implicado en un accidente, ¿debe detenerse para ayudar a restablecer la seguridad de la circulación? Respuesta A: No, esta tarea corresponde a la policia de tráfico. Respuesta B: Sí, en la medida de lo posible. Respuesta C: Solo si hay fallecidos o heridos graves.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100057402,
+      "pregunta": "En la <span title='dimensión.'>medida</span> de lo posible, todo <span title='el que utiliza o usa una cosa.'>usuario</span> de la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en un <span title='siniestro, golpe.'>accidente</span> de <span title='movimiento.'>circulación</span> deberá...",
+      "foto": 1194732,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-1 (8-1)",
+      "refLibroRed": "8-1",
+      "video_Preg": "tntp2201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "trasladar a los heridos en su <span title='automóvil, turismo, camión...'>vehículo</span> <span title='delante.'>antes</span> de la llegada de la <span title='colaboración.'>ayuda</span> sanitaria.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "esforzarse por restablecer o <span title='conservar, sostener.'>mantener</span> la <span title='control, protección.'>seguridad</span> de la circulación.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "ocultar los datos de su <span title='automóvil, turismo, camión...'>vehículo</span> a otras personas implicadas en el accidente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los usuarios</strong> de las v&iacute;as que se vean <strong>implicados en un accidente</strong> de tr&aacute;fico, o que, no estando implicados <strong>lo presencien o tengan conocimiento</strong> de &eacute;l, est&aacute;n <strong>obligados a</strong> adoptar las medidas necesarias para:</p>\r\n\r\n<ul>\r\n<li><strong>Auxiliar o solicitar auxilio</strong> para atender a las v&iacute;ctimas, si las hubiese.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Prestar su colaboraci&oacute;n</strong> para evitar peligros, <strong>restablecer</strong> en lo posible <strong>la seguridad de la circulaci&oacute;n</strong>, esclarecer los hechos y colaborar con la Autoridad o sus agentes.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Si</strong> en el accidente <strong>hubiera resultado muerta o gravemente herida alguna persona</strong>, o se hubiera avisado a la Autoridad o sus agentes, <strong>se evitar&aacute; la modificaci&oacute;n del estado de las cosas</strong> y de las huellas u otras pruebas que puedan ser &uacute;tiles para determinar la responsabilidad, <strong>salvo que de no hacerlo se perjudique la seguridad</strong> de los heridos o de la circulaci&oacute;n.</p>\r\n\r\n<p><strong>Los</strong> usuarios <strong>no implicados, no est&aacute;n obligados</strong> a cumplir estas medidas <strong>cuando</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Se haya personado</strong> ya en el lugar del hecho <strong>la Autoridad</strong> o sus agentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Claramente no sea necesaria</strong> su colaboraci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos conviene continuar y alejarse del lugar, evitando que la curiosidad pueda dificultar la circulaci&oacute;n y las medidas de auxilio. Si existen agentes se deben seguir sus indicaciones.</p>",
+      "style": "",
+      "readable": "Pregunta: En la medida de lo posible, todo usuario de la vía implicado en un accidente de circulación deberá... Respuesta A: trasladar a los heridos en su vehículo antes de la llegada de la ayuda sanitaria. Respuesta B: esforzarse por restablecer o mantener la seguridad de la circulación. Respuesta C: ocultar los datos de su vehículo a otras personas implicadas en el accidente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 6417,
+      "pregunta": "Si un <span title='el que conduce el vehículo.'>conductor</span> <span title='existencia, estancia.'>presencia</span> un <span title='siniestro, golpe.'>accidente</span> de <span title='circulación.'>tráfico</span> en el que no está implicado, ¿debe detenerse para <span title='ayudar, socorrer.'>auxiliar</span> o <span title='pedir.'>solicitar</span> auxilio para <span title='prestar atención, estar atento.'>atender</span> a las víctimas?",
+      "foto": 190532,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-1 (8-1)",
+      "refLibroRed": "8-1",
+      "video_Preg": "tntp2201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Sólo si tiene conocimientos en primeros auxilios.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, salvo en los casos que, manifiestamente, no sea necesaria su colaboración.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, al no <span title='hallarse.'>estar</span> <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> no tiene ninguna responsabilidad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los usuarios</strong> de las v&iacute;as que se vean <strong>implicados en un accidente</strong> de tr&aacute;fico, o que, no estando implicados <strong>lo presencien o tengan conocimiento</strong> de &eacute;l, est&aacute;n <strong>obligados a</strong> adoptar las medidas necesarias para:</p>\r\n\r\n<ul>\r\n<li><strong>Auxiliar o solicitar auxilio</strong> para atender a las v&iacute;ctimas, si las hubiese.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Prestar su colaboraci&oacute;n</strong> para evitar peligros, <strong>restablecer</strong> en lo posible <strong>la seguridad de la circulaci&oacute;n</strong>, esclarecer los hechos y colaborar con la Autoridad o sus agentes.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Si</strong> en el accidente <strong>hubiera resultado muerta o gravemente herida alguna persona</strong>, o se hubiera avisado a la Autoridad o sus agentes, <strong>se evitar&aacute; la modificaci&oacute;n del estado de las cosas</strong> y de las huellas u otras pruebas que puedan ser &uacute;tiles para determinar la responsabilidad, <strong>salvo que de no hacerlo se perjudique la seguridad</strong> de los heridos o de la circulaci&oacute;n.</p>\r\n\r\n<p><strong>Los</strong> usuarios <strong>no implicados, no est&aacute;n obligados</strong> a cumplir estas medidas <strong>cuando</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Se haya personado</strong> ya en el lugar del hecho <strong>la Autoridad</strong> o sus agentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Claramente no sea necesaria</strong> su colaboraci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos conviene continuar y alejarse del lugar, evitando que la curiosidad pueda dificultar la circulaci&oacute;n y las medidas de auxilio. Si existen agentes se deben seguir sus indicaciones.</p>",
+      "style": "",
+      "readable": "Pregunta: Si un conductor presencia un accidente de tráfico en el que no está implicado, ¿debe detenerse para auxiliar o solicitar auxilio para atender a las víctimas? Respuesta A: Sólo si tiene conocimientos en primeros auxilios. Respuesta B: Sí, salvo en los casos que, manifiestamente, no sea necesaria su colaboración. Respuesta C: No, al no estar implicado no tiene ninguna responsabilidad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100057185,
+      "pregunta": "Todo <span title='el que conduce el vehículo.'>conductor</span> <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en un <span title='siniestro, golpe.'>accidente</span> de tráfico, ¿está obligado a detenerse para esclarecer los hechos?",
+      "foto": 1191192,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-1 (8-1)",
+      "refLibroRed": "8-1",
+      "video_Preg": "tntp2201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Solo si es <span title='responsable.'>culpable</span> del accidente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero de <span title='figura, imagen.'>forma</span> que no cree un nuevo <span title='riesgo.'>peligro</span> para la circulación.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los usuarios</strong> de las v&iacute;as que se vean <strong>implicados en un accidente</strong> de tr&aacute;fico, o que, no estando implicados <strong>lo presencien o tengan conocimiento</strong> de &eacute;l, est&aacute;n <strong>obligados a</strong> adoptar las medidas necesarias para:</p>\r\n\r\n<ul>\r\n<li><strong>Auxiliar o solicitar auxilio</strong> para atender a las v&iacute;ctimas, si las hubiese.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Prestar su colaboraci&oacute;n</strong> para evitar peligros, <strong>restablecer</strong> en lo posible <strong>la seguridad de la circulaci&oacute;n</strong>, esclarecer los hechos y colaborar con la Autoridad o sus agentes.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Si</strong> en el accidente <strong>hubiera resultado muerta o gravemente herida alguna persona</strong>, o se hubiera avisado a la Autoridad o sus agentes, <strong>se evitar&aacute; la modificaci&oacute;n del estado de las cosas</strong> y de las huellas u otras pruebas que puedan ser &uacute;tiles para determinar la responsabilidad, <strong>salvo que de no hacerlo se perjudique la seguridad</strong> de los heridos o de la circulaci&oacute;n.</p>\r\n\r\n<p><strong>Los</strong> usuarios <strong>no implicados, no est&aacute;n obligados</strong> a cumplir estas medidas <strong>cuando</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Se haya personado</strong> ya en el lugar del hecho <strong>la Autoridad</strong> o sus agentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Claramente no sea necesaria</strong> su colaboraci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos conviene continuar y alejarse del lugar, evitando que la curiosidad pueda dificultar la circulaci&oacute;n y las medidas de auxilio. Si existen agentes se deben seguir sus indicaciones.</p>",
+      "style": "",
+      "readable": "Pregunta: Todo conductor implicado en un accidente de tráfico, ¿está obligado a detenerse para esclarecer los hechos? Respuesta A: Solo si es culpable del accidente. Respuesta B: Sí, pero de forma que no cree un nuevo peligro para la circulación. Respuesta C: No.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100023280,
+      "pregunta": "Si se ve <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en un <span title='siniestro, golpe.'>accidente</span> de <span title='circulación.'>tráfico</span> con posibilidad de muertos o heridos graves, ¿qué actuaciones, entre otras, debe <span title='trasladar, transportar.'>llevar</span> a cabo en la <span title='dimensión.'>medida</span> de lo posible?",
+      "foto": 1193185,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-1 (8-1)",
+      "refLibroRed": "8-1",
+      "video_Preg": "tntp2201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Seguir circulando, sin prestar <span title='colaboración.'>ayuda</span> a las víctimas ni <span title='indicar, advertir.'>avisar</span> a la Autoridad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Detener el <span title='automóvil, turismo, camión...'>vehículo</span> sin crear peligro, <span title='indicar, advertir.'>avisar</span> a la Autoridad o a sus agentes y <span title='ayudar, socorrer.'>auxiliar</span> a los heridos.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Detenerse, borrar las huellas del <span title='siniestro, golpe.'>accidente</span> y cambiar de sitio a los heridos y vehículos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los usuarios</strong> de las v&iacute;as que se vean <strong>implicados en un accidente</strong> de tr&aacute;fico, o que, no estando implicados <strong>lo presencien o tengan conocimiento</strong> de &eacute;l, est&aacute;n <strong>obligados a</strong> adoptar las medidas necesarias para:</p>\r\n\r\n<ul>\r\n<li><strong>Auxiliar o solicitar auxilio</strong> para atender a las v&iacute;ctimas, si las hubiese.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Prestar su colaboraci&oacute;n</strong> para evitar peligros, <strong>restablecer</strong> en lo posible <strong>la seguridad de la circulaci&oacute;n</strong>, esclarecer los hechos y colaborar con la Autoridad o sus agentes.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Si</strong> en el accidente <strong>hubiera resultado muerta o gravemente herida alguna persona</strong>, o se hubiera avisado a la Autoridad o sus agentes, <strong>se evitar&aacute; la modificaci&oacute;n del estado de las cosas</strong> y de las huellas u otras pruebas que puedan ser &uacute;tiles para determinar la responsabilidad, <strong>salvo que de no hacerlo se perjudique la seguridad</strong> de los heridos o de la circulaci&oacute;n.</p>\r\n\r\n<p><strong>Los</strong> usuarios <strong>no implicados, no est&aacute;n obligados</strong> a cumplir estas medidas <strong>cuando</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Se haya personado</strong> ya en el lugar del hecho <strong>la Autoridad</strong> o sus agentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Claramente no sea necesaria</strong> su colaboraci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos conviene continuar y alejarse del lugar, evitando que la curiosidad pueda dificultar la circulaci&oacute;n y las medidas de auxilio. Si existen agentes se deben seguir sus indicaciones.</p>",
+      "style": "",
+      "readable": "Pregunta: Si se ve implicado en un accidente de tráfico con posibilidad de muertos o heridos graves, ¿qué actuaciones, entre otras, debe llevar a cabo en la medida de lo posible? Respuesta A: Seguir circulando, sin prestar ayuda a las víctimas ni avisar a la Autoridad. Respuesta B: Detener el vehículo sin crear peligro, avisar a la Autoridad o a sus agentes y auxiliar a los heridos. Respuesta C: Detenerse, borrar las huellas del accidente y cambiar de sitio a los heridos y vehículos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100057254,
+      "pregunta": "Si <span title='existencia, estancia.'>presencia</span> un accidente, ¿debe detenerse para prestar o <span title='pedir.'>solicitar</span> ayuda?",
+      "foto": 1191038,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-1 (8-1)",
+      "refLibroRed": "8-1",
+      "video_Preg": "tntp2201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Solo cuando esté <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en el accidente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, <span title='en todos los casos o situaciones.'>siempre</span> que la <span title='cooperación, ayuda.'>colaboración</span> sea necesaria y no haya agentes de la autoridad.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los usuarios</strong> de las v&iacute;as que se vean <strong>implicados en un accidente</strong> de tr&aacute;fico, o que, no estando implicados <strong>lo presencien o tengan conocimiento</strong> de &eacute;l, est&aacute;n <strong>obligados a</strong> adoptar las medidas necesarias para:</p>\r\n\r\n<ul>\r\n<li><strong>Auxiliar o solicitar auxilio</strong> para atender a las v&iacute;ctimas, si las hubiese.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Prestar su colaboraci&oacute;n</strong> para evitar peligros, <strong>restablecer</strong> en lo posible <strong>la seguridad de la circulaci&oacute;n</strong>, esclarecer los hechos y colaborar con la Autoridad o sus agentes.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Si</strong> en el accidente <strong>hubiera resultado muerta o gravemente herida alguna persona</strong>, o se hubiera avisado a la Autoridad o sus agentes, <strong>se evitar&aacute; la modificaci&oacute;n del estado de las cosas</strong> y de las huellas u otras pruebas que puedan ser &uacute;tiles para determinar la responsabilidad, <strong>salvo que de no hacerlo se perjudique la seguridad</strong> de los heridos o de la circulaci&oacute;n.</p>\r\n\r\n<p><strong>Los</strong> usuarios <strong>no implicados, no est&aacute;n obligados</strong> a cumplir estas medidas <strong>cuando</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Se haya personado</strong> ya en el lugar del hecho <strong>la Autoridad</strong> o sus agentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Claramente no sea necesaria</strong> su colaboraci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos conviene continuar y alejarse del lugar, evitando que la curiosidad pueda dificultar la circulaci&oacute;n y las medidas de auxilio. Si existen agentes se deben seguir sus indicaciones.</p>",
+      "style": "",
+      "readable": "Pregunta: Si presencia un accidente, ¿debe detenerse para prestar o solicitar ayuda? Respuesta A: Solo cuando esté implicado en el accidente. Respuesta B: No, en ningún caso. Respuesta C: Sí, siempre que la colaboración sea necesaria y no haya agentes de la autoridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100058439,
+      "pregunta": "En un <span title='siniestro, golpe.'>accidente</span> con heridos graves, si la <span title='colaboración.'>ayuda</span> no está organizada y no han llegado al <span title='sitio, espacio, paraje.'>lugar</span> los agentes de la autoridad, ¿está obligado a ayudar?",
+      "foto": 1192379,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-1 (8-1)",
+      "refLibroRed": "8-1",
+      "video_Preg": "tntp2201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Sí, esté o no esté <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en el accidente.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, pero solo si está <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en el accidente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, aunque esté <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en el accidente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Los usuarios</strong> de las v&iacute;as que se vean <strong>implicados en un accidente</strong> de tr&aacute;fico, o que, no estando implicados <strong>lo presencien o tengan conocimiento</strong> de &eacute;l, est&aacute;n <strong>obligados a</strong> adoptar las medidas necesarias para:</p>\r\n\r\n<ul>\r\n<li><strong>Auxiliar o solicitar auxilio</strong> para atender a las v&iacute;ctimas, si las hubiese.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Prestar su colaboraci&oacute;n</strong> para evitar peligros, <strong>restablecer</strong> en lo posible <strong>la seguridad de la circulaci&oacute;n</strong>, esclarecer los hechos y colaborar con la Autoridad o sus agentes.</li>\r\n</ul>\r\n\r\n\r\n<p><strong>Si</strong> en el accidente <strong>hubiera resultado muerta o gravemente herida alguna persona</strong>, o se hubiera avisado a la Autoridad o sus agentes, <strong>se evitar&aacute; la modificaci&oacute;n del estado de las cosas</strong> y de las huellas u otras pruebas que puedan ser &uacute;tiles para determinar la responsabilidad, <strong>salvo que de no hacerlo se perjudique la seguridad</strong> de los heridos o de la circulaci&oacute;n.</p>\r\n\r\n<p><strong>Los</strong> usuarios <strong>no implicados, no est&aacute;n obligados</strong> a cumplir estas medidas <strong>cuando</strong>:</p>\r\n\r\n<ul>\r\n<li><strong>Se haya personado</strong> ya en el lugar del hecho <strong>la Autoridad</strong> o sus agentes.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Claramente no sea necesaria</strong> su colaboraci&oacute;n.</li>\r\n</ul>\r\n\r\n\r\n<p>En estos casos conviene continuar y alejarse del lugar, evitando que la curiosidad pueda dificultar la circulaci&oacute;n y las medidas de auxilio. Si existen agentes se deben seguir sus indicaciones.</p>",
+      "style": "",
+      "readable": "Pregunta: En un accidente con heridos graves, si la ayuda no está organizada y no han llegado al lugar los agentes de la autoridad, ¿está obligado a ayudar? Respuesta A: Sí, esté o no esté implicado en el accidente. Respuesta B: Sí, pero solo si está implicado en el accidente. Respuesta C: No, aunque esté implicado en el accidente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100034345,
+      "pregunta": "¿Qué es la <span title='sesenta minutos.'>hora</span> dorada? ",
+      "foto": 1191087,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-1.1 (8-1)",
+      "refLibroRed": "8-1",
+      "video_Preg": "tntp2201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Lo que tarda la <span title='vehículo sanitario de urgencia.'>ambulancia</span> en <span title='acercarse, entrar.'>llegar</span> al <span title='sitio, espacio, paraje.'>lugar</span> del accidente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Es la <span title='sesenta minutos.'>hora</span> <span title='próxima, muy cerca de, al lado de.'>inmediata</span> <span title='detrás, trasera.'>posterior</span> a <span title='padecer.'>sufrir</span> un accidente.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Es lo que se tarda en <span title='acercarse, entrar.'>llegar</span> al <span title='centro sanatorio.'>hospital</span> <span title='detrás, más tarde.'>después</span> de <span title='padecer.'>sufrir</span> un accidente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>La <strong> importancia</strong> del <strong> auxilio</strong> <strong> sobrepasa</strong> la <strong> obligaci&oacute;n</strong> <strong> comentada</strong>. Se trata de una actitud de solidaridad con quien se encuentra en una situaci&oacute;n en la que podr&iacute;a estar cualquiera.</p>\r\n\r\n<p>Adem&aacute;s, la actitud de quien auxilia a un accidentado es vital para la supervivencia y secuelas de &eacute;ste. Con unos m&iacute;nimos conocimientos sobre &ldquo;lo que hay y lo que no hay que hacer&rdquo; se pueden evitar nuevas lesiones o que se agraven las que ya tiene.</p>\r\n\r\n<p>En los 60 minutos posteriores a un accidente se producen el 75% de las muertes, por ese motivo es tan importante que actuemos. La llamada<strong> hora de oro o dorada</strong> puede ser un tiempo determinante para sobrevivir o morir en el caso de sufrir lesiones graves.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué es la hora dorada?  Respuesta A: Lo que tarda la ambulancia en llegar al lugar del accidente. Respuesta B: Es la hora inmediata posterior a sufrir un accidente. Respuesta C: Es lo que se tarda en llegar al hospital después de sufrir un accidente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 500182,
+      "pregunta": "Un <span title='el que conduce el vehículo.'>conductor</span> que, pese a <span title='capacidad de hacer.'>poder</span> hacerlo sin riesgo, no se detiene a ayudar a una <span title='accidentado.'>víctima</span> <span title='importante.'>grave</span> de <span title='siniestro, golpe.'>accidente</span> que se encuentra desamparada, ¿podría <span title='hallarse.'>estar</span> cometiendo un delito?",
+      "foto": 1194762,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-1.2 (8-1)",
+      "refLibroRed": "8-1",
+      "video_Preg": "tntp2201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Sí, aunque el <span title='el que conduce el vehículo.'>conductor</span> no esté <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en el accidente.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No; ayudar a las víctimas es un gesto de solidaridad, pero no es un deber.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, pero solo si el <span title='el que conduce el vehículo.'>conductor</span> está <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en el accidente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>El</strong> socorro y la petici&oacute;n de <strong>auxilio</strong> para las personas necesitadas <strong>es una obligaci&oacute;n</strong>, y <strong>su incumplimiento</strong> se castiga en el <strong>C&oacute;digo Penal</strong> como delito de omisi&oacute;n del deber de socorro.</p>\r\n<p>En este delito puede incurrir:</p>\r\n\r\n<ul>\r\n<li>El que <strong> no auxilie</strong> a una persona desamparada y en grave peligro, cuando pudiera hacerlo sin riesgo propio ni de terceros.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El que <strong> no pida auxilio </strong> con urgencia, si &eacute;l mismo no puede prestarlo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El que haya <strong>ocasionado un accidente y no preste auxilio</strong> a las v&iacute;ctimas.</li>\r\n</ul>\r\n\r\n\r\n<p><em><strong>Abandono del lugar del accidente</strong></em></p>\r\n\r\n<ul>\r\n<li>El conductor de un veh&iacute;culo que <strong>abandone el lugar de</strong> los hechos tras causar <strong>un accidente</strong> en el que fallecieran personas, podr&aacute; ser <strong>castigado</strong> como autor de un <strong>delito</strong> de abandono del&nbsp;lugar del accidente <strong>con</strong> pena de <strong>prisi&oacute;n de 6 meses a 4 a&ntilde;os y privaci&oacute;n del derecho a conducir de 1 a 4 a&ntilde;os</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Un conductor que, pese a poder hacerlo sin riesgo, no se detiene a ayudar a una víctima grave de accidente que se encuentra desamparada, ¿podría estar cometiendo un delito? Respuesta A: Sí, aunque el conductor no esté implicado en el accidente. Respuesta B: No; ayudar a las víctimas es un gesto de solidaridad, pero no es un deber. Respuesta C: Sí, pero solo si el conductor está implicado en el accidente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 90007629,
+      "pregunta": "¿Qué personas incurren en el delito de omisión de socorro?",
+      "foto": 1193431,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "01",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-1.2 (8-1)",
+      "refLibroRed": "8-1",
+      "video_Preg": "tntp2201",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Las que piden auxilio cuando no pueden prestarlo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Las que no se detienen <span title='delante de.'>ante</span> un <span title='siniestro, golpe.'>accidente</span> en el que la <span title='colaboración.'>ayuda</span> no está organizada.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Las que no ayudan a las víctimas por correr <span title='peligro.'>riesgo</span> propio.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>El</strong> socorro y la petici&oacute;n de <strong>auxilio</strong> para las personas necesitadas <strong>es una obligaci&oacute;n</strong>, y <strong>su incumplimiento</strong> se castiga en el <strong>C&oacute;digo Penal</strong> como delito de omisi&oacute;n del deber de socorro.</p>\r\n<p>En este delito puede incurrir:</p>\r\n\r\n<ul>\r\n<li>El que <strong> no auxilie</strong> a una persona desamparada y en grave peligro, cuando pudiera hacerlo sin riesgo propio ni de terceros.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El que <strong> no pida auxilio </strong> con urgencia, si &eacute;l mismo no puede prestarlo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>El que haya <strong>ocasionado un accidente y no preste auxilio</strong> a las v&iacute;ctimas.</li>\r\n</ul>\r\n\r\n\r\n<p><em><strong>Abandono del lugar del accidente</strong></em></p>\r\n\r\n<ul>\r\n<li>El conductor de un veh&iacute;culo que <strong>abandone el lugar de</strong> los hechos tras causar <strong>un accidente</strong> en el que fallecieran personas, podr&aacute; ser <strong>castigado</strong> como autor de un <strong>delito</strong> de abandono del&nbsp;lugar del accidente <strong>con</strong> pena de <strong>prisi&oacute;n de 6 meses a 4 a&ntilde;os y privaci&oacute;n del derecho a conducir de 1 a 4 a&ntilde;os</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué personas incurren en el delito de omisión de socorro? Respuesta A: Las que piden auxilio cuando no pueden prestarlo. Respuesta B: Las que no se detienen ante un accidente en el que la ayuda no está organizada. Respuesta C: Las que no ayudan a las víctimas por correr riesgo propio.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 884957,
+      "pregunta": "Cuando se produce un <span title='siniestro, golpe.'>accidente</span> de tráfico, una actuación rápida y eficaz supone...",
+      "foto": 1191087,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2 (8-2)",
+      "refLibroRed": "8-2",
+      "video_Preg": "tntp2203",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "trasladar a los heridos rápidamente a un <span title='medio.'>centro</span> sanitario.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "minimizar los daños al máximo.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "poner en práctica nuestros conocimientos <span title='encima.'>sobre</span> primeros auxilios.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cualquier persona que se disponga a auxiliar a otra en un accidente debe:</p>\r\n\r\n\r\n<p><strong>1.</strong></p>\r\n<p>Hacerse una idea de las circunstancias y consecuencias del accidente (composici&oacute;n de lugar), para establecer un orden de preferencias que garantice la seguridad y el auxilio correcto.</p>\r\n\r\n<p><strong>2.</strong></p>\r\n<p>Despu&eacute;s, como norma general debe Proteger, Avisar y Socorrer (PAS). Con el esquema de actuaci&oacute;n &ldquo;PAS&rdquo; es f&aacute;cil recordar los pasos que se deben seguir. Es fundamental no precipitarse y mantener la calma, porque el nerviosismo s&oacute;lo puede contribuir a incrementar la confusi&oacute;n e impedir que se act&uacute;e correctamente.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando se produce un accidente de tráfico, una actuación rápida y eficaz supone... Respuesta A: trasladar a los heridos rápidamente a un centro sanitario. Respuesta B: minimizar los daños al máximo. Respuesta C: poner en práctica nuestros conocimientos sobre primeros auxilios.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 90005594,
+      "pregunta": "Conforme a la <span title='norma.'>regla</span> PAS, ¿cuál es el <span title='organización.'>orden</span> <span title='que lo hago bien.'>correcto</span> que debe <span title='continuar.'>seguir</span> un <span title='el que conduce el vehículo.'>conductor</span> que se ve <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en un <span title='siniestro, golpe.'>accidente</span> de tráfico?",
+      "foto": 190407,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2203",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Proteger, llamar al 112 y <span title='ayudar, socorrer.'>auxiliar</span> a las víctimas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Proteger, <span title='ayudar, socorrer.'>auxiliar</span> a las víctimas y <span title='reclamar, solicitar.'>pedir</span> socorro al 112.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Pedir socorro al 112, <span title='contratar el seguro.'>asegurar</span> la <span title='espacio, lugar.'>zona</span> y socorrer.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cualquier persona que se disponga a auxiliar a otra en un accidente debe:</p>\r\n\r\n\r\n<p><strong>1.</strong></p>\r\n<p>Hacerse una idea de las circunstancias y consecuencias del accidente (composici&oacute;n de lugar), para establecer un orden de preferencias que garantice la seguridad y el auxilio correcto.</p>\r\n\r\n<p><strong>2.</strong></p>\r\n<p>Despu&eacute;s, como norma general debe Proteger, Avisar y Socorrer (PAS). Con el esquema de actuaci&oacute;n &ldquo;PAS&rdquo; es f&aacute;cil recordar los pasos que se deben seguir. Es fundamental no precipitarse y mantener la calma, porque el nerviosismo s&oacute;lo puede contribuir a incrementar la confusi&oacute;n e impedir que se act&uacute;e correctamente.</p>",
+      "style": "",
+      "readable": "Pregunta: Conforme a la regla PAS, ¿cuál es el orden correcto que debe seguir un conductor que se ve implicado en un accidente de tráfico? Respuesta A: Proteger, llamar al 112 y auxiliar a las víctimas. Respuesta B: Proteger, auxiliar a las víctimas y pedir socorro al 112. Respuesta C: Pedir socorro al 112, asegurar la zona y socorrer.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 825435,
+      "pregunta": "¿Cuál es la <span title='norma.'>regla</span> básica de actuación en <span title='ocasión, situación, circunstancia.'>caso</span> de accidente?",
+      "foto": 1194841,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2203",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Prevenir, <span title='prestar atención, estar atento.'>atender</span> y servir (PAS).",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Proteger, alertar y <span title='auxiliar.'>socorrer</span> (PAS).",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Socorrer, <span title='indicar, advertir.'>avisar</span> y prevenir (SAP).",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cualquier persona que se disponga a auxiliar a otra en un accidente debe:</p>\r\n\r\n\r\n<p><strong>1.</strong></p>\r\n<p>Hacerse una idea de las circunstancias y consecuencias del accidente (composici&oacute;n de lugar), para establecer un orden de preferencias que garantice la seguridad y el auxilio correcto.</p>\r\n\r\n<p><strong>2.</strong></p>\r\n<p>Despu&eacute;s, como norma general debe Proteger, Avisar y Socorrer (PAS). Con el esquema de actuaci&oacute;n &ldquo;PAS&rdquo; es f&aacute;cil recordar los pasos que se deben seguir. Es fundamental no precipitarse y mantener la calma, porque el nerviosismo s&oacute;lo puede contribuir a incrementar la confusi&oacute;n e impedir que se act&uacute;e correctamente.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuál es la regla básica de actuación en caso de accidente? Respuesta A: Prevenir, atender y servir (PAS). Respuesta B: Proteger, alertar y socorrer (PAS). Respuesta C: Socorrer, avisar y prevenir (SAP).",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85213420,
+      "pregunta": "¿Qué es lo primero que toda <span title='conductor, peatón, viajero.'>persona</span> debe <span title='efectuar, realizar.'>hacer</span> si va a <span title='ayudar, socorrer.'>auxiliar</span> en un <span title='siniestro, golpe.'>accidente</span> de tráfico?",
+      "foto": 1193159,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.1 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Proteger a las víctimas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Proteger el <span title='sitio, espacio, paraje.'>lugar</span> del accidente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Protegerse a sí misma.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cada a&ntilde;o mueren muchas personas por parar a ayudar a los accidentados sin tener en cuenta unas m&iacute;nimas precauciones. Por ello, el que se acerque a socorrer a otra persona debe autoprotegerse, proteger el lugar del accidente y proteger a las v&iacute;ctimas.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué es lo primero que toda persona debe hacer si va a auxiliar en un accidente de tráfico? Respuesta A: Proteger a las víctimas. Respuesta B: Proteger el lugar del accidente. Respuesta C: Protegerse a sí misma.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100111552,
+      "pregunta": "En el esquema de actuación de la <span title='norma.'>regla</span> PAS que se ha de <span title='continuar.'>seguir</span> en el <span title='ocasión, situación, circunstancia.'>caso</span> de accidente, el <span title='definición.'>concepto</span> Proteger debe realizarse respetando el siguiente <span title='organización.'>orden</span> de actuación.",
+      "foto": 1192115,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "02",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.1 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Autoprotegerse, proteger a las víctimas y proteger el <span title='sitio, espacio, paraje.'>lugar</span> del accidente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Proteger el <span title='sitio, espacio, paraje.'>lugar</span> del accidente, proteger a las víctimas y autoprotegerse.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Autoprotegerse, proteger el <span title='sitio, espacio, paraje.'>lugar</span> del <span title='siniestro, golpe.'>accidente</span> y proteger a las víctimas.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cada a&ntilde;o mueren muchas personas por parar a ayudar a los accidentados sin tener en cuenta unas m&iacute;nimas precauciones. Por ello, el que se acerque a socorrer a otra persona debe autoprotegerse, proteger el lugar del accidente y proteger a las v&iacute;ctimas.</p>",
+      "style": "",
+      "readable": "Pregunta: En el esquema de actuación de la regla PAS que se ha de seguir en el caso de accidente, el concepto Proteger debe realizarse respetando el siguiente orden de actuación. Respuesta A: Autoprotegerse, proteger a las víctimas y proteger el lugar del accidente. Respuesta B: Proteger el lugar del accidente, proteger a las víctimas y autoprotegerse. Respuesta C: Autoprotegerse, proteger el lugar del accidente y proteger a las víctimas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 835847,
+      "pregunta": "Siempre que sea posible. ¿Cómo debe <span title='parar, detener, estacionar.'>inmovilizar</span> un <span title='automóvil, turismo, camión...'>vehículo</span> que se ha <span title='percibido.'>visto</span> <span title='envuelto, involucrado, mezclado, incluido, participe.'>implicado</span> en un accidente?",
+      "foto": 1193403,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.1.2 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Con unos calzos o cualquier <span title='parte, componente.'>elemento</span> que sirva como tal.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cortando el <span title='conexión.'>contacto</span> y echando el freno de mano.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Desconectando los bornes de la batería.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>En el lugar de un accidente</strong>, el paso de veh&iacute;culos es uno de los principales peligros, por lo que <strong>es necesario se&ntilde;alizar</strong> correctamente <strong>el obst&aacute;culo creado</strong>.</p>\r\n\r\n<p>Las <strong>medidas para proteger el lugar</strong> del accidente son:</p>\r\n\r\n<ul>\r\n<li>Encender la <strong>se&ntilde;al de emergencia</strong>, tanto de d&iacute;a como de noche.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar encendidas las <strong>luces de posici&oacute;n</strong> cuando corresponda.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Colocar el&nbsp;<strong>dispositivo luminoso de prese&ntilde;alizaci&oacute;n de peligro de color amarillo auto </strong>(se&ntilde;al V-16), el cu&aacute;l env&iacute;a las coordenadas con&nbsp;la ubicaci&oacute;n del veh&iacute;culo averiado o accidentado&nbsp;al Sistema de Gesti&oacute;n del Tr&aacute;fico (DGT 3.0)&nbsp;y este, a su vez, reenv&iacute;a todos los datos a los&nbsp;veh&iacute;culos conectados y al Sistema de Gesti&oacute;n&nbsp;de Incidencias de Tr&aacute;fico (LINCE), que&nbsp;traslada la informaci&oacute;n a los paneles de mensaje variable pr&oacute;ximos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Iluminar el lugar del accidente</strong> si fuese necesario con las luces del veh&iacute;culo (col&oacute;quelo perpendicularmente a la calzada y fuera de ella).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar el veh&iacute;culo</strong> accidentado <strong>y cortar el encendido</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Identificar si existen otros peligros</strong> (riesgo de incendio, manchas de gasolina, mercanc&iacute;as peligrosas, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No fumar, encender cerillas o hacer fuego, ni permitir que lo hagan otros.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>En caso de incendio</strong> sobre el veh&iacute;culo, <strong>utilizar un extintor sobre la base del fuego</strong>, y en su defecto, <strong>mantas, tierra o arena, pero nunca agua</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Tomando estas precauciones, no s&oacute;lo se pueden evitar nuevos accidentes sino que se podr&aacute; dar una informaci&oacute;n m&aacute;s completa a los servicios de emergencia.</p>",
+      "style": "",
+      "readable": "Pregunta: Siempre que sea posible. ¿Cómo debe inmovilizar un vehículo que se ha visto implicado en un accidente? Respuesta A: Con unos calzos o cualquier elemento que sirva como tal. Respuesta B: Cortando el contacto y echando el freno de mano. Respuesta C: Desconectando los bornes de la batería.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 90007312,
+      "pregunta": "Nada más producirse un accidente, <span title='delante.'>antes</span> de <span title='prestar atención, estar atento.'>atender</span> a las víctimas <span title='existe.'>hay</span> que...",
+      "foto": 1193189,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.1.2 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "avisar a la policía.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "organizar a los servicios de urgencia.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "proteger y <span title='hacer señales.'>señalizar</span> la <span title='espacio, lugar.'>zona</span> del accidente.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>En el lugar de un accidente</strong>, el paso de veh&iacute;culos es uno de los principales peligros, por lo que <strong>es necesario se&ntilde;alizar</strong> correctamente <strong>el obst&aacute;culo creado</strong>.</p>\r\n\r\n<p>Las <strong>medidas para proteger el lugar</strong> del accidente son:</p>\r\n\r\n<ul>\r\n<li>Encender la <strong>se&ntilde;al de emergencia</strong>, tanto de d&iacute;a como de noche.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar encendidas las <strong>luces de posici&oacute;n</strong> cuando corresponda.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Colocar el&nbsp;<strong>dispositivo luminoso de prese&ntilde;alizaci&oacute;n de peligro de color amarillo auto </strong>(se&ntilde;al V-16), el cu&aacute;l env&iacute;a las coordenadas con&nbsp;la ubicaci&oacute;n del veh&iacute;culo averiado o accidentado&nbsp;al Sistema de Gesti&oacute;n del Tr&aacute;fico (DGT 3.0)&nbsp;y este, a su vez, reenv&iacute;a todos los datos a los&nbsp;veh&iacute;culos conectados y al Sistema de Gesti&oacute;n&nbsp;de Incidencias de Tr&aacute;fico (LINCE), que&nbsp;traslada la informaci&oacute;n a los paneles de mensaje variable pr&oacute;ximos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Iluminar el lugar del accidente</strong> si fuese necesario con las luces del veh&iacute;culo (col&oacute;quelo perpendicularmente a la calzada y fuera de ella).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar el veh&iacute;culo</strong> accidentado <strong>y cortar el encendido</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Identificar si existen otros peligros</strong> (riesgo de incendio, manchas de gasolina, mercanc&iacute;as peligrosas, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No fumar, encender cerillas o hacer fuego, ni permitir que lo hagan otros.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>En caso de incendio</strong> sobre el veh&iacute;culo, <strong>utilizar un extintor sobre la base del fuego</strong>, y en su defecto, <strong>mantas, tierra o arena, pero nunca agua</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Tomando estas precauciones, no s&oacute;lo se pueden evitar nuevos accidentes sino que se podr&aacute; dar una informaci&oacute;n m&aacute;s completa a los servicios de emergencia.</p>",
+      "style": "",
+      "readable": "Pregunta: Nada más producirse un accidente, antes de atender a las víctimas hay que... Respuesta A: avisar a la policía. Respuesta B: organizar a los servicios de urgencia. Respuesta C: proteger y señalizar la zona del accidente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100023090,
+      "pregunta": "Su <span title='automóvil, turismo, camión...'>vehículo</span> se incendia y no tiene extintor. ¿Cómo debe apagarlo?",
+      "foto": 191463,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.1.2 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Con tierra.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Con aire.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Con agua.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>En el lugar de un accidente</strong>, el paso de veh&iacute;culos es uno de los principales peligros, por lo que <strong>es necesario se&ntilde;alizar</strong> correctamente <strong>el obst&aacute;culo creado</strong>.</p>\r\n\r\n<p>Las <strong>medidas para proteger el lugar</strong> del accidente son:</p>\r\n\r\n<ul>\r\n<li>Encender la <strong>se&ntilde;al de emergencia</strong>, tanto de d&iacute;a como de noche.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar encendidas las <strong>luces de posici&oacute;n</strong> cuando corresponda.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Colocar el&nbsp;<strong>dispositivo luminoso de prese&ntilde;alizaci&oacute;n de peligro de color amarillo auto </strong>(se&ntilde;al V-16), el cu&aacute;l env&iacute;a las coordenadas con&nbsp;la ubicaci&oacute;n del veh&iacute;culo averiado o accidentado&nbsp;al Sistema de Gesti&oacute;n del Tr&aacute;fico (DGT 3.0)&nbsp;y este, a su vez, reenv&iacute;a todos los datos a los&nbsp;veh&iacute;culos conectados y al Sistema de Gesti&oacute;n&nbsp;de Incidencias de Tr&aacute;fico (LINCE), que&nbsp;traslada la informaci&oacute;n a los paneles de mensaje variable pr&oacute;ximos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Iluminar el lugar del accidente</strong> si fuese necesario con las luces del veh&iacute;culo (col&oacute;quelo perpendicularmente a la calzada y fuera de ella).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar el veh&iacute;culo</strong> accidentado <strong>y cortar el encendido</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Identificar si existen otros peligros</strong> (riesgo de incendio, manchas de gasolina, mercanc&iacute;as peligrosas, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No fumar, encender cerillas o hacer fuego, ni permitir que lo hagan otros.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>En caso de incendio</strong> sobre el veh&iacute;culo, <strong>utilizar un extintor sobre la base del fuego</strong>, y en su defecto, <strong>mantas, tierra o arena, pero nunca agua</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Tomando estas precauciones, no s&oacute;lo se pueden evitar nuevos accidentes sino que se podr&aacute; dar una informaci&oacute;n m&aacute;s completa a los servicios de emergencia.</p>",
+      "style": "",
+      "readable": "Pregunta: Su vehículo se incendia y no tiene extintor. ¿Cómo debe apagarlo? Respuesta A: Con tierra. Respuesta B: Con aire. Respuesta C: Con agua.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 7508557,
+      "pregunta": "¿Cuál es la actuación correcta para ayudar en un accidente?",
+      "foto": 17402,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.1.2 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Proteger la <span title='espacio, lugar.'>zona</span> para <span title='impedir, eludir.'>evitar</span> nuevos accidentes.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Trasladar en mi <span title='automóvil, turismo, camión...'>vehículo</span> a los heridos más graves al <span title='centro sanatorio.'>hospital</span> más cercano.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No <span title='efectuar, realizar.'>hacer</span> nada <span title='indica límite o tope.'>hasta</span> que lleguen los agentes de la Autoridad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>En el lugar de un accidente</strong>, el paso de veh&iacute;culos es uno de los principales peligros, por lo que <strong>es necesario se&ntilde;alizar</strong> correctamente <strong>el obst&aacute;culo creado</strong>.</p>\r\n\r\n<p>Las <strong>medidas para proteger el lugar</strong> del accidente son:</p>\r\n\r\n<ul>\r\n<li>Encender la <strong>se&ntilde;al de emergencia</strong>, tanto de d&iacute;a como de noche.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Dejar encendidas las <strong>luces de posici&oacute;n</strong> cuando corresponda.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Colocar el&nbsp;<strong>dispositivo luminoso de prese&ntilde;alizaci&oacute;n de peligro de color amarillo auto </strong>(se&ntilde;al V-16), el cu&aacute;l env&iacute;a las coordenadas con&nbsp;la ubicaci&oacute;n del veh&iacute;culo averiado o accidentado&nbsp;al Sistema de Gesti&oacute;n del Tr&aacute;fico (DGT 3.0)&nbsp;y este, a su vez, reenv&iacute;a todos los datos a los&nbsp;veh&iacute;culos conectados y al Sistema de Gesti&oacute;n&nbsp;de Incidencias de Tr&aacute;fico (LINCE), que&nbsp;traslada la informaci&oacute;n a los paneles de mensaje variable pr&oacute;ximos.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Iluminar el lugar del accidente</strong> si fuese necesario con las luces del veh&iacute;culo (col&oacute;quelo perpendicularmente a la calzada y fuera de ella).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Inmovilizar el veh&iacute;culo</strong> accidentado <strong>y cortar el encendido</strong>.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>Identificar si existen otros peligros</strong> (riesgo de incendio, manchas de gasolina, mercanc&iacute;as peligrosas, etc.).</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>No fumar, encender cerillas o hacer fuego, ni permitir que lo hagan otros.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>En caso de incendio</strong> sobre el veh&iacute;culo, <strong>utilizar un extintor sobre la base del fuego</strong>, y en su defecto, <strong>mantas, tierra o arena, pero nunca agua</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>Tomando estas precauciones, no s&oacute;lo se pueden evitar nuevos accidentes sino que se podr&aacute; dar una informaci&oacute;n m&aacute;s completa a los servicios de emergencia.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Cuál es la actuación correcta para ayudar en un accidente? Respuesta A: Proteger la zona para evitar nuevos accidentes. Respuesta B: Trasladar en mi vehículo a los heridos más graves al hospital más cercano. Respuesta C: No hacer nada hasta que lleguen los agentes de la Autoridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 826308,
+      "pregunta": "Para <span title='prestar atención, estar atento.'>atender</span> a un accidentado de <span title='circulación.'>tráfico</span> se debe...",
+      "foto": 17404,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.1.3 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "evitar movimientos del cuello y la <span title='soporte.'>columna</span> vertebral.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "administrar lo más <span title='veloz.'>rápido</span> <span title='realizable, alcanzable.'>posible</span> un calmante.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "hacer que se mueva para <span title='ver, mirar con atención.'>comprobar</span> si tiene alguna herida.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>A los heridos <strong>no se les debe mover</strong> salvo que sea imprescindible, ya que pueden agravarse sus lesiones (grave peligro para su m&eacute;dula espinal).</p>\r\n\r\n<p>El <strong>cuello</strong> de un herido debe estar <strong>protegido de</strong> los posibles <strong>movimientos bruscos</strong>, especialmente si el herido est&aacute; inconsciente.</p>\r\n\r\n<p><strong>No</strong> se les debe <strong>quitar el casco&nbsp;para evitar lesiones en la columna vertebral,</strong>&nbsp;<strong>salvo</strong> en los casos en los que est&eacute; claramente indicado y <strong>se conozca la t&eacute;cnica</strong> adecuada (m&iacute;nimo con dos personas). Por ejemplo, si no puede acceder al herido para realizarle la reanimaci&oacute;n cardio-pulmonar.</p>",
+      "style": "",
+      "readable": "Pregunta: Para atender a un accidentado de tráfico se debe... Respuesta A: evitar movimientos del cuello y la columna vertebral. Respuesta B: administrar lo más rápido posible un calmante. Respuesta C: hacer que se mueva para comprobar si tiene alguna herida.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85209440,
+      "pregunta": "¿Por qué no se debe <span title='apartar, quitar, recoger.'>retirar</span> el <span title='protector de la cabeza.'>casco</span> de <span title='defensa.'>protección</span> a un <span title='el que conduce la motocicleta.'>motorista</span> accidentado?",
+      "foto": 1193201,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.1.3 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Para <span title='impedir, eludir.'>evitar</span> el <span title='peligro.'>riesgo</span> de lesiones en la <span title='soporte.'>columna</span> vertebral.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Para que la <span title='parte superior, delantera.'>cabeza</span> no toque el suelo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Para que la <span title='parte superior, delantera.'>cabeza</span> permanezca abrigada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>A los heridos <strong>no se les debe mover</strong> salvo que sea imprescindible, ya que pueden agravarse sus lesiones (grave peligro para su m&eacute;dula espinal).</p>\r\n\r\n<p>El <strong>cuello</strong> de un herido debe estar <strong>protegido de</strong> los posibles <strong>movimientos bruscos</strong>, especialmente si el herido est&aacute; inconsciente.</p>\r\n\r\n<p><strong>No</strong> se les debe <strong>quitar el casco&nbsp;para evitar lesiones en la columna vertebral,</strong>&nbsp;<strong>salvo</strong> en los casos en los que est&eacute; claramente indicado y <strong>se conozca la t&eacute;cnica</strong> adecuada (m&iacute;nimo con dos personas). Por ejemplo, si no puede acceder al herido para realizarle la reanimaci&oacute;n cardio-pulmonar.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Por qué no se debe retirar el casco de protección a un motorista accidentado? Respuesta A: Para evitar el riesgo de lesiones en la columna vertebral. Respuesta B: Para que la cabeza no toque el suelo. Respuesta C: Para que la cabeza permanezca abrigada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 85209639,
+      "pregunta": "Si se encuentra con un <span title='el que conduce la motocicleta.'>motorista</span> accidentado, ¿debe quitarle el <span title='protector de la cabeza.'>casco</span> de protección?",
+      "foto": 17403,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.1.3 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Solo si el <span title='el que conduce la motocicleta.'>motorista</span> está consciente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, lo <span title='delante.'>antes</span> <span title='realizable, alcanzable.'>posible</span> para <span title='ayudar, simplificar.'>facilitar</span> la respiración.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>A los heridos <strong>no se les debe mover</strong> salvo que sea imprescindible, ya que pueden agravarse sus lesiones (grave peligro para su m&eacute;dula espinal).</p>\r\n\r\n<p>El <strong>cuello</strong> de un herido debe estar <strong>protegido de</strong> los posibles <strong>movimientos bruscos</strong>, especialmente si el herido est&aacute; inconsciente.</p>\r\n\r\n<p><strong>No</strong> se les debe <strong>quitar el casco&nbsp;para evitar lesiones en la columna vertebral,</strong>&nbsp;<strong>salvo</strong> en los casos en los que est&eacute; claramente indicado y <strong>se conozca la t&eacute;cnica</strong> adecuada (m&iacute;nimo con dos personas). Por ejemplo, si no puede acceder al herido para realizarle la reanimaci&oacute;n cardio-pulmonar.</p>",
+      "style": "",
+      "readable": "Pregunta: Si se encuentra con un motorista accidentado, ¿debe quitarle el casco de protección? Respuesta A: No. Respuesta B: Solo si el motorista está consciente. Respuesta C: Sí, lo antes posible para facilitar la respiración.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 6816,
+      "pregunta": "A un <span title='el que conduce la motocicleta.'>motorista</span> accidentado, ¿se le debe <span title='retirar.'>quitar</span> el casco?",
+      "foto": 17403,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.1.3 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "No, como <span title='ley.'>norma</span> general.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, es lo primero que se debe hacer.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, para ayudarle a respirar mejor.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>A los heridos <strong>no se les debe mover</strong> salvo que sea imprescindible, ya que pueden agravarse sus lesiones (grave peligro para su m&eacute;dula espinal).</p>\r\n\r\n<p>El <strong>cuello</strong> de un herido debe estar <strong>protegido de</strong> los posibles <strong>movimientos bruscos</strong>, especialmente si el herido est&aacute; inconsciente.</p>\r\n\r\n<p><strong>No</strong> se les debe <strong>quitar el casco&nbsp;para evitar lesiones en la columna vertebral,</strong>&nbsp;<strong>salvo</strong> en los casos en los que est&eacute; claramente indicado y <strong>se conozca la t&eacute;cnica</strong> adecuada (m&iacute;nimo con dos personas). Por ejemplo, si no puede acceder al herido para realizarle la reanimaci&oacute;n cardio-pulmonar.</p>",
+      "style": "",
+      "readable": "Pregunta: A un motorista accidentado, ¿se le debe quitar el casco? Respuesta A: No, como norma general. Respuesta B: Sí, es lo primero que se debe hacer. Respuesta C: Sí, para ayudarle a respirar mejor.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 884365,
+      "pregunta": "¿Por qué se recomienda, como <span title='ley.'>norma</span> general, no <span title='retirar.'>quitar</span> el <span title='protector de la cabeza.'>casco</span> a un <span title='el que conduce la motocicleta.'>motorista</span> accidentado?",
+      "foto": 17402,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.1.3 (8-2.1)",
+      "refLibroRed": "8-2.1",
+      "video_Preg": "tntp2205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Porque puede quedarse frío.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Porque está más <span title='molesto.'>incómodo</span> sin el casco.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Porque podrían agravarse las lesiones que pudiera tener.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>A los heridos <strong>no se les debe mover</strong> salvo que sea imprescindible, ya que pueden agravarse sus lesiones (grave peligro para su m&eacute;dula espinal).</p>\r\n\r\n<p>El <strong>cuello</strong> de un herido debe estar <strong>protegido de</strong> los posibles <strong>movimientos bruscos</strong>, especialmente si el herido est&aacute; inconsciente.</p>\r\n\r\n<p><strong>No</strong> se les debe <strong>quitar el casco&nbsp;para evitar lesiones en la columna vertebral,</strong>&nbsp;<strong>salvo</strong> en los casos en los que est&eacute; claramente indicado y <strong>se conozca la t&eacute;cnica</strong> adecuada (m&iacute;nimo con dos personas). Por ejemplo, si no puede acceder al herido para realizarle la reanimaci&oacute;n cardio-pulmonar.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Por qué se recomienda, como norma general, no quitar el casco a un motorista accidentado? Respuesta A: Porque puede quedarse frío. Respuesta B: Porque está más incómodo sin el casco. Respuesta C: Porque podrían agravarse las lesiones que pudiera tener.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 90003093,
+      "pregunta": "Si <span title='existencia, estancia.'>presencia</span> un <span title='siniestro, golpe.'>accidente</span> de <span title='circulación.'>tráfico</span> y va a ayudar mientras llegan los servicios de emergencia, ¿debe <span title='trasladar.'>mover</span> a los heridos?",
+      "foto": 190630,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "03",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.1.3 (8-3.2)",
+      "refLibroRed": "8-3.2",
+      "video_Preg": "tntp2205",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, cuando no puedan <span title='abandonar.'>salir</span> por su <span title='de uno mismo.'>propio</span> pie del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, salvo que sea <span title='que no se puede prescindir de el, muy necesario.'>imprescindible</span> por su seguridad.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>A los heridos <strong>no se les debe mover</strong> salvo que sea imprescindible, ya que pueden agravarse sus lesiones (grave peligro para su m&eacute;dula espinal).</p>\r\n\r\n<p>El <strong>cuello</strong> de un herido debe estar <strong>protegido de</strong> los posibles <strong>movimientos bruscos</strong>, especialmente si el herido est&aacute; inconsciente.</p>\r\n\r\n<p><strong>No</strong> se les debe <strong>quitar el casco&nbsp;para evitar lesiones en la columna vertebral,</strong>&nbsp;<strong>salvo</strong> en los casos en los que est&eacute; claramente indicado y <strong>se conozca la t&eacute;cnica</strong> adecuada (m&iacute;nimo con dos personas). Por ejemplo, si no puede acceder al herido para realizarle la reanimaci&oacute;n cardio-pulmonar.</p>",
+      "style": "",
+      "readable": "Pregunta: Si presencia un accidente de tráfico y va a ayudar mientras llegan los servicios de emergencia, ¿debe mover a los heridos? Respuesta A: No, en ningún caso. Respuesta B: Sí, cuando no puedan salir por su propio pie del vehículo. Respuesta C: No, salvo que sea imprescindible por su seguridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 90002070,
+      "pregunta": "Debe <span title='conocer.'>saber</span> que el <span title='dígito.'>número</span> 112 de servicios de emergencia...",
+      "foto": 1193810,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "04",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.2 (8-2.2)",
+      "refLibroRed": "8-2.2",
+      "video_Preg": "tntp2207",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "156568537",
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "es un servicio de tarifa reducida y se necesita cobertura en el teléfono <span title='en movimiento, que se puede mover.'>móvil</span> para acceder a él.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "es gratuito y en algunos casos se puede acceder a él sin cobertura en el teléfono móvil.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "en algunas Comunidades Autónomas es gratuito y en otras de pago.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/156568537/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=5fbd4641b839c60f9307b43231ef011bcd9686036b6b23aa58af40805f0fa341",
+      "daily_Preg": "k2d7GHOdaUuT20DZ9Ic",
+      "bunny_Preg": "2666aa93-7bf7-42b5-b4bd-566a08eda08a",
+      "texts": "<p>La llamada al Servicio de Emergencias, es <strong>una de las actuaciones m&aacute;s importantes</strong> que pueden realizar los auxiliadores, ya que en muchos casos la supervivencia del herido depende de la rapidez y la forma en la que se realice esta llamada.</p>\r\n\r\n<p>Por ello, se debe <strong>pedir auxilio con urgencia</strong>, a trav&eacute;s del <strong>tel&eacute;fono de emergencia 112</strong>, utilizando el medio m&aacute;s r&aacute;pido, como el tel&eacute;fono m&oacute;vil, los postes S.O.S o solicitando la ayuda de otros usuarios. La llamada es gratuita y se puede realizar desde un tel&eacute;fono sin PIN ni cobertura. El centro que recibe la llamada coordina todos los efectivos necesarios (sanitarios, bomberos, polic&iacute;a, etc.) en funci&oacute;n de las caracter&iacute;sticas del suceso.</p>\r\n\r\n<p>Lo m&aacute;s adecuado es buscar a alguien que se responsabilice de llamar a los servicios de emergencia, mientras que la persona que tenga m&aacute;s conocimientos de primeros auxilios valora el estado de los heridos e informa al que est&aacute; llamando.</p>",
+      "style": "",
+      "readable": "Pregunta: Debe saber que el número 112 de servicios de emergencia... Respuesta A: es un servicio de tarifa reducida y se necesita cobertura en el teléfono móvil para acceder a él. Respuesta B: es gratuito y en algunos casos se puede acceder a él sin cobertura en el teléfono móvil. Respuesta C: en algunas Comunidades Autónomas es gratuito y en otras de pago.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 100087228,
+      "pregunta": "En <span title='ocasión, situación, circunstancia.'>caso</span> de accidente, el <span title='mecanismo.'>sistema</span> de llamada e-Call, ¿avisa a los servicios de emergencia?",
+      "foto": 1194962,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "04",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.2 (8-2.2)",
+      "refLibroRed": "8-2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "Si, para <span title='facilitar, ofrecer, procurar.'>proporcionar</span> una rápida asistencia y <span title='de esta manera.'>así</span> <span title='disminuir.'>reducir</span> la gravedad de las lesiones.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Si, para que desde el 112 llamen al teléfono <span title='en movimiento, que se puede mover.'>móvil</span> del <span title='el que conduce el vehículo.'>conductor</span> del vehículo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No; lo que hace es <span title='ayudar, simplificar.'>facilitar</span> los datos de los hospitales más próximos al <span title='sitio, espacio, paraje.'>lugar</span> del accidente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Sistema de aviso de emergencia en caso de accidente.</strong></p>\r\n\r\n<p>Este dispositivo se pone en marcha en <strong>cuanto saltan los airbags del veh&iacute;culo</strong>, estableci&eacute;ndose una <strong>comunicaci&oacute;n</strong> de voz con el <strong>centro de emergencias 112</strong> para procurar una movilizaci&oacute;n efectiva de los servicios de emergencia.</p>\r\n\r\n<p>La <strong>llamada</strong> es <strong>gratuita</strong> y tiene cobertura en toda Europa. El sistema env&iacute;a la informaci&oacute;n con el lugar exacto del accidente, tipo de veh&iacute;culo, matr&iacute;cula, marca, modelo y tipo de combustible. Tambi&eacute;n <strong>se puede activar de forma manual</strong> pulsando el <strong>bot&oacute;n SOS </strong>que llevan los veh&iacute;culos equipados con este sistema.</p>\r\n\r\n<p>Actualmente, <strong>todos los turismos y furgonetas nuevos</strong> deber&aacute;n tenerlo instalado.</p>",
+      "style": "",
+      "readable": "Pregunta: En caso de accidente, el sistema de llamada e-Call, ¿avisa a los servicios de emergencia? Respuesta A: Si, para proporcionar una rápida asistencia y así reducir la gravedad de las lesiones. Respuesta B: Si, para que desde el 112 llamen al teléfono móvil del conductor del vehículo. Respuesta C: No; lo que hace es facilitar los datos de los hospitales más próximos al lugar del accidente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    },
+    {
+      "preguntaCodigo": 90008627,
+      "pregunta": "El <span title='mecanismo.'>sistema</span> e-Call de <span title='colaboración.'>ayuda</span> a la conducción...",
+      "foto": 0,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "08",
+      "mm_subMenu": "04",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 8,
+      "capitulo": 1,
+      "refLibro": "TC 8-2.2 (8-2.2)",
+      "refLibroRed": "8-2.2",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-8",
+      "opciones": [
+        {
+          "respuesta": "se puede activar <span title='por si solo, sin acción directa del conductor.'>automáticamente</span> o manualmente.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "se <span title='dinámica.'>activa</span> automáticamente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "se <span title='dinámica.'>activa</span> manualmente.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "foto64": "0",
+      "texts": "<p><strong>Sistema de aviso de emergencia en caso de accidente.</strong></p>\r\n\r\n<p>Este dispositivo se pone en marcha en <strong>cuanto saltan los airbags del veh&iacute;culo</strong>, estableci&eacute;ndose una <strong>comunicaci&oacute;n</strong> de voz con el <strong>centro de emergencias 112</strong> para procurar una movilizaci&oacute;n efectiva de los servicios de emergencia.</p>\r\n\r\n<p>La <strong>llamada</strong> es <strong>gratuita</strong> y tiene cobertura en toda Europa. El sistema env&iacute;a la informaci&oacute;n con el lugar exacto del accidente, tipo de veh&iacute;culo, matr&iacute;cula, marca, modelo y tipo de combustible. Tambi&eacute;n <strong>se puede activar de forma manual</strong> pulsando el <strong>bot&oacute;n SOS </strong>que llevan los veh&iacute;culos equipados con este sistema.</p>\r\n\r\n<p>Actualmente, <strong>todos los turismos y furgonetas nuevos</strong> deber&aacute;n tenerlo instalado.</p>",
+      "style": "",
+      "readable": "Pregunta: El sistema e-Call de ayuda a la conducción... Respuesta A: se puede activar automáticamente o manualmente. Respuesta B: se activa automáticamente. Respuesta C: se activa manualmente.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-8/?v=5_1788348230"
+    }
+  ],
+  "next_tests": [
+    80102,
+    90101,
+    90102
+  ],
+  "numTest": "80101"
+}

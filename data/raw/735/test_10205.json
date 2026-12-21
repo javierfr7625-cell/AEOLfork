@@ -1,0 +1,1386 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "10301"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 90007374,
+      "pregunta": "En una <span title='zona por donde circulan los vehículos.'>calzada</span> con arcén <span title='lugar por el que se puede transitar, accesible, practicable.'>transitable</span> y suficiente, ¿por dónde circulará un <span title='automóvil, turismo, camión...'>vehículo</span> de acompañamiento de ciclistas?",
+      "foto": 18965,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-6 (1-2.6)",
+      "refLibroRed": "1-2.6",
+      "video_Preg": "tntp0217",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por el arcén.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Por el <span title='medio.'>centro</span> de la calzada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Por el <span title='parte de la calzada.'>carril</span> derecho para proteger a los ciclistas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Cuando <strong> no exista una v&iacute;a o parte</strong><strong> </strong> de ella que les est&eacute; especialmente <strong> destinada</strong>, deber&aacute;n circular <strong> por el arc&eacute;n de la derecha</strong>, si es transitable y suficiente, y si no lo es, utilizando la parte imprescindible de la calzada, los conductores de:</p>\r\n\r\n<ul>\r\n<li><strong>Ciclos </strong> y <strong> ciclomotores</strong>.</li>\r\n<li>Veh&iacute;culos de <strong> tracci&oacute;n animal</strong>.</li>\r\n<li><strong>Veh&iacute;culos especiales </strong> con MMA <strong> hasta 3.500 kg</strong>.</li>\r\n<li>Veh&iacute;culos para personas de <strong> movilidad reducida</strong>.</li>\r\n<li>Veh&iacute;culos en <strong> seguimiento de ciclistas</strong>.<br>&nbsp;</li>\r\n</ul>\r\n\r\n<p>En los descensos prolongados con curvas, cuando razones de seguridad lo permitan, y salvo en las autov&iacute;as en las que en todo caso circular&aacute;n por el arc&eacute;n, los conductores de bicicletas podr&aacute;n abandonar el arc&eacute;n y circular por la parte derecha de la calzada que necesiten.&nbsp;</p>",
+      "style": "",
+      "readable": "Pregunta: En una calzada con arcén transitable y suficiente, ¿por dónde circulará un vehículo de acompañamiento de ciclistas? Respuesta A: Por el arcén. Respuesta B: Por el centro de la calzada. Respuesta C: Por el carril derecho para proteger a los ciclistas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 85209518,
+      "pregunta": "Si debido a una avería, un <span title='coche.'>turismo</span> circula a <span title='rapidez, celeridad.'>velocidad</span> <span title='irregularmente, raramente, que no es habitual.'>anormalmente</span> reducida, sin <span title='obstruir, taponar.'>interrumpir</span> la circulación, ¿por dónde debe circular?",
+      "foto": 16990,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-6 (1-2.6)",
+      "refLibroRed": "1-2.6",
+      "video_Preg": "tntp0217",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por el arcén, obligatoriamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No podrá <span title='continuar.'>seguir</span> circulando, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Por la parte <span title='diestra.'>derecha</span> de la calzada, sin <span title='entrar en un lugar, irrumpir, inundar, meterse, saturar.'>invadir</span> el arcén.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Tambi&eacute;n deben circular por el <strong> arc&eacute;n de la derecha</strong>, o utilizar la parte imprescindible de la calzada, los conductores de <strong> veh&iacute;culos</strong> cuya <strong> MMA no exceda de 3.500 kg</strong> cuando circulen <strong> por emergencia</strong> a una <strong> velocidad inferior a la m&iacute;nima</strong> exigida (anormalmente reducida), <strong> perturbando gravemente la circulaci&oacute;n. </strong><br><br><strong>Si no perturban</strong> gravemente la circulaci&oacute;n <strong> circular&aacute;n por el carril de la derecha</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Si debido a una avería, un turismo circula a velocidad anormalmente reducida, sin interrumpir la circulación, ¿por dónde debe circular? Respuesta A: Por el arcén, obligatoriamente. Respuesta B: No podrá seguir circulando, en ningún caso. Respuesta C: Por la parte derecha de la calzada, sin invadir el arcén.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 320900,
+      "pregunta": "Cuando debido a una <span title='rotura.'>avería</span> un <span title='coche.'>turismo</span> circula por una <span title='tipo de carretera con dos calzadas.'>autopista</span> a <span title='rapidez, celeridad.'>velocidad</span> <span title='irregularmente, raramente, que no es habitual.'>anormalmente</span> reducida, ¿por dónde lo hará?",
+      "foto": 1193863,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-6 (1-2.6)",
+      "refLibroRed": "1-2.6",
+      "video_Preg": "tntp0217",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por el <span title='parte de la calzada.'>carril</span> derecho y, si perturba gravemente la circulación, debe <span title='redondo.'>circular</span> por el arcén.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Por el arcén para no <span title='formar parte de.'>ser</span> un obstáculo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Por el <span title='parte de la calzada.'>carril</span> derecho, siempre.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Tambi&eacute;n deben circular por el <strong> arc&eacute;n de la derecha</strong>, o utilizar la parte imprescindible de la calzada, los conductores de <strong> veh&iacute;culos</strong> cuya <strong> MMA no exceda de 3.500 kg</strong> cuando circulen <strong> por emergencia</strong> a una <strong> velocidad inferior a la m&iacute;nima</strong> exigida (anormalmente reducida), <strong> perturbando gravemente la circulaci&oacute;n. </strong><br><br><strong>Si no perturban</strong> gravemente la circulaci&oacute;n <strong> circular&aacute;n por el carril de la derecha</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Cuando debido a una avería un turismo circula por una autopista a velocidad anormalmente reducida, ¿por dónde lo hará? Respuesta A: Por el carril derecho y, si perturba gravemente la circulación, debe circular por el arcén. Respuesta B: Por el arcén para no ser un obstáculo. Respuesta C: Por el carril derecho, siempre.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 85209595,
+      "pregunta": "A un turismo, ¿le está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='redondo.'>circular</span> por el arcén de una autopista?",
+      "foto": 5224,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-6 (1-2.6)",
+      "refLibroRed": "1-2.6",
+      "video_Preg": "tntp0217",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, en ningún caso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, salvo cuando por razones de <span title='urgencia, peligro.'>emergencia</span> circule a <span title='rapidez, celeridad.'>velocidad</span> <span title='irregularmente, raramente, que no es habitual.'>anormalmente</span> reducida y pueda <span title='formar parte de.'>ser</span> un obstáculo.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, si va a <span title='dejar, cesar.'>abandonar</span> la <span title='calzada, camino, carretera, calle, ruta.'>vía</span> por un <span title='parte de la calzada.'>carril</span> de deceleración.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Tambi&eacute;n deben circular por el <strong> arc&eacute;n de la derecha</strong>, o utilizar la parte imprescindible de la calzada, los conductores de <strong> veh&iacute;culos</strong> cuya <strong> MMA no exceda de 3.500 kg</strong> cuando circulen <strong> por emergencia</strong> a una <strong> velocidad inferior a la m&iacute;nima</strong> exigida (anormalmente reducida), <strong> perturbando gravemente la circulaci&oacute;n. </strong><br><br><strong>Si no perturban</strong> gravemente la circulaci&oacute;n <strong> circular&aacute;n por el carril de la derecha</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: A un turismo, ¿le está permitido circular por el arcén de una autopista? Respuesta A: No, en ningún caso. Respuesta B: No, salvo cuando por razones de emergencia circule a velocidad anormalmente reducida y pueda ser un obstáculo. Respuesta C: Sí, si va a abandonar la vía por un carril de deceleración.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100058064,
+      "pregunta": "En una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> interurbana, el <span title='el que conduce el vehículo.'>conductor</span> de un ciclomotor, ¿puede <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a un <span title='vehículo que remolca.'>tractor</span> agrícola que circula por el arcén?",
+      "foto": 1191893,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-6 (1-2.6)",
+      "refLibroRed": "1-2.6",
+      "video_Preg": "tntp0217",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, en todo caso.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, los vehículos que circulan por el arcén no se pueden adelantar.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si el <span title='itinerario, ruta.'>recorrido</span> en paralelo no supera los 200 metros o los 15 segundos.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los veh&iacute;culos obligados a circular por el arc&eacute;n tienen <strong> prohibido</strong> hacerlo<strong> en posici&oacute;n paralela</strong>. No obstante, los conductores de <strong>bicicletas podr&aacute;n circular en columna de a dos </strong>por el arc&eacute;n. En el caso de que &eacute;ste no exista o no fuera transitable y suficiente, podr&aacute;n circular en columna de a dos por la parte imprescindible de la calzada, si bien <strong>deber&aacute;n colocarse en hilera en los tramos sin visibilidad, cuando afecten a la fluidez de la circulaci&oacute;n</strong>, o cuando circulen entre el ocaso y la salida del sol o en condiciones meteorol&oacute;gicas o ambientales que disminuyan sensiblemente la visibilidad.&nbsp;</p>\r\n\r\n<p>Los conductores de veh&iacute;culos obligados a circular por el arc&eacute;n, <strong>excepto </strong>las <strong>bicicletas</strong>, tienen <strong> prohibido adelantar</strong> a otro <strong> si</strong> la duraci&oacute;n de la marcha<strong> en paralelo supera los 15 segundos o el recorrido de 200 m</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: En una vía interurbana, el conductor de un ciclomotor, ¿puede adelantar a un tractor agrícola que circula por el arcén? Respuesta A: Sí, en todo caso. Respuesta B: No, los vehículos que circulan por el arcén no se pueden adelantar. Respuesta C: Solo si el recorrido en paralelo no supera los 200 metros o los 15 segundos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100058261,
+      "pregunta": "Como <span title='ley.'>norma</span> general, las bicicletas, ¿pueden <span title='redondo.'>circular</span> en <span title='situación, ubicación.'>posición</span> paralela en <span title='soporte.'>columna</span> de a dos?",
+      "foto": 190989,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "16",
+      "mm_subPunto": "",
+      "mm_separador": "4",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-6 (1-2.6)",
+      "refLibroRed": "1-2.6",
+      "video_Preg": "tntp0217",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo en autovías y <span title='en todos los casos o situaciones.'>siempre</span> que no invadan la calzada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los veh&iacute;culos obligados a circular por el arc&eacute;n tienen <strong> prohibido</strong> hacerlo<strong> en posici&oacute;n paralela</strong>. No obstante, los conductores de <strong>bicicletas podr&aacute;n circular en columna de a dos </strong>por el arc&eacute;n. En el caso de que &eacute;ste no exista o no fuera transitable y suficiente, podr&aacute;n circular en columna de a dos por la parte imprescindible de la calzada, si bien <strong>deber&aacute;n colocarse en hilera en los tramos sin visibilidad, cuando afecten a la fluidez de la circulaci&oacute;n</strong>, o cuando circulen entre el ocaso y la salida del sol o en condiciones meteorol&oacute;gicas o ambientales que disminuyan sensiblemente la visibilidad.&nbsp;</p>\r\n\r\n<p>Los conductores de veh&iacute;culos obligados a circular por el arc&eacute;n, <strong>excepto </strong>las <strong>bicicletas</strong>, tienen <strong> prohibido adelantar</strong> a otro <strong> si</strong> la duraci&oacute;n de la marcha<strong> en paralelo supera los 15 segundos o el recorrido de 200 m</strong>.</p>",
+      "style": "",
+      "readable": "Pregunta: Como norma general, las bicicletas, ¿pueden circular en posición paralela en columna de a dos? Respuesta A: Sí. Respuesta B: No. Respuesta C: Solo en autovías y siempre que no invadan la calzada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 321206,
+      "pregunta": "En esta vía, ¿qué <span title='espacio, separación.'>distancia</span> es obligatorio <span title='abandonar, desistir.'>dejar</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> que circula delante, al que no se pretende adelantar?",
+      "foto": 1194170,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> solamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> y la que permita a los <span title='otros.'>demás</span> adelantar.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "50 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p><strong>Todo conductor</strong> que circule con su veh&iacute;culo detr&aacute;s de otro, <strong>deber&aacute; dejar</strong> entre ambos <strong>un espacio</strong> libre <strong>que le permita detenerse</strong>, en caso de frenado brusco, <strong>sin colisionar</strong> con &eacute;l, teniendo especialmente en cuenta la velocidad, las condiciones de adherencia y de frenado.</p>\r\n\r\n<p>Adem&aacute;s, la separaci&oacute;n que <strong>debe guardar</strong> todo conductor que circule detr&aacute;s de otro <strong>sin se&ntilde;alar su prop&oacute;sito de adelantar</strong>, deber&aacute; ser tal, que <strong>permita al que le siga adelantarlo con seguridad</strong>.</p>\r\n\r\n<p><em>Se permite a los conductores de bicicletas circular en grupo sin mantener tal separaci&oacute;n, extremando la atenci&oacute;n, a fin de evitar alcances entre ellos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: En esta vía, ¿qué distancia es obligatorio dejar con el vehículo que circula delante, al que no se pretende adelantar? Respuesta A: La distancia de seguridad solamente. Respuesta B: La distancia de seguridad y la que permita a los demás adelantar. Respuesta C: 50 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 321150,
+      "pregunta": "Todo <span title='el que conduce el vehículo.'>conductor</span> de un <span title='automóvil, turismo, camión...'>vehículo</span> que circule <span title='posterior, trasera.'>detrás</span> de <span title='distinto.'>otro</span> está obligado a <span title='abandonar, desistir.'>dejar</span> entre ambos, como mínimo...",
+      "foto": 1193847,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "un <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> <span title='abierto para circular, no está ocupado.'>libre</span> que le permita detenerse, en <span title='ocasión, situación, circunstancia.'>caso</span> de frenado brusco, sin <span title='chocar, golpear.'>colisionar</span> con él.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "una <span title='espacio, separación.'>distancia</span> de 50 metros.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "una <span title='espacio, separación.'>distancia</span> que permita a los vehículos que le sigan adelantarlo con seguridad.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p><strong>Todo conductor</strong> que circule con su veh&iacute;culo detr&aacute;s de otro, <strong>deber&aacute; dejar</strong> entre ambos <strong>un espacio</strong> libre <strong>que le permita detenerse</strong>, en caso de frenado brusco, <strong>sin colisionar</strong> con &eacute;l, teniendo especialmente en cuenta la velocidad, las condiciones de adherencia y de frenado.</p>\r\n\r\n<p>Adem&aacute;s, la separaci&oacute;n que <strong>debe guardar</strong> todo conductor que circule detr&aacute;s de otro <strong>sin se&ntilde;alar su prop&oacute;sito de adelantar</strong>, deber&aacute; ser tal, que <strong>permita al que le siga adelantarlo con seguridad</strong>.</p>\r\n\r\n<p><em>Se permite a los conductores de bicicletas circular en grupo sin mantener tal separaci&oacute;n, extremando la atenci&oacute;n, a fin de evitar alcances entre ellos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: Todo conductor de un vehículo que circule detrás de otro está obligado a dejar entre ambos, como mínimo... Respuesta A: un espacio libre que le permita detenerse, en caso de frenado brusco, sin colisionar con él. Respuesta B: una distancia de 50 metros. Respuesta C: una distancia que permita a los vehículos que le sigan adelantarlo con seguridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 6181,
+      "pregunta": "¿A los conductores de qué vehículos se les está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='redondo.'>circular</span> en <span title='agrupación colectivo, conjunto.'>grupo</span> sin <span title='abandonar, desistir.'>dejar</span> entre ellos un <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> <span title='abierto para circular, no está ocupado.'>libre</span> que les permita detenerse con <span title='control, protección.'>seguridad</span> en <span title='ocasión, situación, circunstancia.'>caso</span> de frenado brusco?",
+      "foto": 1194953,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sólo a los conductores de bicicletas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "A los conductores de bicicletas y a los de ciclomotores de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo a los conductores de ciclomotores de dos ruedas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p><strong>Todo conductor</strong> que circule con su veh&iacute;culo detr&aacute;s de otro, <strong>deber&aacute; dejar</strong> entre ambos <strong>un espacio</strong> libre <strong>que le permita detenerse</strong>, en caso de frenado brusco, <strong>sin colisionar</strong> con &eacute;l, teniendo especialmente en cuenta la velocidad, las condiciones de adherencia y de frenado.</p>\r\n\r\n<p>Adem&aacute;s, la separaci&oacute;n que <strong>debe guardar</strong> todo conductor que circule detr&aacute;s de otro <strong>sin se&ntilde;alar su prop&oacute;sito de adelantar</strong>, deber&aacute; ser tal, que <strong>permita al que le siga adelantarlo con seguridad</strong>.</p>\r\n\r\n<p><em>Se permite a los conductores de bicicletas circular en grupo sin mantener tal separaci&oacute;n, extremando la atenci&oacute;n, a fin de evitar alcances entre ellos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: ¿A los conductores de qué vehículos se les está permitido circular en grupo sin dejar entre ellos un espacio libre que les permita detenerse con seguridad en caso de frenado brusco? Respuesta A: Sólo a los conductores de bicicletas. Respuesta B: A los conductores de bicicletas y a los de ciclomotores de dos ruedas. Respuesta C: Solo a los conductores de ciclomotores de dos ruedas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 8509439,
+      "pregunta": "A la <span title='sesenta minutos.'>hora</span> de <span title='definir, concretar, precisar, delimitar, aclarar.'>determinar</span> la <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> que circula delante, debe <span title='poseer.'>tener</span> en cuenta...",
+      "foto": 1194255,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (2-7)",
+      "refLibroRed": "2-7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la <span title='rapidez, celeridad.'>velocidad</span> de circulación, exclusivamente.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='rapidez, celeridad.'>velocidad</span> y las condiciones de <span title='agarre.'>adherencia</span> y frenado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "las características del <span title='automóvil, turismo, camión...'>vehículo</span> que circula delante.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p><strong>Todo conductor</strong> que circule con su veh&iacute;culo detr&aacute;s de otro, <strong>deber&aacute; dejar</strong> entre ambos <strong>un espacio</strong> libre <strong>que le permita detenerse</strong>, en caso de frenado brusco, <strong>sin colisionar</strong> con &eacute;l, teniendo especialmente en cuenta la velocidad, las condiciones de adherencia y de frenado.</p>\r\n\r\n<p>Adem&aacute;s, la separaci&oacute;n que <strong>debe guardar</strong> todo conductor que circule detr&aacute;s de otro <strong>sin se&ntilde;alar su prop&oacute;sito de adelantar</strong>, deber&aacute; ser tal, que <strong>permita al que le siga adelantarlo con seguridad</strong>.</p>\r\n\r\n<p><em>Se permite a los conductores de bicicletas circular en grupo sin mantener tal separaci&oacute;n, extremando la atenci&oacute;n, a fin de evitar alcances entre ellos.</em></p>",
+      "style": "",
+      "readable": "Pregunta: A la hora de determinar la distancia de seguridad con el vehículo que circula delante, debe tener en cuenta... Respuesta A: la velocidad de circulación, exclusivamente. Respuesta B: la velocidad y las condiciones de adherencia y frenado. Respuesta C: las características del vehículo que circula delante.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 7007,
+      "pregunta": "En esta <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de <span title='dos, par.'>doble</span> sentido, ¿qué vehículos deben <span title='ocultar.'>guardar</span> una <span title='distancia, espacio.'>separación</span> mínima de 50 metros con el <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='adelante.'>delante</span> cuando no pretendan adelantar?",
+      "foto": 17030,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Todos los camiones, con independencia de su MMA.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Los conjuntos de vehículos de más de 10 metros de longitud.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los turismos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Guardar&aacute;n una <strong> separaci&oacute;n m&iacute;nima de 50 metros</strong> los conductores de...</p>\r\n\r\n<ul>\r\n<li>veh&iacute;culos con <strong> m&aacute;s de 3.500 kg de MMA</strong> y,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>veh&iacute;culos</strong> <strong> y conjuntos</strong> de veh&iacute;culos de <strong> m&aacute;s de 10 m de longitud</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En esta vía de doble sentido, ¿qué vehículos deben guardar una separación mínima de 50 metros con el vehículo de delante cuando no pretendan adelantar? Respuesta A: Todos los camiones, con independencia de su MMA. Respuesta B: Los conjuntos de vehículos de más de 10 metros de longitud. Respuesta C: Los turismos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100056186,
+      "pregunta": "En un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de <span title='dos, par.'>doble</span> sentido, si no va a adelantar, ¿en qué <span title='ocasión, situación, circunstancia.'>caso</span> deberá <span title='ocultar.'>guardar</span> una <span title='espacio, separación.'>distancia</span> mínima de 50 metros con el <span title='automóvil, turismo, camión...'>vehículo</span> de delante?",
+      "foto": 1193642,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cuando circule a la <span title='rapidez, celeridad.'>velocidad</span> máxima <span title='común.'>genérica</span> permitida para la vía.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cuando conduzca un <span title='grupo.'>conjunto</span> de vehículos de más de 10 metros de longitud.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cuando conduzca un <span title='vehículo para el transporte de mercancías.'>camión</span> de 3.000 kilos de MMA.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Guardar&aacute;n una <strong> separaci&oacute;n m&iacute;nima de 50 metros</strong> los conductores de...</p>\r\n\r\n<ul>\r\n<li>veh&iacute;culos con <strong> m&aacute;s de 3.500 kg de MMA</strong> y,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>veh&iacute;culos</strong> <strong> y conjuntos</strong> de veh&iacute;culos de <strong> m&aacute;s de 10 m de longitud</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En un tramo de vía de doble sentido, si no va a adelantar, ¿en qué caso deberá guardar una distancia mínima de 50 metros con el vehículo de delante? Respuesta A: Cuando circule a la velocidad máxima genérica permitida para la vía. Respuesta B: Cuando conduzca un conjunto de vehículos de más de 10 metros de longitud. Respuesta C: Cuando conduzca un camión de 3.000 kilos de MMA.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100041803,
+      "pregunta": "En esta <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de <span title='dos, par.'>doble</span> sentido, el <span title='el que conduce el vehículo.'>conductor</span> de un <span title='grupo.'>conjunto</span> de vehículos de 11 metros de longitud, ¿qué <span title='distancia, espacio.'>separación</span> debe <span title='abandonar, desistir.'>dejar</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='adelante.'>delante</span> si no pretende adelantar?",
+      "foto": 17122,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "50 metros.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La que en <span title='ocasión, situación, circunstancia.'>caso</span> de frenado brusco, permita detenerse sin colisionar.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "100 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Guardar&aacute;n una <strong> separaci&oacute;n m&iacute;nima de 50 metros</strong> los conductores de...</p>\r\n\r\n<ul>\r\n<li>veh&iacute;culos con <strong> m&aacute;s de 3.500 kg de MMA</strong> y,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>veh&iacute;culos</strong> <strong> y conjuntos</strong> de veh&iacute;culos de <strong> m&aacute;s de 10 m de longitud</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En esta vía de doble sentido, el conductor de un conjunto de vehículos de 11 metros de longitud, ¿qué separación debe dejar con el vehículo de delante si no pretende adelantar? Respuesta A: 50 metros. Respuesta B: La que en caso de frenado brusco, permita detenerse sin colisionar. Respuesta C: 100 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100057221,
+      "pregunta": "En esta <span title='calzada, camino, carretera, calle, ruta.'>vía</span> de <span title='dos, par.'>doble</span> sentido, ¿qué vehículos deben <span title='abandonar, desistir.'>dejar</span> una <span title='distancia, espacio.'>separación</span> mínima de 50 metros con el <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='adelante.'>delante</span> cuando no pretendan adelantar?",
+      "foto": 1193642,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Todos los camiones, con independencia de su MMA.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Los conjuntos de vehículos de más de 10 metros de longitud.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Los turismos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Guardar&aacute;n una <strong> separaci&oacute;n m&iacute;nima de 50 metros</strong> los conductores de...</p>\r\n\r\n<ul>\r\n<li>veh&iacute;culos con <strong> m&aacute;s de 3.500 kg de MMA</strong> y,</li>\r\n</ul>\r\n\r\n<ul>\r\n<li><strong>veh&iacute;culos</strong> <strong> y conjuntos</strong> de veh&iacute;culos de <strong> m&aacute;s de 10 m de longitud</strong>.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En esta vía de doble sentido, ¿qué vehículos deben dejar una separación mínima de 50 metros con el vehículo de delante cuando no pretendan adelantar? Respuesta A: Todos los camiones, con independencia de su MMA. Respuesta B: Los conjuntos de vehículos de más de 10 metros de longitud. Respuesta C: Los turismos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 90006622,
+      "pregunta": "Si circula por una <span title='tipo de carretera con dos calzadas.'>autopista</span> con un <span title='vehículo para el transporte de mercancías.'>camión</span> de 3.000 kg de MMA, ¿que <span title='espacio, separación.'>distancia</span> es obligatorio <span title='abandonar, desistir.'>dejar</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> que va <span title='adelante.'>delante</span> si no pretende adelantar?",
+      "foto": 18191,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "50 metros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La que permita detenerse, en <span title='ocasión, situación, circunstancia.'>caso</span> de frenado brusco, sin <span title='chocar, golpear.'>colisionar</span> con él.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "100 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Ser&aacute; suficiente mantener una <strong>distancia para no colisionar</strong>:</p>\r\n\r\n<ul>\r\n<li>En <strong>poblado</strong>.</li>\r\n<li>Donde est&eacute; <strong>prohibido adelantar</strong>.</li>\r\n<li>Donde hubiese <strong>m&aacute;s de un carril en el mismo sentido</strong>.</li>\r\n<li>Cuando la <strong>circulaci&oacute;n </strong>est&eacute; <strong>saturada</strong>.</li>\r\n<li>Cuando se <strong>tenga la intenci&oacute;n de adelantar</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>La separaci&oacute;n <strong>m&iacute;nima </strong>que se debe mantener puede indicarse con la se&ntilde;al (R-300) Separaci&oacute;n m&iacute;nima. Esta separaci&oacute;n <strong>no podr&aacute; ser inferior</strong> a la que se indique en la se&ntilde;al, <strong>excepto para adelantar</strong>. Si aparece sin indicaci&oacute;n de metros, recuerda que debe guardar la distancia de seguridad.</p>",
+      "style": "",
+      "readable": "Pregunta: Si circula por una autopista con un camión de 3.000 kg de MMA, ¿que distancia es obligatorio dejar con el vehículo que va delante si no pretende adelantar? Respuesta A: 50 metros. Respuesta B: La que permita detenerse, en caso de frenado brusco, sin colisionar con él. Respuesta C: 100 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 90006532,
+      "pregunta": "Si se pretende <span title='rebasar, pasar, sobrepasar.'>adelantar</span> a este vehículo, ¿está <span title='que se pueda hacer, autorizado.'>permitido</span> <span title='menguar, reducir, aminorar.'>disminuir</span> la <span title='espacio, separación.'>distancia</span> de seguridad?",
+      "foto": 1193348,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Sí, para <span title='efectuar, realizar.'>hacer</span> el adelantamiento más seguro.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, porque <span title='de esta manera.'>así</span> tiene mejor <span title='observación.'>visión</span> del <span title='orientación dentro de una dirección.'>sentido</span> contrario.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, se debe <span title='conservar, sostener.'>mantener</span> <span title='en todos los casos o situaciones.'>siempre</span> la <span title='espacio, separación.'>distancia</span> de seguridad.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Ser&aacute; suficiente mantener una <strong>distancia para no colisionar</strong>:</p>\r\n\r\n<ul>\r\n<li>En <strong>poblado</strong>.</li>\r\n<li>Donde est&eacute; <strong>prohibido adelantar</strong>.</li>\r\n<li>Donde hubiese <strong>m&aacute;s de un carril en el mismo sentido</strong>.</li>\r\n<li>Cuando la <strong>circulaci&oacute;n </strong>est&eacute; <strong>saturada</strong>.</li>\r\n<li>Cuando se <strong>tenga la intenci&oacute;n de adelantar</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>La separaci&oacute;n <strong>m&iacute;nima </strong>que se debe mantener puede indicarse con la se&ntilde;al (R-300) Separaci&oacute;n m&iacute;nima. Esta separaci&oacute;n <strong>no podr&aacute; ser inferior</strong> a la que se indique en la se&ntilde;al, <strong>excepto para adelantar</strong>. Si aparece sin indicaci&oacute;n de metros, recuerda que debe guardar la distancia de seguridad.</p>",
+      "style": "",
+      "readable": "Pregunta: Si se pretende adelantar a este vehículo, ¿está permitido disminuir la distancia de seguridad? Respuesta A: Sí, para hacer el adelantamiento más seguro. Respuesta B: Sí, porque así tiene mejor visión del sentido contrario. Respuesta C: No, se debe mantener siempre la distancia de seguridad.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100055992,
+      "pregunta": "A <span title='salir, marchar.'>partir</span> de la <span title='signo.'>señal</span> de la fotografía, ¿qué <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> es obligatorio mantener, como mínimo, con una motocicleta?",
+      "foto": 1191459,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La que permita al <span title='automóvil, turismo, camión...'>vehículo</span> que circula <span title='posterior, trasera.'>detrás</span> <span title='rebasar, pasar, sobrepasar.'>adelantar</span> con seguridad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "50 metros.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La que, en <span title='ocasión, situación, circunstancia.'>caso</span> de que esta frene bruscamente, permita detenerse sin <span title='chocar, golpear.'>colisionar</span> con ella.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Ser&aacute; suficiente mantener una <strong>distancia para no colisionar</strong>:</p>\r\n\r\n<ul>\r\n<li>En <strong>poblado</strong>.</li>\r\n<li>Donde est&eacute; <strong>prohibido adelantar</strong>.</li>\r\n<li>Donde hubiese <strong>m&aacute;s de un carril en el mismo sentido</strong>.</li>\r\n<li>Cuando la <strong>circulaci&oacute;n </strong>est&eacute; <strong>saturada</strong>.</li>\r\n<li>Cuando se <strong>tenga la intenci&oacute;n de adelantar</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>La separaci&oacute;n <strong>m&iacute;nima </strong>que se debe mantener puede indicarse con la se&ntilde;al (R-300) Separaci&oacute;n m&iacute;nima. Esta separaci&oacute;n <strong>no podr&aacute; ser inferior</strong> a la que se indique en la se&ntilde;al, <strong>excepto para adelantar</strong>. Si aparece sin indicaci&oacute;n de metros, recuerda que debe guardar la distancia de seguridad.</p>",
+      "style": "",
+      "readable": "Pregunta: A partir de la señal de la fotografía, ¿qué distancia de seguridad es obligatorio mantener, como mínimo, con una motocicleta? Respuesta A: La que permita al vehículo que circula detrás adelantar con seguridad. Respuesta B: 50 metros. Respuesta C: La que, en caso de que esta frene bruscamente, permita detenerse sin colisionar con ella.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 90007897,
+      "pregunta": "La <span title='deber.'>obligación</span> de <span title='abandonar, desistir.'>dejar</span> <span title='distancia, separación, intervalo, sitio, hueco.'>espacio</span> <span title='bastante.'>suficiente</span> para <span title='autorizar dejar hacer.'>permitir</span> el adelantamiento no será aplicable...",
+      "foto": 1193644,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "donde esté prohibido el adelantamiento.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "en vías con un <span title='solo.'>único</span> <span title='parte de la calzada.'>carril</span> para cada sentido.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "en carreteras convencionales.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Ser&aacute; suficiente mantener una <strong>distancia para no colisionar</strong>:</p>\r\n\r\n<ul>\r\n<li>En <strong>poblado</strong>.</li>\r\n<li>Donde est&eacute; <strong>prohibido adelantar</strong>.</li>\r\n<li>Donde hubiese <strong>m&aacute;s de un carril en el mismo sentido</strong>.</li>\r\n<li>Cuando la <strong>circulaci&oacute;n </strong>est&eacute; <strong>saturada</strong>.</li>\r\n<li>Cuando se <strong>tenga la intenci&oacute;n de adelantar</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>La separaci&oacute;n <strong>m&iacute;nima </strong>que se debe mantener puede indicarse con la se&ntilde;al (R-300) Separaci&oacute;n m&iacute;nima. Esta separaci&oacute;n <strong>no podr&aacute; ser inferior</strong> a la que se indique en la se&ntilde;al, <strong>excepto para adelantar</strong>. Si aparece sin indicaci&oacute;n de metros, recuerda que debe guardar la distancia de seguridad.</p>",
+      "style": "",
+      "readable": "Pregunta: La obligación de dejar espacio suficiente para permitir el adelantamiento no será aplicable... Respuesta A: donde esté prohibido el adelantamiento. Respuesta B: en vías con un único carril para cada sentido. Respuesta C: en carreteras convencionales.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 320365,
+      "pregunta": "En vías urbanas, si no pretende adelantar, ¿qué <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> se debe <span title='conservar, sostener.'>mantener</span> con el <span title='coche.'>turismo</span> que circula delante?",
+      "foto": 15480,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Aquella que permita que una <span title='vehículo de motor de dos ruedas.'>motocicleta</span> adelante con seguridad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La que permita detenerse sin <span title='chocar, golpear.'>colisionar</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> que va <span title='adelante.'>delante</span> en <span title='ocasión, situación, circunstancia.'>caso</span> de que frene bruscamente.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Siempre 50 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Ser&aacute; suficiente mantener una <strong>distancia para no colisionar</strong>:</p>\r\n\r\n<ul>\r\n<li>En <strong>poblado</strong>.</li>\r\n<li>Donde est&eacute; <strong>prohibido adelantar</strong>.</li>\r\n<li>Donde hubiese <strong>m&aacute;s de un carril en el mismo sentido</strong>.</li>\r\n<li>Cuando la <strong>circulaci&oacute;n </strong>est&eacute; <strong>saturada</strong>.</li>\r\n<li>Cuando se <strong>tenga la intenci&oacute;n de adelantar</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>La separaci&oacute;n <strong>m&iacute;nima </strong>que se debe mantener puede indicarse con la se&ntilde;al (R-300) Separaci&oacute;n m&iacute;nima. Esta separaci&oacute;n <strong>no podr&aacute; ser inferior</strong> a la que se indique en la se&ntilde;al, <strong>excepto para adelantar</strong>. Si aparece sin indicaci&oacute;n de metros, recuerda que debe guardar la distancia de seguridad.</p>",
+      "style": "",
+      "readable": "Pregunta: En vías urbanas, si no pretende adelantar, ¿qué distancia de seguridad se debe mantener con el turismo que circula delante? Respuesta A: Aquella que permita que una motocicleta adelante con seguridad. Respuesta B: La que permita detenerse sin colisionar con el vehículo que va delante en caso de que frene bruscamente. Respuesta C: Siempre 50 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 90006565,
+      "pregunta": "En esta situación, usted no quiere <span title='rebasar, pasar, sobrepasar.'>adelantar</span> al camión. ¿Qué <span title='espacio, separación.'>distancia</span> debe dejar?",
+      "foto": 18553,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La <span title='espacio, separación.'>distancia</span> para que <span title='distinto.'>otro</span> <span title='automóvil, turismo, camión...'>vehículo</span> pueda adelantar.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='espacio, separación.'>distancia</span> de seguridad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "50 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Ser&aacute; suficiente mantener una <strong>distancia para no colisionar</strong>:</p>\r\n\r\n<ul>\r\n<li>En <strong>poblado</strong>.</li>\r\n<li>Donde est&eacute; <strong>prohibido adelantar</strong>.</li>\r\n<li>Donde hubiese <strong>m&aacute;s de un carril en el mismo sentido</strong>.</li>\r\n<li>Cuando la <strong>circulaci&oacute;n </strong>est&eacute; <strong>saturada</strong>.</li>\r\n<li>Cuando se <strong>tenga la intenci&oacute;n de adelantar</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>La separaci&oacute;n <strong>m&iacute;nima </strong>que se debe mantener puede indicarse con la se&ntilde;al (R-300) Separaci&oacute;n m&iacute;nima. Esta separaci&oacute;n <strong>no podr&aacute; ser inferior</strong> a la que se indique en la se&ntilde;al, <strong>excepto para adelantar</strong>. Si aparece sin indicaci&oacute;n de metros, recuerda que debe guardar la distancia de seguridad.</p>",
+      "style": "",
+      "readable": "Pregunta: En esta situación, usted no quiere adelantar al camión. ¿Qué distancia debe dejar? Respuesta A: La distancia para que otro vehículo pueda adelantar. Respuesta B: La distancia de seguridad. Respuesta C: 50 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 90007946,
+      "pregunta": "Conduce un <span title='vehículo para el transporte de mercancías.'>camión</span> de 3.000 kg de MMA. ¿Qué <span title='espacio, separación.'>distancia</span> debe <span title='abandonar, desistir.'>dejar</span> en este <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de carretera?",
+      "foto": 17064,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "50 metros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='espacio, separación.'>distancia</span> de seguridad.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La <span title='espacio, separación.'>distancia</span> que permita a otros vehículos adelantarme.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Ser&aacute; suficiente mantener una <strong>distancia para no colisionar</strong>:</p>\r\n\r\n<ul>\r\n<li>En <strong>poblado</strong>.</li>\r\n<li>Donde est&eacute; <strong>prohibido adelantar</strong>.</li>\r\n<li>Donde hubiese <strong>m&aacute;s de un carril en el mismo sentido</strong>.</li>\r\n<li>Cuando la <strong>circulaci&oacute;n </strong>est&eacute; <strong>saturada</strong>.</li>\r\n<li>Cuando se <strong>tenga la intenci&oacute;n de adelantar</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>La separaci&oacute;n <strong>m&iacute;nima </strong>que se debe mantener puede indicarse con la se&ntilde;al (R-300) Separaci&oacute;n m&iacute;nima. Esta separaci&oacute;n <strong>no podr&aacute; ser inferior</strong> a la que se indique en la se&ntilde;al, <strong>excepto para adelantar</strong>. Si aparece sin indicaci&oacute;n de metros, recuerda que debe guardar la distancia de seguridad.</p>",
+      "style": "",
+      "readable": "Pregunta: Conduce un camión de 3.000 kg de MMA. ¿Qué distancia debe dejar en este tramo de carretera? Respuesta A: 50 metros. Respuesta B: La distancia de seguridad. Respuesta C: La distancia que permita a otros vehículos adelantarme.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100057118,
+      "pregunta": "Si no pretende adelantar, ¿dónde no es <span title='hace falta.'>necesario</span> <span title='abandonar, desistir.'>dejar</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='adelante.'>delante</span> una <span title='distancia, espacio.'>separación</span> que permita <span title='formar parte de.'>ser</span> adelantando con <span title='control, protección.'>seguridad</span> por los vehículos que le sigan?",
+      "foto": 17020,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "En vías interurbanas donde no esté prohibido el adelantamiento.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En carreteras convencionales de un <span title='parte de la calzada.'>carril</span> por sentido.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En poblado.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Ser&aacute; suficiente mantener una <strong>distancia para no colisionar</strong>:</p>\r\n\r\n<ul>\r\n<li>En <strong>poblado</strong>.</li>\r\n<li>Donde est&eacute; <strong>prohibido adelantar</strong>.</li>\r\n<li>Donde hubiese <strong>m&aacute;s de un carril en el mismo sentido</strong>.</li>\r\n<li>Cuando la <strong>circulaci&oacute;n </strong>est&eacute; <strong>saturada</strong>.</li>\r\n<li>Cuando se <strong>tenga la intenci&oacute;n de adelantar</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>La separaci&oacute;n <strong>m&iacute;nima </strong>que se debe mantener puede indicarse con la se&ntilde;al (R-300) Separaci&oacute;n m&iacute;nima. Esta separaci&oacute;n <strong>no podr&aacute; ser inferior</strong> a la que se indique en la se&ntilde;al, <strong>excepto para adelantar</strong>. Si aparece sin indicaci&oacute;n de metros, recuerda que debe guardar la distancia de seguridad.</p>",
+      "style": "",
+      "readable": "Pregunta: Si no pretende adelantar, ¿dónde no es necesario dejar con el vehículo de delante una separación que permita ser adelantando con seguridad por los vehículos que le sigan? Respuesta A: En vías interurbanas donde no esté prohibido el adelantamiento. Respuesta B: En carreteras convencionales de un carril por sentido. Respuesta C: En poblado.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 90007681,
+      "pregunta": "¿En qué vías es obligatorio <span title='abandonar, desistir.'>dejar</span> la <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> que circula <span title='adelante.'>delante</span> para <span title='autorizar dejar hacer.'>permitir</span> que <span title='distinto.'>otro</span> pueda adelantar?",
+      "foto": 17890,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "En autopistas y autovías.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En carreteras con un <span title='parte de la calzada.'>carril</span> para cada sentido.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En vías interurbanas con dos o más carriles para cada sentido.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Ser&aacute; suficiente mantener una <strong>distancia para no colisionar</strong>:</p>\r\n\r\n<ul>\r\n<li>En <strong>poblado</strong>.</li>\r\n<li>Donde est&eacute; <strong>prohibido adelantar</strong>.</li>\r\n<li>Donde hubiese <strong>m&aacute;s de un carril en el mismo sentido</strong>.</li>\r\n<li>Cuando la <strong>circulaci&oacute;n </strong>est&eacute; <strong>saturada</strong>.</li>\r\n<li>Cuando se <strong>tenga la intenci&oacute;n de adelantar</strong>.</li>\r\n</ul>\r\n\r\n\r\n<p>La separaci&oacute;n <strong>m&iacute;nima </strong>que se debe mantener puede indicarse con la se&ntilde;al (R-300) Separaci&oacute;n m&iacute;nima. Esta separaci&oacute;n <strong>no podr&aacute; ser inferior</strong> a la que se indique en la se&ntilde;al, <strong>excepto para adelantar</strong>. Si aparece sin indicaci&oacute;n de metros, recuerda que debe guardar la distancia de seguridad.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿En qué vías es obligatorio dejar la distancia de seguridad con el vehículo que circula delante para permitir que otro pueda adelantar? Respuesta A: En autopistas y autovías. Respuesta B: En carreteras con un carril para cada sentido. Respuesta C: En vías interurbanas con dos o más carriles para cada sentido.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100021860,
+      "pregunta": "En un túnel, ¿qué <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> mínima debe <span title='conservar, sostener.'>mantener</span> el <span title='el que conduce el vehículo.'>conductor</span> de un <span title='coche.'>turismo</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='adelante.'>delante</span> si no pretende adelantar?",
+      "foto": 191194,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "5",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7.1 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "100 metros o un intervalo de 4 segundos.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "50 metros o un intervalo de 3 segundos.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "200 metros o un intervalo de 10 segundos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Cuando no pretenda adelantar, se mantendr&aacute; una distancia de seguridad con el veh&iacute;culo precedente de <strong> al menos 100 metros o</strong>, un intervalo m&iacute;nimo de <strong> 4 segundos</strong>.<br><br>Para los veh&iacute;culos con <strong> m&aacute;s de 3.500 kg de MMA</strong> esta distancia de seguridad ser&aacute; de <strong> al menos 150 metros</strong> o, un intervalo m&iacute;nimo de <strong> 6 segundos&nbsp;</strong>y<strong> deber&aacute;n mantener </strong>con el veh&iacute;culo precedente la visi&oacute;n de<strong> tres galones.&nbsp;</strong></p>",
+      "style": "",
+      "readable": "Pregunta: En un túnel, ¿qué distancia de seguridad mínima debe mantener el conductor de un turismo con el vehículo de delante si no pretende adelantar? Respuesta A: 100 metros o un intervalo de 4 segundos. Respuesta B: 50 metros o un intervalo de 3 segundos. Respuesta C: 200 metros o un intervalo de 10 segundos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100056012,
+      "pregunta": "Si circula por un <span title='paso subterráneo.'>túnel</span> con un <span title='grupo.'>conjunto</span> de vehículos de menos de 3.500 kg de MMA, ¿qué <span title='distancia, espacio.'>separación</span> debe de <span title='abandonar, desistir.'>dejar</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='adelante.'>delante</span> si no pretende adelantar?  ",
+      "foto": 191195,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "5",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7.1 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Al menos 150 metros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Al menos 100 metros.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Al menos 50 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Cuando no pretenda adelantar, se mantendr&aacute; una distancia de seguridad con el veh&iacute;culo precedente de <strong> al menos 100 metros o</strong>, un intervalo m&iacute;nimo de <strong> 4 segundos</strong>.<br><br>Para los veh&iacute;culos con <strong> m&aacute;s de 3.500 kg de MMA</strong> esta distancia de seguridad ser&aacute; de <strong> al menos 150 metros</strong> o, un intervalo m&iacute;nimo de <strong> 6 segundos&nbsp;</strong>y<strong> deber&aacute;n mantener </strong>con el veh&iacute;culo precedente la visi&oacute;n de<strong> tres galones.&nbsp;</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Si circula por un túnel con un conjunto de vehículos de menos de 3.500 kg de MMA, ¿qué separación debe de dejar con el vehículo de delante si no pretende adelantar?   Respuesta A: Al menos 150 metros. Respuesta B: Al menos 100 metros. Respuesta C: Al menos 50 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 6727,
+      "pregunta": "En un <span title='paso subterráneo.'>túnel</span> con un <span title='parte de la calzada.'>carril</span> para cada sentido, ¿qué <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> mínima debe <span title='abandonar, desistir.'>dejar</span> el <span title='el que conduce el vehículo.'>conductor</span> de un <span title='coche.'>turismo</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='adelante.'>delante</span> si no pretende adelantar?",
+      "foto": 17106,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "5",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7.1 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "200 metros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "100 metros.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "50 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Cuando no pretenda adelantar, se mantendr&aacute; una distancia de seguridad con el veh&iacute;culo precedente de <strong> al menos 100 metros o</strong>, un intervalo m&iacute;nimo de <strong> 4 segundos</strong>.<br><br>Para los veh&iacute;culos con <strong> m&aacute;s de 3.500 kg de MMA</strong> esta distancia de seguridad ser&aacute; de <strong> al menos 150 metros</strong> o, un intervalo m&iacute;nimo de <strong> 6 segundos&nbsp;</strong>y<strong> deber&aacute;n mantener </strong>con el veh&iacute;culo precedente la visi&oacute;n de<strong> tres galones.&nbsp;</strong></p>",
+      "style": "",
+      "readable": "Pregunta: En un túnel con un carril para cada sentido, ¿qué distancia de seguridad mínima debe dejar el conductor de un turismo con el vehículo de delante si no pretende adelantar? Respuesta A: 200 metros. Respuesta B: 100 metros. Respuesta C: 50 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 90010040,
+      "pregunta": "En un túnel, el <span title='el que conduce el vehículo.'>conductor</span> de una motocicleta, ¿qué <span title='espacio, separación.'>distancia</span> debe <span title='abandonar, desistir.'>dejar</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> de <span title='adelante.'>delante</span> en <span title='ocasión, situación, circunstancia.'>caso</span> de que no pretenda adelantarlo?",
+      "foto": 17106,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "5",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7.1 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Al menos, 150 metros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Al menos, 50 metros.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Al menos, 100 metros.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Cuando no pretenda adelantar, se mantendr&aacute; una distancia de seguridad con el veh&iacute;culo precedente de <strong> al menos 100 metros o</strong>, un intervalo m&iacute;nimo de <strong> 4 segundos</strong>.<br><br>Para los veh&iacute;culos con <strong> m&aacute;s de 3.500 kg de MMA</strong> esta distancia de seguridad ser&aacute; de <strong> al menos 150 metros</strong> o, un intervalo m&iacute;nimo de <strong> 6 segundos&nbsp;</strong>y<strong> deber&aacute;n mantener </strong>con el veh&iacute;culo precedente la visi&oacute;n de<strong> tres galones.&nbsp;</strong></p>",
+      "style": "",
+      "readable": "Pregunta: En un túnel, el conductor de una motocicleta, ¿qué distancia debe dejar con el vehículo de delante en caso de que no pretenda adelantarlo? Respuesta A: Al menos, 150 metros. Respuesta B: Al menos, 50 metros. Respuesta C: Al menos, 100 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100020430,
+      "pregunta": "Conduce un <span title='vehículo para el transporte de mercancías.'>camión</span> de MMA <span title='menor, bajo.'>inferior</span> a 3.500 kg por el <span title='interno.'>interior</span> de un <span title='paso subterráneo.'>túnel</span> en el que está prohibido adelantar, ¿qué <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> debe <span title='conservar, sostener.'>mantener</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> que circula delante?",
+      "foto": 190957,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "5",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7.1 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Al menos 100 metros.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Al menos 50 metros.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Al menos 150 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Cuando no pretenda adelantar, se mantendr&aacute; una distancia de seguridad con el veh&iacute;culo precedente de <strong> al menos 100 metros o</strong>, un intervalo m&iacute;nimo de <strong> 4 segundos</strong>.<br><br>Para los veh&iacute;culos con <strong> m&aacute;s de 3.500 kg de MMA</strong> esta distancia de seguridad ser&aacute; de <strong> al menos 150 metros</strong> o, un intervalo m&iacute;nimo de <strong> 6 segundos&nbsp;</strong>y<strong> deber&aacute;n mantener </strong>con el veh&iacute;culo precedente la visi&oacute;n de<strong> tres galones.&nbsp;</strong></p>",
+      "style": "",
+      "readable": "Pregunta: Conduce un camión de MMA inferior a 3.500 kg por el interior de un túnel en el que está prohibido adelantar, ¿qué distancia de seguridad debe mantener con el vehículo que circula delante? Respuesta A: Al menos 100 metros. Respuesta B: Al menos 50 metros. Respuesta C: Al menos 150 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    },
+    {
+      "preguntaCodigo": 100057283,
+      "pregunta": "En el <span title='paso subterráneo.'>túnel</span> de la imagen, si no pretende adelantar, ¿qué <span title='espacio, separación.'>distancia</span> de <span title='control, protección.'>seguridad</span> debe <span title='conservar, sostener.'>mantener</span> con el <span title='automóvil, turismo, camión...'>vehículo</span> de delante?",
+      "foto": 1190954,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "01",
+      "mm_subMenu": "02",
+      "mm_punto": "19",
+      "mm_subPunto": "",
+      "mm_separador": "5",
+      "libro": 3,
+      "tema": 1,
+      "capitulo": 2,
+      "refLibro": "TC 1.2-7.1 (1-2.7)",
+      "refLibroRed": "1-2.7",
+      "video_Preg": "tntp0219",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "147596296",
+      "refLibroPubli": "tc-1-2",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "100 metros, como mínimo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La que permita una <span title='claridad.'>visibilidad</span> suficiente.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "200 metros, como mínimo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/147596296/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=736c03676ff46c36f1051c2cacf186c3baa0e577940c1c6900c7eb2b1bf6015c",
+      "daily_Preg": "kgFvyhwYhXtPOyDZ9B6",
+      "bunny_Preg": "4e0e0a3b-c5d0-4664-9579-bc302307d36f",
+      "texts": "<p>Cuando no pretenda adelantar, se mantendr&aacute; una distancia de seguridad con el veh&iacute;culo precedente de <strong> al menos 100 metros o</strong>, un intervalo m&iacute;nimo de <strong> 4 segundos</strong>.<br><br>Para los veh&iacute;culos con <strong> m&aacute;s de 3.500 kg de MMA</strong> esta distancia de seguridad ser&aacute; de <strong> al menos 150 metros</strong> o, un intervalo m&iacute;nimo de <strong> 6 segundos&nbsp;</strong>y<strong> deber&aacute;n mantener </strong>con el veh&iacute;culo precedente la visi&oacute;n de<strong> tres galones.&nbsp;</strong></p>",
+      "style": "",
+      "readable": "Pregunta: En el túnel de la imagen, si no pretende adelantar, ¿qué distancia de seguridad debe mantener con el vehículo de delante? Respuesta A: 100 metros, como mínimo. Respuesta B: La que permita una visibilidad suficiente. Respuesta C: 200 metros, como mínimo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-1-2/?v=5_1788332752"
+    }
+  ],
+  "next_tests": [
+    10301,
+    10401,
+    10402
+  ],
+  "numTest": "10205"
+}

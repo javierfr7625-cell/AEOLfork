@@ -1,0 +1,1454 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "30702"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 100055984,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 16275,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "01",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Entrada a una <span title='tipo de carretera con dos calzadas.'>autopista</span> o a un <span title='tramo que se desvía.'>ramal</span> que conduce a ella.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Entrada a una <span title='tipo de carretera con dos calzadas.'>autovía</span> o a un <span title='tramo que se desvía.'>ramal</span> que conduce a ella.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Salida de autopista.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-1<br><strong>AUTOPISTA </strong><br><br>Indica el principio de una autopista y, por tanto, el lugar a partir del cual se aplican las reglas especiales de circulaci&oacute;n en este tipo de v&iacute;a. Puede indicar tambi&eacute;n el ramal de un nudo que conduce a una autopista.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Entrada a una autopista o a un ramal que conduce a ella. Respuesta B: Entrada a una autovía o a un ramal que conduce a ella. Respuesta C: Salida de autopista.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 90006688,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica el <span title='inicio, comienzo.'>principio</span> de...",
+      "foto": 1192215,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "03",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "una autopista.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "una autovía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> reservada a la <span title='movimiento.'>circulación</span> de automóviles.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-3<br><strong>V&Iacute;A RESERVADA PARA AUTOM&Oacute;VILES </strong><br><br>Indica el principio de una v&iacute;a reservada a la circulaci&oacute;n de autom&oacute;viles.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica el principio de... Respuesta A: una autopista. Respuesta B: una autovía. Respuesta C: una vía reservada a la circulación de automóviles.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 320824,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica...",
+      "foto": 190378,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "05",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "el <span title='último.'>final</span> de una autovía.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "el <span title='inicio, comienzo.'>principio</span> de una autovía.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "que se circula por un <span title='parte de la calzada.'>carril</span> que conduce a una autovía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-2 a<br><strong>FIN DE AUTOV&Iacute;A </strong><br><br>Indica el final de una autov&iacute;a.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica... Respuesta A: el final de una autovía. Respuesta B: el principio de una autovía. Respuesta C: que se circula por un carril que conduce a una autovía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 825484,
+      "pregunta": "Esta señal, ¿puede <span title='decir, señalar.'>indicar</span> el <span title='inicio, comienzo.'>principio</span> de un <span title='cruce.'>paso</span> inferior?",
+      "foto": 16255,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "07",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "No, indica únicamente el <span title='inicio, comienzo.'>principio</span> de un túnel.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, y <span title='además.'>también</span> el <span title='inicio, comienzo.'>principio</span> de un <span title='paso subterráneo.'>túnel</span> o de un <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> equiparado a <span title='paso subterráneo.'>túnel</span>.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "No, indica el <span title='último.'>final</span> de un <span title='paso subterráneo.'>túnel</span> o <span title='cruce.'>paso</span> inferior.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-5<br><strong>T&Uacute;NEL </strong><br><br>Indica el principio y eventualmente el nombre de un t&uacute;nel, de un paso inferior o de un tramo de v&iacute;a equiparado a t&uacute;nel. Podr&aacute; llevar en su parte inferior la indicaci&oacute;n de la longitud del t&uacute;nel en metros.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal, ¿puede indicar el principio de un paso inferior? Respuesta A: No, indica únicamente el principio de un túnel. Respuesta B: Sí, y también el principio de un túnel o de un tramo equiparado a túnel. Respuesta C: No, indica el final de un túnel o paso inferior.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 321072,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1194132,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "07",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "TNTP1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El inicio de un <span title='paso subterráneo.'>túnel</span> o <span title='cruce.'>paso</span> inferior.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='deber.'>obligación</span> de <span title='arrancar.'>encender</span> las luces de cruce.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de una obra histórica o artística declarada monumento.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-5<br><strong>T&Uacute;NEL </strong><br><br>Indica el principio y eventualmente el nombre de un t&uacute;nel, de un paso inferior o de un tramo de v&iacute;a equiparado a t&uacute;nel. Podr&aacute; llevar en su parte inferior la indicaci&oacute;n de la longitud del t&uacute;nel en metros.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: El inicio de un túnel o paso inferior. Respuesta B: La obligación de encender las luces de cruce. Respuesta C: La situación de una obra histórica o artística declarada monumento.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 320230,
+      "pregunta": "Esta señal, ¿qué indica?",
+      "foto": 190344,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "09",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "La <span title='rapidez, celeridad.'>velocidad</span> máxima que se aconseja no sobrepasar, aunque las circunstancias meteorológicas sean favorables.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "La <span title='rapidez, celeridad.'>velocidad</span> mínima a la que debemos circular.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "La <span title='rapidez, celeridad.'>velocidad</span> máxima a la que podemos circular.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-7<br><strong>VELOCIDAD M&Aacute;XIMA ACONSEJADA&nbsp;</strong><br><br>Recomienda una velocidad de circulaci&oacute;n, en kil&oacute;metros por hora, que se aconseja no sobrepasar aunque las condiciones meteorol&oacute;gicas y ambientales de la v&iacute;a y de la circulaci&oacute;n sean favorables. Cuando est&aacute; colocada bajo una se&ntilde;al de advertencia de peligro, la recomendaci&oacute;n se refiere al tramo en que dicho peligro subsista.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal, ¿qué indica? Respuesta A: La velocidad máxima que se aconseja no sobrepasar, aunque las circunstancias meteorológicas sean favorables. Respuesta B: La velocidad mínima a la que debemos circular. Respuesta C: La velocidad máxima a la que podemos circular.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100010897,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 1194674,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "09",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Aconseja no <span title='redondo.'>circular</span> a más de 80 km/h.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Obliga a <span title='abandonar, desistir.'>dejar</span> una <span title='espacio, separación.'>distancia</span> de 80 metros con el <span title='automóvil, turismo, camión...'>vehículo</span> que circula delante.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Obliga a <span title='redondo.'>circular</span> a 80 km/h.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-7<br><strong>VELOCIDAD M&Aacute;XIMA ACONSEJADA&nbsp;</strong><br><br>Recomienda una velocidad de circulaci&oacute;n, en kil&oacute;metros por hora, que se aconseja no sobrepasar aunque las condiciones meteorol&oacute;gicas y ambientales de la v&iacute;a y de la circulaci&oacute;n sean favorables. Cuando est&aacute; colocada bajo una se&ntilde;al de advertencia de peligro, la recomendaci&oacute;n se refiere al tramo en que dicho peligro subsista.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Aconseja no circular a más de 80 km/h. Respuesta B: Obliga a dejar una distancia de 80 metros con el vehículo que circula delante. Respuesta C: Obliga a circular a 80 km/h.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 320936,
+      "pregunta": "Esta <span title='signo.'>señal</span> significa intervalo...",
+      "foto": 16312,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "11",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "aconsejado de velocidades, <span title='en todos los casos o situaciones.'>siempre</span> que las condiciones sean favorables.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "aconsejado de velocidades, aunque las condiciones sean desfavorables.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "obligatorio de velocidades, <span title='en todos los casos o situaciones.'>siempre</span> que las condiciones sean favorables.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-9<br><strong>INTERVALO ACONSEJADO DE VELOCIDADES </strong><br><br>Recomienda mantener la velocidad entre los valores indicados, siempre que las condiciones meteorol&oacute;gicas y ambientales de la v&iacute;a y de la circulaci&oacute;n sean favorables. Cuando est&aacute; colocada debajo de una se&ntilde;al de advertencia de peligro, la recomendaci&oacute;n termina cuando se acaba el peligro.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal significa intervalo... Respuesta A: aconsejado de velocidades, siempre que las condiciones sean favorables. Respuesta B: aconsejado de velocidades, aunque las condiciones sean desfavorables. Respuesta C: obligatorio de velocidades, siempre que las condiciones sean favorables.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 90005500,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica...",
+      "foto": 16305,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "13",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "que se permite la <span title='movimiento.'>circulación</span> en paralelo.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='acceso.'>entrada</span> a una <span title='tipo de carretera con dos calzadas.'>autopista</span> o <span title='tipo de carretera con dos calzadas.'>autovía</span> de dos carriles.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "una <span title='zona por donde circulan los vehículos.'>calzada</span> de <span title='orientación dentro de una dirección.'>sentido</span> <span title='solo.'>único</span> y dos carriles.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p class=\"MsoNormal\">S-11</p>\r\n<p class=\"MsoNormal\"><strong>CALZADA DE UN CARRIL DE SENTIDO &Uacute;NICO</strong></p>\r\n<p class=\"MsoNormal\"><strong>&nbsp;</strong></p>\r\n<p class=\"MsoNormal\">Indica que en la calzada de un carril que se prolonga en la direcci&oacute;n de la flecha los veh&iacute;culos deben circular en el sentido indicado por esta, y que est&aacute; prohibida la circulaci&oacute;n en sentido contrario.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">S-11a</p>\r\n<p class=\"MsoNormal\"><strong>CALZADA DE DOS CARRILES DE SENTIDO &Uacute;NICO</strong></p>\r\n<p class=\"MsoNormal\"><strong>&nbsp;</strong></p>\r\n<p class=\"MsoNormal\">Indica que en la calzada de dos carriles que se prolonga en la direcci&oacute;n de las flechas los veh&iacute;culos deben circular en el sentido indicado por estas, y que est&aacute; prohibida la circulaci&oacute;n en sentido contrario.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">S-11b</p>\r\n<p class=\"MsoNormal\"><strong>CALZADA DE TRES CARRILES DE SENTIDO &Uacute;NICO</strong></p>\r\n<p class=\"MsoNormal\"><strong>&nbsp;</strong></p>\r\n<p class=\"MsoNormal\">Indica que en la calzada de tres carriles que se prolonga en la direcci&oacute;n de las flechas los veh&iacute;culos deben circular en el sentido indicado por estas, y que est&aacute; prohibida la circulaci&oacute;n en sentido contrario. En caso de mayor n&uacute;mero de carriles el n&uacute;mero de flechas se adaptar&aacute; a los mismos.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica... Respuesta A: que se permite la circulación en paralelo. Respuesta B: la entrada a una autopista o autovía de dos carriles. Respuesta C: una calzada de sentido único y dos carriles.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 320304,
+      "pregunta": "¿Qué significa esta señal?",
+      "foto": 16304,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "13",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Calzada con tres carriles en la que está prohibido el <span title='movimiento, traslado.'>desplazamiento</span> lateral.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Calzada con tres carriles en la que está prohibido el cambio de dirección.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Calzada de <span title='orientación dentro de una dirección.'>sentido</span> <span title='solo.'>único</span> con tres carriles.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p class=\"MsoNormal\">S-11</p>\r\n<p class=\"MsoNormal\"><strong>CALZADA DE UN CARRIL DE SENTIDO &Uacute;NICO</strong></p>\r\n<p class=\"MsoNormal\"><strong>&nbsp;</strong></p>\r\n<p class=\"MsoNormal\">Indica que en la calzada de un carril que se prolonga en la direcci&oacute;n de la flecha los veh&iacute;culos deben circular en el sentido indicado por esta, y que est&aacute; prohibida la circulaci&oacute;n en sentido contrario.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">S-11a</p>\r\n<p class=\"MsoNormal\"><strong>CALZADA DE DOS CARRILES DE SENTIDO &Uacute;NICO</strong></p>\r\n<p class=\"MsoNormal\"><strong>&nbsp;</strong></p>\r\n<p class=\"MsoNormal\">Indica que en la calzada de dos carriles que se prolonga en la direcci&oacute;n de las flechas los veh&iacute;culos deben circular en el sentido indicado por estas, y que est&aacute; prohibida la circulaci&oacute;n en sentido contrario.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">S-11b</p>\r\n<p class=\"MsoNormal\"><strong>CALZADA DE TRES CARRILES DE SENTIDO &Uacute;NICO</strong></p>\r\n<p class=\"MsoNormal\"><strong>&nbsp;</strong></p>\r\n<p class=\"MsoNormal\">Indica que en la calzada de tres carriles que se prolonga en la direcci&oacute;n de las flechas los veh&iacute;culos deben circular en el sentido indicado por estas, y que est&aacute; prohibida la circulaci&oacute;n en sentido contrario. En caso de mayor n&uacute;mero de carriles el n&uacute;mero de flechas se adaptar&aacute; a los mismos.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué significa esta señal? Respuesta A: Calzada con tres carriles en la que está prohibido el desplazamiento lateral. Respuesta B: Calzada con tres carriles en la que está prohibido el cambio de dirección. Respuesta C: Calzada de sentido único con tres carriles.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 887607,
+      "pregunta": "La <span title='signo.'>señal</span> indica que...",
+      "foto": 16301,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "13",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "no puede desplazarse lateralmente ni a la <span title='diestra.'>derecha</span> ni a la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "debe <span title='redondo.'>circular</span> en el <span title='orientación dentro de una dirección.'>sentido</span> indicado por la flecha, <span title='ahora.'>ya</span> que es una <span title='zona por donde circulan los vehículos.'>calzada</span> de <span title='orientación dentro de una dirección.'>sentido</span> único.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "está prohibido el cambio de dirección.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p class=\"MsoNormal\">S-11</p>\r\n<p class=\"MsoNormal\"><strong>CALZADA DE UN CARRIL DE SENTIDO &Uacute;NICO</strong></p>\r\n<p class=\"MsoNormal\"><strong>&nbsp;</strong></p>\r\n<p class=\"MsoNormal\">Indica que en la calzada de un carril que se prolonga en la direcci&oacute;n de la flecha los veh&iacute;culos deben circular en el sentido indicado por esta, y que est&aacute; prohibida la circulaci&oacute;n en sentido contrario.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">S-11a</p>\r\n<p class=\"MsoNormal\"><strong>CALZADA DE DOS CARRILES DE SENTIDO &Uacute;NICO</strong></p>\r\n<p class=\"MsoNormal\"><strong>&nbsp;</strong></p>\r\n<p class=\"MsoNormal\">Indica que en la calzada de dos carriles que se prolonga en la direcci&oacute;n de las flechas los veh&iacute;culos deben circular en el sentido indicado por estas, y que est&aacute; prohibida la circulaci&oacute;n en sentido contrario.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">S-11b</p>\r\n<p class=\"MsoNormal\"><strong>CALZADA DE TRES CARRILES DE SENTIDO &Uacute;NICO</strong></p>\r\n<p class=\"MsoNormal\"><strong>&nbsp;</strong></p>\r\n<p class=\"MsoNormal\">Indica que en la calzada de tres carriles que se prolonga en la direcci&oacute;n de las flechas los veh&iacute;culos deben circular en el sentido indicado por estas, y que est&aacute; prohibida la circulaci&oacute;n en sentido contrario. En caso de mayor n&uacute;mero de carriles el n&uacute;mero de flechas se adaptar&aacute; a los mismos.</p>",
+      "style": "",
+      "readable": "Pregunta: La señal indica que... Respuesta A: no puede desplazarse lateralmente ni a la derecha ni a la izquierda. Respuesta B: debe circular en el sentido indicado por la flecha, ya que es una calzada de sentido único. Respuesta C: está prohibido el cambio de dirección.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 8509282,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica...",
+      "foto": 16300,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "15",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "la <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de un <span title='cruce.'>paso</span> elevado para peatones.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de un <span title='cruce.'>paso</span> para peatones.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "un <span title='vía sin pavimentar.'>camino</span> <span title='acotado, guardado, dedicado.'>reservado</span> para peatones.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-13<br><strong>SITUACI&Oacute;N DE UN PASO PARA PEATONES </strong><br><br>Indica la situaci&oacute;n de un paso para peatones.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica... Respuesta A: la situación de un paso elevado para peatones. Respuesta B: la situación de un paso para peatones. Respuesta C: un camino reservado para peatones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 826503,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 16279,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "17",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Próxima <span title='zona por donde circulan los vehículos.'>calzada</span> sin salida a la izquierda.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Próximo <span title='estacionamiento.'>aparcamiento</span> en <span title='pila recargable.'>batería</span> a la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Próxima estación de servicio a la izquierda.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p class=\"MsoNormal\">S-15a</p>\r\n<p class=\"MsoNormal\"><strong>CALZADA SIN SALIDA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Indica que la calzada que figura en la se&ntilde;al con un recuadro en rojo no tiene salida.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">S-15b</p>\r\n<p class=\"MsoNormal\"><strong>PRESE&Ntilde;ALIZACI&Oacute;N DE CALZADA SIN SALIDA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Indica que la calzada que figura en la se&ntilde;al con un recuadro en rojo no tiene salida. Se podr&aacute; utilizar la figura sim&eacute;trica para adaptarse al trazado real.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">S-15c</p>\r\n<p class=\"MsoNormal\"><strong>PRESE&Ntilde;ALIZACI&Oacute;N DE CALZADA SIN SALIDA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Indica que la calzada que figura en la se&ntilde;al con un recuadro en rojo no tiene salida. Se podr&aacute; utilizar la figura sim&eacute;trica para adaptarse al trazado real.</p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">S-15d</p>\r\n<p class=\"MsoNormal\"><strong>PRESE&Ntilde;ALIZACI&Oacute;N DE CALZADA SIN SALIDA</strong></p>\r\n<p class=\"MsoNormal\">&nbsp;</p>\r\n<p class=\"MsoNormal\">Indica que la calzada que figura en la se&ntilde;al con un recuadro en rojo no tiene salida.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Próxima calzada sin salida a la izquierda. Respuesta B: Próximo aparcamiento en batería a la izquierda. Respuesta C: Próxima estación de servicio a la izquierda.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 320343,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 16287,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "18",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Salida de la <span title='tipo de carretera con dos calzadas.'>autopista</span> o autovía.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Salida a la <span title='diestra.'>derecha</span> con bandas sonoras.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Zona para detener un <span title='automóvil, turismo, camión...'>vehículo</span> en <span title='ocasión, situación, circunstancia.'>caso</span> de <span title='error, equivocación.'>fallo</span> de los frenos.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-16<br><strong>ZONA DE FRENADO DE EMERGENCIA </strong><br><br>Indica la situaci&oacute;n de una zona de escape de la calzada acondicionada para que un veh&iacute;culo pueda ser detenido en caso de fallo de su sistema de frenado.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Salida de la autopista o autovía. Respuesta B: Salida a la derecha con bandas sonoras. Respuesta C: Zona para detener un vehículo en caso de fallo de los frenos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 320499,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica...",
+      "foto": 16248,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "21",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "un <span title='parte de la calzada.'>carril</span> reservado <span title='especialmente.'>exclusivamente</span> a la <span title='movimiento.'>circulación</span> de autobuses.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "un <span title='parte de la calzada.'>carril</span> <span title='acotado, guardado, dedicado.'>reservado</span> a la <span title='movimiento.'>circulación</span> de autobuses y taxis.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "el <span title='sitio, espacio, paraje.'>lugar</span> <span title='acotado, guardado, dedicado.'>reservado</span> para <span title='inmovilización.'>parada</span> de autobuses.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-19<br><strong>PARADA DE AUTOBUSES </strong><br><br>Indica el lugar reservado para parada de autobuses.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica... Respuesta A: un carril reservado exclusivamente a la circulación de autobuses. Respuesta B: un carril reservado a la circulación de autobuses y taxis. Respuesta C: el lugar reservado para parada de autobuses.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 826469,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 16295,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "30",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Cambio de <span title='orientación dentro de una dirección.'>sentido</span> a distinto <span title='altura, cantidad.'>nivel</span> a 300 metros.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Cambio de <span title='orientación dentro de una dirección.'>sentido</span> al mismo <span title='altura, cantidad.'>nivel</span> a 300 metros.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Cambio de <span title='orientación, destino.'>dirección</span> al mismo <span title='altura, cantidad.'>nivel</span> a 300 metros.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-22<br><strong>CAMBIO DE SENTIDO AL MISMO NIVEL </strong><br><br>Indica la proximidad de un lugar en el que se puede efectuar un cambio de sentido al mismo nivel.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Cambio de sentido a distinto nivel a 300 metros. Respuesta B: Cambio de sentido al mismo nivel a 300 metros. Respuesta C: Cambio de dirección al mismo nivel a 300 metros.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 320287,
+      "pregunta": "Esta <span title='signo.'>señal</span> indica que...",
+      "foto": 16296,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "31",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "próximamente existe una <span title='acceso.'>entrada</span> a una autopista.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "hay una salida a <span title='atravesar.'>través</span> de la cual podrá hacerse un cambio de <span title='orientación dentro de una dirección.'>sentido</span> a distinto nivel.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "existe un túnel.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-25<br><strong>CAMBIO DE SENTIDO A DISTINTO NIVEL </strong><br><br>Indica la proximidad de una salida a trav&eacute;s de la cual se puede efectuar un cambio de sentido a distinto nivel.</p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal indica que... Respuesta A: próximamente existe una entrada a una autopista. Respuesta B: hay una salida a través de la cual podrá hacerse un cambio de sentido a distinto nivel. Respuesta C: existe un túnel.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 321348,
+      "pregunta": "¿Dónde se puede <span title='hallar, descubrir.'>encontrar</span> esta señal?",
+      "foto": 15471,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "32",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "En autopistas o autovías.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "En carreteras convencionales.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "En cualquier <span title='clase, modelo.'>tipo</span> de vía.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-26 a - b - c<br><strong>PANEL DE APROXIMACI&Oacute;N A SALIDA </strong><br><br>Indica, en una autopista o en una autov&iacute;a, que la pr&oacute;xima salida est&aacute; situada aproximadamente a 300 m, 200 m y 100 m respectivamente.</p>\r\n\r\n<p>Si la salida fuera por la izquierda la diagonal ser&iacute;a descendente de izquierda a derecha y la se&ntilde;al se situar&iacute;a a la izquierda de la calzada.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Dónde se puede encontrar esta señal? Respuesta A: En autopistas o autovías. Respuesta B: En carreteras convencionales. Respuesta C: En cualquier tipo de vía.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100057599,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 16308,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "32",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que a 200 metros <span title='existe.'>hay</span> una salida.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que a 200 metros <span title='existe.'>hay</span> una entrada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que a 200 metros <span title='existe.'>hay</span> una salida o una entrada.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-26 a - b - c<br><strong>PANEL DE APROXIMACI&Oacute;N A SALIDA </strong><br><br>Indica, en una autopista o en una autov&iacute;a, que la pr&oacute;xima salida est&aacute; situada aproximadamente a 300 m, 200 m y 100 m respectivamente.</p>\r\n\r\n<p>Si la salida fuera por la izquierda la diagonal ser&iacute;a descendente de izquierda a derecha y la se&ntilde;al se situar&iacute;a a la izquierda de la calzada.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Que a 200 metros hay una salida. Respuesta B: Que a 200 metros hay una entrada. Respuesta C: Que a 200 metros hay una salida o una entrada.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 7056,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 1194418,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "34",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "TNTP1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Fin de <span title='espacio, lugar.'>zona</span> peatonal.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Fin de <span title='espacio, lugar.'>zona</span> de estacionamiento.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Fin de <span title='espacio, lugar.'>zona</span> de estancia y juego.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-29 <br><strong>FIN DE ZONA DE ESTANCIA Y JUEGO</strong></p>\r\n\r\n<p>Indica que se aplican de nuevo las normas generales de circulaci&oacute;n.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Fin de zona peatonal. Respuesta B: Fin de zona de estacionamiento. Respuesta C: Fin de zona de estancia y juego.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 90007682,
+      "pregunta": "Esta <span title='signo.'>señal</span> situada <span title='encima.'>sobre</span> un <span title='parte de la calzada.'>carril</span> de un puesto de peaje indica que en él...",
+      "foto": 16929,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "37",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "es obligatorio el pago del peaje mediante el <span title='mecanismo.'>sistema</span> de peaje dinámico o telepeaje.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "sólo se puede abonar el peaje mediante tarjeta.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "se puede pagar mediante el <span title='mecanismo.'>sistema</span> de peaje dinámico o telepeaje.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-32<br><strong>TELEPEAJE </strong><br><br>Indica que el veh&iacute;culo que circule por el carril o carriles as&iacute; se&ntilde;alizados, adem&aacute;s de por otros medios, puede efectuar el pago del peaje mediante el sistema de peaje din&aacute;mico o telepeaje, siempre que est&eacute; provisto del medio t&eacute;cnico que posibilite su uso.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: Esta señal situada sobre un carril de un puesto de peaje indica que en él... Respuesta A: es obligatorio el pago del peaje mediante el sistema de peaje dinámico o telepeaje. Respuesta B: sólo se puede abonar el peaje mediante tarjeta. Respuesta C: se puede pagar mediante el sistema de peaje dinámico o telepeaje.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 6177,
+      "pregunta": "¿De qué <span title='riesgo.'>peligro</span> advierte la <span title='conjunto de señales.'>señalización</span> de la imagen?",
+      "foto": 1195888,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "38",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "De la <span title='existencia, estancia.'>presencia</span> de un <span title='parte de la calzada.'>carril</span> bici que transcurre <span title='seguido, inmediato, cercano, próximo, colindante, fronterizo.'>contiguo</span> a la <span title='zona por donde circulan los vehículos.'>calzada</span> o al arcén.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "De la <span title='existencia, estancia.'>presencia</span> de una <span title='calzada, camino, carretera, calle, ruta.'>vía</span> para peatones y ciclos segregada del <span title='circulación.'>tráfico</span> motorizado.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "De la <span title='existencia, estancia.'>presencia</span> de un <span title='parte de la calzada.'>carril</span> compartido por vehículos a <span title='el que genera la fuerza del vehículo.'>motor</span> y ciclos.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-33<br><strong>SENDA CICLOPEATONAL</strong><br><br>Indica la existencia de una v&iacute;a para peatones, ciclos y, en su caso, VMP, segregada del tr&aacute;fico motorizado, y que discurre habitualmente por espacios abiertos, parques, jardines o bosques, si bien fuera de poblado puede discurrir tambi&eacute;n paralela a la carretera. En presencia de personas caminando, los ciclos y, en su caso, los VMP deber&aacute;n reducir su velocidad para garantizar la seguridad y la convivencia. Asimismo, las personas viandantes facilitar&aacute;n el paso de los ciclos y, en su caso, los VMP.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿De qué peligro advierte la señalización de la imagen? Respuesta A: De la presencia de un carril bici que transcurre contiguo a la calzada o al arcén. Respuesta B: De la presencia de una vía para peatones y ciclos segregada del tráfico motorizado. Respuesta C: De la presencia de un carril compartido por vehículos a motor y ciclos.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 881955,
+      "pregunta": "¿Qué indica la señal?",
+      "foto": 16311,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "41",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Precaución, <span title='paso subterráneo.'>túnel</span> o <span title='trozo, trayecto corto, trecho, espacio.'>tramo</span> de escasa visibilidad.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Fin de <span title='deber.'>obligación</span> de <span title='iluminación, luz.'>alumbrado</span> de corto alcance.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Alumbrado de corto <span title='choque por detrás.'>alcance</span> obligatorio.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-24<br><strong>FIN DE OBLIGACI&Oacute;N DE ALUMBRADO DE CORTO ALCANCE (CRUCE) </strong><br><br>Indica el final de un tramo en el que es obligatorio el alumbrado al menos de cruce o corto alcance y recuerda la posibilidad de prescindir de este, siempre que no venga impuesto por circunstancias de visibilidad, horario o iluminaci&oacute;n de la v&iacute;a.<br><br></p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica la señal? Respuesta A: Precaución, túnel o tramo de escasa visibilidad. Respuesta B: Fin de obligación de alumbrado de corto alcance. Respuesta C: Alumbrado de corto alcance obligatorio.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 7019,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195456,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "48",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='inicio, comienzo.'>principio</span> de una <span title='vía interurbana.'>carretera</span> 2+1.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='último.'>final</span> de una <span title='vía interurbana.'>carretera</span> 2+1.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='último.'>final</span> de una <span title='vía interurbana.'>carretera</span> multicarril.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p><strong>S-2c</strong><br><strong>FIN DE CARRETERA 2+1</strong></p>\r\n\r\n<p>Indica el final de una carretera 2+1</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: El principio de una carretera 2+1. Respuesta B: El final de una carretera 2+1. Respuesta C: El final de una carretera multicarril.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 6867,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195513,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "02",
+      "mm_subPunto": "64",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-1 (3-5.3.1)",
+      "refLibroRed": "3-5.3.1",
+      "video_Preg": "",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Fin de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> obligatoria y reservada para ciclos, vehículos de <span title='capacidad de moverse.'>movilidad</span> <span title='particular, individual.'>personal</span> y peatones.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Fin de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> obligatoria para ciclos, vehículos de <span title='capacidad de moverse.'>movilidad</span> <span title='particular, individual.'>personal</span> y peatones.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Fin de <span title='calzada, camino, carretera, calle, ruta.'>vía</span> reservada para ciclos, vehículos de <span title='capacidad de moverse.'>movilidad</span> <span title='particular, individual.'>personal</span> y peatones.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>S-44</strong><br><strong>FIN DE V&Iacute;A RESERVADA PARA CICLOS, VEH&Iacute;CULOS DE MOVILIDAD PERSONAL Y PEATONES, CON ESPACIO DE CIRCULACI&Oacute;N DIFERENCIADO ENTRE LOS DOS PRIMEROS Y LOS TERCEROS.</strong></p>\r\n\r\n<p>Indica el final de una v&iacute;a destinada a la circulaci&oacute;n de ciclos, veh&iacute;culos de movilidad personal y peatones con espacio diferenciado entre los dos primeros y los terceros. El dise&ntilde;o de la se&ntilde;al podr&aacute; adaptarse a la situaci&oacute;n real de los espacios en cada v&iacute;a.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Fin de vía obligatoria y reservada para ciclos, vehículos de movilidad personal y peatones. Respuesta B: Fin de vía obligatoria para ciclos, vehículos de movilidad personal y peatones. Respuesta C: Fin de vía reservada para ciclos, vehículos de movilidad personal y peatones.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 321426,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195528,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "02",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-2 (3-5.3.2)",
+      "refLibroRed": "3-5.3.2",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Que se va a <span title='entrar.'>pasar</span> de dos a tres carriles en un sólo sentido.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que comienza un <span title='parte de la calzada.'>carril</span> de deceleración.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que va a <span title='finalizar, terminar.'>acabar</span> un <span title='parte de la calzada.'>carril</span> y debo cambiar al <span title='parte de la calzada.'>carril</span> derecho.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-53 b <br><span class=\"tcolor1\"><strong> PASO DE DOS A TRES CARRILES DE CIRCULACI&Oacute;N </strong></span><strong><br></strong> <br>Indica, en un tramo con dos carriles en un sentido de circulaci&oacute;n,&nbsp;que se va a pasar a disponer de tres carriles en el mismo sentido&nbsp;de circulaci&oacute;n.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: Que se va a pasar de dos a tres carriles en un sólo sentido. Respuesta B: Que comienza un carril de deceleración. Respuesta C: Que va a acabar un carril y debo cambiar al carril derecho.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 90006678,
+      "pregunta": "¿Qué indica esta señal?",
+      "foto": 1195260,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "04",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-2 (3-5.3.2)",
+      "refLibroRed": "3-5.3.2",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "El <span title='cruce.'>paso</span> de uno a dos carriles, con <span title='parte de la calzada.'>carril</span> <span title='excepcional, no común, diferente.'>especial</span> obligatorio para vehículos lentos.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "El <span title='cruce.'>paso</span> de dos a tres carriles, con <span title='conjunto de señales.'>señalización</span> de <span title='rapidez, celeridad.'>velocidad</span> máxima aconsejada.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "El <span title='cruce.'>paso</span> de dos a tres carriles, con <span title='conjunto de señales.'>señalización</span> de <span title='rapidez, celeridad.'>velocidad</span> máxima permitida.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-53 c <br><span class=\"tcolor1\"><strong> PASO DE DOS A TRES CARRILES DE CIRCULACI&Oacute;N, CON ESPECIFICACI&Oacute;N DE LA VELOCIDAD M&Aacute;XIMA EN CADA UNO DE ELLOS </strong></span><strong><br></strong> <br>Indica, en un tramo con dos carriles en un sentido de circulaci&oacute;n,&nbsp;que se va a pasar a disponer de tres carriles en el mismo sentido&nbsp;de circulaci&oacute;n. Tambi&eacute;n indica la velocidad m&aacute;xima que est&aacute;&nbsp;permitido alcanzar en cada uno de ellos.</p>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué indica esta señal? Respuesta A: El paso de uno a dos carriles, con carril especial obligatorio para vehículos lentos. Respuesta B: El paso de dos a tres carriles, con señalización de velocidad máxima aconsejada. Respuesta C: El paso de dos a tres carriles, con señalización de velocidad máxima permitida.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 321116,
+      "pregunta": "Circula a 70 km/h, ¿por qué <span title='parte de la calzada.'>carril</span> es obligatorio circular?",
+      "foto": 1195260,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "04",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-2 (3-5.3.2)",
+      "refLibroRed": "3-5.3.2",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por el que mejor <span title='sea necesario'>convenga</span> a mi destino.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Por el del centro.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Por el de la derecha.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>S-53 c <br><span class=\"tcolor1\"><strong> PASO DE DOS A TRES CARRILES DE CIRCULACI&Oacute;N, CON ESPECIFICACI&Oacute;N DE LA VELOCIDAD M&Aacute;XIMA EN CADA UNO DE ELLOS </strong></span><strong><br></strong> <br>Indica, en un tramo con dos carriles en un sentido de circulaci&oacute;n,&nbsp;que se va a pasar a disponer de tres carriles en el mismo sentido&nbsp;de circulaci&oacute;n. Tambi&eacute;n indica la velocidad m&aacute;xima que est&aacute;&nbsp;permitido alcanzar en cada uno de ellos.</p>",
+      "style": "",
+      "readable": "Pregunta: Circula a 70 km/h, ¿por qué carril es obligatorio circular? Respuesta A: Por el que mejor convenga a mi destino. Respuesta B: Por el del centro. Respuesta C: Por el de la derecha.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100121660,
+      "pregunta": "Circula a 90 <span title='mil metros.'>kilómetros</span> por hora, ¿por qué <span title='parte de la calzada.'>carril</span> debe hacerlo si encuentra esta señal?",
+      "foto": 1195272,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "05",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-2 (3-5.3.2)",
+      "refLibroRed": "3-5.3.2",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "Por el <span title='parte de la calzada.'>carril</span> izquierdo porque circula a más de 70 km/h.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Por el <span title='parte de la calzada.'>carril</span> derecho, <span title='en todos los casos o situaciones.'>siempre</span> que sea posible.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Por el <span title='parte de la calzada.'>carril</span> que más <span title='sea necesario'>convenga</span> a su destino.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>Las se&ntilde;ales de carriles indican una reglamentaci&oacute;n especial para uno o m&aacute;s carriles de la calzada.</p>\r\n\r\n<p>S-50 a - b - c - d - e<br><strong>CARRILES RESERVADOS EN FUNCI&Oacute;N DE LA VELOCIDAD SE&Ntilde;ALIZADA&nbsp;</strong><br><br>Indica que el carril sobre el que est&aacute; situada la se&ntilde;al de velocidad m&iacute;nima s&oacute;lo puede ser utilizado por los veh&iacute;culos que circulen a velocidad igual o superior a la indicada, <strong>aunque si las circunstancias lo permiten deben circular por el carril de la derecha</strong>.<br><br>El final de la obligatoriedad de la velocidad m&iacute;nima vendr&aacute; establecido por la se&ntilde;al R-506 o el tipo de se&ntilde;al S-52 correspondiente.</p>",
+      "style": "",
+      "readable": "Pregunta: Circula a 90 kilómetros por hora, ¿por qué carril debe hacerlo si encuentra esta señal? Respuesta A: Por el carril izquierdo porque circula a más de 70 km/h. Respuesta B: Por el carril derecho, siempre que sea posible. Respuesta C: Por el carril que más convenga a su destino.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    },
+    {
+      "preguntaCodigo": 100121677,
+      "pregunta": "La indicación numérica que aparece en esta <span title='signo.'>señal</span> <span title='encima.'>sobre</span> el <span title='parte de la calzada.'>carril</span> <span title='en el centro.'>central</span> y el izquierdo, indica la velocidad...",
+      "foto": 1195257,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "03",
+      "mm_subMenu": "08",
+      "mm_punto": "03",
+      "mm_subPunto": "05",
+      "mm_separador": "1",
+      "libro": 3,
+      "tema": 3,
+      "capitulo": 7,
+      "refLibro": "TC 3.7-2 (3-5.3.2)",
+      "refLibroRed": "3-5.3.2",
+      "video_Preg": "tntp1301",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "vimeo_Preg": "148600064",
+      "refLibroPubli": "tc-3-7",
+      "mm_referencia": "18",
+      "opciones": [
+        {
+          "respuesta": "mínima a la que se debe <span title='redondo.'>circular</span> por esos carriles.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "aconsejada para <span title='redondo.'>circular</span> por dichos carriles.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "máxima a la que se debe <span title='redondo.'>circular</span> por esos carriles.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "vimeo_Preg_link": "https://player.vimeo.com/progressive_redirect/playback/148600064/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&oauth2_token_id=411804651&signature=d2a6e7d8c36f07565ffd580c24b264722952687de6e3ab04b17f52c71f9cad97",
+      "daily_Preg": "k7Ivb0qniecfeHDZ9BQ",
+      "bunny_Preg": "9d32bf23-79e3-4431-90e8-f1a15d00dd69",
+      "texts": "<p>Las se&ntilde;ales de carriles indican una reglamentaci&oacute;n especial para uno o m&aacute;s carriles de la calzada.</p>\r\n\r\n<p>S-50 a - b - c - d - e<br><strong>CARRILES RESERVADOS EN FUNCI&Oacute;N DE LA VELOCIDAD SE&Ntilde;ALIZADA&nbsp;</strong><br><br>Indica que el carril sobre el que est&aacute; situada la se&ntilde;al de velocidad m&iacute;nima s&oacute;lo puede ser utilizado por los veh&iacute;culos que circulen a velocidad igual o superior a la indicada, <strong>aunque si las circunstancias lo permiten deben circular por el carril de la derecha</strong>.<br><br>El final de la obligatoriedad de la velocidad m&iacute;nima vendr&aacute; establecido por la se&ntilde;al R-506 o el tipo de se&ntilde;al S-52 correspondiente.</p>",
+      "style": "",
+      "readable": "Pregunta: La indicación numérica que aparece en esta señal sobre el carril central y el izquierdo, indica la velocidad... Respuesta A: mínima a la que se debe circular por esos carriles. Respuesta B: aconsejada para circular por dichos carriles. Respuesta C: máxima a la que se debe circular por esos carriles.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-3-7/?v=5_1788346595"
+    }
+  ],
+  "next_tests": [
+    30702,
+    30703,
+    30801
+  ],
+  "numTest": "30701"
+}

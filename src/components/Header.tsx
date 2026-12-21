@@ -1,44 +1,29 @@
 import type { ReactNode } from 'react';
-import { StyleSheet, View } from 'react-native';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { useColors } from '../theme';
-import { Button } from './ui';
+import { ChevronLeft, Settings } from 'lucide-react';
 
 interface HeaderProps {
   backLabel: string;
   onBack: () => void;
+  onOpenSettings?: () => void;
   children?: ReactNode;
 }
 
-export function Header({ backLabel, onBack, children }: HeaderProps) {
-  const c = useColors();
-  const insets = useSafeAreaInsets();
+export function Header({ backLabel, onBack, onOpenSettings, children }: HeaderProps) {
   return (
-    <View
-      style={[
-        styles.bar,
-        {
-          paddingTop: insets.top + 4,
-          paddingLeft: insets.left + 8,
-          paddingRight: insets.right + 12,
-          backgroundColor: c.window,
-          borderBottomColor: c.sep,
-        },
-      ]}
-    >
-      <Button kind="plain" icon="left" label={backLabel} onPress={onBack} />
-      <View style={styles.right}>{children}</View>
-    </View>
+    <header className="sticky top-[env(safe-area-inset-top)] z-30 border-b border-sep bg-window/85 backdrop-blur-xl">
+      <div className="h-[52px] max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-3">
+        <button type="button" onClick={onBack} className="tool -ml-2 !pl-1">
+          <ChevronLeft className="w-5 h-5" />
+          {backLabel}
+        </button>
+        {children}
+        {onOpenSettings && (
+          <button type="button" onClick={onOpenSettings} className="tool -mr-2">
+            <Settings className="w-4 h-4" />
+            Ajustes
+          </button>
+        )}
+      </div>
+    </header>
   );
 }
-
-const styles = StyleSheet.create({
-  bar: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingBottom: 4,
-    borderBottomWidth: StyleSheet.hairlineWidth,
-  },
-  right: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-});

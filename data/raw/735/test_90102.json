@@ -1,0 +1,620 @@
+{
+  "info": {
+    "intento": 1,
+    "maxTests": 20,
+    "modo": "1",
+    "respuestas": "",
+    "estado": "1",
+    "nexttest": "100101"
+  },
+  "preguntas": [
+    {
+      "preguntaCodigo": 852115907,
+      "pregunta": "¿Qué equipamiento, entre otros, debe <span title='trasladar, transportar.'>llevar</span> un <span title='grupo.'>conjunto</span> de vehículos no <span title='de la agricultura.'>agrícolas</span> cuando esté circulando?",
+      "foto": 17733,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Una <span title='llanta más neumático.'>rueda</span> de <span title='pieza nueva para sustituir a otra.'>repuesto</span> para el <span title='vehículo sin motor arrastrado por otro.'>remolque</span> o semirremolque.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Dos chalecos reflectantes de alta visibilidad.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Un <span title='grupo.'>equipo</span> <span title='aprobado por la autoridad, permitido, autorizado.'>homologado</span> de extinción de incendios, <span title='correcto, apropiado, conveniente.'>adecuado</span> y en condiciones de uso.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong> autobuses</strong>, as&iacute; como los veh&iacute;culos <strong> mixtos y</strong><strong> </strong> los <strong> autom&oacute;viles</strong><strong> </strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA superior a 3.500</strong><strong> kg</strong>, <strong> y </strong> los <strong> conjuntos de veh&iacute;culos no especiales</strong>, deber&aacute;n llevar la siguiente dotaci&oacute;n...</p>\r\n\r\n<ul>\r\n<li><strong>El&nbsp;dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un chaleco reflectante de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un <strong> equipo homologado de extinci&oacute;n de incendios</strong>, adecuado y en condiciones de uso.</li>\r\n</ul>\r\n\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para <strong> transporte de personas</strong>:\r\n<ul>\r\n<li>Hasta 9 plazas, incluido el conductor, <strong>no es obligatorio excepto TAXI</strong> que llevar&aacute;n uno de clase 5A/21B seg&uacute;n ordenanzas reguladoras del taxi.</li>\r\n<li>M&aacute;s de 9 hasta 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 8A/34B.</li>\r\n<li>M&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>Transporte escolar de m&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>dos</strong><strong> </strong> de clase 21A/113B.<br>&nbsp;</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor y conjuntos de veh&iacute;culos para el <strong> transporte de mercanc&iacute;as</strong><strong> </strong> y cosas:\r\n<ul>\r\n<li>M&aacute;s de 3.500 kg hasta 7.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>M&aacute;s de 7.000 kg hasta 20.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 34A/144B.</li>\r\n<li>M&aacute;s de 20.000 kg de MMA;&nbsp;<strong>dos</strong><strong> </strong> de clase 34A/144B.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué equipamiento, entre otros, debe llevar un conjunto de vehículos no agrícolas cuando esté circulando? Respuesta A: Una rueda de repuesto para el remolque o semirremolque. Respuesta B: Dos chalecos reflectantes de alta visibilidad. Respuesta C: Un equipo homologado de extinción de incendios, adecuado y en condiciones de uso.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 100058019,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> de un camión, ¿está obligado a <span title='trasladar, transportar.'>llevar</span> un chaleco <span title='que refleja la luz (como un espejo).'>reflectante</span> en su vehículo?",
+      "foto": 18088,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sólo si circula habitualmente por vías interurbanas.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong> autobuses</strong>, as&iacute; como los veh&iacute;culos <strong> mixtos y</strong><strong> </strong> los <strong> autom&oacute;viles</strong><strong> </strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA superior a 3.500</strong><strong> kg</strong>, <strong> y </strong> los <strong> conjuntos de veh&iacute;culos no especiales</strong>, deber&aacute;n llevar la siguiente dotaci&oacute;n...</p>\r\n\r\n<ul>\r\n<li><strong>El&nbsp;dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un chaleco reflectante de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un <strong> equipo homologado de extinci&oacute;n de incendios</strong>, adecuado y en condiciones de uso.</li>\r\n</ul>\r\n\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para <strong> transporte de personas</strong>:\r\n<ul>\r\n<li>Hasta 9 plazas, incluido el conductor, <strong>no es obligatorio excepto TAXI</strong> que llevar&aacute;n uno de clase 5A/21B seg&uacute;n ordenanzas reguladoras del taxi.</li>\r\n<li>M&aacute;s de 9 hasta 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 8A/34B.</li>\r\n<li>M&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>Transporte escolar de m&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>dos</strong><strong> </strong> de clase 21A/113B.<br>&nbsp;</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor y conjuntos de veh&iacute;culos para el <strong> transporte de mercanc&iacute;as</strong><strong> </strong> y cosas:\r\n<ul>\r\n<li>M&aacute;s de 3.500 kg hasta 7.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>M&aacute;s de 7.000 kg hasta 20.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 34A/144B.</li>\r\n<li>M&aacute;s de 20.000 kg de MMA;&nbsp;<strong>dos</strong><strong> </strong> de clase 34A/144B.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El conductor de un camión, ¿está obligado a llevar un chaleco reflectante en su vehículo? Respuesta A: No. Respuesta B: Sólo si circula habitualmente por vías interurbanas. Respuesta C: Sí.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 852114834,
+      "pregunta": "En un <span title='automóvil, turismo, camión...'>vehículo</span> <span title='compuesto.'>mixto</span> adaptable, ¿es obligatorio <span title='trasladar, transportar.'>llevar</span> un chaleco reflectante?",
+      "foto": 18792,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, pero es recomendable.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo cuando se destine al <span title='traslado.'>transporte</span> de personas y no de mercancías.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong> autobuses</strong>, as&iacute; como los veh&iacute;culos <strong> mixtos y</strong><strong> </strong> los <strong> autom&oacute;viles</strong><strong> </strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA superior a 3.500</strong><strong> kg</strong>, <strong> y </strong> los <strong> conjuntos de veh&iacute;culos no especiales</strong>, deber&aacute;n llevar la siguiente dotaci&oacute;n...</p>\r\n\r\n<ul>\r\n<li><strong>El&nbsp;dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un chaleco reflectante de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un <strong> equipo homologado de extinci&oacute;n de incendios</strong>, adecuado y en condiciones de uso.</li>\r\n</ul>\r\n\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para <strong> transporte de personas</strong>:\r\n<ul>\r\n<li>Hasta 9 plazas, incluido el conductor, <strong>no es obligatorio excepto TAXI</strong> que llevar&aacute;n uno de clase 5A/21B seg&uacute;n ordenanzas reguladoras del taxi.</li>\r\n<li>M&aacute;s de 9 hasta 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 8A/34B.</li>\r\n<li>M&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>Transporte escolar de m&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>dos</strong><strong> </strong> de clase 21A/113B.<br>&nbsp;</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor y conjuntos de veh&iacute;culos para el <strong> transporte de mercanc&iacute;as</strong><strong> </strong> y cosas:\r\n<ul>\r\n<li>M&aacute;s de 3.500 kg hasta 7.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>M&aacute;s de 7.000 kg hasta 20.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 34A/144B.</li>\r\n<li>M&aacute;s de 20.000 kg de MMA;&nbsp;<strong>dos</strong><strong> </strong> de clase 34A/144B.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: En un vehículo mixto adaptable, ¿es obligatorio llevar un chaleco reflectante? Respuesta A: Sí. Respuesta B: No, pero es recomendable. Respuesta C: Sólo cuando se destine al transporte de personas y no de mercancías.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 90008142,
+      "pregunta": "Entre la dotación obligatoria que debe <span title='trasladar, transportar.'>llevar</span> un turismo, ¿se encuentra un <span title='grupo.'>equipo</span> <span title='aprobado por la autoridad, permitido, autorizado.'>homologado</span> de extinción de incendios, <span title='correcto, apropiado, conveniente.'>adecuado</span> y en condiciones de uso?",
+      "foto": 1194772,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sólo si el <span title='coche.'>turismo</span> tiene más de cinco plazas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong> autobuses</strong>, as&iacute; como los veh&iacute;culos <strong> mixtos y</strong><strong> </strong> los <strong> autom&oacute;viles</strong><strong> </strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA superior a 3.500</strong><strong> kg</strong>, <strong> y </strong> los <strong> conjuntos de veh&iacute;culos no especiales</strong>, deber&aacute;n llevar la siguiente dotaci&oacute;n...</p>\r\n\r\n<ul>\r\n<li><strong>El&nbsp;dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un chaleco reflectante de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un <strong> equipo homologado de extinci&oacute;n de incendios</strong>, adecuado y en condiciones de uso.</li>\r\n</ul>\r\n\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para <strong> transporte de personas</strong>:\r\n<ul>\r\n<li>Hasta 9 plazas, incluido el conductor, <strong>no es obligatorio excepto TAXI</strong> que llevar&aacute;n uno de clase 5A/21B seg&uacute;n ordenanzas reguladoras del taxi.</li>\r\n<li>M&aacute;s de 9 hasta 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 8A/34B.</li>\r\n<li>M&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>Transporte escolar de m&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>dos</strong><strong> </strong> de clase 21A/113B.<br>&nbsp;</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor y conjuntos de veh&iacute;culos para el <strong> transporte de mercanc&iacute;as</strong><strong> </strong> y cosas:\r\n<ul>\r\n<li>M&aacute;s de 3.500 kg hasta 7.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>M&aacute;s de 7.000 kg hasta 20.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 34A/144B.</li>\r\n<li>M&aacute;s de 20.000 kg de MMA;&nbsp;<strong>dos</strong><strong> </strong> de clase 34A/144B.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Entre la dotación obligatoria que debe llevar un turismo, ¿se encuentra un equipo homologado de extinción de incendios, adecuado y en condiciones de uso? Respuesta A: No. Respuesta B: Sí. Respuesta C: Sólo si el turismo tiene más de cinco plazas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 100058402,
+      "pregunta": "Si su <span title='coche.'>turismo</span> arrastra un remolque, ¿está obligado a <span title='trasladar, transportar.'>llevar</span> <span title='llanta más neumático.'>rueda</span> de <span title='pieza nueva para sustituir a otra.'>repuesto</span> del remolque?",
+      "foto": 17733,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si el <span title='vehículo sin motor arrastrado por otro.'>remolque</span> no es ligero.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong> autobuses</strong>, as&iacute; como los veh&iacute;culos <strong> mixtos y</strong><strong> </strong> los <strong> autom&oacute;viles</strong><strong> </strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA superior a 3.500</strong><strong> kg</strong>, <strong> y </strong> los <strong> conjuntos de veh&iacute;culos no especiales</strong>, deber&aacute;n llevar la siguiente dotaci&oacute;n...</p>\r\n\r\n<ul>\r\n<li><strong>El&nbsp;dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un chaleco reflectante de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un <strong> equipo homologado de extinci&oacute;n de incendios</strong>, adecuado y en condiciones de uso.</li>\r\n</ul>\r\n\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para <strong> transporte de personas</strong>:\r\n<ul>\r\n<li>Hasta 9 plazas, incluido el conductor, <strong>no es obligatorio excepto TAXI</strong> que llevar&aacute;n uno de clase 5A/21B seg&uacute;n ordenanzas reguladoras del taxi.</li>\r\n<li>M&aacute;s de 9 hasta 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 8A/34B.</li>\r\n<li>M&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>Transporte escolar de m&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>dos</strong><strong> </strong> de clase 21A/113B.<br>&nbsp;</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor y conjuntos de veh&iacute;culos para el <strong> transporte de mercanc&iacute;as</strong><strong> </strong> y cosas:\r\n<ul>\r\n<li>M&aacute;s de 3.500 kg hasta 7.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>M&aacute;s de 7.000 kg hasta 20.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 34A/144B.</li>\r\n<li>M&aacute;s de 20.000 kg de MMA;&nbsp;<strong>dos</strong><strong> </strong> de clase 34A/144B.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si su turismo arrastra un remolque, ¿está obligado a llevar rueda de repuesto del remolque? Respuesta A: Sí. Respuesta B: No. Respuesta C: Solo si el remolque no es ligero.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 90006555,
+      "pregunta": "Un <span title='vehículo para el transporte de mercancías.'>camión</span> de más de 3.500 <span title='mil gamos.'>kilogramos</span> de <span title='cantidad de materia (peso).'>masa</span> máxima autorizada destinado al servicio <span title='de todos.'>público</span> debe <span title='trasladar, transportar.'>llevar</span> siempre...",
+      "foto": 1194772,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "un <span title='para apagar el fuego.'>extintor</span> de incendios.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "un <span title='para apagar el fuego.'>extintor</span> de incendios y al menos un <span title='cuña que sirve para inmovilizar (calzar) las ruedas.'>calzo</span> <span title='correcto, apropiado, conveniente.'>adecuado</span> para el vehículo.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "un <span title='cuña que sirve para inmovilizar (calzar) las ruedas.'>calzo</span> <span title='correcto, apropiado, conveniente.'>adecuado</span> para el vehículo.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong> autobuses</strong>, as&iacute; como los veh&iacute;culos <strong> mixtos y</strong><strong> </strong> los <strong> autom&oacute;viles</strong><strong> </strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA superior a 3.500</strong><strong> kg</strong>, <strong> y </strong> los <strong> conjuntos de veh&iacute;culos no especiales</strong>, deber&aacute;n llevar la siguiente dotaci&oacute;n...</p>\r\n\r\n<ul>\r\n<li><strong>El&nbsp;dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un chaleco reflectante de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un <strong> equipo homologado de extinci&oacute;n de incendios</strong>, adecuado y en condiciones de uso.</li>\r\n</ul>\r\n\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para <strong> transporte de personas</strong>:\r\n<ul>\r\n<li>Hasta 9 plazas, incluido el conductor, <strong>no es obligatorio excepto TAXI</strong> que llevar&aacute;n uno de clase 5A/21B seg&uacute;n ordenanzas reguladoras del taxi.</li>\r\n<li>M&aacute;s de 9 hasta 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 8A/34B.</li>\r\n<li>M&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>Transporte escolar de m&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>dos</strong><strong> </strong> de clase 21A/113B.<br>&nbsp;</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor y conjuntos de veh&iacute;culos para el <strong> transporte de mercanc&iacute;as</strong><strong> </strong> y cosas:\r\n<ul>\r\n<li>M&aacute;s de 3.500 kg hasta 7.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>M&aacute;s de 7.000 kg hasta 20.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 34A/144B.</li>\r\n<li>M&aacute;s de 20.000 kg de MMA;&nbsp;<strong>dos</strong><strong> </strong> de clase 34A/144B.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Un camión de más de 3.500 kilogramos de masa máxima autorizada destinado al servicio público debe llevar siempre... Respuesta A: un extintor de incendios. Respuesta B: un extintor de incendios y al menos un calzo adecuado para el vehículo. Respuesta C: un calzo adecuado para el vehículo.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 90007868,
+      "pregunta": "Un <span title='coche.'>turismo</span> con remolque, ¿es obligatorio que lleve una <span title='llanta más neumático.'>rueda</span> de <span title='pieza nueva para sustituir a otra.'>repuesto</span> del remolque?",
+      "foto": 17733,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí, cuando el <span title='vehículo sin motor arrastrado por otro.'>remolque</span> no es ligero.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong> autobuses</strong>, as&iacute; como los veh&iacute;culos <strong> mixtos y</strong><strong> </strong> los <strong> autom&oacute;viles</strong><strong> </strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA superior a 3.500</strong><strong> kg</strong>, <strong> y </strong> los <strong> conjuntos de veh&iacute;culos no especiales</strong>, deber&aacute;n llevar la siguiente dotaci&oacute;n...</p>\r\n\r\n<ul>\r\n<li><strong>El&nbsp;dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un chaleco reflectante de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un <strong> equipo homologado de extinci&oacute;n de incendios</strong>, adecuado y en condiciones de uso.</li>\r\n</ul>\r\n\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para <strong> transporte de personas</strong>:\r\n<ul>\r\n<li>Hasta 9 plazas, incluido el conductor, <strong>no es obligatorio excepto TAXI</strong> que llevar&aacute;n uno de clase 5A/21B seg&uacute;n ordenanzas reguladoras del taxi.</li>\r\n<li>M&aacute;s de 9 hasta 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 8A/34B.</li>\r\n<li>M&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>Transporte escolar de m&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>dos</strong><strong> </strong> de clase 21A/113B.<br>&nbsp;</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor y conjuntos de veh&iacute;culos para el <strong> transporte de mercanc&iacute;as</strong><strong> </strong> y cosas:\r\n<ul>\r\n<li>M&aacute;s de 3.500 kg hasta 7.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>M&aacute;s de 7.000 kg hasta 20.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 34A/144B.</li>\r\n<li>M&aacute;s de 20.000 kg de MMA;&nbsp;<strong>dos</strong><strong> </strong> de clase 34A/144B.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Un turismo con remolque, ¿es obligatorio que lleve una rueda de repuesto del remolque? Respuesta A: No. Respuesta B: Sí, cuando el remolque no es ligero. Respuesta C: Sí.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 100011088,
+      "pregunta": "Si arrastra con su <span title='coche.'>turismo</span> un <span title='vehículo sin motor arrastrado por otro.'>remolque</span> ligero, ¿está obligado a <span title='trasladar, transportar.'>llevar</span> entre sus accesorios un <span title='grupo.'>equipo</span> <span title='aprobado por la autoridad, permitido, autorizado.'>homologado</span> de extinción de incendios en condiciones de uso?",
+      "foto": 1192479,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "2",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "No.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo cuando circule por vías interurbanas.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p>Los <strong> autobuses</strong>, as&iacute; como los veh&iacute;culos <strong> mixtos y</strong><strong> </strong> los <strong> autom&oacute;viles</strong><strong> </strong> destinados al <strong> transporte de mercanc&iacute;as</strong>, estos dos &uacute;ltimos con una <strong> MMA superior a 3.500</strong><strong> kg</strong>, <strong> y </strong> los <strong> conjuntos de veh&iacute;culos no especiales</strong>, deber&aacute;n llevar la siguiente dotaci&oacute;n...</p>\r\n\r\n<ul>\r\n<li><strong>El&nbsp;dispositivo&nbsp;luminoso de prese&ntilde;alizaci&oacute;n de peligro</strong>.\r\n<ul>\r\n<li><em><strong>Caracter&iacute;sticas</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un m&iacute;nimo de &plusmn; 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados &plusmn;8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendr&aacute; durante al menos 30 minutos; <strong>Grado de protecci&oacute;n IP: </strong>al menos ser&aacute; IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentaci&oacute;n aut&oacute;noma</strong> a trav&eacute;s de pila o bater&iacute;a recargable en el propio veh&iacute;culo, que garantice su uso al cabo de 18 meses; Deber&aacute; comunicar, en todo caso, su activaci&oacute;n, desactivaci&oacute;n y geoposicionamiento, al punto de acceso nacional en materia de tr&aacute;fico y movilidad cada 100 segundos.</em></li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un chaleco reflectante de alta visibilidad.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Un <strong> equipo homologado de extinci&oacute;n de incendios</strong>, adecuado y en condiciones de uso.</li>\r\n</ul>\r\n\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor para <strong> transporte de personas</strong>:\r\n<ul>\r\n<li>Hasta 9 plazas, incluido el conductor, <strong>no es obligatorio excepto TAXI</strong> que llevar&aacute;n uno de clase 5A/21B seg&uacute;n ordenanzas reguladoras del taxi.</li>\r\n<li>M&aacute;s de 9 hasta 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 8A/34B.</li>\r\n<li>M&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>Transporte escolar de m&aacute;s de 23 plazas incluido el conductor;&nbsp;<strong>dos</strong><strong> </strong> de clase 21A/113B.<br>&nbsp;</li>\r\n</ul>\r\n</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Veh&iacute;culos a motor y conjuntos de veh&iacute;culos para el <strong> transporte de mercanc&iacute;as</strong><strong> </strong> y cosas:\r\n<ul>\r\n<li>M&aacute;s de 3.500 kg hasta 7.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 21A/113B.</li>\r\n<li>M&aacute;s de 7.000 kg hasta 20.000 kg de MMA;&nbsp;<strong>uno</strong><strong> </strong> de clase 34A/144B.</li>\r\n<li>M&aacute;s de 20.000 kg de MMA;&nbsp;<strong>dos</strong><strong> </strong> de clase 34A/144B.</li>\r\n</ul>\r\n</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si arrastra con su turismo un remolque ligero, ¿está obligado a llevar entre sus accesorios un equipo homologado de extinción de incendios en condiciones de uso? Respuesta A: No. Respuesta B: Sí. Respuesta C: Solo cuando circule por vías interurbanas.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 100058457,
+      "pregunta": "Los chalecos reflectantes de alta visibilidad, ¿deben <span title='hallarse.'>estar</span> homologados?",
+      "foto": 1195147,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Sí.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No es obligatorio, pero sí recomendable.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solo si son de <span title='colorido.'>color</span> naranja; los amarillos no necesitan <span title='hallarse.'>estar</span> homologados.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Chaleco reflectante</strong><strong> </strong> de alta visibilidad:</p>\r\n\r\n<ul>\r\n<li>Debe ser <strong> homologado</strong><strong> </strong> y podr&aacute; ser amarillo, rojo anaranjado o rojo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Debe utilizarse cuando se salga del veh&iacute;culo y se ocupe la calzada o el arc&eacute;n de las v&iacute;as interurbanas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe guardar en un lugar <strong> no expuesto a la luz</strong>, pero que sea <strong> accesible</strong><strong> </strong> y permita salir del veh&iacute;culo con &eacute;l puesto.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el caso de que se realicen funciones de veh&iacute;culo piloto de protecci&oacute;n o acompa&ntilde;amiento, se deber&aacute;n llevar chalecos tanto para el conductor como para cada uno de los miembros del personal auxiliar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Los chalecos reflectantes de alta visibilidad, ¿deben estar homologados? Respuesta A: Sí. Respuesta B: No es obligatorio, pero sí recomendable. Respuesta C: Solo si son de color naranja; los amarillos no necesitan estar homologados.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 100058106,
+      "pregunta": "El <span title='el que conduce el vehículo.'>conductor</span> de un <span title='coche.'>turismo</span> utilizará un chaleco <span title='que refleja la luz (como un espejo).'>reflectante</span> de alta <span title='claridad.'>visibilidad</span> cuando salga del <span title='automóvil, turismo, camión...'>vehículo</span> y ocupe...",
+      "foto": 1193012,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "la <span title='zona por donde circulan los vehículos.'>calzada</span> o el arcén de todo <span title='clase, modelo.'>tipo</span> de vías, tanto urbanas como interurbanas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "la <span title='zona por donde circulan los vehículos.'>calzada</span> o el arcén de las vias interurbanas.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "la <span title='zona por donde circulan los vehículos.'>calzada</span> de las vías interurbanas, pero no cuando ocupe el arcén.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Chaleco reflectante</strong><strong> </strong> de alta visibilidad:</p>\r\n\r\n<ul>\r\n<li>Debe ser <strong> homologado</strong><strong> </strong> y podr&aacute; ser amarillo, rojo anaranjado o rojo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Debe utilizarse cuando se salga del veh&iacute;culo y se ocupe la calzada o el arc&eacute;n de las v&iacute;as interurbanas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe guardar en un lugar <strong> no expuesto a la luz</strong>, pero que sea <strong> accesible</strong><strong> </strong> y permita salir del veh&iacute;culo con &eacute;l puesto.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el caso de que se realicen funciones de veh&iacute;culo piloto de protecci&oacute;n o acompa&ntilde;amiento, se deber&aacute;n llevar chalecos tanto para el conductor como para cada uno de los miembros del personal auxiliar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: El conductor de un turismo utilizará un chaleco reflectante de alta visibilidad cuando salga del vehículo y ocupe... Respuesta A: la calzada o el arcén de todo tipo de vías, tanto urbanas como interurbanas. Respuesta B: la calzada o el arcén de las vias interurbanas. Respuesta C: la calzada de las vías interurbanas, pero no cuando ocupe el arcén.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 100058147,
+      "pregunta": "Si sufre una <span title='rotura.'>avería</span> y tiene que <span title='abandonar.'>salir</span> de su vehículo, ¿en cuál de los siguientes casos debe <span title='aplicar, usar.'>utilizar</span> el chaleco reflectante?",
+      "foto": 18088,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Al ocupar la <span title='zona por donde circulan los vehículos.'>calzada</span> en vías urbanas.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Al ocupar el arcén en vías interurbanas.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Solamente al ocupar la <span title='zona por donde circulan los vehículos.'>calzada</span> o el arcén en autopistas y autovías.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Chaleco reflectante</strong><strong> </strong> de alta visibilidad:</p>\r\n\r\n<ul>\r\n<li>Debe ser <strong> homologado</strong><strong> </strong> y podr&aacute; ser amarillo, rojo anaranjado o rojo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Debe utilizarse cuando se salga del veh&iacute;culo y se ocupe la calzada o el arc&eacute;n de las v&iacute;as interurbanas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe guardar en un lugar <strong> no expuesto a la luz</strong>, pero que sea <strong> accesible</strong><strong> </strong> y permita salir del veh&iacute;culo con &eacute;l puesto.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el caso de que se realicen funciones de veh&iacute;culo piloto de protecci&oacute;n o acompa&ntilde;amiento, se deber&aacute;n llevar chalecos tanto para el conductor como para cada uno de los miembros del personal auxiliar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si sufre una avería y tiene que salir de su vehículo, ¿en cuál de los siguientes casos debe utilizar el chaleco reflectante? Respuesta A: Al ocupar la calzada en vías urbanas. Respuesta B: Al ocupar el arcén en vías interurbanas. Respuesta C: Solamente al ocupar la calzada o el arcén en autopistas y autovías.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 90006660,
+      "pregunta": "¿Qué <span title='sucede pasa.'>ocurre</span> cuando se deja el chaleco <span title='que refleja la luz (como un espejo).'>reflectante</span> expuesto a la luz?",
+      "foto": 18088,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Nada, la <span title='iluminación.'>luz</span> no daña el material.",
+          "respuestaSN": 0,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Que pierde sus propiedades reflectantes.",
+          "respuestaSN": -1,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Que cambia de color, aunque mantiene sus propiedades reflectantes.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Chaleco reflectante</strong><strong> </strong> de alta visibilidad:</p>\r\n\r\n<ul>\r\n<li>Debe ser <strong> homologado</strong><strong> </strong> y podr&aacute; ser amarillo, rojo anaranjado o rojo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Debe utilizarse cuando se salga del veh&iacute;culo y se ocupe la calzada o el arc&eacute;n de las v&iacute;as interurbanas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe guardar en un lugar <strong> no expuesto a la luz</strong>, pero que sea <strong> accesible</strong><strong> </strong> y permita salir del veh&iacute;culo con &eacute;l puesto.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el caso de que se realicen funciones de veh&iacute;culo piloto de protecci&oacute;n o acompa&ntilde;amiento, se deber&aacute;n llevar chalecos tanto para el conductor como para cada uno de los miembros del personal auxiliar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: ¿Qué ocurre cuando se deja el chaleco reflectante expuesto a la luz? Respuesta A: Nada, la luz no daña el material. Respuesta B: Que pierde sus propiedades reflectantes. Respuesta C: Que cambia de color, aunque mantiene sus propiedades reflectantes.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 85209267,
+      "pregunta": "Si va a prestar <span title='colaboración.'>ayuda</span> en un accidente, respecto al uso del chaleco reflectante, debe <span title='conocer.'>saber</span> que:",
+      "foto": 18088,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Hay que ponérselo <span title='delante.'>antes</span> de <span title='abandonar.'>salir</span> del vehículo.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "Su uso solo es obligatorio en <span title='espacio, lugar.'>zona</span> urbana.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Su uso no es obligatorio en <span title='ocasión, situación, circunstancia.'>caso</span> de <span title='siniestro, golpe.'>accidente</span> al <span title='formar parte de.'>ser</span> una <span title='lugar o sitio donde está una cosa, posición.'>situación</span> de emergencia.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Chaleco reflectante</strong><strong> </strong> de alta visibilidad:</p>\r\n\r\n<ul>\r\n<li>Debe ser <strong> homologado</strong><strong> </strong> y podr&aacute; ser amarillo, rojo anaranjado o rojo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Debe utilizarse cuando se salga del veh&iacute;culo y se ocupe la calzada o el arc&eacute;n de las v&iacute;as interurbanas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe guardar en un lugar <strong> no expuesto a la luz</strong>, pero que sea <strong> accesible</strong><strong> </strong> y permita salir del veh&iacute;culo con &eacute;l puesto.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el caso de que se realicen funciones de veh&iacute;culo piloto de protecci&oacute;n o acompa&ntilde;amiento, se deber&aacute;n llevar chalecos tanto para el conductor como para cada uno de los miembros del personal auxiliar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Si va a prestar ayuda en un accidente, respecto al uso del chaleco reflectante, debe saber que: Respuesta A: Hay que ponérselo antes de salir del vehículo. Respuesta B: Su uso solo es obligatorio en zona urbana. Respuesta C: Su uso no es obligatorio en caso de accidente al ser una situación de emergencia.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    },
+    {
+      "preguntaCodigo": 852114096,
+      "pregunta": "Durante el día, un <span title='el que conduce el vehículo.'>conductor</span> que ocupe la calzada, ¿está obligado a ponerse el chaleco reflectante?",
+      "foto": 1192472,
+      "explicacion": "",
+      "mm_permiso": "01",
+      "mm_menu": "09",
+      "mm_subMenu": "15",
+      "mm_punto": "",
+      "mm_subPunto": "",
+      "mm_separador": "3",
+      "libro": 3,
+      "tema": 9,
+      "capitulo": 1,
+      "refLibro": "TC 9-5 (9-5)",
+      "refLibroRed": "9-5",
+      "video_Preg": "tntp2311",
+      "video_RespA": "",
+      "conservarOrdenRespuestas": 0,
+      "encriptado": -1,
+      "refLibroPubli": "tc-9",
+      "opciones": [
+        {
+          "respuesta": "Sí, en vías interurbanas.",
+          "respuestaSN": -1,
+          "opcion": "1"
+        },
+        {
+          "respuesta": "No, si la <span title='claridad.'>visibilidad</span> es buena.",
+          "respuestaSN": 0,
+          "opcion": "2"
+        },
+        {
+          "respuesta": "Sí, en toda <span title='categoría.'>clase</span> de vías.",
+          "respuestaSN": 0,
+          "opcion": "3"
+        }
+      ],
+      "texts": "<p><strong>Chaleco reflectante</strong><strong> </strong> de alta visibilidad:</p>\r\n\r\n<ul>\r\n<li>Debe ser <strong> homologado</strong><strong> </strong> y podr&aacute; ser amarillo, rojo anaranjado o rojo.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Debe utilizarse cuando se salga del veh&iacute;culo y se ocupe la calzada o el arc&eacute;n de las v&iacute;as interurbanas.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>Se debe guardar en un lugar <strong> no expuesto a la luz</strong>, pero que sea <strong> accesible</strong><strong> </strong> y permita salir del veh&iacute;culo con &eacute;l puesto.</li>\r\n</ul>\r\n\r\n<ul>\r\n<li>En el caso de que se realicen funciones de veh&iacute;culo piloto de protecci&oacute;n o acompa&ntilde;amiento, se deber&aacute;n llevar chalecos tanto para el conductor como para cada uno de los miembros del personal auxiliar.</li>\r\n</ul>",
+      "style": "",
+      "readable": "Pregunta: Durante el día, un conductor que ocupe la calzada, ¿está obligado a ponerse el chaleco reflectante? Respuesta A: Sí, en vías interurbanas. Respuesta B: No, si la visibilidad es buena. Respuesta C: Sí, en toda clase de vías.",
+      "refLibroPubliUrl": "https://static.aeolservice.es/flipbook/tc-9/?v=5_1788348474"
+    }
+  ],
+  "next_tests": [
+    100101,
+    100102,
+    100103
+  ],
+  "numTest": "90102"
+}
